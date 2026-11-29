@@ -1,0 +1,168 @@
+---
+title: "Emberbeard Opera"
+subtitle: "Naya — Storied, Flurry and Survival"
+date: "2026-11-29"
+categories: ["combo", "Storied", "Flurry", "Survival"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|---|---|
+| Format | Standard (curated pool) |
+| Colors | Naya — white / red / green |
+| Archetype | Aggro-combo (legendary Dwarves, treasure, drain) |
+| Size | 60 cards, 24 lands |
+| Rolled mechanics | Storied, Flurry, Survival |
+| Primary win | Legendary Dwarf board plus Fíli anthem, pushed through by Rogue's Passage and the Restless manlands |
+| Secondary win | Non-combat drain: Flurry triggers, Boltwave and a Kona-cheated Balin |
+| Nonland curve | 5 ones, 16 twos, 6 threes, 8 fours, 1 five |
+
+# Overview
+
+Emberbeard Opera is a Naya deck where three separate keywords feed one machine. **Storied** rewards controlling three or more artifacts, legendaries, and/or Sagas: once you do, you have an enduring story for the rest of the game, and every storied card in the deck permanently upgrades. **Flurry** pays you for casting your second spell each turn. **Survival** pays you for attacking, because the trigger checks at the beginning of your second main phase whether the creature is tapped.
+
+The deck's cheap half is a wall of two-mana legendary Dwarves — `Thorin Oakenshield`, `Óin the Brave`, `Kíli the Resourceful` — which is exactly what storied asks for. Three legendaries on the battlefield switch the story on as early as turn three, and it never switches off. `Fíli the Pathfinder` then turns every subsequent Dwarf into a 2/2 red Dwarf token and gives the team +1/+1, while `Thorin Oakenshield` gives artifacts and creatures ward {1}.
+
+The treasure Sagas are the bridge between the mechanics. `The Misty Mountains Cold` makes a Treasure on each of its first four chapters: those Treasures are artifacts for storied, mana for a second spell on the same turn for Flurry, and — at four Treasures — the Saga sacrifices itself for a 6/6 red Dragon with flying.
+
+The Survival creatures are the tapped-attacker half. Nine cards in the deck carry Survival, and because attacking taps them, the second main phase is where the value lands: `Kona, Rescue Beastie` puts a permanent from your hand directly onto the battlefield, and `Rip, Spawn Hunter` refills your hand with creatures of different powers.
+
+# Approach
+
+## Game plan in three phases
+
+1. **Establish the story (turns 1–3).** Land a one-drop, then stack two-mana legends. `Veteran Survivor` on one, `Thorin Oakenshield` and `Kíli the Resourceful` on two. Three legendaries is the whole requirement; the story is permanent once earned.
+2. **Convert the story into a board (turns 3–5).** `Fíli the Pathfinder` makes a 2/2 Dwarf token whenever he or another nontoken Dwarf enters, and pumps the team +1/+1 while the story holds. `Kíli the Resourceful` draws a card off each new Dwarf or Equipment, which turns Fíli's token engine into cards.
+3. **Close with drain or trample.** Attack with everything so Survival creatures are tapped for the second main phase, cast your second spell for Flurry triggers, and finish with either the token swarm through `Rogue's Passage` or the drain package.
+
+## Card roles
+
+| Card | Copies | Role |
+|---|---|---|
+| Thorin Oakenshield | 4 | Story enabler and payoff — 3/2 trample, team ward {1} while storied |
+| Fíli the Pathfinder | 4 | Engine — Dwarf token on each Dwarf entry, team +1/+1 while storied |
+| Veteran Survivor | 4 | One-drop attacker — tapped for Survival, grows to +3/+3 with hexproof after three exiles |
+| Óin the Brave | 2 | Story piece — haste and loot activation once the story is on |
+| Kíli the Resourceful | 2 | Card draw on every Dwarf or Equipment entry, once per turn |
+| Devoted Duelist | 3 | Flurry damage — 2/1 with haste, 1 damage to each opponent on the second spell |
+| Cori Mountain Stalwart | 3 | Flurry payoff — 3/3 that deals 2 to each opponent and gains 2 life |
+| Jeskai Devotee | 2 | Flurry enabler — 2/2 that also filters for red, white or blue mana |
+| Kona, Rescue Beastie | 2 | Survival payoff — puts a permanent from hand onto the battlefield for free |
+| Rip, Spawn Hunter | 2 | Survival payoff — draws creatures with different powers equal to its power |
+| Shrewd Storyteller | 1 | Survival value — a +1/+1 counter on a target creature every combat |
+| Balin, Loremaster | 1 | Win con 2 payoff — discard and redraw your hand, drain X with an enduring story |
+| The Misty Mountains Cold | 2 | Engine — four Treasures, then a 6/6 flying Dragon |
+| Abrade | 3 | Interaction — 3 damage to a creature or destroy an artifact |
+| Boltwave | 1 | Reach — 3 damage to each opponent |
+
+## Lands as engines
+
+| Land | What it does for the deck |
+|---|---|
+| Restless Bivouac | Win condition land — a 2/2 Ox for {1}{R}{W} that puts a +1/+1 counter on a creature whenever it attacks |
+| Restless Prairie | Second manland — 3/3 Llama that pumps the rest of the team +1/+1 when it attacks, so it doubles as an anthem |
+| Rogue's Passage | The unblockable enabler — {4}, {T} makes one attacker unblockable, usually a pumped Dwarf or the animated Bivouac |
+| Sunbillow Verge | Untapped white source that also casts red, once you control a Plains or Mountain |
+| Hushwood Verge | Untapped green source that also casts white, once you control a Forest or Plains |
+| Temple Garden | Untapped green or white for 2 life — the deck wants its two-drops on curve |
+| Stomping Ground | Untapped red or green for 2 life — the only clean way to cast Kona on four |
+| Plains, Forest | Fetch-free basics; the Verge lands check for them |
+
+## Curve and mana
+
+24 lands, and the fixing is aimed at turn two. Sixteen of the deck's 36 nonland cards cost two, so the manabase is built to have two untapped sources of the right pair immediately: Sunbillow Verge and Hushwood Verge both enter untapped and both fix, and the two shock lands are there to be paid for rather than played tapped.
+
+The curve is 5 ones, 16 twos, 6 threes, 8 fours, 1 five — an average nonland mana value of 2.56. Nothing in the deck costs more than five, and the only five is `Balin, Loremaster`, who is usually cheated in by Kona rather than cast.
+
+Colour demands are shallow and even. White carries the story payoffs and Fíli, red carries the Flurry creatures, the Sagas and the removal, green carries Kona and Rip. No card needs more than one coloured pip of a second colour.
+
+# Gameplay strategy
+
+## Early game (turns 1–3)
+
+- **Turn 1:** `Veteran Survivor` is the default — it attacks from turn two and is a legitimate Survival body. Against a deck with removal, holding it back is fine; it is there to be tapped later.
+- **Turn 2:** `Thorin Oakenshield` first (3/2 trample that upgrades the whole team), then `Kíli the Resourceful` or `Jeskai Devotee`. Against aggro, `Devoted Duelist` trades up and starts the drain clock.
+- **Turn 3:** The story should be online here — three legendaries on board is a normal curve, not a lucky one. If it is not, `The Misty Mountains Cold` supplies artifacts that count toward the same threshold.
+- Do not fire Flurry triggers for their own sake. The second spell is worth casting when it is a real spell; the drain is a bonus, not the plan.
+
+## Mid game (turns 4–6)
+
+- Attack before you do anything else. Every Survival creature that attacks is tapped for the second main phase, which is the only window Survival checks.
+- `Fíli the Pathfinder` is the pivot: with the story online he turns each Dwarf into two bodies, and `Kíli the Resourceful` turns each of those bodies into a card. This is the deck's real value engine, and it compounds.
+- `Rip, Spawn Hunter` is the grind card. Attack with it and its Survival trigger reveals cards equal to its power, keeping creatures of different powers. It is usually a four-card refill.
+- Keep `Abrade` for the permanent that actually stops you — a flying blocker, an opposing Equipment, a key artifact.
+
+## The combo turn
+
+The deck's best sequence is a Survival-plus-Storied stack in one combat step.
+
+1. Confirm the story is online — three artifacts, legendaries or Sagas. It usually is by turn four.
+2. Attack with `Kona, Rescue Beastie` and anything else with Survival. Kona taps itself.
+3. At the beginning of your second main phase, Kona's Survival trigger resolves: put a permanent from your hand onto the battlefield. The target is `Balin, Loremaster`.
+4. Balin enters, and his own trigger fires — you may discard your hand, draw that many cards, and because you have an enduring story, Balin deals that much damage to each opponent. A four-card hand is a four-card redraw plus 4 damage to each opponent, and Balin stays as a 4/4.
+5. Cast your second spell of the turn in that same second main phase — `Abrade`, `Boltwave`, or a Treasure off `The Misty Mountains Cold` — to fire every Flurry trigger. `Cori Mountain Stalwart` is 2 damage and 2 life per trigger.
+
+## Win condition 2: the drain package
+
+The combat plan is not the only clock. `Cori Mountain Stalwart` deals 2 damage to each opponent on every second spell, `Devoted Duelist` adds 1, and `Boltwave` is 3 to each opponent for one red. Two Flurry creatures plus a cheap second spell is 3 damage a turn from an empty board, and Balin converts a stocked hand into a single large drain. This plan ignores blockers entirely, which is why the deck beats decks that gum up the ground.
+
+## Mulligan guide
+
+- **Keep:** two or three lands that cover white plus one other colour, one one-drop or two-drop, and at least one legendary Dwarf. Three-mana hands with Fíli are fine if the two-drop slot is covered.
+- **Trim:** hands with no two-drop, hands with both Sagas and no creatures, and one-land hands even with a one-drop — the deck needs to reach three lands to turn the story on.
+- The deck mulligans well because the requirement is breadth, not a specific card: any three legendary Dwarves do the same job.
+
+## Key interactions and edge cases
+
+- **Storied counts artifacts, legendaries and Sagas together.** Fíli's 2/2 Dwarf tokens are not legendary, but the Treasures from `The Misty Mountains Cold` are artifacts, and the Saga itself is a Saga, so one Saga plus two legends is already three.
+- **The enduring story is permanent once earned.** It does not switch off if the artifacts leave, which means the deck can trade freely after turn four.
+- **Flurry counts spells, not permanents put onto the battlefield.** Kona's Survival cheat does not count as a spell; the second spell still has to be cast.
+- **Survival only checks your second main phase.** A creature that enters tapped after combat, or that is untapped by an effect, gets nothing. Attack first, then act.
+- **Kona can put any permanent into play** — a second Saga, a land, or Balin. Cheating a land is a real line when you are stuck on four.
+- **Rogue's Passage targets once.** Use it on the creature that is actually getting through — usually a Fíli-pumped token or the animated Restless Bivouac, which also grows itself with a +1/+1 counter when it attacks.
+- **`Óin the Brave` loots at instant speed** for {1}, discard a card, draw a card — a way to turn extra lands into action, and to set up Balin's discard count.
+
+## Matchups
+
+- **Aggro:** every creature is a body and Cori gains 2 life per trigger; trade with `Abrade` and `Devoted Duelist`, then stabilise behind Fíli tokens.
+- **Control:** ward {1} makes spot removal expensive and Kíli refills off each permanent. Hold a Saga and a manland back from sweepers.
+- **Combo:** no counterspells, so the clock is the answer — attack every turn and shorten the game with Flurry and `Boltwave`.
+
+# Iterations
+
+| Round | Change | Metric delta |
+|---|---|---|
+| v1 → v2 | -2 Dáin, -2 Poised Practitioner, -2 Reluctant Role Model, -1 Óin, -1 Shrewd Storyteller, -1 Korvold and the Noble Thief, -1 Bushwhack; +4 Veteran Survivor, +2 Jeskai Devotee, +2 Rip, Spawn Hunter, +1 Abrade, +1 Boltwave (faster clock, more reach) | sim 49.0 → 59.0, T4 0.639 → 0.631, synergy 75.1 → 75.7, P(4 lands) 0.629 → 0.635 |
+
+# Deck list (Arena import)
+
+```
+Emberbeard Opera
+Deck
+4 Thorin Oakenshield
+4 Fíli the Pathfinder
+4 Veteran Survivor
+2 Óin the Brave
+2 Kíli the Resourceful
+3 Devoted Duelist
+3 Cori Mountain Stalwart
+2 Jeskai Devotee
+2 Kona, Rescue Beastie
+2 Rip, Spawn Hunter
+1 Shrewd Storyteller
+1 Balin, Loremaster
+2 The Misty Mountains Cold
+3 Abrade
+1 Boltwave
+4 Sunbillow Verge
+4 Hushwood Verge
+4 Restless Bivouac
+2 Restless Prairie
+3 Temple Garden
+3 Stomping Ground
+1 Rogue's Passage
+2 Plains
+1 Forest
+```
