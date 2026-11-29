@@ -1,0 +1,185 @@
+---
+title: "Ways and Means"
+subtitle: "Esper (white / blue / black) empower-loyalty combo — Reality Fracture set deck"
+date: "2026-11-29"
+categories: ["reality-fracture", "empower"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|-----------|-------|
+| Format | Standard (MTGA), 60 cards, 24 lands |
+| Colors | White / Blue / Black (Esper) |
+| Archetype | Planeswalker-loyalty combo-midrange, average spell mana value 3.0 |
+| Mechanics | Empower Jace and the Way enchantment cycle from Reality Fracture, fused with planeswalker draining |
+| Primary win | Sanctum Lurker gives every planeswalker you control "[+2]: deal 1 damage to each opponent and you gain 1 life", so a board of Jaces drains the opponent out |
+| Secondary win | Jace, Reality Sculptor reaches twenty-five loyalty across your Jaces and exiles every opponent's library down to one card |
+| Land in the win | Theorist's Sanctum turns two mana into two loyalty on a Jace every turn, and counts as an Island for Jace's own plus-one |
+| Deck score | 91.2 overall (synergy 73.5, cohesion 73.5, goldfish turn-four consistency 0.63) |
+
+# Overview
+
+Every Reality Fracture empower card does the same two things: it puts loyalty counters on a Jace you control, and if you do not control one it first creates a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card". That single rule is the whole deck. Ten of the deck's spells are cheap empower effects, six of them bearing the Way cycle, which means the deck is never short of a Jace to grow and never short of a reason to grow it.
+
+The Ways are the engine because each one pays loyalty up front and then changes what loyalty buys. Way of the Mentor adds five on entry, then converts every point of lifegain into one loyalty on each planeswalker. Way of the Necromancer adds two and converts every creature death the same way. Way of the Deathbringer and Way of the Healer add five and then hand the team a sacrifice outlet and a token maker. Sanctum Lurker turns all of it into a clock: your planeswalkers gain "[+2]: This planeswalker deals 1 damage to each opponent and you gain 1 life", and they are not put into graveyards for having zero loyalty, so a drained Jace sits there and grows back.
+
+The deck does not need to attack. It assembles three to five planeswalkers, activates them every turn for one damage each, refunds the loyalty through lifegain, and waits for the drain to finish the job or for Jace to hit twenty-five loyalty and delete the opponent's library.
+
+Reality Fracture is Standard-legal but still carries no arena_id in the card data, so this import list only becomes playable on Arena once the set is enabled there.
+
+# Approach
+
+## Game plan phases
+
+| Phase | What happens |
+|-------|--------------|
+| Turns 1-2 | Two-drops only: Fatehold Charm draws and empowers 2, Theorist's Proxy flashes in for 3, Way of the Necromancer starts the loyalty-on-death engine, Last Gasp clears the first threat. Loyal Tutor puts a Jace on top. |
+| Turns 3-4 | Sanctum Lurker first when the opponent has creatures, since it is a 3/2 blocker that turns every later planeswalker into a damage source. Mindseeker Oculus empowers 4, then a Way adds five loyalty and a permanent rule change. |
+| Turns 5-6 | Jace, Reality Sculptor arrives with five loyalty and a plus-one that empowers by your Island count, while The Theorist draws on each opponent's draw step. The board is now a stack of loyalty counters that is also a clock. |
+| The combo turn | Two or three planeswalkers plus Sanctum Lurker is already close to lethal. Jace's Machinations adds eight loyalty and lets your Jaces activate again on the opponent's turn, doubling the damage for one round. |
+| The long game | Jace, Reality Sculptor's zero ability. Twenty-five loyalty across your Jaces is reachable because every Way stacks on the same Jace and Theorist's Sanctum adds two more each turn. |
+
+## Card roles
+
+| Card | Count | Role |
+|------|-------|------|
+| Sanctum Lurker | 3 | The payoff: 3/2 that empowers 1, keeps zero-loyalty planeswalkers alive and gives each the plus-two drain |
+| Jace, Reality Sculptor | 3 | Five-loyalty Jace, empowers by Island count each turn, carries the deck-ending zero ability |
+| The Theorist, Jace Beleren | 2 | Draws on each opponent's draw step, makes a 1/1 Illusion every turn |
+| Ajani Resolute | 2 | Grows off every lifegain trigger the Lurker creates; Pridemate or emblem later |
+| Mindseeker Oculus | 3 | Three-mana 2/1 that empowers 4; the cheapest way to put a large Jace on the board |
+| Theorist's Proxy | 2 | Flash 0/3 that empowers 3 and can be sacrificed for an uncounterable spell |
+| Repurposed Enforcer | 1 | Two-mana 3/2 that empowers by your creature count whenever it attacks |
+| Way of the Mentor | 2 | Five loyalty, then lifegain becomes loyalty on every planeswalker you control |
+| Way of the Necromancer | 2 | Two loyalty, then every creature death becomes loyalty on every planeswalker |
+| Way of the Deathbringer | 2 | Five loyalty, then your planeswalkers can trade a creature for a 4/4 Beast |
+| Way of the Healer | 2 | Five loyalty, then your planeswalkers can make a Cadet and surveil for two loyalty |
+| Fatehold Charm | 3 | Instant: draw and empower 2, or bounce a creature or spell, or pump the team |
+| Jace's Machinations | 2 | Three-mana instant that empowers 8 and unlocks instant-speed Jace activations for the turn |
+| Last Gasp / Surgical Precision | 4 | Two-mana interaction: minus three minus three against small creatures, destroy toughness four or greater, or draw and gain two |
+| Loyal Tutor | 1 | One mana to put a Jace on top of the library |
+| Hexhaven Battalion | 2 | Three 2/2 Cadets and empower 2; cycles for two when the mana is wrong |
+
+## Lands as engines
+
+| Land | Count | What it does here |
+|------|-------|-------------------|
+| Theorist's Sanctum | 3 | The land that finishes the second win: two mana and a tap put two loyalty on a Jace, and it is an Island for Jace's plus-one. It enters untapped when you behold a Jace, which is almost always |
+| Fatehold Annex | 3 | White or blue, untapped once a planeswalker is out |
+| Deserted Beach | 3 | White or blue, untapped from the third land |
+| Meticulous Commons | 3 | White or black, untapped once a planeswalker is out |
+| Theorix Annex | 2 | Blue or black, untapped once a planeswalker is out |
+| Shipwreck Marsh | 2 | Blue or black, untapped from the third land |
+| Plains / Island / Swamp | 8 | Three Plains, three Islands, two Swamps: blue is the deepest colour because Jace and The Theorist both want double blue |
+
+## Curve and mana
+
+| Mana value | Cards | Notes |
+|------------|-------|-------|
+| 1 | 1 | Loyal Tutor |
+| 2 | 14 | Fatehold Charm, Last Gasp, Surgical Precision, Way of the Necromancer, Ajani Resolute, Theorist's Proxy, Repurposed Enforcer |
+| 3 | 12 | Sanctum Lurker, Mindseeker Oculus, Jace's Machinations, Way of the Mentor, Way of the Deathbringer |
+| 4 | 4 | The Theorist, Way of the Healer |
+| 5 | 3 | Jace, Reality Sculptor |
+| 6 | 2 | Hexhaven Battalion |
+
+Twenty-four lands, sixteen blue sources, twelve white and nine black. Every black card in the deck costs a single black, while five cards want double blue, so the manabase leans blue on purpose. The deck wants three lands by turn three and four by turn four; the goldfish check puts four lands on turn four at 63 percent and turn-four consistency at 63 percent.
+
+# Gameplay strategy
+
+## Early game
+
+Open on a two-drop, not on a tapland. Fatehold Charm is the best turn two because it replaces itself, makes a Jace token and puts two loyalty on it. Way of the Necromancer is the best permanent two-drop: two loyalty now, and every Cadet or Illusion that dies later grows the whole team. Hold Last Gasp and Surgical Precision for the creature that actually matters; the deck wins long games, so trading one-for-one early is fine as long as the trade is on curve.
+
+Do not run out Sanctum Lurker into open mana if you have a Way instead. The Lurker is the card that converts a board of planeswalkers into a kill, and it does nothing on an empty board except block.
+
+## Mid game
+
+The order of operations from turn three is: a Way first, because it is the biggest loyalty jump per mana, then the bodies, then Jace. Way of the Mentor before any lifegain source, since it converts the Lurker's drain into loyalty for the entire team. Way of the Deathbringer before Hexhaven Battalion, because the three Cadets become Beast fodder.
+
+The Theorist is the draw engine that makes the deck function: one card on each opponent's draw step, plus a 1/1 every turn to block or to feed the Deathbringer. Once The Theorist is out, the deck stops needing to choose between deploying and drawing.
+
+## The combo turn
+
+The kill turn is usually turn six or seven, with Sanctum Lurker plus two or three planeswalkers:
+
+1. Count planeswalkers, not creatures. Each one represents one damage to each opponent per activation.
+2. Activate the plus-two drain on each planeswalker, starting with the one that has the most loyalty. Each activation costs two, deals one to each opponent and gains one life.
+3. Every point of lifegain triggers Way of the Mentor, which puts a loyalty counter on each planeswalker, and Ajani Resolute, which puts a counter on itself. The drain therefore refunds most of what it spends.
+4. Cast Jace's Machinations before the last activations. It empowers 8 immediately, and it lets your Jaces activate again on the opponent's turn, which doubles the clock for one turn.
+
+With three planeswalkers and a Lurker, that is three damage a turn before Machinations, six on the turn you cast it, and the board keeps growing because zero-loyalty planeswalkers do not die.
+
+## Win condition 2
+
+Jace, Reality Sculptor's zero ability reads: exile all but the bottom card of each opponent's library, and it can only be activated with twenty-five or more loyalty counters among Jaces you control. The deck gets there without trying:
+
+- Way of the Mentor, Way of the Healer and Way of the Deathbringer each add five loyalty to the same Jace.
+- Jace's Machinations adds eight.
+- Mindseeker Oculus adds four, Theorist's Proxy three, Fatehold Charm two.
+- Jace's own plus-one adds one loyalty per Island you control, and Theorist's Sanctum is an Island that also adds two more.
+- Empowerment is targeted, so all of it can be piled onto one Jace while the others keep draining.
+
+Once the ability resolves the opponent has a single card in their library and loses on their next draw step. That is the answer to a board stall, to a lifegain opponent, and to anyone who thinks the drain clock is too slow to matter.
+
+## Mulligan guide
+
+Keep two to four lands with at least two cards that cost two or less, especially if one of them is Fatehold Charm or Way of the Necromancer. Keep any hand with Sanctum Lurker plus a Way and three lands. Keep Jace, Reality Sculptor with four lands and a blue source; five mana is a realistic curve here because the two-drop slot is deep.
+
+Ship one-land hands, hands with no play before turn three, and hands holding only expensive Ways with no way to make a Jace. A hand of two lands, Fatehold Charm, Way of the Necromancer, Sanctum Lurker and Jace is the ideal shape.
+
+## Key interactions and edge cases
+
+- Sanctum Lurker is the keystone. Without it your planeswalkers die at zero loyalty; with it they stay on the battlefield at zero and can be refilled by the next empower effect.
+- The Jace token made by any empower spell has only two abilities, minus one to surveil and minus three to draw a card. It is a Jace for every "behold a Jace", for Jace's plus-one and for the twenty-five loyalty count.
+- Empower is targeted. If you control two Jaces, choose the one you intend to ultimate; spreading loyalty across three Jaces delays the zero ability by several turns.
+- Way of the Mentor triggers separately for each lifegain event, so Lurker activations, Ajani Resolute's zero ability and Surgical Precision's second mode each add a counter to every planeswalker.
+- Ajani Resolute grows from the same lifegain. Every Lurker activation is one damage to each opponent and one loyalty on Ajani, which is why a two-mana planeswalker stays relevant all game.
+- Way of the Healer and Way of the Deathbringer grant abilities that cost two loyalty. Use them on a Jace you are not trying to ultimate, and trade Cadets and Illusions for 4/4 Beasts rather than eating your own board.
+- Jace's Machinations is an instant. Cast it on the opponent's end step for activations on their turn, or before your own activations when the eight loyalty is what reaches the threshold.
+- Theorist's Sanctum enters untapped if you behold a Jace, meaning you either control a Jace or reveal a Jace card from hand. It is still a blue source and an Island for Jace's plus-one, but on turn one it normally arrives tapped.
+- Loyal Tutor and Hexhaven Battalion's basic landcycling both put a card on top or find a land. Neither is a reason to keep a slow hand.
+
+## Matchups
+
+| Opponent | Plan |
+|----------|------|
+| Red aggro | Last Gasp and Surgical Precision take the first two creatures, Lurker blocks as a 3/2, and Lurker plus Ajani lifegain races better than it looks. Do not tap out for a Way on turn three into an alpha strike. |
+| Control | Every Way and planeswalker must be answered and none die to creature sweepers. Hold Jace's Machinations until you can also activate, so the eight loyalty is not spent on an empty board. |
+| Midrange | The drain ignores blockers and Deathbringer turns spare tokens into 4/4s. This is where Jace's zero ability ends a stalled game. |
+| Combo | No counterspells, so race: two-drops, Lurker, planeswalkers. Point Surgical Precision and Last Gasp at enablers, not win conditions. |
+
+# Deck list (Arena import)
+
+```
+Ways and Means
+Deck
+3 Sanctum Lurker
+3 Mindseeker Oculus
+2 Theorist's Proxy
+1 Repurposed Enforcer
+3 Jace, Reality Sculptor
+2 The Theorist, Jace Beleren
+2 Ajani Resolute
+2 Way of the Mentor
+2 Way of the Necromancer
+2 Way of the Deathbringer
+2 Way of the Healer
+3 Fatehold Charm
+2 Jace's Machinations
+2 Last Gasp
+2 Surgical Precision
+1 Loyal Tutor
+2 Hexhaven Battalion
+3 Theorist's Sanctum
+3 Fatehold Annex
+3 Meticulous Commons
+2 Theorix Annex
+3 Deserted Beach
+2 Shipwreck Marsh
+3 Plains
+3 Island
+2 Swamp
+```
