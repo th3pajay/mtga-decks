@@ -1,0 +1,164 @@
+---
+title: "Prophet's Draft"
+subtitle: "White / Blue / Black / Green Surveil and Discover combo — Standard"
+date: "2026-11-30"
+categories: ["combo", "Surveil", "Discover"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|-----------|-------|
+| Format | Standard (MTGA), 60 cards, 24 lands |
+| Colors | White, Blue, Black, Green (no red) |
+| Archetype | Surveil value engine with Discover payoffs, midrange, average spell mana value 2.9 |
+| Mechanics | Surveil as the trigger engine, Discover as the free-cast payoff |
+| Primary win | Repeated Discover 5 off Chimil, the Inner Sun and U.S.S. Discovery, casting the card you deliberately left on top of your library |
+| Secondary win | Denzilore Fatehold turns every surveil trigger into a counter on the whole team, and Kaito, Bane of Nightmares attacks as a hexproof 3/4 |
+| Land in the win | Hidden Cataract and Hidden Necropolis sacrifice themselves for Discover 4, and Rogue's Passage makes the spaceship or the Sphinx unblockable |
+| Deck score | 76.2 overall (synergy 70.7, cohesion 70.7, goldfish turn-four consistency 0.70) |
+
+# Overview
+
+The deck is built on one observation: Discover exiles cards from the top of your library until it finds a nonland card, then casts it if its mana value fits. The card that gets cast is decided by what is sitting on top. Surveil is the cheapest way in Standard to decide exactly that, because every surveil puts the cards you do not want into the graveyard and leaves the one card you do want on top in the order you choose.
+
+That gives the deck two engines that fire off the same trigger. Matoya, Archon Elder draws a card whenever you scry or surveil. Denzilore Fatehold puts a +1/+1 counter on each creature you control whenever you scry or surveil. A single surveil two with Glarb is therefore a card plus two counters on the team, and the deck has eleven surveil cards, several of them repeatable every turn.
+
+The second half pays for all that surveilling. Buried Treasure sits in the graveyard and buys a Discover 5 for five mana. Digsite Conservator discovers 4 when it dies for four mana. Chimil, the Inner Sun discovers 5 at every end step. U.S.S. Discovery discovers 5 when it enters and again whenever it attacks. Hurl into History counters a creature or artifact spell and then discovers for that spell's mana value. Because the surveil engine curates the top card, those discovers are aimed rather than random.
+
+The graveyard filling up is not a side effect. Seven cards in the graveyard turns on threshold for Cephalid Inkmage, which becomes unblockable, and for Mindwhisker, which shrinks every opposing creature by one power. It also pays for Broodheart Engine's reanimation and for Digsite Conservator's exile cost.
+
+# Approach
+
+## Game plan phases
+
+**Turns one and two: establish a trigger.** Faerie Dreamthief, Gossip's Talent, Found Footage, and Buried Treasure all cost two or less and all start the machine. Gossip's Talent is the important one because it converts every later creature into a surveil trigger, which converts into a card off Matoya and counters off Denzilore.
+
+**Turns three and four: turn triggers into material.** Glarb, Matoya, Cephalid Inkmage, Imperious Inkmage, and Mindwhisker. Glarb is the pivot: two surveil 2 activations a turn, and while it is in play you may cast any spell with mana value four or greater from the top of your library, so the big spell you leave on top after a surveil is live without any discover at all.
+
+**Turns five and up: convert material into free spells.** Chimil and U.S.S. Discovery discover 5 every turn they are on the battlefield. Every Discover 5 you resolve should be preceded by a surveil if you have one, so you know what it will find.
+
+## Card roles
+
+| Role | Cards | Count |
+|------|-------|-------|
+| Repeatable surveil | Glarb, Calamity's Augur; Mindwhisker; Broodheart Engine; Hidden Grotto; Conduit Pylons | 9 |
+| One-shot surveil with a body | Cephalid Inkmage; Imperious Inkmage; Faerie Dreamthief; Gossip's Talent | 9 |
+| Surveil payoffs | Matoya, Archon Elder; Denzilore Fatehold; Cephalid Inkmage (threshold); Mindwhisker (threshold) | 8 |
+| Discover engines | Chimil, the Inner Sun; U.S.S. Discovery, at Black Alert | 4 |
+| Discover activations | Buried Treasure; Digsite Conservator; Hurl into History | 5 |
+| Interaction | Fell; Banishing Betrayal; Hurl into History | 5 |
+| Win condition bodies | Denzilore Fatehold; Kaito, Bane of Nightmares | 4 |
+
+## Lands as engines
+
+| Land | Role in the deck |
+|------|------------------|
+| Hidden Cataract | Blue source that sacrifices itself for Discover 4 late, when the top card is already curated |
+| Hidden Necropolis | Black source with the same Discover 4 outlet |
+| Rogue's Passage | Four mana turns the attacking spaceship or the Sphinx unblockable, which is how the counter strategy closes |
+| Hidden Grotto | Colourless land that surveils on entry and pays one mana for any colour afterwards |
+| Conduit Pylons | Same job without the surveil, the fourth and fifth fixer |
+| Evolving Wilds and Terramorphic Expanse | Three copies of fetch that find the basic you are short of in a four-colour deck |
+
+## Curve and mana
+
+| Mana value | 1 | 2 | 3 | 4 | 5 | 6 |
+|-----------|---|---|---|---|---|---|
+| Spells | 3 | 13 | 11 | 4 | 3 | 2 |
+
+Thirty-six spells at an average of 2.9, with the mass at two and three. Twenty-four lands: six Island, four Swamp, three Plains, two Forest, plus three fetches, two Hidden Grotto, one Conduit Pylons, two Hidden Caves and Rogue's Passage. Blue and black are the base colours; white exists for Denzilore and Imperious Inkmage, green for Glarb, Broodheart Engine, and the spaceship. Nothing in the deck costs two pips of white or green except U.S.S. Discovery, which is a turn-five play.
+
+# Gameplay strategy
+
+## Early game
+
+Lead with the cheapest surveil you have, but do not dump cards into the graveyard without a reason. The first twelve cards you surveil should be lands you do not need and duplicate legends. Getting to seven cards in the graveyard early is worth a lot, because Cephalid Inkmage becomes unblockable and Mindwhisker starts shrinking the opposing board.
+
+Fell is the card that keeps you alive. Do not hold it for a big threat if a two-drop is going to cost you six life.
+
+## Mid game
+
+The correct sequencing is surveil first, then discover. With Glarb in play, tap for surveil 2 at the end of the opponent's turn, keep the haymaker on top, and then cast it for free if it costs four or more, or discover into it if it costs less. Matoya turns each of those activations into a card, so Glarb plus Matoya is the strongest two-card engine in the deck and worth mulliganing toward.
+
+Denzilore Fatehold is a flash threat, not a sorcery-speed one. Cast it at the end of the opponent's turn, then untap with a 3/4 flier and every following surveil trigger grows the entire team, including the Faerie and the Inkmages.
+
+## The combo turn
+
+Chimil, the Inner Sun resolves. At the end step it discovers 5. If you surveilled earlier in the turn and left a four or five mana permanent on top, the discover casts it for free with the rest of the library bottomed. From that point every end step is another free spell, and Chimil also means none of your spells can be countered, which covers the Discover casts too.
+
+The cheaper version of the same turn is U.S.S. Discovery. It discovers 5 on entry, which very often finds a two or three mana spell immediately. Station it by tapping a creature with power three or more during your turn to put three or more charge counters on it; at six counters it has flying and attacks for five while discovering 5 again on the attack trigger.
+
+## Win condition two
+
+Denzilore Fatehold plus any repeatable surveil is a clock that ignores removal on the Sphinx itself, because the counters land on the whole team and stay there. Broodheart Engine's upkeep surveil is the cheapest way to fire it every turn; Glarb's tap ability is the strongest. Rogue's Passage finishes the game when the board is stalled.
+
+Kaito, Bane of Nightmares is the third attacker. Cast it for four, or ninjutsu it in for three by returning an unblocked Faerie Dreamthief. On your turn it is a 3/4 hexproof Ninja that cannot be targeted, its zero ability surveils 2 and draws, and its plus one emblem makes every Ninja permanently larger.
+
+## Mulligan guide
+
+Keep any hand with two lands, a two-mana surveil source, and one of Glarb, Matoya, or Gossip's Talent. Keep hands with three lands and Fell against an unknown opponent. Send back hands that have no blue or black source, because the deck cannot function on white and green alone. One-land hands are only keepable with Found Footage or Faerie Dreamthief plus a fetch.
+
+## Key interactions and edge cases
+
+Discover finds the first nonland card with mana value at or below the number, so leaving a land on top does nothing: lands are skipped. What matters is which nonland is highest in the library after the surveil.
+
+Hurl into History discovers for the countered spell's mana value, not a fixed number, so it is best used on a four or five mana creature where it doubles as a threat-finder.
+
+Buried Treasure's activation exiles it from the graveyard as a cost, so it cannot be countered, and it is still a Treasure on the battlefield before that.
+
+Chimil triggers at the beginning of your end step, so if you want a specific card under that discover, surveil during your second main phase and leave it on top. A discovered sorcery cannot be cast during an end step, so the trigger puts it into your hand instead.
+
+Broodheart Engine returns a creature or Vehicle card from the graveyard; U.S.S. Discovery is an Artifact with the Spacecraft subtype, so it cannot be reanimated that way.
+
+## Matchups
+
+Aggressive red decks are the hard matchup. Fell and Banishing Betrayal are the early interaction, and Digsite Conservator blocks and then discovers when it dies. Do not try to race; stabilise at one or two life and let Denzilore take over.
+
+Against control, Chimil is the card that wins, because it makes the entire deck uncounterable and generates a free spell every turn. Hold Glarb until you can protect it, and sideboard into more discard if the format demands it.
+
+Against other midrange decks, the deck wins the long game on card advantage: Matoya plus any repeatable surveil draws more than any fair deck can match, and the discovers convert that advantage into free permanents.
+
+# Iterations
+
+| Round | Change | Result |
+|-------|--------|--------|
+| v1 | Initial 60: 17 creatures, twelve engine permanents, two Chimil, two spaceships, one Hurl into History, one Walk with the Ancestors | Simulated win rate 50.3 percent, below the 52 gate; synergy 71.0, turn-four consistency 0.707, four lands by turn four 0.704 |
+| v2 | Cut two Essence Anchor, one Zoetic Glyph, one Walk with the Ancestors, one Found Footage, one Mindwhisker; added three Fell, two Kaito, Bane of Nightmares, one Banishing Betrayal for cheap interaction and a second clock | Win rate 50.3 to 53.0, synergy 71.0 to 70.7, turn-four 0.707 to 0.702, four lands 0.704 to 0.699. All gates pass |
+
+# Deck list (Arena import)
+
+```
+Prophet's Draft
+Deck
+3 Glarb, Calamity's Augur
+3 Matoya, Archon Elder
+2 Denzilore Fatehold
+2 Kaito, Bane of Nightmares
+2 Cephalid Inkmage
+2 Imperious Inkmage
+2 Faerie Dreamthief
+1 Mindwhisker
+1 Digsite Conservator
+3 Gossip's Talent
+2 Broodheart Engine
+3 Buried Treasure
+3 Fell
+1 Banishing Betrayal
+1 Found Footage
+2 Chimil, the Inner Sun
+2 U.S.S. Discovery, at Black Alert
+1 Hurl into History
+6 Island
+4 Swamp
+3 Plains
+2 Forest
+2 Evolving Wilds
+1 Terramorphic Expanse
+2 Hidden Grotto
+1 Conduit Pylons
+1 Hidden Cataract
+1 Hidden Necropolis
+1 Rogue's Passage
+```

@@ -2,7 +2,6 @@
 title: "Today's Decks"
 ---
 
-Deck guides published **2026-11-29**:
+Deck guides published **2026-11-30**:
 
-- **[Ways and Means](decks/2026-11-29-ways-and-means.html)** — Esper (white / blue / black) empower-loyalty combo — Reality Fracture set deck  `reality-fracture` `empower`
-- **[Emberbeard Opera](decks/2026-11-29-emberbeard-opera.html)** — Naya — Storied, Flurry and Survival  `combo` `Storied` `Flurry` `Survival`
+- **[Prophet's Draft](decks/2026-11-30-prophet-s-draft.html)** — White / Blue / Black / Green Surveil and Discover combo — Standard  `combo` `Surveil` `Discover`
