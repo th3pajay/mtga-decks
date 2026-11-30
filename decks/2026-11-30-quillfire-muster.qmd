@@ -1,0 +1,185 @@
+---
+title: "Quillfire Muster"
+subtitle: "Jund (black / red / green) Elder Sphinx noncombat-damage combo — Reality Fracture set deck"
+date: "2026-11-30"
+categories: ["reality-fracture", "sphinx"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|-----------|-------|
+| Format | Standard (MTGA), 60 cards, 23 lands |
+| Colors | Black / Red / Green (Jund) |
+| Archetype | Creature-swarm ping combo, average spell mana value 2.8 |
+| Size | 60 cards: 27 creatures, 10 spells, 23 lands |
+| Primary win | Ingris Stingerquill makes every attacking creature deal 1 damage to each opponent, and Tomik, Izzet Sparkmage turns each of those triggers into 2, so a five-creature attack is 10 damage to the face without a single block being relevant |
+| Secondary win | Master of Barbs converts every ping into team power, and Aerid Konstrari plus Heartwood tokens supply the bodies and the mana to keep attacking until combat damage finishes what the pings started |
+| Land in the win | Hall of Echoes turns itself into a second copy of Ingris Stingerquill for five mana, and the legend rule is waived, so each attacker triggers twice |
+| Deck score | 89.4 overall (synergy 71.5, cohesion 71.5, sim win rate 57.0, goldfish turn-four consistency 0.61) |
+
+# Overview
+
+Reality Fracture's Elder Sphinx cycle is five legendary fliers, one per allied pair. Ingris Stingerquill is the one that wins games. For three mana she is a 1/4 flier, and her triggered ability reads: whenever a creature you control attacks, that creature deals 1 damage to each opponent. The damage is dealt by the attacker, so it arrives before blockers matter, and it is noncombat damage from a source you control.
+
+Two cards in the set exist to exploit exactly that. Tomik, Izzet Sparkmage is a two-mana 1/2 that replaces every instance of noncombat damage you deal to an opponent with that much damage plus one, which doubles Ingris. Master of Barbs is a two-mana 2/1 that says whenever one or more opponents are dealt noncombat damage, creatures you control get +1/+0 until end of turn, and because Ingris fires a separate trigger for each attacker, that is one pump per attacker.
+
+The rest of the deck is bodies. Command the Stage makes a Cadet and then returns itself from the graveyard every upkeep while an opponent has taken noncombat damage, which Ingris guarantees. Woodwork Prodigy re-prepares itself each upkeep and hands you a free Heartwood for mana. Heartstring Puller, Bestial Incursion and Ingris's own four-mana activation add more attackers, and Samut, Hazoret's Champion gives all of them haste. There are no one-drops: the deck opens on two, wants Ingris on three, and attacks for double digits from turn four.
+
+Reality Fracture is Standard-legal but still carries no arena_id in the card data, so this import list only becomes playable on Arena once the set is enabled there.
+
+# Approach
+
+## Game plan phases
+
+| Phase | What happens |
+|-------|--------------|
+| Turns 1-2 | Nothing on one. Turn two decides the game: Tomik, Master of Barbs, Samut or Grim Repriser. Tomik first if you expect to attack on four, Master of Barbs first if you expect to trade. |
+| Turn 3 | Ingris Stingerquill. If she is unavailable, Command the Stage makes the first Cadet and sets up its own recursion. |
+| Turns 4-5 | Attack with everything. Master of Barbs pumps on each ping, and Woodwork Prodigy's upkeep Heartwood funds Ingris's four-mana Cadet activation. |
+| The combo turn | Ingris plus Tomik plus four or five attackers. Each attacker deals 2 to each opponent, Master of Barbs adds one power per trigger to the whole team, and the second attack is normally lethal. |
+| The long game | Command the Stage returns every upkeep, so the token count never stops growing; Hall of Echoes copies Ingris to double every trigger, and Aerid Konstrari's Heartwoods turn into a large flier with his six-mana activation. |
+
+## Card roles
+
+| Card | Count | Role |
+|------|-------|------|
+| Ingris Stingerquill | 3 | The engine. 1/4 flying Elder Sphinx for {B}{R}{R}; every attacker pings each opponent for 1, and four mana buys a 2/2 Cadet plus team haste |
+| Tomik, Izzet Sparkmage | 4 | The multiplier. 1/2 prowess for {1}{R}; your noncombat damage to opponents and their permanents is increased by one, so Ingris pings for 2 |
+| Master of Barbs | 3 | 2/1 menace for {1}{R}; every noncombat damage event gives the team +1/+0 until end of turn, and Ingris produces one event per attacker |
+| Samut, Hazoret's Champion | 3 | 2/2 for {1}{R}; your creatures have haste, which is what makes Cadets and Beasts into same-turn attackers |
+| Command the Stage | 4 | {2}{R} sorcery: a Cadet plus a counter on each other Wizard token, and it returns from the graveyard at the beginning of each upkeep while an opponent has taken noncombat damage |
+| Heartstring Puller | 2 | Four-mana 3/1 trample that brings a Cadet; two attackers for one card |
+| Woodwork Prodigy | 4 | Three-mana 3/3 that re-prepares each upkeep, so the free Soul Tether makes a Heartwood (a red and green artifact that taps for either colour) every turn |
+| Aerid Konstrari | 2 | 5/4 flying Elder Sphinx for {1}{R}{G}{G}; a Heartwood on entry and on death, and six mana grows him by your artifact count |
+| Whiplash Wordsmith | 2 | 3/3 for {3}{B/R}, enters prepared so Vicious Verse pings for 1 immediately, and has flying and haste whenever an opponent has taken noncombat damage this turn |
+| Grim Repriser | 2 | 2/2 prowess for {B}{R} that returns itself from the graveyard with a finality counter whenever an opponent has taken noncombat damage this turn |
+| Screeching Soulbreaker | 2 | 1/4 flying for {2}{B}; attacks for 1 to each opponent and 1 life, which is a second Tomik-eligible ping on an empty board |
+| Stingerquill Charm | 2 | Two-mana instant: 3 damage anywhere (4 with Tomik out), first strike plus deathtouch, or a hasty Cadet |
+| Bestial Incursion | 2 | Four mana for a 4/4 trample Beast, flashback for {5}{G} — two attackers from one card in a long game |
+| Konstrari Charm | 2 | Two-mana instant: 6 damage to a flier, two counters and trample, or {C}{C}{C} for a Hall of Echoes activation |
+
+## Lands as engines
+
+| Land | Count | What it does here |
+|------|-------|-------------------|
+| Hall of Echoes | 2 | The land that finishes the game. Five mana turns it into a copy of Ingris for the turn and waives the legend rule, so both sphinxes trigger on every attacker: 4 damage per attacker with Tomik out |
+| Rockfall Vale | 4 | Red or green, untapped from the third land |
+| Haunted Ridge | 4 | Black or red, untapped from the third land; the deck's main black source |
+| Konstrari Annex | 4 | Red or green, and it always enters tapped here because the deck plays no planeswalkers. It is still the only green-red dual in the set, and green is a splash |
+| Forest | 3 | Green for Aerid Konstrari, Bestial Incursion and the flashback |
+| Swamp | 3 | Black for Ingris, Screeching Soulbreaker, Stingerquill Charm and Grim Repriser |
+| Mountain | 3 | Red, the deck's primary colour |
+
+## Curve and mana
+
+| Mana value | Cards | Notes |
+|------------|-------|-------|
+| 1 | 0 | No one-drops on purpose; the two-slot is where the engine starts |
+| 2 | 16 | Tomik, Master of Barbs, Samut, Grim Repriser, Stingerquill Charm, Konstrari Charm |
+| 3 | 13 | Ingris, Command the Stage, Woodwork Prodigy, Screeching Soulbreaker |
+| 4 | 8 | Heartstring Puller, Aerid Konstrari, Whiplash Wordsmith, Bestial Incursion |
+
+Twenty-three lands, fifteen red sources, eleven green and seven black. Red is the primary colour by a wide margin: thirteen of the twenty-seven creatures and every sorcery cost red. Black is a single pip on the two black cards that matter, and green is a light splash for Aerid and Bestial Incursion. The goldfish check puts four lands on turn four at 59.5 percent and turn-four consistency at 60.7 percent.
+
+# Gameplay strategy
+
+## Early game
+
+Tomik on two is the strongest opening: he makes every later ping cost two life instead of one, and he is a prowess body that grows off Stingerquill Charm and Konstrari Charm. Master of Barbs on two is the alternative when the opponent will attack, because a 2/1 with menace blocks badly but the pump is what turns a five-creature swing into lethal. Samut on two is correct in token-heavy hands, since Cadets and Beasts are only worth full value if they attack immediately.
+
+Do not trade Ingris away. She is a 1/4 flier that blocks most early creatures and the only card that turns a board into a clock; without her the deck is a slower Cadet and Beast swarm.
+
+## Mid game
+
+From turn three the sequence is Ingris, then a token source, then the pump. Command the Stage is the best token source because it returns to hand at the next upkeep once an opponent has taken noncombat damage, which Ingris makes automatic.
+
+Woodwork Prodigy is the quiet engine: a free Soul Tether every upkeep means a Heartwood that taps for red or green, which pays for Ingris's four-mana activation and counts toward Aerid Konstrari's plus-X.
+
+Grim Repriser and Whiplash Wordsmith both want an opponent to have taken noncombat damage this turn, and Ingris attacking satisfies both. A Grim Repriser that returns every turn is a free attacker, and Whiplash Wordsmith's prepared Vicious Verse triggers the condition on its own.
+
+## The combo turn
+
+The kill is usually turn four to six:
+
+1. Count attackers, not power. Each one is 1 damage to each opponent from Ingris, and 2 with Tomik.
+2. Resolve the attack. Ingris's trigger fires once per attacker, before blockers.
+3. Master of Barbs triggers once per damage event, so five attackers means five separate +1/+0 pumps on the whole team. Combat damage is now happening with a team that is five power larger than it looked.
+4. Use Ingris's four-mana activation before combat when the board is short: it makes a Cadet and gives the team haste, so the Cadet attacks in the same step and adds another trigger.
+5. Cast Stingerquill Charm as a hasty Cadet or as 4 damage to a blocker that would otherwise eat the alpha strike.
+
+With Ingris, Tomik and five attackers the pings alone are 10 damage. The following turn the same attack plus Master of Barbs pumps is normally over.
+
+## Win condition 2
+
+Combat damage is the honest second win, and it is not a formality:
+
+- Master of Barbs adds one power to the entire team for every ping event, and every attacking creature generates one.
+- Aerid Konstrari is a 5/4 flier that grows by your artifact count for six mana, and every Heartwood from Woodwork Prodigy, Aerid himself and Soul Tether counts.
+- Cadets from Command the Stage, Heartstring Puller, Stingerquill Charm and Ingris's activation accumulate; Samut makes them all hasty.
+- Bestial Incursion's 4/4 trample Beast, cast twice thanks to flashback, is eight power of trample for two cards.
+
+Against a deck that gains life or races, the ping plan alone can stall, and this is the plan that finishes: a wide board with a pumped team attacking into an empty board after the pings have cleared the blockers.
+
+## Mulligan guide
+
+Keep any hand with two or three lands and two cards costing two, especially Tomik or Master of Barbs, and keep Ingris with two lands and a two-drop — three copies is thin enough that you take her when she is there.
+
+Ship one-land hands, hands with three or more four-cost cards and no two-drop, and hands with no black source. Three lands, Tomik, Ingris, Command the Stage and a Stingerquill Charm is the ideal shape.
+
+## Key interactions and edge cases
+
+- Ingris's ability triggers for each creature that attacks, including creatures that die in combat, and the damage is dealt by the attacker, so a 1/1 that is blocked still pings for 1 (2 with Tomik).
+- Tomik is a replacement effect, not a trigger. It applies to Ingris, Screeching Soulbreaker, Stingerquill Charm's first mode and Whiplash Wordsmith's Vicious Verse. It does not apply to combat damage.
+- Master of Barbs triggers once per damage event to an opponent, so the pumps stack in the same combat step. Damage you deal to their creatures does not trigger it, which is why Stingerquill Charm and Konstrari Charm are removal rather than pump.
+- Command the Stage returns itself only if an opponent was dealt noncombat damage last turn. Ingris attacking satisfies it; a turn where you only cast spells does not, so plan the recursion around attacking every turn you can.
+- Grim Repriser's return ability has no timing restriction, only the condition that an opponent has been dealt noncombat damage this turn. Activate it after the attack, when the condition is already true, rather than paying into an empty turn.
+- Aerid Konstrari's Heartwood triggers on entering and on dying, so a chump block still leaves mana behind, and his six-mana activation counts every artifact, including the Heartwoods that paid for it.
+- Hall of Echoes copies a creature only until end of turn and only for five mana. Copy Ingris, not Aerid, unless you need the flier: the second Ingris doubles every trigger for the whole combat.
+
+## Matchups
+
+| Opponent | Plan |
+|----------|------|
+| Red aggro | Ingris as a 1/4 flier is the real defence. Trade Stingerquill Charm for their best attacker and race with pings, which ignore blockers. |
+| Control | Deploy two threats at a time. Command the Stage and Grim Repriser both come back from the graveyard, so a sweeper costs them cards. Hold Hall of Echoes for the turn you can copy Ingris and attack. |
+| Midrange | Their creatures do not block triggered damage. Master of Barbs turns any stalled board into an alpha strike, and Konstrari Charm's six damage clears a flier that would otherwise trade. |
+| Combo | No counterspells, so race: Tomik, Ingris, every token you can make. Stingerquill Charm's three damage is the only interaction worth holding, and it goes at a mana creature, not a payoff. |
+
+# Iterations
+
+| Round | Change | Metrics |
+|-------|--------|---------|
+| v1 | First list: 4 Stingerquill Annex, no land win condition | sim 62.3, synergy 72.4, T4 0.591, P(4 lands) 0.578 |
+| v1 → v2 | -2 Stingerquill Annex, +2 Hall of Echoes (the land has to be part of a win condition) | sim 57.0, synergy 71.5, T4 0.607, P(4 lands) 0.595 |
+
+A third configuration, keeping the Annexes and cutting two Mountains, scored sim 58.7 with T4 0.573 and P(4 lands) 0.558, and was rejected for running six always-tapped lands.
+
+# Deck list (Arena import)
+
+```
+Quillfire Muster
+Deck
+4 Tomik, Izzet Sparkmage
+3 Ingris Stingerquill
+3 Master of Barbs
+3 Samut, Hazoret's Champion
+2 Heartstring Puller
+4 Woodwork Prodigy
+2 Aerid Konstrari
+2 Whiplash Wordsmith
+2 Grim Repriser
+2 Screeching Soulbreaker
+4 Command the Stage
+2 Stingerquill Charm
+2 Bestial Incursion
+2 Konstrari Charm
+4 Rockfall Vale
+4 Konstrari Annex
+4 Haunted Ridge
+2 Hall of Echoes
+3 Forest
+3 Swamp
+3 Mountain
+```
