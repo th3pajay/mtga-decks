@@ -1,0 +1,159 @@
+---
+title: "Graze the Archives"
+subtitle: "Five-color explore, lifegain and Lesson engine"
+date: "2026-12-01"
+categories: ["combo", "Explore", "Lifegain", "Lesson"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|---|---|
+| Format | Standard, 60 cards (MTGADB verified, zero rotating cards) |
+| Colors | Five-color: white, blue, black, red, green |
+| Mechanic identity | Explore + Lifegain + Lesson |
+| Archetype | Go-wide lifegain aggro with a Lesson finisher |
+| Size | 60 cards, 24 lands, 36 nonlands, average nonland mana value 2.31 |
+| Primary win | Germination Practicum: a free copy every turn puts two +1/+1 counters on the whole team |
+| Secondary win | Marauding Blight-Priest converts every lifegain trigger into damage |
+| Land win con | Soulstone Sanctuary, a vigilance attacker that Practicum pumps |
+| Nonland curve | 10 one-drops, 13 twos, 8 threes, 2 fours, 3 fives |
+
+# Overview
+
+This deck attacks with a board that grows itself. Cheap creatures that gain life when other creatures enter (Hinterland Sanctifier, Virulent Emissary, Bogwater Lumaret, Lifecreed Duo) turn every deployment into a lifegain trigger. Payoffs convert those triggers into +1/+1 counters (Ajani's Pridemate, Pest Mascot, Dr. Beverly Crusher) or into direct damage (Marauding Blight-Priest). Nothing in the deck needs to be assembled in a particular order, which is what makes the aggro plan reliable.
+
+The three mechanics fuse into one engine:
+
+- **Lifegain is the fuel.** Thirteen cards gain life on creature entry, and Dr. Beverly Crusher doubles each of those triggers. A single creature entering with two trigger creatures and Crusher on board is four separate lifegain events.
+- **Explore is the growth vector.** Amalia Benavides Aguirre explores every time you gain life, so the fuel line feeds her directly: each lifegain event is a +1/+1 counter or a land into hand. Jadelight Spelunker explores X times on entry, and Deepfathom Echo explores at the beginning of every combat and can become a copy of the best creature you control.
+- **Lesson is the finisher.** Germination Practicum puts two +1/+1 counters on each creature you control, then its Paradigm clause exiles it and lets you cast a free copy at the beginning of each of your first main phases. Cast it once and the team gains four power every two turns without spending another card. Combustion Technique is the removal Lesson, and Uncle Iroh makes both cost one less.
+
+The deck is five-color but not color-hungry: every colored cost is a single pip except Germination Practicum's {G}{G}, and the manabase leans on lands that make any color or fetch the missing basic.
+
+# Approach
+
+## Game plan in three phases
+
+1. **Turns 1 to 2, build the trigger base.** Lead with Hinterland Sanctifier or Virulent Emissary, then Amalia Benavides Aguirre, Ajani's Pridemate or Bogwater Lumaret. Two trigger creatures on turn two is the ideal opening: every later creature you cast is worth two life and two counters.
+2. **Turns 3 to 4, add the multipliers.** Dr. Beverly Crusher doubles the triggers, Marauding Blight-Priest starts converting them into damage, Uncle Iroh discounts Lessons, and Deepfathom Echo copies whichever creature matters most. Jadelight Spelunker with X equal to three fixes the mana and grows itself.
+3. **Turn 5 onward, close with the Lesson.** Cast Germination Practicum, then take the free Paradigm copy in each first main phase. Two counters per creature per turn ends games in two swings; the drain from Blight-Priest ends them without attacking at all.
+
+## Card roles
+
+| Card | Copies | Mana | Role |
+|---|---|---|---|
+| Hinterland Sanctifier | 4 | {W} | Trigger base, 1/2 body that gains 1 on each other creature |
+| Virulent Emissary | 4 | {G} | Trigger base, 1/1 deathtouch that trades up |
+| Ajani's Pridemate | 3 | {1}{W} | Counter payoff, grows on every lifegain event |
+| Amalia Benavides Aguirre | 3 | {W}{B} | Explore engine, grows on lifegain, ward 3 life |
+| Bogwater Lumaret | 3 | {B}{G} | Trigger base that counts itself, 2/2 |
+| Lifecreed Duo | 2 | {1}{W} | Trigger base with evasion, 1/2 flyer |
+| Jadelight Spelunker | 2 | {X}{G} | Explore engine, X counters or X lands |
+| Deepfathom Echo | 2 | {2}{G}{U} | Explore engine, 4/4 that copies a creature each combat |
+| Dr. Beverly Crusher | 2 | {2}{W} | Trigger doubler, and a counter payoff herself |
+| Marauding Blight-Priest | 2 | {2}{B} | Drain payoff, 3/2 |
+| Pest Mascot | 2 | {1}{B}{G} | Counter payoff with trample, 2/3 |
+| Uncle Iroh | 2 | {1}{R/G}{R/G} | Lesson discount, 4/2 body |
+| Germination Practicum | 3 | {3}{G}{G} | Lesson finisher, recurring Paradigm pump |
+| Combustion Technique | 2 | {1}{R} | Lesson removal, scales with Lessons in the yard |
+
+## Lands as engines
+
+| Land | Copies | What it does |
+|---|---|---|
+| Soulstone Sanctuary | 2 | The win-con land: four mana makes it a 3/3 vigilance creature with all creature types, and Germination Practicum's free copies put counters on it every turn |
+| Adventurer's Inn | 2 | Two life on entry is two lifegain triggers, doubled by Crusher, that cost no card and no mana |
+| Multiversal Passage | 4 | Enters as any basic land type; pay 2 life to have it untapped, which this deck can afford |
+| Fabled Passage | 3 | Fetches the missing basic and untaps itself once you control four lands |
+| White Lotus Hideout | 2 | Adds any color for Lesson spells, which is how {G}{G} gets paid in a five-color deck |
+| Basics | 11 | 3 Plains, 3 Forest, 3 Swamp, 1 Island, 1 Mountain |
+
+## Curve and mana
+
+Ten one-drops and thirteen two-drops mean the deck functions on two lands, and the measured goldfish numbers agree: 0.631 turn-four threat consistency and 0.644 probability of four lands by turn four. Only five cards cost five or more, and Uncle Iroh reduces both Lesson spells by {1}.
+
+# Gameplay strategy
+
+## Early game
+
+Sequence triggers before payoffs. A turn-one Virulent Emissary into a turn-two Amalia is better than Amalia on turn two alone, because the Emissary turns every later creature into a life event while Amalia is already on the battlefield to explore. Keep Bogwater Lumaret for turn two as well: it triggers on its own entry, so it gains life immediately.
+
+Do not be afraid to pay 2 life for an untapped Multiversal Passage. The deck's lifegain makes the life total a resource, and the tempo of an untapped five-color land matters more than two points.
+
+## Mid game
+
+This is where the multipliers land. Crusher first if you have trigger creatures, Blight-Priest first if the opponent is low, Uncle Iroh if you are holding Practicum and Combustion Technique. Deepfathom Echo is the flexible slot: copying Amalia gives a second explore engine, copying Blight-Priest doubles the drain, and copying Pest Mascot gives a second trampler.
+
+Jadelight Spelunker at X equal to three is the best mana-fixing play in the deck. Three explores either put three lands in hand or add three counters, and you choose per card, so it is rarely a blank.
+
+## The combo turn
+
+Cast Germination Practicum in your first main phase with the board already wide. The spell exiles itself after resolving, and from then on you may cast a free copy at the beginning of each of your first main phases. Two counters on each creature is roughly six to twelve extra damage per turn on a normal board, and the counters persist, so the second copy is usually lethal.
+
+Practicum also pumps Soulstone Sanctuary while it is animated, which turns a land into a real attacker without spending a card. Activate the Sanctuary before combat on the turn you want to attack with it.
+
+## Win condition 2
+
+Marauding Blight-Priest turns every lifegain event into one damage to each opponent. With Crusher on board each event drains twice. Add a couple of trigger creatures and a creature entering is worth several points of drain, and Adventurer's Inn drains on a land drop. This plan does not need to attack, so it beats board stalls and opposing lifegain.
+
+## Mulligan guide
+
+Keep hands with two or three lands, at least one green source and one white source, and a one-drop plus a payoff. Ship hands where every land is colorless and you have no green source, and ship hands with five or more lands. A hand of Sanctifier, Pridemate, two lands and any third land is a keep; the deck's card quality is high enough that it does not need a specific engine piece to function.
+
+## Key interactions and edge cases
+
+- Amalia's board wipe triggers at **exactly 20 power**, not 20 or more. Count her counters before each lifegain event; wiping your own board is only correct when you are behind on board or when she wins alone.
+- Deepfathom Echo's copy is a copy until end of turn. If you copy a legendary creature you control, the legend rule applies immediately, so copy Amalia only when you want the copy to keep the counters.
+- Multiple copies of the same trigger creature stack. Two Hinterland Sanctifiers mean each creature entering gains 2 life, and each of those events is a separate trigger for Pridemate, Crusher and Blight-Priest.
+- Combustion Technique deals 2 plus the number of Lesson cards in your graveyard. That is 2 on the first cast, 3 after the first Combustion has resolved and gone to the yard, and more as the game goes long.
+- Paradigm copies are free but not uncounterable, and they arrive in your first main phase, so a copy cast before combat still pumps the team that turn.
+- Germination Practicum and Combustion Technique are Lessons, so Uncle Iroh's cost reduction applies to both, and White Lotus Hideout can pay their colored costs from a colorless land slot.
+
+## Matchups
+
+Against aggro the deck races well: every blocker is also a lifegain engine, and Blight-Priest punishes any stall. Against midrange the drain plan is the safer route, because the board gets clogged and the trample from Pest Mascot matters. Against control, hold Practicum until you can also cast a threat, since the sorcery is the card that wins the long game and the free copies keep coming even after a sweeper takes the board.
+
+# Iterations
+
+| Round | Change | Sim win rate | T4 consistency | 4 lands by T4 | Synergy |
+|---|---|---|---|---|---|
+| v1 | Initial build: 24 lands, Practicum plus Blight-Priest and Bloodthirsty Conqueror finish | 49.7 | 0.614 | 0.613 | 74.2 |
+| v2 | -2 Energybending, -2 Uncle Iroh, +2 Sanguine Syphoner, +2 Wispdrinker Vampire (more drain bodies) | 45.7 | 0.631 | 0.647 | 73.9 |
+| v3 | -2 Guru Pathik, -2 Energybending, +2 Titanbones, Sanctifier and Emissary to four (bigger counters) | 46.7 | 0.637 | 0.636 | 74.5 |
+| v4 | -2 Bloodthirsty Conqueror, -2 Titanbones, +2 Dr. Beverly Crusher, +2 Pest Mascot (cheaper payoffs, doubler) | 51.3 | 0.631 | 0.644 | 74.5 |
+| v5 | -2 Lifecreed Duo, +2 Dazzling Angel (bigger flier); reverted to v4 | 49.3 | 0.647 | 0.633 | 73.8 |
+
+Every round passed the size, legality, rotation, synergy, turn-four and land-drop gates. The head-to-head mirror simulation stayed just under the 52 target; the final list is the v4 configuration, the highest of the five measured.
+
+# Deck list (Arena import)
+
+```
+Graze the Archives
+Deck
+4 Hinterland Sanctifier
+4 Virulent Emissary
+3 Ajani's Pridemate
+3 Amalia Benavides Aguirre
+3 Bogwater Lumaret
+2 Lifecreed Duo
+2 Jadelight Spelunker
+2 Deepfathom Echo
+2 Dr. Beverly Crusher
+2 Marauding Blight-Priest
+2 Pest Mascot
+2 Uncle Iroh
+3 Germination Practicum
+2 Combustion Technique
+4 Multiversal Passage
+3 Fabled Passage
+2 Soulstone Sanctuary
+2 Adventurer's Inn
+2 White Lotus Hideout
+3 Plains
+3 Forest
+3 Swamp
+1 Island
+1 Mountain
+```

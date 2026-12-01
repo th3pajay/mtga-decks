@@ -2,7 +2,6 @@
 title: "Today's Decks"
 ---
 
-Deck guides published **2026-11-30**:
+Deck guides published **2026-12-01**:
 
-- **[Quillfire Muster](decks/2026-11-30-quillfire-muster.html)** — Jund (black / red / green) Elder Sphinx noncombat-damage combo — Reality Fracture set deck  `reality-fracture` `sphinx`
-- **[Prophet's Draft](decks/2026-11-30-prophet-s-draft.html)** — White / Blue / Black / Green Surveil and Discover combo — Standard  `combo` `Surveil` `Discover`
+- **[Graze the Archives](decks/2026-12-01-graze-the-archives.html)** — Five-color explore, lifegain and Lesson engine  `combo` `Explore` `Lifegain` `Lesson`
