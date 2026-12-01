@@ -4,4 +4,5 @@ title: "Today's Decks"
 
 Deck guides published **2026-12-01**:
 
+- **[Sap and Scale](decks/2026-12-01-sap-and-scale.html)** — Naya (red / green / white) Heartwood-token combo — Reality Fracture set deck  `reality-fracture` `heartwood`
 - **[Graze the Archives](decks/2026-12-01-graze-the-archives.html)** — Five-color explore, lifegain and Lesson engine  `combo` `Explore` `Lifegain` `Lesson`

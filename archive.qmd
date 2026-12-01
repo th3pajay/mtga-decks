@@ -2,12 +2,13 @@
 title: "Archive"
 ---
 
-**Card pool consumption** — cycle started 2026-11-11 · **532** cards locked · **Reality Fracture 109/285** remaining
+**Card pool consumption** — cycle started 2026-11-11 · **533** cards locked · **Reality Fracture 108/285** remaining
 
-**208 deck guides** — newest first. Every daily deck keeps its own permanent page.
+**209 deck guides** — newest first. Every daily deck keeps its own permanent page.
 
 ## 2026-12-01
 
+- **[Sap and Scale](decks/2026-12-01-sap-and-scale.html)** — Naya (red / green / white) Heartwood-token combo — Reality Fracture set deck  `reality-fracture` `heartwood`
 - **[Graze the Archives](decks/2026-12-01-graze-the-archives.html)** — Five-color explore, lifegain and Lesson engine  `combo` `Explore` `Lifegain` `Lesson`
 
 ## 2026-11-30

@@ -1,0 +1,176 @@
+---
+title: "Sap and Scale"
+subtitle: "Naya (red / green / white) Heartwood-token combo — Reality Fracture set deck"
+date: "2026-12-01"
+categories: ["reality-fracture", "heartwood"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|-----------|-------|
+| Format | Standard (MTGA), 60 cards, 23 lands |
+| Colors | Red / Green / White (Naya) |
+| Archetype | Artifact-token engine, average nonland mana value 3.03 |
+| Size | 60 cards: 33 creatures, 4 spells, 23 lands |
+| Primary win | Draconic Visitor replaces every Heartwood token you make with a 5/5 red Dragon token with flying, so a three-mana Soul Tether becomes a Dragon and Woodwork Prodigy repeats it every upkeep |
+| Secondary win | Craterclaw Colossus arrives as a 5/5 haster and gives the team trample and plus one power per artifact, which is a lethal alpha strike off a board of Heartwoods |
+| Land in the win | Hall of Echoes becomes a copy of a Dragon or of Craterclaw Colossus for five mana; Hexhaven Dueling Arena re-prepares an attacker so the Soul Tether engine fires again |
+| Deck score | 89.5 overall (synergy 71.7, cohesion 71.7, sim win rate 58.7, goldfish turn-four consistency 0.573) |
+
+# Overview
+
+Reality Fracture gives red and green a shared artifact token, the Heartwood: a red and green artifact with "{T}: Add {R} or {G}." Six cards in the set make them, and three of those are the Soul Tether double-faced cycle. Heartwood Crafter, Konstrari Improviser and Woodwork Prodigy are all creatures on the front face that enter prepared or become prepared, and their back face is Soul Tether, a sorcery that makes a Heartwood. A prepared creature may cast a copy of its own spell, and doing so unprepares it. Woodwork Prodigy re-prepares itself at every upkeep, which is the engine that never stops.
+
+The conversion card is Draconic Visitor. Its replacement effect reads: if one or more artifact tokens would be created under your control, that many 5/5 red Dragon creature tokens with flying are created instead. Every Heartwood the deck would make arrives as a Dragon instead. Tenured Tethermage sacrifices a land for two Heartwoods, which is two Dragons. Aerid Konstrari makes one when it enters and another when it dies. Codie, Ravenous Codex copies each prepared spell you cast, so a single Soul Tether makes two Heartwoods, and two Dragons.
+
+The deck plays a normal curve underneath that: one-drop Heartwood Crafter or Emergency Phytomedic, two-drop Konstrari Improviser or Vigorbloom Vanguard, three-drop Woodwork Prodigy or Tenured Tethermage, then Aerid Konstrari or Draconic Visitor. Because the tokens tap for red and green, the top end is real: Craterclaw Colossus at seven and Emrakul, the Exigent Doom at ten are both castable off Heartwoods that also attacked for five in the air.
+
+Reality Fracture is Standard-legal but still carries no arena_id in the card data, so this import list becomes playable on Arena once the set is enabled there.
+
+# Approach
+
+## Game plan phases
+
+| Phase | What happens |
+|-------|--------------|
+| Turn 1 | Heartwood Crafter is the ideal one: a 1/1 that enters prepared, with a restricted colourless mana ability while it waits. Emergency Phytomedic is the other one-drop and enters prepared with Seed Suture. |
+| Turns 2-3 | Konstrari Improviser enters prepared and cashes Soul Tether for the first Heartwood. Vigorbloom Vanguard is the white-green body that does the same for Seed Suture. Woodwork Prodigy on three is the engine; Tenured Tethermage on three makes two Heartwoods at the cost of a land. |
+| Turn 4 | Aerid Konstrari as a 5/4 flier that leaves a Heartwood behind, or Codie if the hand is full of prepared creatures. Codie plus any prepared creature is two tokens per spell from then on. |
+| Turn 5 | Draconic Visitor. From here every Soul Tether is a 5/5 flying Dragon, and Woodwork Prodigy makes one every upkeep without spending a card. |
+| The alpha turn | Craterclaw Colossus at seven gives the whole team trample and plus one power per artifact. Six Heartwoods, two Dragons and a Puppet-Crafted 5/5 is a kill from an empty-looking board. |
+| The long game | Emrakul, the Exigent Doom at ten is reachable off five or six Heartwoods plus lands, untaps every land when cast, and ends games through a board stall. |
+
+## Card roles
+
+| Card | Count | Mana | Role |
+|------|-------|------|------|
+| Heartwood Crafter | 4 | {G} | One-drop 1/1 that enters prepared. Soul Tether makes a Heartwood for {2}{R/G}; the front face taps for {C} that cannot pay for spells from hand, which is exactly the mana a prepared spell needs. |
+| Konstrari Improviser | 4 | {1}{R/G} | Two-drop 2/2 that enters prepared. The cheapest way to turn a card into a Heartwood, and a fine Equip-style body later. |
+| Woodwork Prodigy | 4 | {2}{R/G} | Three-drop 3/3 that re-prepares at every upkeep. The repeatable half of the engine: one Heartwood or Dragon per turn for {2}{R/G}. |
+| Tenured Tethermage | 3 | {1}{R}{G} | Three-drop 1/1. May sacrifice a land on entry for two tapped Heartwoods, which is two Dragons under Draconic Visitor. Tapping two artifacts adds two +1/+1 counters to it. |
+| Vigorbloom Vanguard | 3 | {1}{G/W} | Two-drop 2/2 that enters prepared with Seed Suture: a +1/+1 counter and one life. Creatures with counters get vigilance while it stays. |
+| Emergency Phytomedic | 2 | {G/W} | One-drop 1/1, enters prepared with Seed Suture. Cheapest prepared body in the deck. |
+| Blossom-Blessed Angel | 2 | {3}{W} | Four-drop 2/4 flier with vigilance that enters prepared with Seed Suture. The deck's only hard white card, and the reason the mana base carries white. |
+| Aerid Konstrari | 3 | {1}{R}{G}{G} | Four-drop 5/4 flier. Makes a Heartwood on entry and on death, and six mana makes another while growing by one power per artifact. |
+| Hungering Puppetbeast | 2 | {3}{G}{G} | Five-drop 5/5 artifact creature that makes a Heartwood on entry; sacrificing another artifact grows it and grants trample, hexproof or haste. |
+| Draconic Visitor | 2 | {3}{R}{R} | Five-drop 5/5 flier and the conversion engine. Every artifact token you would make becomes a 5/5 red Dragon instead. |
+| Codie, Ravenous Codex | 2 | {3} | Three-drop 1/4 artifact creature. Copies each prepared spell you cast; the five-colour activation is not a realistic plan on this mana base. |
+| Konstrari Charm | 2 | {R}{G} | Instant. Six damage to a flier, or two +1/+1 counters and trample, or three colourless mana. |
+| Puppet Crafting | 2 | {1}{G} | Two-drop Aura on an artifact. A Heartwood becomes a 5/5 Construct that still taps for red or green; Codie or a Puppetbeast is the fallback target. |
+| Craterclaw Colossus | 1 | {4}{R}{R}{R} | Seven-drop 5/5 artifact creature with haste. On entry the team gains trample and plus one power per artifact you control. |
+| Emrakul, the Exigent Doom | 1 | {10} | Twelve-twelve flying trampler with ward. Casting it untaps all your lands, and three mana from hand turns a land into a two-mana source until it is cast. |
+
+## Lands as engines
+
+| Land | Count | Role |
+|------|-------|------|
+| Rockfall Vale | 4 | Red-green dual that enters untapped once you have two other lands. The deck's best early land. |
+| Overgrown Farmland | 4 | Green-white dual on the same condition. It is the white source that lets Blossom-Blessed Angel be cast on curve. |
+| Room of Refuge | 2 | Enters tapped for any colour; the fifth source for white when the hand needs it, and a late +1/+1 counter sink for five mana. |
+| Hall of Echoes | 1 | Win-condition land. Five mana makes it a copy of a Dragon token or of Craterclaw Colossus for the turn, and the legend rule does not apply, so a second copy of a legendary attacker is legal. |
+| Hexhaven Dueling Arena | 1 | Engine land. Two mana and a tap re-prepare a creature that attacked this turn, which rebuys Soul Tether or Seed Suture from Woodwork Prodigy or Konstrari Improviser; four mana prepares any creature. |
+| Forest / Mountain / Plains | 6 / 3 / 2 | Basic mana, skewed green because the engine is green. |
+
+## Curve and mana
+
+The deck curves one, two, three, four, five, seven, ten, with 37 nonland cards and an average nonland mana value of 3.03. Twenty-three lands support it: eight duals, two any-colour lands, two colourless utility lands and eleven basics. Green is the deepest colour (sixteen sources), red is second (nine), and white is a splash of eight sources for two copies of Blossom-Blessed Angel; the two hybrid green-white creatures can always be cast with green mana.
+
+| Mana value | 1 | 2 | 3 | 4 | 5 | 6 | 7+ |
+|-----------|---|---|---|---|---|---|-----|
+| Cards | 6 | 11 | 9 | 5 | 4 | 0 | 2 |
+
+# Gameplay strategy
+
+## Early game
+
+Heartwood Crafter is the best one-drop because it is both a body and a future Heartwood, and its colourless mana ability pays the generic half of Soul Tether without touching your coloured mana. Emergency Phytomedic is the alternative when you expect to need the life or the counter.
+
+Turn two is Konstrari Improviser almost every time: two power, enters prepared, and the Soul Tether copy is the first artifact. Vigorbloom Vanguard is the same shape with Seed Suture, and its vigilance clause matters once counters start landing.
+
+Do not crack Soul Tether on turn two without a reason. If Draconic Visitor is in hand, the Heartwood you make now is just a mana rock until the Visitor arrives, and holding the prepared creature lets you make the Dragon in the same turn the Visitor lands.
+
+## Mid game
+
+Woodwork Prodigy is the card that wins long games. It re-prepares at upkeep, so from turn four onward you can spend {2}{R/G} every turn for a Heartwood without spending a card. Codie turns each of those casts into two tokens. Tenured Tethermage converts a spare land into two tokens immediately, which is the fastest way to turn on Craterclaw Colossus.
+
+Aerid Konstrari is the bridge between the engine and the air plan: 5/4 flying for four, a Heartwood on entry, another if it dies, and a six-mana activation that counts the artifacts it just made.
+
+## The combo turn
+
+The kill is usually turn five to seven:
+
+1. Draconic Visitor on the battlefield.
+2. Cast Soul Tether from a prepared Woodwork Prodigy, Konstrari Improviser or Heartwood Crafter. The Heartwood is replaced by a 5/5 red Dragon token with flying.
+3. If Codie is out, the prepared spell is copied, so the same cast makes two Dragons.
+4. Tenured Tethermage adds two more on entry for the price of a land, and Aerid Konstrari adds one on entry and one on death.
+5. Attack with the Dragons. Five power in the air per token is more than most boards can block, and the Heartwoods that were not converted still tap for the next spell.
+
+With two Dragons and a Craterclaw Colossus the same turn is usually lethal: the Colossus gives the team trample and plus one power per artifact, so even the 1/1 utility creatures attack for real damage.
+
+## Win condition 2
+
+Craterclaw Colossus is the honest second kill and the reason the deck does not fold to a single removal spell on Draconic Visitor:
+
+- It is itself an artifact creature, so it counts toward its own plus-X.
+- Six artifacts means the team attacks with trample and plus six power; Heartwoods do not need to be Dragons for that.
+- Hungering Puppetbeast and Puppet Crafting make the artifact count larger without adding non-artifact bodies.
+- Hall of Echoes copies the Colossus for five mana on the alpha turn, and the legend rule is waived, so both attack.
+
+Emrakul is the third door: ten mana, twelve power in the air with trample and ward, and casting it untaps all your lands for a follow-up spell.
+
+## Mulligan guide
+
+Keep hands with two or three lands and at least one prepared one-drop or two-drop; the engine needs a body more than it needs a payoff. Keep any hand containing Woodwork Prodigy plus Draconic Visitor, even with four lands, because that pair wins by itself.
+
+Ship one-land hands, hands with no green source, and hands whose only action costs five or more. The ideal shape is two lands, Heartwood Crafter or Konstrari Improviser, Woodwork Prodigy and one payoff.
+
+## Key interactions and edge cases
+
+- A prepared creature may cast a copy of its spell once; the copy unprepares it. Woodwork Prodigy is the only card in the deck that re-prepares itself for free, every upkeep.
+- Hexhaven Dueling Arena can only prepare a creature that attacked this turn, and only at sorcery speed. Attack with Woodwork Prodigy, then re-prepare it in your second main phase and cast Soul Tether again if you have the mana.
+- Codie copies the prepared spell as it is cast, not the permanent. A copied Soul Tether makes its own Heartwood, which Draconic Visitor replaces with its own Dragon.
+- Draconic Visitor is a replacement effect, not a trigger. It applies to Heartwood tokens from every source, including Tenured Tethermage's two tapped tokens, which arrive as two tapped Dragons.
+- Puppet Crafting keeps the enchanted permanent's other types and abilities. A Heartwood keeps its mana ability and becomes a 5/5 Construct, which is a legal target for Craterclaw's count and for Hungering Puppetbeast's sacrifice.
+- Emrakul's exile ability targets a land and grants "{T}: Add {C}{C}" until Emrakul is cast. It is a real ramp plan when you have three spare mana and no tenth land.
+- Hall of Echoes copies only until end of turn and only for five mana; copy Craterclaw on the alpha turn and a Dragon on any other turn.
+
+## Matchups
+
+| Opponent | Plan |
+|----------|------|
+| Red aggro | Race in the air. Konstrari Charm's six damage kills most fliers, and Blossom-Blessed Angel blocks well. Seed Suture's life gain is relevant. |
+| Control | Deploy one threat at a time and hold Woodwork Prodigy for the turn after a sweeper. Codie and Tenured Tethermage rebuild from an empty board; Emrakul punishes a tap-out. |
+| Midrange | Their ground blockers do not matter once Draconic Visitor converts the tokens. Save Konstrari Charm for the one flier that can block. |
+| Combo | No counterspells, so the plan is speed: Heartwood Crafter into Improviser into Woodwork Prodigy, and Craterclaw as early as mana allows. |
+
+# Deck list (Arena import)
+
+```
+Sap and Scale
+Deck
+4 Heartwood Crafter
+4 Konstrari Improviser
+4 Woodwork Prodigy
+3 Tenured Tethermage
+3 Vigorbloom Vanguard
+2 Emergency Phytomedic
+2 Blossom-Blessed Angel
+3 Aerid Konstrari
+2 Hungering Puppetbeast
+2 Draconic Visitor
+2 Codie, Ravenous Codex
+2 Konstrari Charm
+2 Puppet Crafting
+1 Craterclaw Colossus
+1 Emrakul, the Exigent Doom
+4 Rockfall Vale
+4 Overgrown Farmland
+2 Room of Refuge
+1 Hall of Echoes
+1 Hexhaven Dueling Arena
+6 Forest
+3 Mountain
+2 Plains
+```
