@@ -5,3 +5,4 @@ title: "Today's Decks"
 Deck guides published **2026-12-02**:
 
 - **[Chromawave](decks/2026-12-02-chromawave.html)** — Five-color Mobilize, Survival, and Vivid  `combo` `Mobilize` `Survival` `Vivid`
+- **[Chalkfire Drill](decks/2026-12-02-chalkfire-drill.html)** — Jeskai (white / blue / red) empower-prowess combo — Reality Fracture set deck  `reality-fracture` `empower`

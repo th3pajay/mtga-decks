@@ -1,0 +1,175 @@
+---
+title: "Chalkfire Drill"
+subtitle: "Jeskai (white / blue / red) empower-prowess combo — Reality Fracture set deck"
+date: "2026-12-02"
+categories: ["reality-fracture", "empower"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|-----------|-------|
+| Format | Standard (MTGA), 60 cards, 24 lands |
+| Colors | White / Blue / Red (Jeskai) |
+| Archetype | Empower-prowess tempo, average nonland mana value 2.56 |
+| Size | 60 cards: 18 creatures, 16 spells, 2 planeswalkers, 24 lands |
+| Primary win | Tetsuko Umezawa, Pursuer is a 2/4 double striker with prowess; every pump spell adds two power to the attack, and Rogue's Passage makes her unblockable |
+| Secondary win | A Jace token grown by empower gets Way of the Warlord's [-4] ability and burns the opponent two at a time while killing blockers |
+| Land in the win | Rogue's Passage turns the double striker into an unblockable clock for four mana |
+| Deck score | 91.1 overall (color 100, curve 100, synergy 73.3, sim win rate 60.3, goldfish turn-four consistency 0.641) |
+
+# Overview
+
+Reality Fracture's empower keyword reads: put N loyalty counters on a Jace planeswalker you control, and if you do not control one, first create a blue Jace planeswalker token with "[-1]: Surveil 1" and "[-3]: Draw a card." The keyword appears on 24 cards in the set, and most of them are cheap spells. That is the opening this deck uses. A two-mana pump spell in this deck is never just a pump spell: it grows an evasive attacker through prowess and it builds loyalty on a planeswalker at the same time.
+
+Three cards make the double duty pay. Geist of Saint Thalia is a two-mana 1/2 flier that makes your noncreature spells cost one less, so the pump and empower spells start at one mana. Tetsuko Umezawa, Pursuer is a four-mana 2/4 with double strike and prowess, which means a single pump is four extra damage and two pumps is eight. Way of the Warlord is a three-mana legendary enchantment that empowers Jace for five and then gives every planeswalker you control "[-4]: This planeswalker deals 2 damage to up to one target creature or planeswalker and 2 damage to target player."
+
+The two halves feed each other. The spells build loyalty, the loyalty burns the opponent and clears blockers, and the creatures win the combat step while that happens. The Theorist, Jace Beleren is the fourth piece: a real Jace planeswalker that receives every empower, draws a card on each opponent's draw step, and makes 1/1 Illusion tokens that carry Winter, Team Player's team pump.
+
+Winter, Team Player and Ruric Thar, Biomagus are the payoff bodies. Winter is a 3/3 with convoke that gives the team plus one power every time you cast a noncreature spell, so a four-spell turn is a lethal alpha strike. Ruric Thar is a 4/6 flier with prowess twice, which means two counters per spell, and it draws a card whenever an opponent targets it.
+
+Reality Fracture is Standard-legal but still carries no arena_id in the card data, so this import list becomes playable on Arena once the set is enabled there.
+
+# Approach
+
+## Game plan phases
+
+| Phase | What happens |
+|-------|--------------|
+| Turn 1 | Nothing to do on one beyond holding up a one-mana Perfected Theory. Guiding Hydra for one is the only real one-drop, and it is better saved for three or four mana. |
+| Turns 2-3 | Geist of Saint Thalia first, because it discounts the rest of the hand. Cryotheory Adept is the two-drop that attacks for two and grows with every spell. |
+| Turns 3-4 | Way of the Warlord. Five loyalty arrives at once, the Jace token is on the battlefield, and the [-4] burn is online from the following turn. |
+| Turns 4-5 | Tetsuko Umezawa, Pursuer or The Theorist. Tetsuko is the clock; The Theorist is the card-advantage engine that also absorbs empowers. |
+| The kill turn | Two or three pump spells on Tetsuko with Rogue's Passage active. Five power with double strike is ten, and the Warlord burn covers the last points. |
+| The long game | The Theorist draws a card every opponent draw step, Winter turns each spell into team damage, and the Jace token keeps burning two per turn. |
+
+## Card roles
+
+| Card | Count | Mana | Role |
+|------|-------|------|------|
+| Tetsuko Umezawa, Pursuer | 4 | {3}{R} | The primary clock: 2/4 with double strike and prowess, so each noncreature spell is plus two power and plus four damage. Its last ability punishes 1-toughness blockers. |
+| Cryotheory Adept | 4 | {1}{U} | Two-drop 2/1 with prowess. Attacks on turn three and grows with every spell; its graveyard ability taps and stuns a blocker later. |
+| Geist of Saint Thalia | 4 | {1}{U} | Two-drop 1/2 flier that makes noncreature spells cost one less. The cheapest spell in hand becomes free and the rest of the curve moves down a turn. |
+| Guiding Hydra | 3 | {X}{W} | Enters with X counters, then trades one counter at the start of combat for a counter on every other creature. The counters land on Tetsuko and Ruric Thar. |
+| Ruric Thar, Biomagus | 2 | {4}{U}{U} | Six-mana 4/6 flier with prowess twice, so two +1/+1 counters per spell. Draws a card when an opponent targets it. |
+| Winter, Team Player | 1 | {4}{R} | Convoke 3/3 that gives the team plus one power for each noncreature spell. Taps the board to cast itself and then pumps it. |
+| Academic Ascent | 4 | {1}{W} | Instant: plus two plus two and flying, then empower Jace 2. The flying is what makes Tetsuko unblockable without Rogue's Passage. |
+| Tam's Resistance | 4 | {1}{G/U} | Sorcery: a +1/+1 counter and vigilance, then empower Jace 4. The best loyalty rate in the deck and it is castable off blue mana. |
+| Fatehold Charm | 4 | {W}{U} | Instant, modal: draw a card and empower 2, bounce a spell or creature, or give the team plus one plus two. Never a dead card. |
+| Perfected Theory | 2 | {U} | One-mana instant. Shrinks a blocker to 1/1 or grows a blocker to 4/5; it also triggers prowess for a single blue mana. |
+| Way of the Warlord | 2 | {2}{R} | Three-mana legendary enchantment: empower Jace 5 and give every planeswalker "[-4]: 2 damage to a creature or planeswalker and 2 damage to a player." |
+| The Theorist, Jace Beleren | 2 | {2}{U}{U} | Four-mana Jace. Absorbs every empower, draws on each opponent draw step, makes 1/1 tokens, and its [-6] adds counters equal to your hand size. |
+
+## Lands as engines
+
+| Land | Count | Role |
+|------|-------|------|
+| Rogue's Passage | 1 | Win-condition land. Four mana and a tap makes the double striker unblockable, which is the cleanest way to convert a pumped Tetsuko into damage. |
+| Hallowed Fountain | 4 | White-blue shock dual. Pays two life to enter untapped, which matters because the deck wants to cast two spells a turn from turn three. |
+| Steam Vents | 3 | Blue-red shock dual. The red source for Tetsuko and the Warlord, the blue source for Geist. |
+| Sacred Foundry | 3 | Red-white shock dual. Casts Academic Ascent and Way of the Warlord off the same land. |
+| Inspiring Vantage | 2 | Red-white fastland. Untapped on turns one and two, which is when the deck needs it. |
+| Plains / Island / Mountain | 4 / 4 / 3 | Basics. Eleven of the twenty-four lands are basics, so the shock lands rarely cost more than four life in a game. |
+
+## Curve and mana
+
+Thirty-six nonland cards with an average mana value of 2.56, and the top of the curve is two six-drops. Twenty-four lands: twelve duals that tap for two colours, one utility land and eleven basics. White has thirteen sources, blue has eleven, red has eleven, and the only hybrid card in the deck, Tam's Resistance, can always be paid with blue.
+
+| Mana value | 1 | 2 | 3 | 4 | 5 | 6 |
+|-----------|---|---|---|---|---|---|
+| Cards | 5 | 20 | 2 | 6 | 1 | 2 |
+
+Twenty-five of the thirty-six nonland cards cost two or less. That is deliberate: the deck wants to cast two spells on turn three, then three or four spells on the turn it attacks.
+
+# Gameplay strategy
+
+## Early game
+
+Geist of Saint Thalia is the best turn-two play in almost every hand. It is a flier that blocks, it attacks for one, and it makes Academic Ascent cost {W}, Tam's Resistance cost {G/U}, Fatehold Charm cost {U} and Perfected Theory free. A hand of Geist, two pump spells and three lands keeps almost any opener.
+
+Cryotheory Adept is the alternative two-drop when the hand has no Geist. It trades with most one-drops and grows permanently once the spells start, and its graveyard ability is real reach in the late game: three mana and a blue exiles it to tap a creature and put a stun counter on it.
+
+Do not fire pump spells on an empty board. The spells are the engine, and a pump spell cast with no creature out is a wasted card. Hold them until Tetsuko, Ruric Thar or Winter is on the battlefield.
+
+## Mid game
+
+Way of the Warlord on turn three is the pivot. It puts a Jace token on the battlefield with five loyalty, and from the next turn the token can spend four loyalty to deal two damage to the opponent and two to a blocker. That is a slow clock on its own, but it is a free one: the token costs no card and the enchantment is already paid for.
+
+The Theorist, Jace Beleren is the better empower target once it is out, because it is a real Jace and it keeps the loyalty. Cast the The Theorist first, then cast the pump spells: every Tam's Resistance is four loyalty on a planeswalker that draws a card every opponent draw step. Do not crack the [-6] until the board is stable; the counters it adds are usually win-more, while the draw trigger is the reason the card is in the deck.
+
+Guiding Hydra is the bridge between the two plans. Cast it for three or four, let it move one counter at the start of combat, and the counters land on Tetsuko and Ruric Thar. A 3/5 Tetsuko with double strike is six damage before any pump spell.
+
+## The combo turn
+
+The kill is usually turn five or six:
+
+1. Tetsuko Umezawa, Pursuer on the battlefield, ideally with one counter from Guiding Hydra.
+2. Rogue's Passage active, or Academic Ascent in hand for flying.
+3. Cast pump spells one at a time and let prowess resolve. Academic Ascent is plus two plus two; Tam's Resistance is plus one plus one and a counter; Fatehold Charm is plus one plus two for the team.
+4. Three spells is plus six power on Tetsuko: a 2/4 becomes 8/10, and double strike turns that into sixteen damage.
+5. If a blocker survives, Way of the Warlord's [-4] kills it for four loyalty and deals two to the opponent at the same time.
+
+With Winter, Team Player on the battlefield the same turn is bigger than it looks: every one of those spells also gives the whole team plus one power, so the Hydra, the Adept and the Illusion tokens all attack for real.
+
+## Win condition 2
+
+The Jace plan is the honest second kill and the reason the deck does not fold to a single removal spell on Tetsuko:
+
+- A Jace token with Way of the Warlord out has a [-4] that deals two damage to the opponent every turn, for free, from a permanent that cost no card.
+- Every empower spell adds loyalty to that same token. Tam's Resistance is four, Academic Ascent and Fatehold Charm are two each, and a second Way of the Warlord is another five.
+- The Theorist adds a second body with the same ability and draws a card every opponent draw step, so the burn plan draws into more burn.
+- Ruric Thar, Biomagus and Geist of Saint Thalia attack in the air while the ground is stalled, and Ruric Thar's double prowess turns a two-spell turn into eight power.
+
+## Mulligan guide
+
+Keep hands with two or three lands and a two-drop. Geist of Saint Thalia plus any two pump spells is a keep. A hand with Way of the Warlord, three lands and no creature is a mulligan, because the enchantment does nothing without a spell to grow the token.
+
+Ship one-land hands, hands with no white or blue source, and hands whose only creatures cost five or more. The ideal shape is three lands, Geist or Cryotheory Adept, two pump spells and one payoff.
+
+## Key interactions and edge cases
+
+- Empower checks for a Jace you control, not a Jace token. If The Theorist is on the battlefield, the loyalty goes on The Theorist and no token is created. That is usually what you want, but it means the deck has to choose between a disposable token and a real planeswalker.
+- Way of the Warlord is legendary. Casting the second copy while the first is on the battlefield still triggers empower five before the legend rule applies, so it is a legal way to add five loyalty and keep the better body.
+- The Warlord's [-4] targets a creature or planeswalker and a player. It is removal and reach in one activation, which is why four loyalty is a fair price.
+- Academic Ascent's flying is the answer to a board stall. Tetsuko with flying and double strike is unblockable against everything except reach and other fliers.
+- Perfected Theory can set a blocker to 1/1, which turns on Tetsuko's last ability: whenever a creature with power or toughness 1 or less blocks, Tetsuko deals 1 damage to that creature's controller.
+- Geist of Saint Thalia reduces noncreature spells only. It does not help The Theorist, but it makes Perfected Theory free, Fatehold Charm and Academic Ascent one mana, and Way of the Warlord two.
+- Guiding Hydra's counter move is optional and happens at the beginning of combat, before attackers are declared. Move the counter first, then attack with the bigger team.
+- Rogue's Passage produces colourless mana. It is a real cost in a three-colour deck, so it is a one-of and never the land you keep in a two-land hand.
+
+## Matchups
+
+| Opponent | Plan |
+|----------|------|
+| Red aggro | Race in the air. Geist blocks, Fatehold Charm bounces an attacker, and Perfected Theory turns a big attacker into a 1/1 for one mana. Tetsuko's 4 toughness survives most burn. |
+| Control | Deploy one threat at a time and keep a pump spell for the turn after a sweeper. The Jace token and The Theorist rebuild without cards, and the Warlord burn does not need a creature. |
+| Midrange | Their blockers are the problem, so Rogue's Passage and Academic Ascent matter more than extra pump. Guiding Hydra's counters let Tetsuko attack through a 3/3. |
+| Combo | No counterspells in the maindeck, so the plan is speed: Geist into two-drop into Warlord, and burn the combo piece with the [-4] activation. |
+
+# Deck list (Arena import)
+
+```
+Chalkfire Drill
+Deck
+4 Tetsuko Umezawa, Pursuer
+4 Cryotheory Adept
+4 Geist of Saint Thalia
+3 Guiding Hydra
+2 Ruric Thar, Biomagus
+1 Winter, Team Player
+4 Academic Ascent
+4 Tam's Resistance
+4 Fatehold Charm
+2 Perfected Theory
+2 Way of the Warlord
+2 The Theorist, Jace Beleren
+4 Hallowed Fountain
+3 Steam Vents
+3 Sacred Foundry
+2 Inspiring Vantage
+1 Rogue's Passage
+4 Plains
+4 Island
+3 Mountain
+```
