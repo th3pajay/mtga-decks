@@ -1,0 +1,153 @@
+---
+title: "Chromawave"
+subtitle: "Five-color Mobilize, Survival, and Vivid"
+date: "2026-12-02"
+categories: ["combo", "Mobilize", "Survival", "Vivid"]
+---
+
+
+## At a glance
+
+| Field | Value |
+|---|---|
+| Format | Standard (MTG Arena) |
+| Colors | White, Blue, Black, Red, Green |
+| Archetype | Warrior-token aggro-combo with a drain finish |
+| Size | 60 cards, 24 lands |
+| Primary win | Mobilize tokens stay on the board, then a Vivid pump turns the whole team lethal |
+| Secondary win | Noncombat damage: token entries and token deaths bleed the opponent out |
+| Land win condition | Rogue's Passage clears the last blockers on the biggest Warrior |
+
+## Overview
+
+Chromawave is a five-color Warrior raid. Every permanent in the deck either makes attacking cheaper in cards, turns the attack step into card advantage, or converts the number of colors you have on the battlefield into damage.
+
+The three mechanics are one motion. Mobilize pays you for attacking: Swing with a Mobilize creature and it makes tapped and attacking 1/1 red Warriors. Survival pays you for being tapped in your second main phase, so the same attack that made tokens also turns on House Cartographer, Shrewd Storyteller, Glimmer Seeker, Cynical Loner and Rip, Spawn Hunter. Vivid then reads the board: the red tokens, the white Glimmer, the black Orc, the green Ouphe and the blue-and-red Goblin each add a color, and every Vivid card scales with that count.
+
+Zurgo, Thunder's Decree is the hinge. Normally Mobilize tokens are sacrificed at the beginning of the next end step, which limits you to one burst of bodies. With Zurgo on the battlefield your Warrior tokens cannot be sacrificed during your end step, so the board grows every combat, colors accumulate, and the Vivid payoffs get bigger each turn while the tokens keep attacking.
+
+## Approach
+
+**Phase 1, turns 1-2: commit cheap attackers.** Stadium Headliner and Shock Brigade come down early and attack immediately. A one-mana Mobilize body that has already attacked is worth more than a three-drop that has not. House Cartographer and Cynical Loner are the cheapest Survival bodies and both immediately improve your next draw.
+
+**Phase 2, turns 3-4: build the color count.** Zurgo or Bone-Cairn Butcher makes two tokens per attack, which is two red permanents. Warleader's Call makes each of those tokens deal 1 damage to each opponent as it enters. From here the board is usually four colors deep without any extra work: red tokens, a black Orc or Demon, a white Dragonback Lancer, a green Survivor.
+
+**Phase 3, turn 5 onward: convert colors into damage.** Glister Bairn pumps a creature by the color count at the beginning of every combat. Sanar, Innovative First-Year turns the color count into extra cards you can cast this turn. Prismabasher, at five colors, gives up to five creatures +5/+5 and attacks with trample. Prismabasher alone often adds 25 or more power to a board that was already attacking.
+
+### Card roles
+
+| Role | Cards | What it does |
+|---|---|---|
+| Token engine | 4 Stadium Headliner, 3 Shock Brigade, 4 Dragonback Lancer, 2 Bone-Cairn Butcher, 2 Zurgo, Thunder's Decree | Attacking makes 1/1 red Warriors; Zurgo keeps them permanently |
+| Survival engines | 3 House Cartographer, 2 Shrewd Storyteller, 2 Glimmer Seeker, 2 Cynical Loner, 2 Rip, Spawn Hunter | Attack, stay tapped, get cards, counters, lands or selection in the second main phase |
+| Vivid payoffs | 2 Glister Bairn, 2 Sanar, Innovative First-Year, 1 Prismabasher, 1 Shimmercreep | Convert colors among permanents into pump, cards and life loss |
+| Anthem and reach | 3 Warleader's Call | Team +1/+1 and 1 damage to each opponent per creature that enters |
+| Drain | 1 Venerated Stormsinger, 1 Shimmercreep | Life swing on creature deaths and on entry, scaled by colors |
+| Fixing | 6 Plains, 5 Swamp, 5 Mountain, 4 Forest, 2 Island | One colored source per card, no taplands |
+
+### Lands as engines
+
+| Land | Count | Function in the plan |
+|---|---|---|
+| Rogue's Passage | 2 | Four mana and a tap makes the largest Warrior unblockable; this is how the last six damage gets through a stalled board |
+| Plains | 6 | Casts Dragonback Lancer, Glimmer Seeker and Warleader's Call, the three cards that most want to be cast on curve |
+| Swamp | 5 | Casts Bone-Cairn Butcher, Cynical Loner, Venerated Stormsinger |
+| Mountain | 5 | Casts the one-mana Mobilize bodies and Warleader's Call |
+| Forest | 4 | Casts House Cartographer, Rip, Spawn Hunter and Prismabasher |
+| Island | 2 | Real source for the blue half of Glister Bairn and Sanar when the hybrid cost is paid that way |
+
+### Curve and mana
+
+Thirty-six spells and twenty-four lands. The spell curve is four one-drops, thirteen two-drops, four three-drops, eleven four-drops, three five-drops and one six-drop, for an average mana value of 2.97. Every nonland card is either mono-colored or hybrid; the only true gold cards are Bone-Cairn Butcher and Zurgo at two copies each, and both are castable from any three of your five colors of mana.
+
+The land base is deliberately all basics plus two colorless utility lands. Twenty-four lands with a flat one-per-color split keeps the fourth land drop reliable without any enters-tapped tempo loss, which matters because the deck wants to attack from turn two onward. Rogue's Passage is the only land that does not produce colored mana, and it is a spell in the late game.
+
+## Gameplay strategy
+
+### Early game
+
+Lead with the cheapest body that has a purpose. On the play, Stadium Headliner into Shock Brigade is the strongest opening: two attackers by turn two, one token per combat, and immediate pressure on the opponent's life total. On the draw, prefer House Cartographer or Cynical Loner first, because the card selection compounds while the Mobilize creatures catch up.
+
+Do not trade tokens for nothing. A 1/1 red Warrior that dies is one life lost by the opponent if Venerated Stormsinger is out, but a 1/1 red Warrior that lives is a permanent color toward every Vivid card in the deck. Attack into open boards and let the opponent decide.
+
+### Mid game and the combo turn
+
+The deck's big turn is a combat step where three or more Mobilize creatures attack while two or more colors are already on the board.
+
+1. Move to combat with Zurgo, Thunder's Decree and one other Mobilize creature in play.
+2. Attack with everything. Each Mobilize trigger creates tapped and attacking Warriors; Zurgo makes them unsacrificable at end of turn.
+3. Glister Bairn's beginning-of-combat trigger pumps the largest token or Zurgo by the current color count.
+4. In the second main phase the Survival creatures that attacked all trigger: House Cartographer digs for a land, Rip, Spawn Hunter draws creatures with distinct powers, Glimmer Seeker draws or makes a Glimmer.
+5. Next turn the board is wider and more colorful. Cast Prismabasher or a second Glister Bairn and attack for a number that ends the game.
+
+### Win condition 2
+
+Noncombat damage is not a backup plan bolted on; it is a parallel clock. Warleader's Call deals 1 damage to each opponent for every creature that enters under your control, so a single attack with Zurgo and one other Mobilize creature is 3 damage before blockers, every turn. Venerated Stormsinger converts each token that dies into a 1 life swing, which happens naturally on blocks and at end of turn when Zurgo is not out. Shimmercreep enters and drains for the number of colors you control, which is usually four or five by the time it resolves. Against a deck that stabilizes the ground, these three effects are how the last eight points get dealt.
+
+### Mulligan guide
+
+| Hand | Decision |
+|---|---|
+| Two lands, one one-drop or two-drop Mobilize creature, one Survival creature | Keep |
+| One land | Mulligan, regardless of the rest |
+| Three or more lands with no creature at two mana or less | Mulligan on the play, keep on the draw if it has Warleader's Call |
+| Any hand with Zurgo and three lands | Keep; Zurgo plus any second Mobilize creature is the engine |
+| Five colors of lands but no action | Mulligan; the deck needs bodies, not perfect mana |
+
+### Key interactions and edge cases
+
+- Zurgo's ability only stops the sacrifice during your end step, so the tokens survive the cleanup step and untap normally. They keep attacking and keep counting as red permanents.
+- Warleader's Call triggers on the token entering, not on the attack, so the damage happens before blockers are declared.
+- Glister Bairn's trigger is at the beginning of combat, before attackers are declared. Choose the creature that will not be blocked, or the one with the best combat keyword.
+- Prismabasher's pump is until end of turn and can target up to X creatures where X is the color count; at five colors it is a team-wide +5/+5.
+- Rogue's Passage plus Bone-Cairn Butcher is the cleanest finisher: a 4/4 that makes deathtouch attackers, made unblockable for four mana.
+- Survival triggers check the creature being tapped at the beginning of the second main phase, not that it attacked. Crewing, tapping for mana or any other tap works too, which matters when a creature is held back to block.
+
+### Matchups
+
+| Opponent | Plan |
+|---|---|
+| Red aggro and burn | Race with Warleader's Call; Dragonback Lancer flies over stalled boards; do not trade tokens |
+| Black midrange and removal piles | Hold Zurgo until it survives a turn, then rebuild the board from tokens every combat |
+| Blue control | Commit two attackers at a time; Sanar converts excess colors into cards and keeps the pressure coming |
+| Ramp and big mana | Rogue's Passage plus Prismabasher ends the game before their top end arrives |
+| Other token decks | Venerated Stormsinger and Shimmercreep win the drain race; block with tokens only when it triggers a death payoff |
+
+## Iterations
+
+| Round | Change | Metrics |
+|---|---|---|
+| v1 | First build: Mobilize core with Secluded Courtyard and Tarnation Vista fixing, Kona and Squawkroaster as the top end | T4 consistency 0.628, P(4 lands) 0.618, synergy 74.6, sim 42.3 |
+| v2 | Cut the any-color lands for basics and trimmed the five- and six-drops for four-mana bodies | T4 0.627, P(4 lands) 0.637, synergy 74.7, sim 49.0 |
+| v3 | Added Dragonback Lancer and Glimmer Seeker, cut Zurgo to two copies, added Shimmercreep for the drain plan | T4 0.615, P(4 lands) 0.614, synergy 74.3, sim 51.0 |
+
+The sim gate stayed under its threshold through all three rounds. Everything else passed: the list is exactly 60 cards, fully Standard legal, zero rotating cards, synergy above 70 in every version and land-drop probability above 0.6.
+
+## Deck list (Arena import)
+
+```
+Chromawave
+Deck
+4 Stadium Headliner
+3 Shock Brigade
+4 Dragonback Lancer
+2 Bone-Cairn Butcher
+2 Zurgo, Thunder's Decree
+3 House Cartographer
+2 Shrewd Storyteller
+2 Glimmer Seeker
+2 Cynical Loner
+2 Rip, Spawn Hunter
+2 Glister Bairn
+2 Sanar, Innovative First-Year
+1 Prismabasher
+1 Venerated Stormsinger
+1 Shimmercreep
+3 Warleader's Call
+2 Rogue's Passage
+6 Plains
+5 Swamp
+5 Mountain
+4 Forest
+2 Island
+```
