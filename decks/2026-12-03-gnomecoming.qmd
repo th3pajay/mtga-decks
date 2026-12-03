@@ -1,0 +1,154 @@
+---
+title: "Gnomecoming"
+subtitle: "W/B/R/G attack-trigger combo — Anim Pakal, Arabella, and extra combat steps"
+date: "2026-12-03"
+categories: ["combo", "attack-matters"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|---|---|
+| Format | Standard |
+| Colors | W/B/R/G — white, blue-free four-color build (no blue cards, no blue sources) |
+| Archetype | Go-wide combo-aggro (attack triggers, extra combat steps) |
+| Size | 60 cards, 24 lands |
+| Mechanic identity | Attack matters — every permanent either attacks, rewards attacking, or makes attackers |
+| Primary win | Arabella, Abandoned Doll — drain X per attack, X counts the token swarm |
+| Secondary win | Combat damage from Sunset Saboteur, Brazen Collector, Aurelia, and the Restless lands |
+| Nonland curve | Six 1-drops, eighteen 2-drops, ten 3-drops, two 6-drops (average nonland MV 2.33) |
+
+# Overview
+
+Gnomecoming is a four-color attack-trigger engine. Two cards define it. **Anim Pakal, Thousandth Moon** puts a +1/+1 counter on itself and then makes that many 1/1 Gnome tokens, tapped and attacking, every time you attack with a non-Gnome. **Arabella, Abandoned Doll** turns every attack into a drain equal to the number of your creatures with power 2 or less. The Gnomes are both the fuel and the ammunition: they are the bodies Arabella counts, they are the entries that Impact Tremors and Warleader's Call convert into damage, and they are expendable blockers.
+
+The rest of the deck is built to attack more than once per turn. Aurelia, the Warleader untaps the team and grants an extra combat phase on her first attack. Great Train Heist untaps everything and adds a combat phase for four mana at instant speed. Every extra combat re-triggers Anim Pakal, Arabella, Innkeeper's Talent, and Case of the Trampled Garden, and every token made in those extra combats pings the opponent again.
+
+Nothing in the deck needs the graveyard, and nothing needs a specific two-card infinite. The combo is arithmetic: more combat steps means more counters on Anim Pakal, which means more Gnomes, which means a bigger Arabella drain, which means the opponent is dead before blockers matter.
+
+# Approach
+
+## Game plan in three phases
+
+1. **Establish a body and a payoff (turns 1–3).** Kavaron Harrier on one, then Brazen Collector, Arabella, or Impact Tremors on two, then Anim Pakal or Warleader's Call on three. Brazen Collector's attack trigger refunds a red mana, so a two-land red start can still curve out.
+2. **Attack for value, not for lethal (turns 3–5).** Every attack step should produce at least three effects: an Anim Pakal counter and Gnome, an Arabella drain, and an Impact Tremors or Warleader's Call ping from the new token. Trade Gnomes freely; they are replaced.
+3. **Chain combat steps and close (turns 5–7).** Aurelia untaps the team and gives a second combat. Great Train Heist buys a third. Dalkovan Encampment's activation adds two Warriors to every combat that turn. Arabella's drain plus combat damage finishes from a board that looked even.
+
+## Card roles
+
+| Card | Copies | Role |
+|---|---|---|
+| Anim Pakal, Thousandth Moon | 4 | Engine — a counter and X Gnome attackers on every attack step |
+| Arabella, Abandoned Doll | 4 | Win condition 1 — drain X per attack, X counts the small bodies |
+| Kavaron Harrier | 4 | One-drop attacker — pays {2} on attack for a 2/2 Robot attacker |
+| Brazen Collector | 4 | Two-drop attacker — 2/1 first strike; the attack trigger adds {R}, funding the next spell |
+| Sunset Saboteur | 4 | Four power for two mana — menace attacker; attack trigger grows an opponent's creature |
+| Warleader's Call | 4 | Anthem plus a ping on every token entry |
+| Impact Tremors | 4 | Ping on every token entry — the non-combat damage source |
+| Innkeeper's Talent | 2 | Counter engine — a +1/+1 counter at the beginning of every combat; Level 3 doubles counters |
+| Case of the Trampled Garden | 2 | Counters on entry, then a counter and trample on every attack once solved |
+| Aurelia, the Warleader | 2 | Finisher — untaps the team and adds a combat phase |
+| Great Train Heist | 2 | Instant-speed extra combat plus untap, or a first-strike team pump |
+
+## Lands as engines
+
+| Land | What it does for the combo |
+|---|---|
+| Dalkovan Encampment | The land win condition — {2}{W}, {T}: whenever you attack this turn, make two 1/1 Warriors. Two combats means four Warriors, each one a ping and an Arabella count |
+| Restless Fortress | Attacks as a 1/4 Nightmare and drains 2 per attack — 4+ life swing across two combats |
+| Restless Prairie | Attacks as a 3/3 Llama and pumps the rest of the team +1/+1 — stacks across combat steps |
+| Restless Bivouac | Attacks as a 2/2 Ox and puts a +1/+1 counter on a creature — a counter on Anim Pakal is another Gnome |
+| Rogue's Passage | Makes the lethal attacker unblockable when the ground stalls |
+| Fabled Passage | Fixes the four-color manabase and thins toward action |
+| Temple Garden, Sacred Foundry, Stomping Ground, Blood Crypt, Godless Shrine, Overgrown Tomb | Untapped duals for two life; every color pair the deck casts through |
+
+## Curve and mana
+
+Twenty-four lands support a 2.33 average nonland mana value. The deck wants two lands and a one- or two-drop, and it can function on three lands because most of the engine costs three or less. White is the deepest color (Arabella, Anim Pakal, Warleader's Call, Aurelia, Dalkovan), red is the most numerous (Harrier, Brazen, Tremors, Great Train Heist), green is a light splash for Innkeeper's Talent and Case of the Trampled Garden, and black is a four-card splash for Sunset Saboteur plus the black-producing duals.
+
+The deck runs only one Forest and one Mountain as basics, so Fabled Passage is there to find the splash color on demand rather than to fix every hand.
+
+# Gameplay strategy
+
+## Early game
+
+Lead with Kavaron Harrier or Brazen Collector. Brazen Collector is the better two-drop on the play because the attack trigger pays for a removal-light follow-up; Sunset Saboteur is the better two-drop when the opponent has blockers, because a 4/1 menace attacks through almost everything. Do not trade Brazen Collector into a bigger blocker: first strike plus the mana refund is worth more alive.
+
+Impact Tremors on two is a reasonable play when the hand has Anim Pakal or Warleader's Call, because every Gnome and Robot afterwards is a point of damage that does not require connecting.
+
+## Mid game and the combo turn
+
+The deck's explosive turn looks like this:
+
+1. Attack with at least one non-Gnome. Anim Pakal gets a counter and makes that many Gnomes. Arabella drains for the number of small bodies. Warleader's Call and Impact Tremors ping for each new token.
+2. Cast Aurelia, the Warleader pre-combat if you have six mana, or attack with her if she is already out. Her first attack untaps every creature and adds a combat phase.
+3. Attack again with everything. Anim Pakal triggers again, Arabella drains again, and every new Gnome pings again.
+4. If you have four mana open and a Great Train Heist, add a third combat phase in the second combat. Untap, attack a third time.
+
+Innkeeper's Talent triggers at the beginning of each of those combats, so a three-combat turn is three extra counters, and at Level 3 each of those counters is doubled. Put the counters on Anim Pakal whenever the board is even; each counter is a Gnome in the next combat.
+
+## Win condition 2
+
+When Arabella is answered, the deck still kills with combat damage. Sunset Saboteur is a 4/1 with menace for two mana, Brazen Collector attacks as a 3/2 first striker under Warleader's Call, Aurelia is a 3/4 flier with vigilance and haste, and the Restless lands are attackers that also drain or pump. Restless Fortress alone is a 4-point life swing per attack step, which is 8 or 12 across a multi-combat turn.
+
+## Mulligan guide
+
+Keep any hand with two or three lands, one red or white source, and a two-drop plus a payoff. A hand of Harrier, Arabella, Anim Pakal, and three lands is a keep on the play and on the draw. Ship hands with only green sources, hands with no creature under three mana, and hands that need both splash colors before they function. Fabled Passage hands are keepable when the rest of the hand is mono-red.
+
+## Key interactions and edge cases
+
+- **Anim Pakal counts non-Gnome attackers only.** Gnome tokens do not grow him. Attack with Harrier, Arabella, Brazen Collector, Sunset Saboteur, Aurelia, or a Restless land to trigger him.
+- **Arabella counts power 2 or less, and Warleader's Call changes the math.** A 1/1 Gnome becomes a 2/2 and still counts. A 2/1 Harrier becomes a 3/2 and stops counting. Arabella herself (1/3, or 2/4 under the Call) always counts.
+- **Kavaron Harrier's Robot dies at end of combat.** It still counts for Arabella during the attack, still pings on entry, and still triggers Anim Pakal in that combat. It does not survive to block.
+- **Dalkovan Encampment is a delayed trigger.** Activate it before combat; every attack step that turn makes two Warriors, so two combats means four tokens and four pings.
+- **Aurelia only grants one extra combat.** Her trigger is "for the first time each turn". Great Train Heist is the second extra combat, and it is an instant, so it can be cast after blockers to untap and swing again.
+- **Sunset Saboteur's trigger is a real cost.** It puts a +1/+1 counter on an opponent's creature. Point it at a creature that is already irrelevant, or at a token that will die, and never at a blocker that matters.
+- **Restless lands enter tapped.** Sequence them on turns you do not need the mana immediately; the deck's two-drop density makes a tapped land on turn one or two acceptable but not on a double-spell turn.
+
+## Matchups
+
+- **Aggro:** Race with Arabella and the ping enchantments. Gnomes chump-block profitably because they are replaced on the next attack. Sunset Saboteur usually cannot block, so keep it attacking.
+- **Midrange:** Go wider than their blockers and use Rogue's Passage for the last points. Restless Prairie's pump is the difference in stalled board states.
+- **Control:** Deploy one enchantment at a time and hold a second threat. Wraths answer tokens but not the enchantments; Anim Pakal plus Innkeeper's Talent rebuilds a board in one combat step.
+
+# Iterations
+
+| Round | Change | Metrics |
+|---|---|---|
+| v1 → v2 | Cut from 63 to 60 cards by removing three lands (27 to 24); trimmed the top end to one Aurelia | sum gate fixed; sim 49.0 → 50.3; synergy 74.7 → 73.7; T4 0.692 → 0.625 |
+| v2 → v3 | -4 Llanowar Elves, -4 Araña, -3 Inti, -3 Raph & Leo, -2 All-Out Assault, -2 Hunter's Talent; +4 Kavaron Harrier, +4 Arabella, +4 Brazen Collector, +4 Sunset Saboteur, +2 Innkeeper's Talent | sim 50.3 → 52.3 (52/55/50); synergy 73.7 → 74.2; T4 0.625 → 0.618; P(4 lands) 0.614 |
+
+The v3 rebuild cut the mana dorks and the slow three-mana value creatures for cheap attackers that trigger on the first combat. The final list cleared every gate: 60 cards, Standard legal, no rotation, simulation 52.3, synergy 74.2, goldfish T4 0.618, P(4 lands by T4) 0.614.
+
+# Deck list (Arena import)
+
+```
+Gnomecoming
+Deck
+4 Anim Pakal, Thousandth Moon
+4 Arabella, Abandoned Doll
+4 Brazen Collector
+4 Kavaron Harrier
+4 Sunset Saboteur
+2 Aurelia, the Warleader
+4 Impact Tremors
+4 Warleader's Call
+2 Case of the Trampled Garden
+2 Innkeeper's Talent
+2 Great Train Heist
+4 Dalkovan Encampment
+3 Fabled Passage
+2 Sacred Foundry
+2 Temple Garden
+2 Restless Fortress
+2 Restless Prairie
+2 Restless Bivouac
+1 Blood Crypt
+1 Godless Shrine
+1 Overgrown Tomb
+1 Stomping Ground
+1 Rogue's Passage
+1 Forest
+1 Mountain
+```

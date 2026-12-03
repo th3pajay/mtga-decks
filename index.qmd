@@ -2,7 +2,6 @@
 title: "Today's Decks"
 ---
 
-Deck guides published **2026-12-02**:
+Deck guides published **2026-12-03**:
 
-- **[Chromawave](decks/2026-12-02-chromawave.html)** — Five-color Mobilize, Survival, and Vivid  `combo` `Mobilize` `Survival` `Vivid`
-- **[Chalkfire Drill](decks/2026-12-02-chalkfire-drill.html)** — Jeskai (white / blue / red) empower-prowess combo — Reality Fracture set deck  `reality-fracture` `empower`
+- **[Gnomecoming](decks/2026-12-03-gnomecoming.html)** — W/B/R/G attack-trigger combo — Anim Pakal, Arabella, and extra combat steps  `combo` `attack-matters`
