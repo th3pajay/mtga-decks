@@ -1,0 +1,180 @@
+---
+title: "Tidewrought Tempo"
+subtitle: "Temur (blue / red / green) prepared-spell ritual combo — Reality Fracture set deck"
+date: "2026-12-03"
+categories: ["reality-fracture", "prepared"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|-----------|-------|
+| Format | Standard (MTGA), 60 cards, 24 lands |
+| Colors | Blue / Red / Green (Temur) |
+| Archetype | Prepared-spell engine, average nonland mana value 2.86 |
+| Size | 60 cards: 30 creatures, 6 spells, 24 lands |
+| Primary win | Blazing Firesinger casts a copy of Seething Song for {2}{R} and adds {R}{R}{R}{R}{R}; Codie copies that spell, so one prepared cast makes ten red mana and Emrakul, the Exigent Doom lands on turn five or six |
+| Secondary win | Face Yourself copies every creature you control with haste; target it at your own board with Emrakul out and two more 12/12 flying tramplers attack the same turn |
+| Land in the win | Hall of Echoes pays five mana to become a copy of Emrakul for the turn, and the legend rule is waived, so it attacks alongside the original |
+| Deck score | 90.2 overall (synergy 70.5, cohesion 70.4, sim win rate 60.0, goldfish turn-four consistency 0.641) |
+
+# Overview
+
+Reality Fracture's Prepared mechanic is a card-advantage engine disguised as a creature keyword. A prepared creature may cast a copy of its spell, and doing so unprepares it. The set prints that text on a full cycle of double-faced creatures whose back faces are the payoff: Soul Tether makes a Heartwood token, Rampant Growth fetches a land, Seething Song adds five red, Molten Tide doubles Mountain mana, Arc of Fortune refills the hand.
+
+The deck is built to cast those copies every turn and to double them. Heartwood Crafter and Studious First-Year are one-mana creatures that enter prepared, so turn one is already a free spell. Konstrari Improviser does the same for two. Woodwork Prodigy is the repeatable half: at the beginning of your upkeep, if it is not prepared, it becomes prepared, which means one Soul Tether every turn for as long as it lives. Codie, Ravenous Codex copies each prepared spell you cast, so every one of those triggers happens twice.
+
+The mana that engine makes is the combo. A Heartwood token is a red and green artifact that taps for either colour, and it can pay for prepared copies because those are not cast from hand. Pyre Rhymer's Molten Tide adds an extra {R} to every Mountain tap for the turn. Blazing Firesinger's Seething Song turns three mana into five red, and Codie turns that into ten. Ten generic mana is Emrakul, the Exigent Doom: a 12/12 flying trampler with ward that untaps all your lands when cast.
+
+The backup plan is honest tempo. Pyre Rhymer and Variable Chaser both have prowess, and every prepared copy is a noncreature spell, so each free Soul Tether or Molten Tide is also a pump. Variable Chaser flies. Awaken the Inferno and Flourishing Grapple clear the one blocker that matters.
+
+Reality Fracture is Standard-legal but still carries no arena_id in the card data, so this import list becomes playable on Arena once the set is enabled there.
+
+# Approach
+
+## Game plan phases
+
+| Phase | What happens |
+|-------|--------------|
+| Turn 1 | Heartwood Crafter or Studious First-Year. Both enter prepared, so the first spell is free: a Heartwood token, or a basic land off Rampant Growth for {1}{G}. |
+| Turn 2 | Konstrari Improviser enters prepared and cashes Soul Tether for a second Heartwood. Flourishing Grapple is the one-mana interaction when the opponent commits a red or white threat. |
+| Turn 3 | Woodwork Prodigy starts the upkeep loop, or Pyre Rhymer arrives as a prowess attacker with Molten Tide banked. Codie on three is the multiplier if the hand is full of prepared bodies. |
+| Turn 4 | Cast two or three prepared copies in one turn. With Codie out each copy is doubled, which is four Heartwoods or two extra land drops off a single board. |
+| Turn 5-6 | Blazing Firesinger plus Seething Song plus Codie is ten red. Emrakul costs ten. Hall of Echoes and Face Yourself convert the same board into extra 12/12s. |
+| The long game | Woodwork Prodigy and Pyre Rhymer keep making mana every turn, so the deck never runs out of things to cast; Arc of Fortune wheels a flooded hand back to seven. |
+
+## Card roles
+
+| Card | Count | Mana | Role |
+|------|-------|------|------|
+| Heartwood Crafter | 4 | {G} | One-drop 1/1 that enters prepared. Soul Tether makes a Heartwood for {2}{R/G}. Its own {T}: Add {C} cannot pay for spells from hand, which is exactly right for paying prepared copies. |
+| Studious First-Year | 4 | {G} | One-drop 1/1 that enters prepared with Rampant Growth: a basic land onto the battlefield tapped for {1}{G}. Turns the engine into land drops, and every extra land is a Molten Tide Mountain. |
+| Konstrari Improviser | 4 | {1}{R/G} | Two-drop 2/2 that enters prepared. The cheapest way to convert a card into a Heartwood, and a body that attacks while it waits. |
+| Woodwork Prodigy | 4 | {2}{R/G} | Three-drop 3/3 that re-prepares at every upkeep. The repeatable half of the engine: one Heartwood per turn for {2}{R/G} with no card spent. |
+| Pyre Rhymer | 4 | {1}{R}{R} | Three-drop 3/3 with prowess, enters prepared. Molten Tide for {R} makes every Mountain tap add an extra {R} for the turn, which is the deck's ritual and its pump. |
+| Blazing Firesinger | 3 | {2}{R} | Three-drop 2/3, enters prepared. Seething Song for {2}{R} adds {R}{R}{R}{R}{R}; copied by Codie it adds ten. |
+| Variable Chaser | 3 | {2}{U} | Three-drop 2/3 flier with prowess, enters prepared. Arc of Fortune lets each player discard their hand and draw seven, which refuels a hand of prepared creatures. |
+| Codie, Ravenous Codex | 3 | {3} | Three-drop 1/4 artifact creature. Copies every prepared spell you cast. The five-colour activation is not a plan on this mana base; the static ability is. |
+| Face Yourself | 2 | {5}{R}{R} | Seven-mana sorcery. Copies each creature you control as a hasty token that is sacrificed at end of turn unless you control a planeswalker. Best cast with Emrakul on the battlefield. |
+| Emrakul, the Exigent Doom | 1 | {10} | 12/12 flying trampler with ward. Casting it untaps all your lands. Three mana from hand exiles it and turns a land into a two-mana source until it is cast from exile, which is a real ramp line. |
+| Flourishing Grapple | 2 | {G} | One-mana instant. Strips abilities from a red or white creature or planeswalker, then a creature you control deals damage equal to its power to it. |
+| Awaken the Inferno | 2 | {4}{R} | Five-mana sorcery: six damage to a creature or planeswalker and a +1/+1 counter. Basic landcycling {2} fixes the mana when it is not the card you need. |
+
+## Lands as engines
+
+| Land | Count | Role |
+|------|-------|------|
+| Rockfall Vale | 4 | Red-green dual that enters untapped once you control two or more other lands. |
+| Breeding Pool | 4 | Green-blue dual; two life keeps it untapped. The green source that also casts Variable Chaser. |
+| Steam Vents | 4 | Blue-red dual; two life keeps it untapped. Casts Pyre Rhymer and Variable Chaser in the same deck. |
+| Hall of Echoes | 1 | Win-condition land. Five mana makes it a copy of target creature you control until end of turn, and the legend rule is waived, so copying Emrakul gives a second 12/12 attacker on the spot. |
+| Hexhaven Dueling Arena | 1 | Engine land. Two mana and a tap re-prepare a creature that attacked this turn, which rebuys Molten Tide or Soul Tether in the second main phase; four mana prepares any creature. |
+| Forest / Mountain / Island | 4 / 3 / 3 | Basic mana. Green is the deepest colour because every one-drop is green. |
+
+## Curve and mana
+
+The deck curves one, two, three, five, seven, ten, with 36 nonland cards and an average nonland mana value of 2.86. Twenty-four lands support it: twelve duals that all enter untapped on the normal line, two colourless utility lands and ten basics. Green has twelve sources, red has eleven and blue has eleven, and Heartwood tokens add red and green on top of that.
+
+| Mana value | 1 | 2 | 3 | 4 | 5 | 6 | 7+ |
+|-----------|---|---|---|---|---|---|-----|
+| Cards | 10 | 4 | 17 | 0 | 2 | 0 | 3 |
+
+# Gameplay strategy
+
+## Early game
+
+Lead with Heartwood Crafter over Studious First-Year when you have a three-drop to cast next turn: the Heartwood pays for Soul Tether copies later, and the token is also a red source for Pyre Rhymer. Lead with Studious First-Year when the hand is land-light or when you already hold Molten Tide, because Rampant Growth is the only line that guarantees the fourth land.
+
+Turn two is Konstrari Improviser almost every time. Two power, enters prepared, and the Soul Tether copy is the second Heartwood. Do not cash it if Codie is in hand and you can wait one turn; the same cast is two tokens once Codie lands.
+
+## Mid game
+
+Woodwork Prodigy is the card that wins long games. From turn four onward it re-prepares at every upkeep, so you can spend {2}{R/G} every turn for a Heartwood without spending a card. Codie doubles that. Hexhaven Dueling Arena does the same job for any attacker: attack with Pyre Rhymer, then pay {2} in the second main phase and cast Molten Tide again.
+
+The mid game is where the mana becomes unreasonable. Two Heartwoods plus Molten Tide means four Mountains tap for eight red, which is enough to cast a prepared copy, a second prepared copy and still hold up Flourishing Grapple.
+
+## The combo turn
+
+The kill is usually turn five to six:
+
+1. Codie is on the battlefield.
+2. Cast Seething Song from a prepared Blazing Firesinger. It costs {2}{R} and adds {R}{R}{R}{R}{R}.
+3. Codie copies the prepared spell, so the copy adds another five red. Ten red in the pool.
+4. Cast Emrakul, the Exigent Doom for {10}. It untaps every land you control on casting, so the turn continues.
+5. Attack with a 12/12 flying trampler the same turn if you have haste from nothing else; otherwise it is the next turn's clock, and ward makes it hard to answer.
+
+With Molten Tide already resolved the same turn comes one turn earlier: five Mountains tap for ten red on their own, and Seething Song is only needed when the land count is short.
+
+## Win condition 2
+
+Face Yourself is the second door and the reason a single Emrakul is enough:
+
+- Cast it targeting yourself with Emrakul and three or four other creatures on the battlefield. Each one becomes a token copy with haste.
+- The Emrakul token is a 12/12 flying trampler that attacks immediately. The original attacks too.
+- Hall of Echoes pays five mana to become a third copy for the turn, and the legend rule is waived, so all of them stay.
+- Without Emrakul, Face Yourself is still a real alpha strike: it doubles a board of prowess creatures that have already been pumped by the turn's prepared copies.
+
+The third door is plain prowess damage. Pyre Rhymer and Variable Chaser grow with every prepared copy, and Molten Tide plus Seething Song can chain four or five copies in a single turn.
+
+## Mulligan guide
+
+Keep hands with two or three lands and at least one prepared one-drop. The engine needs a body more than it needs a payoff, and every one-drop in the deck is a spell.
+
+Keep any hand containing Codie plus Blazing Firesinger, even with five lands, because that pair makes ten mana by itself.
+
+Ship one-land hands, hands with no green source, and hands whose only action costs five or more. The ideal shape is two lands, Heartwood Crafter, Woodwork Prodigy and one payoff.
+
+## Key interactions and edge cases
+
+- A prepared copy is cast from the exile-like prepared state, not from hand, so Heartwood Crafter's restricted {C} mana can pay for it. That mana cannot pay for the card you cast from hand.
+- Codie triggers on the cast, not on the permanent. A copied Soul Tether makes its own Heartwood; a copied Seething Song adds its own five red.
+- Woodwork Prodigy re-prepares at the beginning of your upkeep only if it is unprepared. Cast the Soul Tether copy before combat if you want the token to block, or after combat if you want the mana.
+- Hexhaven Dueling Arena's cheap activation requires the creature to have attacked this turn and only works at sorcery speed. It is a second-main-phase tool.
+- Molten Tide only boosts Mountains. Breeding Pool and Steam Vents are not Mountains, so the ritual is strongest on turns where basics and Rockfall Vale are the lands you tap.
+- Emrakul's exile ability is a ramp line, not a win line: exiling it turns one land into a two-mana source until Emrakul is cast from exile, which is how the deck reaches ten on six lands.
+- Hall of Echoes copies only until end of turn. Copy Emrakul on the attack, and copy Pyre Rhymer when you need one more Molten Tide.
+- Arc of Fortune is symmetric. Cast it only when your hand is empty or worse than seven, which is usually after dumping two or three prepared creatures.
+
+## Matchups
+
+| Opponent | Plan |
+|----------|------|
+| Red aggro | Race in the air and use Awaken the Inferno on their best attacker. Flourishing Grapple kills a pumped one-drop for one mana. The deck's own clock is faster once Codie lands. |
+| Control | Deploy one engine piece at a time and hold Woodwork Prodigy for the turn after a sweeper. Codie plus a prepared one-drop rebuilds from an empty board; Emrakul punishes a tap-out. |
+| Midrange | Their blockers matter less once Emrakul and the Face Yourself tokens are in the air. Save Flourishing Grapple for the one creature that can block a 12/12. |
+| Combo | No counterspells main deck, so the plan is speed: one-drop into Konstrari into Woodwork Prodigy, and keep Seething Song for the turn you can also cast Emrakul. |
+
+# Iterations
+
+| Round | Change | T4 consistency | Sim win rate | Synergy |
+|-------|--------|----------------|--------------|---------|
+| v1 | First list: 4 Shock, 4 Stomping Ground, 1 Skycoach Waypoint, 3 Woodwork Prodigy, 2 Variable Chaser | 0.637 | 54.7 | 71.8 |
+| v1 to v2 | -4 Shock, -4 Stomping Ground, -1 Skycoach Waypoint; +4 Rockfall Vale, +2 Flourishing Grapple, +1 Hexhaven Dueling Arena, +1 Woodwork Prodigy, +1 Variable Chaser (set lands and set interaction instead of non-set burn, fourth engine body) | 0.637 to 0.641 | 54.7 to 60.0 | 71.8 to 70.5 |
+
+# Deck list (Arena import)
+
+```
+Tidewrought Tempo
+Deck
+4 Heartwood Crafter
+4 Studious First-Year
+4 Konstrari Improviser
+4 Woodwork Prodigy
+4 Pyre Rhymer
+3 Blazing Firesinger
+3 Variable Chaser
+3 Codie, Ravenous Codex
+2 Face Yourself
+1 Emrakul, the Exigent Doom
+2 Flourishing Grapple
+2 Awaken the Inferno
+4 Rockfall Vale
+4 Breeding Pool
+4 Steam Vents
+1 Hall of Echoes
+1 Hexhaven Dueling Arena
+4 Forest
+3 Mountain
+3 Island
+```
