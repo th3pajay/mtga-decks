@@ -1,0 +1,178 @@
+---
+title: "Mireglass Salvage"
+subtitle: "Sultai (black / green / blue) surveil-mill threshold combo — Reality Fracture set deck"
+date: "2026-12-04"
+categories: ["reality-fracture", "surveil"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|-----------|-------|
+| Format | Standard (MTGA), 60 cards, 24 lands |
+| Colors | Black / Green / Blue (Sultai) |
+| Archetype | Surveil-mill graveyard engine, average nonland mana value 2.69 |
+| Size | 60 cards: 29 creatures, 7 other spells, 24 lands |
+| Primary win | Mill and surveil fill the graveyard, threshold turns on, and Tarmogoyf plus Proft, Sinister Mastermind attack behind menace while Hall of Echoes copies the largest body |
+| Secondary win | Eye of Jace cashes itself for 2 damage to each opponent, Cast Away Doubt adds reach, Darklight Phoenix recurs |
+| Land in the win | Hall of Echoes pays five mana to become a copy of target creature you control until end of turn, legend rule waived |
+| Deck score | 91.0 overall (synergy 73.0, cohesion 73.0, sim win rate 54.3, goldfish turn-four consistency 0.634) |
+
+# Overview
+
+Reality Fracture's graveyard cluster converts cards in the bin into bodies and damage. Dark Matter Manipulator mills three on turn one and grows by two power for every seven cards in the graveyard. Liliana the Repentant mills two whenever another creature enters, Primal Witchstalker mills four and returns a land, Something Worth Saving mills four and salvages a permanent, Eye of Jace surveils every upkeep, Seasoned Cryomancer loots two.
+
+The payoffs read the same count. Tarmogoyf's power is the number of card types in all graveyards, so one mill spell usually makes it a 3/4 or 4/5 on turn three. Proft, Sinister Mastermind cannot be cast below seven cards in the graveyard and then arrives as a 5/5 with menace for three. Winter, Tormented Loner gains +1/+0 for each creature and planeswalker card in the graveyard. Vraska, the Cutting Glare is a 4/4 deathtouch that kills a permanent at six lands.
+
+Two closes follow. Combat: menace bodies plus a deathtouch 4/4 are hard to block, and Hall of Echoes copies the largest one for a second attacker. Damage: Eye of Jace sacrifices at seven cards for 2 to each opponent, Cast Away Doubt draws two and pings the table, Darklight Phoenix keeps returning whenever two creatures die in a turn.
+
+Reality Fracture is Standard-legal but still carries no arena_id in the card data, so this import list becomes playable on Arena once the set is enabled there.
+
+# Approach
+
+## Game plan phases
+
+| Phase | What happens |
+|-------|--------------|
+| Turn 1 | Dark Matter Manipulator mills three, or Eye of Jace starts surveilling. |
+| Turn 2 | Tarmogoyf as a 3/4; Liliana the Repentant mills two more and banks the exhaust reanimation. |
+| Turn 3 | Vraska, the Cutting Glare as a 4/4 deathtouch wall, or Primal Witchstalker milling four and rebuying a land. |
+| Turn 4 | Proft, Sinister Mastermind lands as a 5/5 menace; Darklight Phoenix is the hasty flier when the ground stalls. |
+| Turn 5-6 | Hall of Echoes copies the biggest attacker, Eye of Jace or Cast Away Doubt closes. |
+| Long game | Every creature mills with Liliana, Primal rebuys lands, Winter grows with every creature card milled. |
+
+## Card roles
+
+| Card | Count | Mana | Role |
+|------|-------|------|------|
+| Dark Matter Manipulator | 4 | {B} | 1/2 that mills three on entry and gains +2/+0 per seven cards in the graveyard. Cheapest way to switch the engine on. |
+| Tarmogoyf | 4 | {1}{G} | Power equals card types in all graveyards, toughness that plus one. A 4/5 or 5/6 by turn four in this shell. |
+| Vraska, the Cutting Glare | 3 | {B}{B}{G} | 4/4 deathtouch. At six lands she destroys any permanent an opponent controls. |
+| Darklight Phoenix | 4 | {3}{B} | 3/2 flier with haste that returns from the graveyard at combat whenever two or more creatures died this turn. |
+| Primal Witchstalker | 3 | {1}{B}{G} | 2/1 menace; mills four and returns a land tapped. Fixes mana and feeds threshold. |
+| Proft, Sinister Mastermind | 3 | {2}{B} | 5/5 menace for three, castable only with seven cards in your graveyard. Best rate in the deck once running. |
+| Winter, Tormented Loner | 2 | {2}{B} | 0/3 that edicts on entry and grows with every creature and planeswalker card in the graveyard. |
+| Eye of Jace | 3 | {1} | Surveils one every upkeep, then sacrifices at seven cards for 2 damage to each opponent and 2 life. |
+| Liliana the Repentant | 2 | {1}{B} | 2/2 that mills two whenever another creature enters; exhaust returns a creature from the graveyard for {5}{B}. |
+| Mind Meanderer | 2 | {3}{G}{U}{U} | 4/4 flier that fights a creature on entry. Blue splash and answer to a lone blocker. |
+| Seasoned Cryomancer | 2 | {1}{U}{U} | 2/2 that draws two and discards two, then taps and stuns that many creatures for the nonland cards discarded. |
+| Cast Away Doubt | 2 | {2}{B} | Draw two, 2 damage to each player. The reach that ends locked games. |
+| Break Under Pressure | 1 | {2}{B} | Instant edict for the largest creature or planeswalker, plus 2 life. |
+| Something Worth Saving | 1 | {1}{G} | Instant: mill four, return the best permanent to hand, gain 1 life. |
+
+## Lands as engines
+
+| Land | Count | Role |
+|------|-------|------|
+| Strangled Cemetery | 4 | Black-green dual, untapped unless a player has 13 or less life. |
+| Murky Sewer | 4 | Blue-black dual under the same condition; the blue source for Cryomancer and Meanderer. |
+| Temple of Mystery | 3 | Green-blue dual that scrys one on entry. |
+| Hall of Echoes | 2 | Win-condition land: five mana makes it a copy of target creature you control until end of turn, legend rule waived. |
+| Swamp / Forest / Island | 5 / 4 / 2 | Basic mana. Black is the deepest colour. |
+
+## Curve and mana
+
+Thirty-six nonland cards, average nonland mana value 2.69, twenty-four lands: eleven untapped on the normal line, five tapped, eight basics. Black has thirteen sources, green eleven, blue nine, enough for a splash that tops out at two Mind Meanderer.
+
+| Mana value | 1 | 2 | 3 | 4 | 6 |
+|-----------|---|---|---|---|---|
+| Cards | 7 | 7 | 16 | 4 | 2 |
+
+# Gameplay strategy
+
+## Early game
+
+Turn one is Dark Matter Manipulator when a two-drop is in hand: the three cards milled make Tarmogoyf a 3/4 on turn two, and the Manipulator attacks as a 3/2 once the bin reaches seven. Eye of Jace is the better lead when the hand is threat-light, because it surveils every upkeep and stocks the graveyard for Proft.
+
+Turn two is Tarmogoyf, then Liliana if the board needs bodies. Do not cash Something Worth Saving for a land unless stuck on two; the same card later mills four and returns a Proft.
+
+Turn three picks a lane: Vraska against creature decks, Primal Witchstalker against control, where a 2/1 menace that mills four and rebuys a land is a cantrip with a clock.
+
+## Mid game
+
+From turn four the deck wants two spells a turn: a mill effect and a threshold body, or a threshold body and interaction. Seven cards in the graveyard arrives on turn three or four in most games: Manipulator mills three, Liliana mills two per creature, Primal mills four, Eye surveils every upkeep.
+
+Winter, Tormented Loner is the quiet engine: it edicts on entry, then grows with the graveyard, and its own sacrifice trigger is one of the two deaths Darklight Phoenix needs. Sacrifice a spare body to Winter, trade a blocker, and the Phoenix returns at the beginning of combat.
+
+Hall of Echoes is the mana sink. Five mana is real, but the curve tops out at four in most games, so surplus mana becomes a second 5/5 every turn.
+
+## The combo turn
+
+1. Fill the graveyard past seven with Manipulator, Liliana and one mill spell. Tarmogoyf is a 4/5 or bigger and Proft is castable.
+2. Cast Proft, Sinister Mastermind for {2}{B}: two menace attackers are already hard to block.
+3. Attack with Tarmogoyf, Proft and Primal Witchstalker. Two menace attackers means four blockers to stop three.
+4. Second main phase, activate Hall of Echoes for {5} and copy the largest attacker. It is a land, so it was never a creature for their sorcery-speed removal.
+5. Eye of Jace has been surveilling since turn one; at seven cards it cashes for the last 2 damage to each opponent.
+
+Cast Away Doubt is the shortcut when the board stalls. The damage is symmetric, but the deck draws two and usually has more life to spend, so it is a real swing after combat.
+
+## Win condition 2
+
+- Eye of Jace: three copies is up to 6 damage to each opponent across a game, plus 6 life.
+- Cast Away Doubt: 2 damage to each player and two cards; lethal in two casts once the opponent is under eight.
+- Darklight Phoenix: a recurring 3/2 flier against removal-heavy decks.
+- Liliana's exhaust: {5}{B} rebuys a Phoenix or a Proft after a sweeper.
+- Hall of Echoes serves both plans: copy a Phoenix for a second hasty flier, or a Proft for a second 5/5 menace.
+
+## Mulligan guide
+
+Keep two or three lands with at least two cheap engine pieces: Dark Matter Manipulator, Eye of Jace, Tarmogoyf, Liliana the Repentant. The first four cards in the graveyard matter more than the first four mana.
+
+Keep one-land hands only with Manipulator plus a two-drop and a green source. Ship hands with no black source, three or more cards at four-plus mana, or interaction that cannot answer a wide board.
+
+## Key interactions and edge cases
+
+- Threshold checks on resolution: Proft cannot be cast below seven cards, and milling in response to your own cast does not help.
+- Tarmogoyf counts card types in all graveyards, including the opponent's, so their counters and discard feed it.
+- Darklight Phoenix checks at the beginning of combat. Winter's sacrifice plus a trade in the same turn is the standard rebuy.
+- Eye of Jace sacrifices itself as part of the trigger, so it cashes once; hold the last copy until the opponent is within two.
+- Cast Away Doubt damages you too. Do not cast it at 3 life or into open instant-speed burn.
+- Hall of Echoes copies until end of turn only. Activate it after blocks are declared.
+- Strangled Cemetery and Murky Sewer check the whole table: untapped early, tapped once anyone is at 13 or less.
+- Vraska needs six lands for her destroy trigger and hands the opponent a Treasure. Aim it at a planeswalker or enchantment.
+
+## Matchups
+
+| Opponent | Plan |
+|----------|------|
+| Red aggro | Race with Tarmogoyf and Vraska as a deathtouch wall; keep Break Under Pressure for the biggest attacker. |
+| Control | Deploy one engine piece at a time and hold Darklight Phoenix for the turn after a sweeper. |
+| Midrange | Menace is the matchup: two 5/5s plus Hall of Echoes needs five blockers, and Vraska kills the one that blocks profitably. |
+| Combo | No counterspells main deck, so pressure plus Cast Away Doubt reach; Proft on turn three is the fastest clock. |
+
+# Iterations
+
+| Round | Change | T4 consistency | Sim win rate | Synergy |
+|-------|--------|----------------|--------------|---------|
+| v1 | Surveil-threshold midrange with Cruel Calculations, Proft, Consulting Detective, Null Summoner | 0.607 | 49.3 | 71.9 |
+| v1 to v2 | -2 Proft, Consulting Detective, -2 Gallia, Tragic Host, -2 Cast Away Doubt; +2 Vraska, +2 Lich's Relic, +2 Break Under Pressure, +1 Hapatra, the Desert Fang (more interaction) | 0.607 to 0.625 | 49.3 to 47.3 | 71.9 to 73.7 |
+| v2 to v3 | -2 Cruel Calculations, -2 Null Summoner, -2 Lich's Relic, -2 Something Worth Saving, -1 Hapatra, -1 Break Under Pressure, -1 Liliana; +3 Proft, Sinister Mastermind, +2 Mind Meanderer, +2 Darklight Phoenix, +2 Seasoned Cryomancer, +1 Vraska, +2 Cast Away Doubt, manabase rebuilt on Strangled Cemetery and Murky Sewer (evasion and threshold bodies over reactive removal) | 0.625 to 0.634 | 47.3 to 54.3 | 73.7 to 73.0 |
+
+# Deck list (Arena import)
+
+```
+Mireglass Salvage
+Deck
+4 Dark Matter Manipulator
+4 Tarmogoyf
+4 Darklight Phoenix
+3 Vraska, the Cutting Glare
+3 Primal Witchstalker
+3 Proft, Sinister Mastermind
+3 Eye of Jace
+2 Winter, Tormented Loner
+2 Liliana the Repentant
+2 Mind Meanderer
+2 Seasoned Cryomancer
+2 Cast Away Doubt
+1 Break Under Pressure
+1 Something Worth Saving
+4 Strangled Cemetery
+4 Murky Sewer
+3 Temple of Mystery
+2 Hall of Echoes
+5 Swamp
+4 Forest
+2 Island
+```

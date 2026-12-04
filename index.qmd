@@ -5,3 +5,4 @@ title: "Today's Decks"
 Deck guides published **2026-12-04**:
 
 - **[Overclock the Wilds](decks/2026-12-04-overclock-the-wilds.html)** — Red-Green — Power-up counters  `combo` `power-up`
+- **[Mireglass Salvage](decks/2026-12-04-mireglass-salvage.html)** — Sultai (black / green / blue) surveil-mill threshold combo — Reality Fracture set deck  `reality-fracture` `surveil`
