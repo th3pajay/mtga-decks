@@ -2,7 +2,6 @@
 title: "Today's Decks"
 ---
 
-Deck guides published **2026-12-03**:
+Deck guides published **2026-12-04**:
 
-- **[Tidewrought Tempo](decks/2026-12-03-tidewrought-tempo.html)** — Temur (blue / red / green) prepared-spell ritual combo — Reality Fracture set deck  `reality-fracture` `prepared`
-- **[Gnomecoming](decks/2026-12-03-gnomecoming.html)** — W/B/R/G attack-trigger combo — Anim Pakal, Arabella, and extra combat steps  `combo` `attack-matters`
+- **[Overclock the Wilds](decks/2026-12-04-overclock-the-wilds.html)** — Red-Green — Power-up counters  `combo` `power-up`

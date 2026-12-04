@@ -1,0 +1,140 @@
+---
+title: "Overclock the Wilds"
+subtitle: "Red-Green — Power-up counters"
+date: "2026-12-04"
+categories: ["combo", "power-up"]
+---
+
+
+## At a glance
+
+| | |
+|---|---|
+| Format | Standard |
+| Colors | Red-Green |
+| Archetype | Aggro-midrange, counters combo |
+| Size | 60 cards (36 nonland, 24 lands) |
+| Primary win | Discounted power-up activations grow trampling Gamma creatures |
+| Secondary win | Restless Ridgeline and Crawling Barrens attack as lands |
+
+## Overview
+
+Power-up is a one-shot activated ability: each power-up ability can be activated only once per permanent, and the cost is reduced by the permanent's mana cost if it entered the battlefield this turn. That clause is the whole deck. A creature cast and powered up in the same turn pays a fraction of the printed cost, and Hulk, Gamma Goliath shaves another three mana off every other creature's power-up ability.
+
+The deck curves cheap power-up creatures into Hulk, then converts the pile of +1/+1 counters into trample damage. Knight of Wundagore copies every counter placed on another creature, Support Mission puts a counter on each entering creature, and Training Regimen turns the whole board into tramplers. Konstrari Charm and Inspiring Call convert counters into reach and cards.
+
+Nothing here is a two-card infinite. The deck wins by stacking discounts and counter triggers until two or three creatures are lethal, with two lands that join the attack on their own.
+
+## Approach
+
+### Game plan
+
+**Turns 1-2 — seed the board.** Quicksilver, Brash Blur is free from an opening hand and attacks immediately. Serpent Specialist is a one-mana deathtouch blocker that later becomes a 3/3 for one mana. Knight of Wundagore turns every future counter into a second counter.
+
+**Turns 3-4 — land the reducer.** Hulk is the pivot: six power five with reach and trample, and every other power-up ability costs three less while he is on the battlefield. She-Hulk and Abomination arrive around the same time and can be powered up on entry for one or two mana.
+
+**Turns 4-6 — convert.** Training Regimen gives every creature with a counter trample; Support Mission adds a counter to each creature that enters, which also feeds Knight of Wundagore. From here each power-up activation is a permanent upgrade, and the board is usually lethal in one or two attack steps.
+
+**Long game.** Inspiring Call refills on a wide counter board and protects it. Restless Ridgeline and Crawling Barrens keep attacking through sorcery-speed wipes and stalled ground boards.
+
+### Card roles
+
+| Card | Cost | Role |
+|---|---|---|
+| Quicksilver, Brash Blur | {R} | Free opening-hand 1/1 with haste; power-up adds a double strike counter |
+| Serpent Specialist | {G} | One-mana deathtouch; power-up adds two counters |
+| Abomination, Terrifying Titan | {3}{R/G} | Trample body; power-up adds a counter and fights |
+| Hulk, Gamma Goliath | {3}{R}{G} | Engine: reduces other power-up abilities by {3}; six power trampler |
+| Red Hulk | {4}{R}{R} | Enrage counter engine; grows and pings when damaged |
+| She-Hulk, Jade Defender | {3}{G} | Trample body; power-up destroys an artifact or enchantment |
+| World War Hulk | {3}{G}{G} | Saga: free red or green creature, three counters, then double power |
+| Knight of Wundagore | {1}{G} | Copies counters placed on other creatures once per turn |
+| Training Regimen | {3}{G} | Trample for counter creatures; a counter every combat |
+| Support Mission | {2}{G} | A counter on every entering creature, two after five quest counters |
+| Konstrari Charm | {R}{G} | Two counters and trample, six damage to a flier, or three colorless mana |
+| Inspiring Call | {2}{G} | Draw per counter creature; indestructible for those creatures |
+
+### Lands as engines
+
+| Land | Role in the win |
+|---|---|
+| Restless Ridgeline | 3/4 Dinosaur attacker; when it attacks, another attacker gets +2/+0 and untaps, so a powered-up Hulk hits twice |
+| Crawling Barrens | {4} puts two +1/+1 counters on the land and can animate it; the counters persist, so it grows every turn into a lethal Elemental |
+| Training Compound | Untapped red or green on the turn it enters, then a dual once a basic is out |
+| Stomping Ground | Untapped dual for the double-green and double-red costs |
+
+### Curve and mana
+
+Twenty-four lands, sixteen of them red-green sources plus basics. The curve is eight one-drops, seven two-drops, twelve three-drops, eight four-drops and nine five-plus cards, averaging 3.06 mana across the nonland cards. Red and green requirements are close to even: Hulk and Konstrari Charm want both, She-Hulk and World War Hulk want double green, Red Hulk wants double red. Training Compound and Stomping Ground cover the early double costs; Restless Ridgeline is the fourth red-green source that also attacks.
+
+## Gameplay strategy
+
+### Early game
+
+Keep hands with a one-drop, two lands and a three- or four-drop. Quicksilver from the opening hand is a free attacker that forces blocks and holds a power-up counter. Serpent Specialist trades with anything and becomes a real threat later. Do not crack Stomping Ground for two life unless the double-green spell is actually in hand.
+
+### Mid game
+
+Sequence Hulk before the other power-up creatures whenever possible: casting a creature after Hulk means its power-up ability already carries the {3} discount, and the entered-this-turn clause stacks on top. She-Hulk for four mana plus a power-up for one green is a 5/5 that kills an enchantment. Abomination's fight trigger is removal that also grows the board.
+
+### The combo turn
+
+The typical kill turn is five or six mana: Hulk plus a second power-up creature, both powered up on entry. Hulk attacks as a 6/5 or larger with reach and trample; Training Regimen and Support Mission make every later creature enter with a counter, so the whole board turns sideways profitably. Konstrari Charm's second mode is the finisher: two counters and trample at instant speed after blocks.
+
+### Win condition two
+
+Restless Ridgeline and Crawling Barrens are not filler. Ridgeline attacks as a 3/4 and untaps another attacker with +2/+0, which is often the difference between a chump block and a lethal swing. Crawling Barrens accumulates counters permanently; four mana a turn turns it into a growing Elemental that survives sorcery-speed removal and ignores the ground stall.
+
+### Mulligan guide
+
+- Keep: one one-drop, two to three lands, one three- or four-drop, one payoff (Training Regimen, Knight of Wundagore or Support Mission).
+- Keep: Quicksilver plus Hulk plus three lands.
+- Ship: hands with no creature below four mana, or hands with only colorless lands and double-green spells.
+- Ship: one-land hands without Quicksilver.
+
+### Key interactions
+
+- **Hulk plus any power-up creature.** The discount applies only to other creatures, so Hulk himself pays the plain entered-this-turn rate; the rest of the team pays close to nothing.
+- **Knight of Wundagore plus Support Mission.** Every entering creature gets a counter from the enchantment, which triggers the Knight, so the board grows two counters per creature.
+- **Training Regimen plus Crawling Barrens.** The Regimen only grants trample to creatures, but the counters on the land stay, so the land becomes a large trampling Elemental when animated.
+- **Inspiring Call after blocks.** Indestructible on every counter creature blanks a removal spell or a bad block, and the draw usually replaces the card immediately.
+- **Konstrari Charm as mana.** Three colorless mana fixes a double-green or double-red turn without a land drop.
+
+### Matchups
+
+- **Aggro:** Serpent Specialist and early Konstrari Charm trades keep the board stable; Red Hulk's enrage trigger punishes damage-based removal and combat.
+- **Control:** Do not overextend into a wipe. Hold one power-up creature and Inspiring Call; Restless Ridgeline and Crawling Barrens attack through sorcery-speed answers.
+- **Midrange:** The counter engine outscales fair creature decks. Save Abomination's fight for their best blocker and use Training Regimen to push damage past stalls.
+
+## Iterations
+
+| Round | Change | Synergy | Sim win rate | Goldfish T4 |
+|---|---|---|---|---|
+| v1 | First list: power-up core with White Tiger, Hercules, Wonder Man, Plow Through and Primal Might | 68.3 | 54.3% | 0.607 |
+| v2 | Cut White Tiger, Hercules and Human Torch for She-Hulk, Pet Avengers, Human Torch and Wandertale Mentor; synergy still short | 68.2 | 59.0% | 0.635 |
+| v3 | Rebuilt the payoff shell: added Knight of Wundagore, Training Regimen, Support Mission, Red Hulk, World War Hulk and Inspiring Call; cut Wonder Man, Volcanic Villain and Pet Avengers | 70.3 | 53.7% | 0.619 |
+
+## Deck list (Arena import)
+
+```
+Overclock the Wilds
+Deck
+4 Quicksilver, Brash Blur
+3 Serpent Specialist
+4 Abomination, Terrifying Titan
+4 Hulk, Gamma Goliath
+2 Red Hulk
+4 She-Hulk, Jade Defender
+2 World War Hulk
+4 Knight of Wundagore
+2 Training Regimen
+2 Support Mission
+4 Konstrari Charm
+1 Inspiring Call
+4 Restless Ridgeline
+2 Crawling Barrens
+4 Training Compound
+2 Stomping Ground
+6 Forest
+6 Mountain
+```
