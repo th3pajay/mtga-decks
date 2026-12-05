@@ -1,0 +1,141 @@
+---
+title: "Snackrifice"
+subtitle: "Four-color Food combo - Ragost, Deft Gastronaut and Ygra, Eater of All"
+date: "2026-12-05"
+categories: ["combo", "Food"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|---|---|
+| Format | Standard |
+| Colors | WBRG - white / black / red / green |
+| Archetype | Aggro-combo (Food tokens, sacrifice drain) |
+| Size | 60 cards, 24 lands |
+| Mechanic | Food |
+| Primary win | Ragost drain loop: every Food is a 3-damage shock to each opponent |
+| Secondary win | Night of the Sweets' Revenge mass pump, plus Ygra counters and Rogue's Passage |
+| Nonland curve | 18 twos, 11 threes, 5 fours, 2 fives (average 2.75) |
+
+# Overview
+
+Food is normally a life-gain mechanic. This deck turns it into a damage engine. `Ragost, Deft Gastronaut` makes every artifact you control a Food, then converts a Food and one mana into 3 damage to each opponent. That single line is the whole deck: manufacture Food faster than the opponent can answer it, sacrifice it for damage, and let the Food's own sacrifice ability pay you back in life so Ragost untaps at end of turn.
+
+Two cards turn the loop from a grind into a machine. `Ygra, Eater of All` makes every other creature a Food artifact, so creature tokens become ammunition and every Food death puts two +1/+1 counters on a 6/6 body. `Camellia, the Seedmiser` and `Experimental Confectioner` both pay you a token whenever a Food is sacrificed, so each sacrifice replaces itself. Once Ygra is on the battlefield the replacement tokens are themselves Food, and the board never runs dry.
+
+The deck wins on two axes. The first is Ragost plus a wide Food board: six Foods is 18 damage across the table, spread over the turns it takes to untap and activate. The second is `Night of the Sweets' Revenge`, which makes Foods tap for green mana and then sacrifices itself to give the team +X/+X where X is the number of Foods you control.
+
+# Approach
+
+## Game plan in three phases
+
+1. **Turns 1-3, stock the pantry.** Land a two-drop that makes Food: `Vinereap Mentor`, `Tough Cookie`, `Bakersbane Duo`, or `Carrot Cake`. `Ragost, Deft Gastronaut` on turn 2 is the ideal curve because it turns every later artifact into a Food and gives you the outlet before the food arrives. Hold `Savor` and `Tainted Treats` for the first real threat.
+2. **Turns 4-6, build the engine.** Add `Camellia, the Seedmiser` and `Experimental Confectioner` so sacrifices replace themselves. `Bristlebud Farmer` is the biggest body at four mana and adds two Foods on entry. `Night of the Sweets' Revenge` converts the stockpile into mana, which is how you cast Ygra and activate Ragost in the same turn.
+3. **Turns 6+, convert.** Sacrifice a Food to Ragost every turn for 3 damage to each opponent, gaining 3 life off a Food's own ability to untap Ragost. If the ground stalls, resolve Night of the Sweets' Revenge's sacrifice ability for a +X/+X swing, or make Ygra unblockable with Rogue's Passage and attack for the last points.
+
+## Card roles
+
+| Card | Copies | Role |
+|---|---|---|
+| Ragost, Deft Gastronaut | 4 | Outlet and payoff - {1}, tap, sacrifice a Food: 3 damage to each opponent; makes all your artifacts Foods |
+| Camellia, the Seedmiser | 3 | Engine - every Food sacrifice creates a 1/1 Squirrel; Forage sink for +1/+1 counters |
+| Experimental Confectioner | 3 | Engine - Food on entry, then a 1/1 Rat for every Food sacrificed |
+| Vinereap Mentor | 3 | Enabler - Food on entry and on death, so it trades into another Food |
+| Tough Cookie | 3 | Enabler - Food on entry; animates spare artifacts into 4/4 attackers |
+| Bakersbane Duo | 2 | Enabler - two-mana 2/2 that brings a Food |
+| Carrot Cake | 4 | Enabler - Food that makes a 1/1 Rabbit and scries when it enters and when sacrificed |
+| Ygra, Eater of All | 2 | Converter and beater - all creatures become Foods; Food deaths grow Ygra |
+| Bristlebud Farmer | 2 | Beater - 5/5 trample, two Foods, attack trigger digs for permanents |
+| Sweettooth Witch | 2 | Reach - Food on entry, then {2}, sacrifice a Food: target player loses 2 life |
+| Night of the Sweets' Revenge | 3 | Payoff - Foods tap for green; sacrifice for a team-wide +X/+X |
+
+## Lands as engines
+
+| Land | Copies | What it does for the combo |
+|---|---|---|
+| Rogue's Passage | 2 | Win condition land - {4}, tap: target creature can't be blocked. Ygra or a pumped token connects through any board |
+| Restless Cottage | 2 | Attacker and Food source - animates as a 4/4 for {2}{B}{G}; every attack creates a Food and exiles a graveyard card |
+| Overgrown Tomb | 4 | Black and green, untapped for 2 life |
+| Godless Shrine | 4 | White and black, untapped for 2 life |
+| Blood Crypt | 4 | Black and red, untapped for 2 life |
+| Sacred Foundry | 4 | Red and white, untapped for 2 life |
+
+## Curve and mana
+
+The deck plays 24 lands and 36 spells. Eighteen spells cost two, which is deliberate: the Food enablers and Ragost all sit at two mana, so the deck functions on three lands. Eleven spells cost three, five cost four, and only Ygra sits at five. Average nonland mana value is 2.75.
+
+The mana base is four colors built on five shock lands and four Forests. Black is the deepest color at 14 sources, green has 10, white and red have 8 each. Every colored card in the deck has a single colored pip except Camellia and Ygra, which ask for one black and one green; no card asks for a double pip. That means any two-color opening hand with black or green plus one white or red source can cast everything in the deck.
+
+# Gameplay strategy
+
+## Early game
+
+Lead with Food. A turn-2 `Vinereap Mentor` or `Carrot Cake` gives you an artifact to sacrifice and blocks reasonably. `Ragost, Deft Gastronaut` on turn 2 is the strongest opening because it comes down before the food does and immediately converts every later artifact into a damage source. Do not trade the first Food for 3 life; save it for Ragost unless you are under pressure from a fast start.
+
+Against aggressive decks, `Savor` is a two-mana removal spell that also feeds the engine, and `Tainted Treats` answers a three-drop while leaving a Food behind. `Tough Cookie` blocks as a 2/2 and can animate a spare Food into a 4/4 blocker in a pinch.
+
+## Mid game and the combo turn
+
+The combo turn is any turn where you have Ragost untapped and at least two Foods. Sacrifice one Food to Ragost for 3 damage to each opponent. If you have Camellia or Experimental Confectioner, the sacrifice immediately returns a token, so the second activation next turn costs you nothing in card advantage. Gaining 3 life off a Food's own sacrifice ability during the turn untaps Ragost at end of turn, which is how the drain repeats without a second copy.
+
+With Ygra on the battlefield the loop accelerates: Camellia's Squirrels and Confectioner's Rats are Food artifacts, so every sacrifice both deals damage and grows Ygra by two counters. Ygra at 10/10 plus Rogue's Passage ends games that the drain has not finished.
+
+## Win condition 2
+
+`Night of the Sweets' Revenge` is the burst kill. It gives every Food "{T}: Add {G}", so a board of five Foods suddenly casts Ygra or pays for Ragost activations. Its sacrifice ability costs {5}{G}{G} and gives creatures you control +X/+X until end of turn, where X is the number of Foods you control. With Camellia and Confectioner online that number is usually six or more, which turns a board of 1/1 tokens into lethal. Cast it on the turn you attack, not a turn earlier.
+
+## Mulligan guide
+
+Keep hands with two or three lands, at least one two-mana Food enabler, and one of Ragost, Camellia, or Experimental Confectioner. A hand of five lands and two payoffs is a mulligan. One-land hands are only keepable with `Carrot Cake` or `Bakersbane Duo` plus a second land on top, because the deck has no card selection beyond Carrot Cake's scry. Do not keep a hand that needs black and green double-pip cards without both colors represented.
+
+## Key interactions and edge cases
+
+- Ragost's first line makes artifacts Foods, not just tokens. `Tough Cookie` animating a Food, `Restless Cottage` attacking, and `Carrot Cake` are all Food sources before Ragost even resolves.
+- Ygra's Ward costs a Food, which the deck can always pay. Sacrificing to Ward triggers Camellia and Experimental Confectioner, so an opponent's removal spell often leaves you with a Squirrel and a Rat.
+- Ygra's counter trigger is "a Food is put into a graveyard from the battlefield", not "sacrificed". Destroyed Foods count, so a board wipe grows Ygra instead of shrinking the engine.
+- Sacrificing a Food to Ragost does not itself gain life. The 3 life comes from the Food's own "{2}, {T}, Sacrifice this artifact: You gain 3 life" ability, so untapping Ragost requires a separate Food sacrifice that turn.
+
+## Matchups
+
+**Aggro.** The early blockers are small. Prioritize `Savor`, `Tainted Treats`, and `Tough Cookie`, and use Food sacrifices for life only when the drain is not lethal. Ygra stabilizes by making every creature a Food that can be sacrificed for 3 life in a race.
+
+**Control.** Ragost drains without attacking, which is the answer to a board wipe. Do not overextend into a sweeper with Ygra; hold a Food and a token engine so you can rebuild. Bristlebud Farmer and Carrot Cake replace themselves, which keeps pressure up through one-for-one removal.
+
+**Midrange and combo.** Ygra outclasses fair creatures, and Rogue's Passage makes it unblockable; trade Food for damage early, then finish with Night of the Sweets' Revenge when the opponent taps out. Against combo the deck has no counterspells, so race with Ragost and keep `Tainted Treats` for an artifact piece.
+
+# Iterations
+
+| Round | Change | Sim | Synergy | T4 | P(4 lands) |
+|---|---|---|---|---|---|
+| v1 | Initial build with Pizza Face and Crumb and Get It | 50.0 | 71.2 | 0.629 | 0.636 |
+| v2 | -2 Pizza Face, -2 Crumb and Get It, +2 Bristlebud Farmer, +2 Sweettooth Witch | 51.7 | 71.5 | 0.638 | 0.645 |
+| v3 | -2 Food Fight, -2 Thornvault Forager, +2 Savor, +2 Bakersbane Duo | 56.7 | 72.0 | 0.629 | 0.600 |
+
+# Deck list (Arena import)
+
+```
+Snackrifice
+Deck
+4 Ragost, Deft Gastronaut
+3 Camellia, the Seedmiser
+3 Experimental Confectioner
+3 Vinereap Mentor
+3 Tough Cookie
+2 Ygra, Eater of All
+2 Bristlebud Farmer
+2 Sweettooth Witch
+2 Bakersbane Duo
+4 Carrot Cake
+3 Night of the Sweets' Revenge
+2 Savor
+3 Tainted Treats
+4 Overgrown Tomb
+4 Godless Shrine
+4 Blood Crypt
+4 Sacred Foundry
+2 Restless Cottage
+2 Rogue's Passage
+4 Forest
+```
