@@ -1,0 +1,175 @@
+---
+title: "Vigorbloom Vigil"
+subtitle: "Naya (white / green / red) Elder Sphinx lifegain-counter combo — Reality Fracture set deck"
+date: "2026-12-05"
+categories: ["reality-fracture", "sphinx"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|-----------|-------|
+| Format | Standard (MTGA), 60 cards, 24 lands |
+| Colors | White / Green / Red (Naya) |
+| Archetype | Lifegain-to-counters engine with the Elder Sphinx artifact payoff, average nonland mana value 2.72 |
+| Size | 60 cards: 30 creatures, 2 planeswalkers, 4 other spells, 24 lands |
+| Primary win | Every lifegain trigger grows the board: Unflinching Hortimancer, Titanbones, Towering Heart and Lyra, Archangel of Dawn take counters, Yoshimaru doubles each batch, and the fliers finish |
+| Secondary win | Kwia Vigorbloom turns each lifegain into a Lotus token, the Lotus and Heartwood artifacts feed Aerid Konstrari's artifact-scaled pump, and Hall of Echoes copies the biggest body |
+| Land in the win | Hall of Echoes pays five mana to become a copy of target creature you control until end of turn, legend rule waived |
+| Deck score | 90.7 overall (synergy 72.1, cohesion 72.1, sim win rate 58.0, goldfish turn-four consistency 0.657) |
+
+# Overview
+
+Reality Fracture's Elder Sphinx cycle is five legendaries, one per allied pair. This build takes the two that share green: Kwia Vigorbloom at six mana and Aerid Konstrari at four.
+
+Kwia is a 6/6 flier with vigilance, lifelink and ward {2}. Her trigger is the engine: whenever you gain life, create a Lotus token that sacrifices for three mana of any one colour, once each turn. Lifelink on a 6/6 means she makes a Lotus the turn she attacks, and that Lotus is three mana in any one colour on the following turn. Those Lotus tokens are also artifacts.
+
+Aerid Konstrari is a 5/4 flier that makes a Heartwood token when it enters or dies, and its six-mana activation makes another Heartwood and then gives it +X/+0 where X is the number of artifacts you control. Lotus tokens, Heartwoods and the activated Heartwoods all count, so two Lotus tokens plus two Heartwoods is already X equals five on a flier, repeatable every turn off mana the artifacts produced themselves.
+
+The rest of the deck is the lifegain half of that loop. Every life gain is a Hortimancer counter, a Titanbones counter, a Lyra counter, a Bloombrute card and, once Kwia is out, a Lotus. Greenhouse Propagator alone gains a life whenever another creature enters.
+
+Reality Fracture is Standard-legal but still carries no arena_id in the card data, so this import list becomes playable on Arena once the set is enabled there.
+
+# Approach
+
+## Game plan phases
+
+| Phase | What happens |
+|-------|--------------|
+| Turn 1 | Blessed Ghoul as a lifelink body, or Liliana the Faultless, which turns every later creature into a life gain. |
+| Turn 2 | Unflinching Hortimancer, Ajani Resolute, or Solarium Sentry. Ajani's zero ability is a life gain every single turn. |
+| Turn 3 | Yoshimaru, Beloved Companion before the counter payoffs, or Greenhouse Propagator, Lyra or Koth of the Homestead. |
+| Turn 4 | Titanbones, Towering Heart, or Aerid Konstrari as the first flier. |
+| Turn 5-6 | Kwia Vigorbloom, then a Lotus every turn and Hall of Echoes as the mana sink. |
+| Long game | Counter triggers stack on fliers; Germinate Recruits converts a large life-gain turn into a token swarm. |
+
+## Card roles
+
+| Card | Count | Mana | Role |
+|------|-------|------|------|
+| Blessed Ghoul | 4 | {W/B} | 1/1 lifelink that returns from the graveyard for {2}{W/B}. The cheapest repeatable life gain, and the recursion re-triggers every enters-the-battlefield life gain. |
+| Liliana the Faultless | 2 | {W} | 1/1 that gains 1 life whenever another creature or planeswalker you control enters. Every creature after her is a trigger. |
+| Unflinching Hortimancer | 4 | {1}{W} | 2/1 with ward {1}; each life gain puts a +1/+1 counter on it. The primary counter sink. |
+| Ajani Resolute | 2 | {1}{W} | Two-loyalty planeswalker. Life gain adds loyalty, the zero ability gains 1 life, minus four makes a Pridemate that also grows on life gain. Also turns on the Annex lands. |
+| Solarium Sentry | 2 | {G}{W} | 3/3 that gains 2 life whenever an opponent casts a spell with mana value 2 or less. Free triggers against cheap interaction. |
+| Greenhouse Propagator | 3 | {2}{G} | 2/3 that gains 1 life on each other creature entering, and taps for {G}. Body, mana and trigger in one card. |
+| Yoshimaru, Beloved Companion | 3 | {2}{W} | 2/2 that adds one to every +1/+1 counter placed on your creatures. Turns a Hortimancer trigger into two counters and a Titanbones trigger into three. |
+| Lyra, Archangel of Dawn | 2 | {2}{W} | 3/3 flier; each life gain puts a +1/+1 counter on each Angel you control, which in this build is Lyra herself. A growing evasive threat. |
+| Koth of the Homestead | 2 | {2}{W} | 2/3; landfall gains 1 life and a Plains entering adds a +1/+1 counter. Twenty-four lands make this a two-trigger-per-turn engine. |
+| Titanbones, Towering Heart | 3 | {3}{G} | 4/3 with reach; each life gain puts two +1/+1 counters on it. The fastest-growing wall, and a discard outlet turns it into 3 life. |
+| Bloombrute | 1 | {2}{G}{W} | 4/4 that draws a card on your first life gain each turn. Keeps the engine from running out of cards. |
+| Aerid Konstrari | 2 | {1}{R}{G}{G} | 5/4 flier, Elder Sphinx. Enters and dies with a Heartwood token; six mana makes another Heartwood and pumps by artifact count. |
+| Kwia Vigorbloom | 2 | {3}{G}{W}{W} | 6/6 flier with vigilance, lifelink and ward {2}, Elder Sphinx. Each life gain makes a Lotus worth three mana of one colour. |
+| Vigorbloom Charm | 2 | {G}{W} | Modal instant: protection, draw two and gain 3 life, or a counter plus a fight. The only main-deck answer to a resolved threat. |
+| Germinate Recruits | 2 | {2}{W} | Makes X 2/2 Cadets where X is the life you gained this turn. A five-life turn is five bodies. |
+
+## Lands as engines
+
+| Land | Count | Role |
+|------|-------|------|
+| Rockfall Vale | 4 | Red-green dual, untapped from the third land. The red source for Aerid. |
+| Overgrown Farmland | 4 | Green-white dual on the same condition. The cleanest white source in the deck. |
+| Konstrari Annex | 3 | Red-green dual, untapped only while you control a planeswalker; Ajani Resolute is the switch. |
+| Vigorbloom Annex | 2 | Green-white dual on the same planeswalker condition. |
+| Hall of Echoes | 1 | Win-condition land. Five mana makes it a copy of target creature you control until end of turn, legend rule waived, so it copies Kwia or a loaded Titanbones. |
+| Plains / Forest / Mountain | 5 / 4 / 1 | Basic mana. White is the deepest requirement. |
+
+## Curve and mana
+
+Thirty-six nonland cards, average nonland mana value 2.72, twenty-four lands. White has eleven sources, green seventeen, red eight, which is enough because red appears only on Aerid Konstrari and the two Annex lands that produce it.
+
+| Mana value | 1 | 2 | 3 | 4 | 6 |
+|-----------|---|---|---|---|
+| Cards | 6 | 10 | 12 | 6 | 2 |
+
+Six one-drops and sixteen cards at two or less mean the deck almost always has a play on turn one and two. The curve tops at six, which is one card.
+
+# Gameplay strategy
+
+## Early game
+
+Turn one is Blessed Ghoul or Liliana the Faultless. Liliana is the better lead: she converts every later creature into a life gain, and her hexproof activation protects the tall payoff.
+
+Turn two is Ajani Resolute when the hand has no third land, because the zero ability is a guaranteed trigger every turn and the planeswalker switches on both Annex lands. Otherwise Unflinching Hortimancer, which wants to be down before the triggers start. Against cheap cantrips, Solarium Sentry is two life per spell.
+
+Turn three is Yoshimaru first whenever it is in hand. A Hortimancer counter becomes two, a Titanbones trigger becomes three, a Koth Plains trigger becomes two. Payoff before engine is the difference between a 3/3 and a 5/5.
+
+## Mid game
+
+From turn four the deck wants two triggers a turn. Greenhouse Propagator plus any creature is a life gain; a land drop with Koth is a life gain; Ajani's zero is a life gain. Each of those is a counter on Hortimancer and Titanbones, a counter on Lyra, a card off Bloombrute and, once Kwia is out, a Lotus.
+
+Do not trade creatures for nothing. Titanbones and Hortimancer keep their counters, so a chump block that buys a turn is usually worth more than the card. Aerid Konstrari is the first flier to deploy: it blocks, it leaves a Heartwood when it dies, and its activation is the mana sink once Lotus tokens arrive.
+
+## The combo turn
+
+1. Kwia Vigorbloom is on the battlefield and you have gained life this turn, so a Lotus token exists.
+2. Attack with Kwia. Lifelink gains six, which is a second trigger only on the following turn, because the Lotus clause is once each turn.
+3. Sacrifice the Lotus for three mana of one colour: {G}{G}{G} pays for Aerid's six-mana activation with three lands left over, or {W}{W}{W} casts a second copy of Kwia.
+4. Activate Aerid for {6}: a new Heartwood, then +X/+0 where X counts every artifact, including the Lotus tokens and the Heartwoods.
+5. Hall of Echoes for {5} copies the pumped Aerid or the original Kwia. The legend rule is waived, so both stay and both attack.
+
+Germinate Recruits is the shortcut. A turn with Ajani, two Propagator triggers, a Koth landfall and a Kwia Lotus is six life gained, which is six 2/2s for three mana.
+
+## Win condition 2
+
+- Aerid Konstrari's artifact pump: each Lotus token and Heartwood is a permanent point of power on a flier, every turn, from mana the artifacts produced.
+- Hall of Echoes: a second copy of the largest creature for five mana, on a land that was never a creature for sorcery-speed removal.
+- Lyra, Archangel of Dawn: a flier that grows with every trigger and is the natural target for Vigorbloom Charm's hexproof mode.
+- Germinate Recruits: a wide board out of nowhere after a big life-gain turn, which is a different clock from the tall counters plan.
+
+## Mulligan guide
+
+Keep two or three lands with one life gain and one payoff: Liliana or Propagator plus Hortimancer, Titanbones or Yoshimaru. Ajani Resolute in the opener is worth keeping on two lands because it fixes the Annex lands and triggers alone.
+
+Ship hands with no white source, hands with three or more cards at four-plus mana, and hands whose only action is Vigorbloom Charm. Ship one-land hands without a one-drop.
+
+## Key interactions and edge cases
+
+- Lotus tokens are artifacts. They count for Aerid Konstrari's pump and can be sacrificed for mana the turn they were made.
+- The Lotus trigger is once each turn, not once per life gain. Do not count on two Lotuses from a six-life turn.
+- Konstrari Annex and Vigorbloom Annex enter tapped without a planeswalker. Ajani Resolute is the only planeswalker, so those five lands are taplands until he lands.
+- Yoshimaru modifies the counters placed, not the triggers: Titanbones' two counters become three, Hortimancer's one becomes two, Koth's Plains trigger becomes two.
+- Liliana the Faultless can discard Titanbones for its "when you discard this card, you gain 3 life" clause. That is a real line when Titanbones is stranded and a trigger is needed.
+- Hall of Echoes copies until end of turn and the copy is a land, so it survives creature sweepers and returns to being a land at end of turn.
+- Blessed Ghoul returning from the graveyard is a creature entering, so it re-triggers Liliana and Greenhouse Propagator.
+- Vigorbloom Charm's fight mode uses power at resolution. Put the counter on Titanbones or Hortimancer, then fight; the counters stay even if the creature dies.
+
+## Matchups
+
+| Opponent | Plan |
+|----------|------|
+| Red aggro | Solarium Sentry and Greenhouse Propagator gain life on their cheap spells and creatures; Titanbones blocks as a 4/3 that grows every turn. Vigorbloom Charm's fight mode kills their best attacker. |
+| Control | Deploy one engine piece at a time. Kwia's ward {2} and Liliana's hexproof activation protect the tall threat; Hall of Echoes is a threat that survives a sweeper. |
+| Midrange | The counter race is favourable: every life gain is two or three counters with Yoshimaru out, and the fliers go over the top. |
+| Combo | No counterspells main deck. Germinate Recruits and the flier clock are the fastest kill; Vigorbloom Charm protects a lethal attacker rather than answering their engine. |
+
+# Deck list (Arena import)
+
+```
+Vigorbloom Vigil
+Deck
+4 Blessed Ghoul
+2 Liliana the Faultless
+4 Unflinching Hortimancer
+2 Ajani Resolute
+2 Solarium Sentry
+3 Greenhouse Propagator
+3 Yoshimaru, Beloved Companion
+2 Lyra, Archangel of Dawn
+2 Koth of the Homestead
+3 Titanbones, Towering Heart
+1 Bloombrute
+2 Aerid Konstrari
+2 Kwia Vigorbloom
+2 Vigorbloom Charm
+2 Germinate Recruits
+4 Rockfall Vale
+4 Overgrown Farmland
+3 Konstrari Annex
+2 Vigorbloom Annex
+1 Hall of Echoes
+5 Plains
+4 Forest
+1 Mountain
+```
