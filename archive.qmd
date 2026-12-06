@@ -2,9 +2,13 @@
 title: "Archive"
 ---
 
-**Card pool consumption** — cycle started 2026-11-11 · **595** cards locked · **Reality Fracture 88/285** remaining
+**Card pool consumption** — cycle started 2026-11-11 · **604** cards locked · **Reality Fracture 88/285** remaining
 
-**217 deck guides** — newest first. Every daily deck keeps its own permanent page.
+**218 deck guides** — newest first. Every daily deck keeps its own permanent page.
+
+## 2026-12-06
+
+- **[Now You Don't](decks/2026-12-06-now-you-don-t.html)** — Golgari (black / green) Disappear sacrifice engine  `combo` `Disappear`
 
 ## 2026-12-05
 

@@ -1,0 +1,176 @@
+---
+title: "Now You Don't"
+subtitle: "Golgari (black / green) Disappear sacrifice engine"
+date: "2026-12-06"
+categories: ["combo", "Disappear"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|-----------|-------|
+| Format | Standard (MTGA), 60 cards, 24 lands |
+| Colors | Black / Green (Golgari) |
+| Archetype | Disappear value engine: one permanent leaves the battlefield every turn, average nonland mana value 2.86 |
+| Size | 60 cards: 36 nonland (32 creatures, 2 enchantments, 2 instants), 24 lands |
+| Primary win | Evasive swarm: Dregg makes a flier each end step, Pizza Face adds three counters a turn to it, Rogue's Passage walks it through |
+| Secondary win | Bloodthirsty Conqueror plus Enduring Tenacity: any life gain drains the opponent and the Conqueror converts the loss back into life |
+| Land in the win | Rogue's Passage, four mana for an unblockable pumped flier |
+| Deck score | 90.3 overall (synergy 70.8, cohesion 70.8, sim win rate 62.0, goldfish turn-four consistency 0.652) |
+
+# Overview
+
+Disappear is a conditional keyword: each card with it checks one thing at one moment, did a permanent leave the battlefield under your control this turn. Rat King, Pizza Face and Lord Dregg check at the beginning of your end step, Putrid Pals checks on the way in. Nine Standard cards carry the keyword and all of them are black or green (Krang and Shredder also wants blue); this build runs four of them for twelve slots.
+
+That condition dictates the structure. The deck wants a permanent of its own to leave the battlefield every turn, and it has three ways to make that happen: tokens die (Rat King, Lord Skitter, Essenceknit Scholar, Pizza Face and Voracious Vermin all bring or make one), cheap permanents come back (Reassembling Skeleton for two mana, Bloodghast on every land), and outlets convert them (Vampiric Rites for one mana, Ice Cream Kitty for two, Witherbloom Charm for no extra mana, Lord Dregg for three and a token).
+
+Rat King is both enabler and payoff: a Rat and a counter each end step, or three Rats sacrificed to return a creature card plus every other copy of that name from the graveyard. Lord Dregg makes a flier on the same trigger, Pizza Face puts three counters on a body.
+
+# Approach
+
+## Game plan phases
+
+| Phase | What happens |
+|-------|--------------|
+| Turn 1 | Infestation Sage, or Vampiric Rites when tokens are coming. |
+| Turn 2 | Rat King, or Ice Cream Kitty and Reassembling Skeleton into an outlet. |
+| Turn 3 | Lord Skitter or Essenceknit Scholar, both of which bring a token. |
+| Turn 4 | Lord Dregg, or Putrid Pals as a 5/5 deathtouch. |
+| Turn 5 on | Pizza Face adds three counters a turn; Rat King rebuys the graveyard and the fliers close. |
+
+## Card roles
+
+| Card | Count | Mana | Role |
+|------|-------|------|------|
+| Infestation Sage | 3 | {B} | 1/1 that leaves a 1/1 flier when it dies. |
+| Vampiric Rites | 2 | {B} | One-mana outlet: sacrifice a creature, gain 1 life, draw a card. |
+| Rat King, Verminister | 4 | {1}{B} | The engine: a Rat and a counter each end step, or three Rats for a rebuy. |
+| Ice Cream Kitty | 3 | {1}{B/G} | 1/3 that turns any token into a card for two mana. |
+| Reassembling Skeleton | 2 | {1}{B} | Returns from the graveyard for {1}{B}: the cheapest sacrifice body. |
+| Bloodghast | 1 | {B}{B} | 2/1 that returns on every land drop. Recurring body and Conqueror partner. |
+| Witherbloom Charm | 2 | {B/G} | Sacrifice a permanent and draw two, gain 5 life, or kill a small permanent. |
+| Essenceknit Scholar | 3 | {B}{B/G}{G} | 3/1 with a Pest on entry; draws at end of turn if a creature died. |
+| Lord Skitter, Sewer King | 2 | {2}{B} | 3/3 that makes a Rat at the beginning of combat. |
+| Voracious Vermin | 2 | {2}{B} | 2/1 with a Rat on entry; a counter for every death. |
+| Lord Dregg, Insect Invader | 3 | {3}{B} | 3/2 flier; a 1/1 flier each end step, or three mana and a token for a card. |
+| Putrid Pals | 2 | {2}{B/G}{B/G} | 3/3 deathtouch, usually a 5/5 for four. |
+| Enduring Tenacity | 2 | {2}{B}{B} | 4/3 that drains an opponent for every point of life you gain. |
+| Pizza Face, Gastromancer | 3 | {3}{B}{G} | 2/4 with a Food on entry; three +1/+1 counters each end step. |
+| Bloodthirsty Conqueror | 2 | {3}{B}{B} | 5/5 flying deathtouch; opponent life loss becomes your life. |
+
+
+## Lands as engines
+
+| Land | Count | Role |
+|------|-------|------|
+| Overgrown Tomb | 4 | Black-green shock. Untapped for two life, and a Swamp and a Forest on the board. |
+| Underground Mortuary | 2 | Black-green dual, tapped with surveil 1 for the recursion pieces. |
+| Rogue's Passage | 1 | Win-condition land. Four mana and a tap makes the counters-laden flier unblockable. |
+| Swamp / Forest | 9 / 8 | Basic mana. Fifteen black sources and fourteen green sources in total. |
+
+## Curve and mana
+
+Thirty-six nonland cards, average nonland mana value 2.86, twenty-four lands. Black carries the heavier requirement (Rat King, Skitter, Dregg and Conqueror all have double black); the hybrid cards can be paid with either colour, which is why eight Forests are enough.
+
+| Mana value | 1 | 2 | 3 | 4 | 5 |
+|-----------|---|---|---|---|---|
+| Cards | 5 | 12 | 7 | 7 | 5 |
+
+Seventeen cards cost two or less. The top of the curve is five, and both five-drops are payoffs rather than engines, so they are never what the deck needs on turn three.
+
+# Gameplay strategy
+
+## Early game
+
+Turn one is Infestation Sage when the hand has an outlet, Vampiric Rites when it has tokens. Rites is the better lead: the cheapest permanent outlet in the deck, and it turns every later Rat, Pest and Food into a card.
+
+Turn two is Rat King, the card that turns the condition into a clock. Against removal-heavy hands, Ice Cream Kitty or Reassembling Skeleton is safer, because both keep the engine running without it. Turn three is Skitter when the board needs bodies, Essenceknit Scholar when the hand needs cards; Skitter's Rat arrives at the beginning of combat, so it can be sacrificed the same turn.
+
+## Mid game
+
+From turn four the deck wants two or more permanents leaving the battlefield per turn: make a token (Rat King end step, Skitter combat, Essenceknit entry, Pizza Face Food), sacrifice it to Vampiric Rites, Ice Cream Kitty, Witherbloom Charm or Lord Dregg, then cash the end-step payoffs.
+
+Putrid Pals is the ideal curve filler because it checks the condition on the way in: with anything having left the battlefield it is a 5/5 deathtouch for four. Do not feed engine pieces to the outlets; sacrifice tokens and Reassembling Skeleton first, Infestation Sage second (it replaces itself with a flier), Bloodghast third (it returns on the next land).
+
+## The combo turn
+
+The Rat King line is the recurring engine turn.
+
+1. Start with Rat King and two other Rats, or three tokens plus Skitter's combat Rat.
+2. Make the third Rat with Skitter's combat trigger or the end-step trigger from last turn.
+3. Tap Rat King, sacrifice three Rats, and target a creature card in the graveyard, usually a Rat King that died or a Voracious Vermin.
+4. That card and every other copy of its name return to the battlefield tapped: three sacrificed Rats become three bodies plus the target.
+5. The sacrifice already satisfies the Disappear condition, so at end of turn Rat King makes another Rat and adds another counter.
+
+Pizza Face is the second half. Three +1/+1 counters per end step turns a Dregg Insect into a 4/4 in one turn, a 7/7 in two and a 10/10 in three, at no mana cost, and Rogue's Passage then makes the largest one unblockable for four mana.
+
+## Win condition 2
+
+Bloodthirsty Conqueror plus Enduring Tenacity is a closed loop that needs nothing else.
+
+- Enduring Tenacity: whenever you gain life, target opponent loses that much life.
+- Bloodthirsty Conqueror: whenever an opponent loses life, you gain that much life.
+- One point of life gain starts it: Rites gains 1 on a sacrifice, Ice Cream Kitty gains 3, a Pest gains 1 on attack, Pizza Face can gain 15 for ten mana.
+
+A different clock from the fliers: they need a board and a window, the loop needs two cards and one life gain.
+
+## Mulligan guide
+
+Keep two or three lands with one engine piece (Rat King or Lord Dregg) and one outlet (Vampiric Rites, Ice Cream Kitty or Witherbloom Charm). Ship hands with no black source, four or more cards at four-plus mana, or two Disappear payoffs and no way to make a permanent leave the battlefield; the payoffs do nothing alone.
+
+## Key interactions and edge cases
+
+- Disappear checks the whole turn, not just the end step. A sacrifice in an opponent's turn does not satisfy your next end step.
+- Rat King's ability needs three Rats specifically. Skitter and Voracious Vermin Rats count; Insects, Pests and Food do not.
+- Pizza Face can target a noncreature artifact, so a Food becomes a 3/3 Mutant and keeps its sacrifice ability.
+- Reassembling Skeleton returning is a creature entering: it re-triggers Voracious Vermin and Essenceknit Scholar's draw.
+- Bloodghast cannot block, and it returns on the land drop after the turn it died.
+- Enduring Tenacity returns as an enchantment, so it beats creature sweepers but not enchantment removal.
+- Witherbloom Charm is the only instant-speed trigger; use it in your end step before the Disappear triggers resolve.
+
+## Matchups
+
+| Opponent | Plan |
+|----------|------|
+| Red aggro | Ice Cream Kitty and Putrid Pals are the walls; a 5/5 deathtouch for four stops two attackers and Rites turns chump blocks into cards. Do not race. |
+| Control | One engine piece at a time, and hold Rites until a token is ready. Tenacity returning as an enchantment answers sweepers. |
+| Midrange | The Rat King loop out-grinds them: three Rats become three bodies plus a rebought creature every turn. |
+| Combo | No counterspells main deck. The fastest kill is Conqueror plus Tenacity off a Rites activation, so deploy both in one turn. |
+
+# Iterations
+
+| Round | Change | Metrics |
+|-------|--------|---------|
+| v1 | 24 lands with Tomb, Verge, Cottage and Wilds; Michelangelo at three | synergy 69.15 fail, sim 61.3, T4 0.645 |
+| v2 | Basics-forward mana (12 Swamp, 11 Forest, 1 Passage); -2 Michelangelo, +2 Skitter | synergy 70.45 pass, sim 54.3, T4 0.663 |
+| v3 | Mana rebuilt at 24 lands: +4 Tomb, +2 Mortuary, -7 basics | synergy 70.78, sim 62.0, T4 0.652, all gates pass |
+
+v2 cleared the synergy gate but cost the deck its dual lands and eight points of simulated win rate. v3 bought the mana back: both dual types pair as well as basics in the synergy metric, so the gate held.
+
+# Deck list (Arena import)
+
+```
+Now You Don't
+Deck
+3 Infestation Sage
+2 Vampiric Rites
+4 Rat King, Verminister
+3 Ice Cream Kitty
+2 Reassembling Skeleton
+1 Bloodghast
+2 Witherbloom Charm
+3 Essenceknit Scholar
+2 Lord Skitter, Sewer King
+2 Voracious Vermin
+3 Lord Dregg, Insect Invader
+2 Putrid Pals
+2 Enduring Tenacity
+3 Pizza Face, Gastromancer
+2 Bloodthirsty Conqueror
+4 Overgrown Tomb
+2 Underground Mortuary
+1 Rogue's Passage
+9 Swamp
+8 Forest
+```

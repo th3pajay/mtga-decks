@@ -2,7 +2,6 @@
 title: "Today's Decks"
 ---
 
-Deck guides published **2026-12-05**:
+Deck guides published **2026-12-06**:
 
-- **[Vigorbloom Vigil](decks/2026-12-05-vigorbloom-vigil.html)** — Naya (white / green / red) Elder Sphinx lifegain-counter combo — Reality Fracture set deck  `reality-fracture` `sphinx`
-- **[Snackrifice](decks/2026-12-05-snackrifice.html)** — Four-color Food combo - Ragost, Deft Gastronaut and Ygra, Eater of All  `combo` `Food`
+- **[Now You Don't](decks/2026-12-06-now-you-don-t.html)** — Golgari (black / green) Disappear sacrifice engine  `combo` `Disappear`
