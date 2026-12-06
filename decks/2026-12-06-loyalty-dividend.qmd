@@ -1,0 +1,182 @@
+---
+title: "Loyalty Dividend"
+subtitle: "Esper (white / blue / black) Empower planeswalker combo — Reality Fracture set deck"
+date: "2026-12-06"
+categories: ["reality-fracture", "empower"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|-----------|-------|
+| Format | Standard (MTGA), 60 cards, 23 lands |
+| Colors | White / Blue / Black (Esper) |
+| Archetype | Empower loyalty engine, average nonland mana value 3.08 |
+| Size | 60 cards: 9 creatures, 7 planeswalkers, 21 other spells, 23 lands |
+| Primary win | Sanctum Lurker turns every planeswalker you control into a repeating drain: plus two loyalty, one damage to each opponent and one life. Way of the Mentor converts each of those life gains into a fresh loyalty counter on every planeswalker, so the drain grows instead of emptying |
+| Secondary win | Jace, Reality Sculptor's zero ability exiles all but the bottom card of each opponent's library, and it turns on at twenty-five loyalty among your Jaces, a number the Empower spells reach in one turn |
+| Land in the win | Theorist's Sanctum is an Island that enters untapped while you behold a Jace and pays two mana plus a tap to Empower Jace 2 every turn |
+| Deck score | 90.4 overall (synergy 74.5, cohesion 74.5, sim win rate 53.3, goldfish turn-four consistency 0.580) |
+
+# Overview
+
+Reality Fracture's Empower mechanic does one thing: it puts loyalty counters on a Jace planeswalker token, and it creates the token if you do not have one. Thirty-five cards in the set carry the keyword. This build takes the ones that pay per counter rather than per spell.
+
+Sanctum Lurker is the reason the deck exists. A three-mana 3/2 that empowers on entry, it stops your planeswalkers from dying at zero loyalty and grants every planeswalker you control a plus-two ability: one damage to each opponent and one life. Under Lurker a planeswalker at zero loyalty is not a dead card, it is a free drain every turn that also climbs.
+
+Way of the Mentor closes the loop. Five counters on entry, and every life gain adds a loyalty counter to each planeswalker you control, so the drain refunds what it spent. Way of the Necromancer does the same off creature deaths and Way of the Healer turns spare loyalty into 2/2 Cadets.
+
+The second engine is bigger and more fragile. Jace's Machinations empowers eight, Protege's Awakening six, Way of the Mind Sculptor five. Stacked on one token plus Jace, Reality Sculptor's own five loyalty, the deck crosses twenty-five loyalty among Jaces in a single turn and exiles every opponent's library down to one card.
+
+Reality Fracture is Standard-legal but still carries no arena_id in the card data, so this import list becomes playable on Arena once the set is enabled there.
+
+# Approach
+
+## Game plan phases
+
+| Phase | What happens |
+|-------|--------------|
+| Turn 1 | Nothing on one. The deck starts at two mana, so a tapland costs nothing. |
+| Turn 2 | Ajani Resolute, Way of the Necromancer or Teyo, Lightshield Expert. Ajani's zero ability is a life gain every turn, and every life gain is a loyalty counter once the Mentor is down. |
+| Turn 3 | Sanctum Lurker is the priority. Without it the drain does not exist and planeswalkers die at zero. Mindseeker Oculus and Jace's Machinations are the fallbacks. |
+| Turn 4 | The Theorist, Jace Beleren draws on every opponent draw step and makes 1/1 Illusions. Way of the Healer or Protege's Awakening if the board is already wide. |
+| Turn 5-6 | Jace, Reality Sculptor, then Way of the Mind Sculptor to stack counters toward the library kill. |
+
+## Card roles
+
+| Card | Count | Mana | Role |
+|------|-------|------|------|
+| Sanctum Lurker | 4 | {2}{B} | 3/2 that empowers on entry, keeps planeswalkers alive at zero loyalty and grants each one plus two: one damage to each opponent and one life. The engine. |
+| Mindseeker Oculus | 3 | {2}{U} | 2/1 that empowers four. The cheapest Jace token on curve. |
+| Teyo, Lightshield Expert | 2 | {1}{W} | Flash 1/1. Hexproof to any permanent on entry, plus a loyalty counter if it is a planeswalker. |
+| Ajani Resolute | 2 | {1}{W} | Two-loyalty planeswalker. Every life gain adds a counter to him and his zero ability is a life gain, so he feeds himself and drains under Lurker. |
+| The Theorist, Jace Beleren | 3 | {2}{U}{U} | Three-loyalty Jace. Draws on each opponent draw step, makes 1/1 Illusions at plus one, bounces at minus two. |
+| Jace, Reality Sculptor | 2 | {3}{U}{U} | Five-loyalty Jace and win condition 2. Plus one empowers by Island count; zero exiles opponent libraries at twenty-five loyalty among Jaces. |
+| Way of the Mentor | 2 | {2}{W} | Empowers five. Every life gain adds a loyalty counter to each planeswalker you control. |
+| Way of the Necromancer | 2 | {1}{B} | Empowers two. Creature deaths add a loyalty counter to each planeswalker; chump blocks become counters. |
+| Way of the Healer | 2 | {3}{W} | Empowers five. Every planeswalker gets minus two: a 2/2 Cadet with surveil. |
+| Way of the Mind Sculptor | 2 | {4}{U} | Empowers five. A loyalty ability that removes two or more counters draws a card. |
+| Fatehold Charm | 4 | {W}{U} | Modal instant: draw a card and empower two, bounce a spell or creature, or pump the team. |
+| Countersculpt | 2 | {U}{U} | Hard counter with behold a Jace or pay one. Empowers one as a bonus. |
+| Jace's Machinations | 3 | {2}{U} | Instant, empower eight, and Jace loyalty abilities on any player's turn. The card that makes the library kill one-turn. |
+| Protege's Awakening | 2 | {3}{U} | Empower six and draw a card. The cleanest setup spell. |
+| Memory Trap | 2 | {2}{W} | Exiles any nonland permanent an opponent controls until the enchantment leaves. |
+
+## Lands as engines
+
+| Land | Count | Role |
+|------|-------|------|
+| Deserted Beach | 4 | White-blue dual, untapped from the third land. |
+| Shipwreck Marsh | 4 | Blue-black dual on the same condition. The black half of the engine. |
+| Fatehold Annex | 2 | White-blue dual, untapped while you control a planeswalker. Turn two Ajani switches three Annex lands on at once. |
+| Theorix Annex | 2 | Blue-black dual on the same condition. |
+| Meticulous Commons | 2 | White-black dual on the same condition. The only land fixing both non-blue colors. |
+| Theorist's Sanctum | 2 | Island that enters untapped while you behold a Jace. Two mana plus a tap empowers two every turn: the land that feeds both the drain and the twenty-five loyalty count. |
+| Island | 5 | Blue is the deepest requirement. |
+| Plains / 1 Swamp | 1 / 1 | The fifth white and fifth black source. |
+
+## Curve and mana
+
+Thirty-seven nonland cards, average nonland mana value 3.08, twenty-three lands. Nineteen blue sources, nine white, nine black.
+
+| Mana value | 2 | 3 | 4 | 5 |
+|------------|---|---|---|---|
+| Cards | 12 | 14 | 7 | 4 |
+
+Twelve two-drops mean the deck always has an engine piece or an answer on turn two. Nothing costs more than five, because a six-mana sweeper that exiles your own Lurkers is not what this deck wants.
+
+# Gameplay strategy
+
+## Early game
+
+Turn one is a tapland; the deck has no one-drop. Turn two is the decision point, and Ajani Resolute is the default: he fixes the three Annex lands, gains a life every turn, and under Lurker he drains. Against a deck that curves out, hold Countersculpt for the first real threat rather than the first spell.
+
+Turn three is Sanctum Lurker whenever it is in hand. Everything else is worth more after Lurker lands, because Lurker converts each planeswalker from a one-shot into a permanent drain. Mindseeker Oculus is the alternative: four counters now, and the token drains the following turn.
+
+## Mid game
+
+From turn four the deck wants three or more planeswalkers. The Theorist is the best first one because he draws on every opponent draw step, so the engine pays for itself while it sets up. Way of the Mentor should land before or with the second planeswalker; its five counters are worth more the more planeswalkers are already there to receive the lifegain triggers.
+
+Memory Trap is the removal you spend freely: three mana to exile a resolved engine permanent, with the enchantment left behind as a liability for them. Do not attack with Cadets into open mana unless the drain is already lethal.
+
+## The combo turn
+
+1. Sanctum Lurker and at least two other planeswalkers are on the battlefield, so every one of them has plus two: one damage to each opponent, one life.
+2. Activate plus two on the first. Damage goes out, you gain a life, and Way of the Mentor puts a loyalty counter on each planeswalker you control. Ajani adds one to himself as well.
+3. Activate plus two on the second, then the third. Each activation is another life gain, so each is another round of counters across the board. Three planeswalkers is three damage per opponent per turn and a net loyalty gain.
+4. A planeswalker at zero loyalty stays. Lurker stops the state-based check, so the drain keeps working from a board opponents cannot attack into.
+5. Jace's Machinations extends the turn: cast it on their turn and every Jace drains again before your next untap.
+
+## Win condition 2
+
+Jace, Reality Sculptor needs twenty-five loyalty among Jaces you control. One token plus three empower spells gets there: Jace's Machinations for eight, Protege's Awakening for six and Way of the Mentor for five is nineteen on a single token, plus Reality Sculptor's own five is twenty-four, plus his plus one with four Islands is twenty-eight. Activate zero and every opponent exiles all but the bottom card of their library, losing on their next draw step unless they can shuffle or draw from an empty library.
+
+The Theorist draws you a card on each opponent draw step, so even a partial exile leaves them decking fast. Way of the Healer's Cadets and The Theorist's Illusions are the third, slower clock.
+
+## Mulligan guide
+
+Keep two or three lands with a two-drop and a three-drop: Ajani or Way of the Necromancer plus Lurker is the ideal opener. A hand with Lurker and two Ways is a keep even on three lands, because the Ways are the engine and Lurker makes them live.
+
+Ship hands with no black source and no Lurker, hands with fewer than two lands, and hands that are all five-drops. Ship a one-lander even with a two-drop, because the deck has no card selection before turn four.
+
+## Key interactions and edge cases
+
+- Lurker's plus two applies to every planeswalker you control, including Ajani, The Theorist and Reality Sculptor, not just the Jace tokens.
+- A planeswalker at zero loyalty can still use a plus ability but not a minus it cannot pay for, so Way of the Healer's minus two needs two counters on that permanent.
+- Empower puts the counters on a Jace token, creating one first if you have none, so the token arrives with the full count.
+- Way of the Mind Sculptor draws only when the activation removed two or more counters. A plus ability never triggers it; the token's minus three does.
+- Countersculpt is a two-mana hard counter with a token on board and three without one.
+- Memory Trap exiles until it leaves, so exile their engine permanent, not their removal target of the moment.
+- Teyo can be cast in response to removal for hexproof plus a loyalty counter, the cleanest way to save a planeswalker from a minus ability.
+
+## Matchups
+
+| Opponent | Plan |
+|----------|------|
+| Mono-Red Aggro | Ajani gains life every turn. Memory Trap the first big attacker and race with the drain. |
+| Mono-Green Landfall | Bigger creatures cannot attack into Memory Trap plus chump blockers, and the library kill is faster than their clock. |
+| Jeskai Lessons | Countersculpt their lesson payoff, not their cantrip. Resolve one Way and out-card them. |
+| 4c Control | The hardest matchup. One engine piece at a time, Countersculpt saved for their sweeper, Machinations on their end step to force a drain through. |
+| Dimir Excruciator | Discard punishes the five-drops. Two cheap engines in the opener, and Memory Trap the Excruciator before it snowballs. |
+| Lifegain | Their life total is irrelevant to win condition 2. Reality Sculptor is the whole matchup; protect it with Teyo. |
+
+# Iterations
+
+| Round | Change | Metrics |
+|-------|--------|---------|
+| v1 | Initial build: 23 lands, four Ways, one Overwrite the Multiverse, three Countersculpt | sim 51.0, T4 0.59, P(4 lands) 0.599, synergy 74.3 |
+| v2 | Minus one Overwrite the Multiverse, minus one Countersculpt, plus two Memory Trap. The six-mana sweeper killed our own Lurkers, and three-mana exile removal is what the aggro matchups wanted | sim 51.0 to 53.3, T4 0.59 to 0.58, P(4 lands) 0.599 to 0.577, synergy 74.3 to 74.5 |
+
+v2 passes every gate: size 60, Standard legal, zero rotating cards, sim 53.3 against a 52 floor, synergy 74.5 against 70, turn-four consistency 0.58 against 0.55, four lands by turn four at 0.577 against 0.55.
+
+# Deck list (Arena import)
+
+```
+Loyalty Dividend
+Deck
+4 Sanctum Lurker
+3 Mindseeker Oculus
+2 Teyo, Lightshield Expert
+3 The Theorist, Jace Beleren
+2 Jace, Reality Sculptor
+2 Ajani Resolute
+2 Way of the Mentor
+2 Way of the Necromancer
+2 Way of the Mind Sculptor
+2 Way of the Healer
+4 Fatehold Charm
+2 Countersculpt
+3 Jace's Machinations
+2 Protege's Awakening
+2 Memory Trap
+4 Deserted Beach
+4 Shipwreck Marsh
+2 Fatehold Annex
+2 Theorix Annex
+2 Meticulous Commons
+2 Theorist's Sanctum
+5 Island
+1 Plains
+1 Swamp
+```

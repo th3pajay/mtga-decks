@@ -5,3 +5,4 @@ title: "Today's Decks"
 Deck guides published **2026-12-06**:
 
 - **[Now You Don't](decks/2026-12-06-now-you-don-t.html)** — Golgari (black / green) Disappear sacrifice engine  `combo` `Disappear`
+- **[Loyalty Dividend](decks/2026-12-06-loyalty-dividend.html)** — Esper (white / blue / black) Empower planeswalker combo — Reality Fracture set deck  `reality-fracture` `empower`
