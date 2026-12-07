@@ -1,0 +1,146 @@
+---
+title: "Wyrmtether Rehearsal"
+subtitle: "Jund (black-red-green) — prepared spells into Dragon tokens"
+date: "2026-12-07"
+categories: ["reality-fracture", "prepared"]
+---
+
+
+## At a glance
+
+| | |
+|---|---|
+| Format | Standard (Reality Fracture, set code fra) |
+| Colors | Black, Red, Green |
+| Archetype | Prepared combo, artifact-token payoff |
+| Size | 60 cards, 23 lands |
+| Primary win | Draconic Visitor turns every Heartwood artifact token into a 5/5 flying Dragon; the prepared creatures re-arm every turn |
+| Secondary win | Craterclaw Colossus and Arni, Renowned Champion overrun with a board of Heartwood artifacts and Dragons |
+| Land as win condition | Hall of Echoes copies a Dragon or the Colossus for {5}; Hexhaven Dueling Arena is the engine land that re-prepares an attacker |
+
+## Overview
+
+Reality Fracture's prepared mechanic puts a spell on a creature: while the creature is prepared you may cast a copy of its spell, and doing so unprepares it. The Soul Tether cycle turns that into a resource loop. Heartwood Crafter enters prepared, Konstrari Improviser enters prepared, and Woodwork Prodigy becomes prepared again at the beginning of every upkeep, so each of them can cast Soul Tether, create a Heartwood token, and be ready to do it again next turn.
+
+Draconic Visitor is the card that converts the loop into a clock. Its replacement effect reads: if one or more artifact tokens would be created under your control, that many 5/5 red Dragon creature tokens with flying are created instead. A single Soul Tether is a Dragon; Codie, Ravenous Codex copies the prepared spell, so it is two Dragons; Woodwork Prodigy does it every upkeep for the rest of the game.
+
+The backup plan does not need the Visitor. Heartwood tokens are artifacts that tap for red or green, so the deck ramps into Craterclaw Colossus, which gives the team trample and +X/+0 where X is the number of artifacts you control. Arni, Renowned Champion grows on each Dragon that enters. Hall of Echoes copies the biggest body on the board for {5}, and Hexhaven Dueling Arena makes an attacker prepared for {2}, which is the cheapest way to get a second Soul Tether in the same turn.
+
+## Approach
+
+### Game plan
+
+1. Turns one and two: deploy prepared bodies. Heartwood Crafter, Pompous Battlemage and Stingerquill Voxmancer all cost one mana and all start prepared or become prepared on upkeep. Cast the Soul Tether or Improvised Act copy when the mana or the card is worth more than the body.
+2. Turns three and four: land Draconic Visitor or Codie. Codie first is correct when you already have two prepared creatures; the Visitor first is correct when you have one Soul Tether ready to fire.
+3. Turn five and later: each upkeep trigger is a Dragon. Hold Hall of Echoes mana open when the opponent has sorcery-speed removal, and use Hexhaven Dueling Arena on the creature that just attacked so the Soul Tether is available in the second main phase.
+
+### Card roles
+
+| Card | Cost | Role |
+|---|---|---|
+| Heartwood Crafter | G | One-mana prepared body; Soul Tether copy makes a Heartwood token; taps for {C} that cannot pay for spells from hand |
+| Pompous Battlemage | R | One-mana prowess threat; Improvised Act copy loots |
+| Stingerquill Voxmancer | B/R | Re-prepares every upkeep; Vicious Verse pings for 1 |
+| Konstrari Improviser | 1 R/G | Two-mana 2/2 that enters prepared |
+| Woodwork Prodigy | 2 R/G | Three-mana 3/3 that re-prepares every upkeep: the engine |
+| Codie, Ravenous Codex | 3 | Copies every prepared spell you cast |
+| Draconic Visitor | 3 R R | Converts each Heartwood token into a 5/5 flying Dragon |
+| Aerid Konstrari | 1 R G G | 5/4 flier, Heartwood on entering and on dying |
+| Tenured Tethermage | 1 R G | Sacrifices a land for two Heartwood tokens; taps two artifacts for +1/+1 counters |
+| Arni, Renowned Champion | 3 R | Trample; grows by the power of each creature that enters |
+| Craterclaw Colossus | 4 R R R | Haste artifact finisher; trample plus +X/+0 per artifact |
+| Curse-Marred Demon | 2 R R | 4/4 flier that tutors and discards at random |
+| Konstrari Charm | R G | Six damage to a flier, two counters and trample, or three colorless mana |
+| Multiply by Zero | 1 B | Answers a large creature for two mana |
+| Lich's Relic | B | Two mana destroys a creature or planeswalker; the Equipment also adds +2/+1 |
+
+### Lands as engines
+
+| Land | Count | What it does here |
+|---|---|---|
+| Rockfall Vale | 4 | Red-green dual that enters untapped from turn two |
+| Haunted Ridge | 4 | Black-red dual that enters untapped from turn two |
+| Hexhaven Dueling Arena | 2 | {2}, {T}: a creature that attacked this turn becomes prepared; the second Soul Tether in a turn |
+| Hall of Echoes | 2 | {5}: becomes a copy of a creature you control; copies a Dragon or Craterclaw Colossus |
+| Forest, Mountain, Swamp | 11 | Colored sources for the Jund split |
+
+### Curve and mana
+
+| Mana value | Cards | Count |
+|---|---|---|
+| 1 | Heartwood Crafter, Pompous Battlemage, Stingerquill Voxmancer, Lich's Relic | 13 |
+| 2 | Konstrari Improviser, Konstrari Charm, Multiply by Zero | 7 |
+| 3 | Woodwork Prodigy, Codie, Tenured Tethermage | 7 |
+| 4 | Aerid Konstrari, Arni, Curse-Marred Demon | 5 |
+| 5 | Draconic Visitor | 3 |
+| 7 | Craterclaw Colossus | 2 |
+
+Twenty-three lands: ten green sources, eleven red sources and seven black sources, counting the duals on both sides. The deck plays thirteen one-mana cards, so the black splash is deliberately shallow — black appears on three cards total, and Stingerquill Voxmancer can always be cast for red.
+
+## Gameplay strategy
+
+### Early game
+
+Lead with the one-drop that survives. Heartwood Crafter is the default: it blocks, it taps for colorless mana, and its Soul Tether copy is the deck's engine. Against red decks the 1/2 Voxmancer is the better blocker, and its upkeep re-prepare means the ping is free. Do not trade prepared creatures for nothing; an unprepared 1/1 that will re-arm is worth more than a removal spell's target.
+
+### Mid game
+
+Codie plus two prepared creatures is the strongest three-mana play in the deck. From that point every prepared spell is copied, so Soul Tether produces two Heartwood tokens for one card and Improvised Act draws two. Once Draconic Visitor lands, those two Heartwood tokens are two Dragons, and the board is usually decided.
+
+### The combo turn
+
+The sequence that ends games: upkeep, Woodwork Prodigy and Stingerquill Voxmancer become prepared. Cast Soul Tether from the Prodigy, hold priority on nothing, let Codie copy it — two Heartwood tokens, which the Visitor replaces with two 5/5 Dragons. Attack with the prepared bodies, then activate Hexhaven Dueling Arena for {2} on the attacker that connected, and cast the second Soul Tether in the second main phase. That is four Dragons across two turns off one creature.
+
+### Win condition 2
+
+Without the Visitor the deck still wins with artifacts. Aerid Konstrari and Tenured Tethermage add Heartwood tokens, Craterclaw Colossus enters with haste and turns each artifact into trample damage, and Arni grows with every Dragon that comes down. Hall of Echoes is the spare copy: {5} makes the land a copy of the Colossus or a Dragon, and the legend rule does not apply to your permanents that turn, so a second copy of a legendary creature stays on the board.
+
+### Mulligan guide
+
+Keep any hand with one prepared one-drop, two lands and a third land or a two-mana play. Keep Codie hands with at least two prepared creatures already in hand. Ship hands that have Draconic Visitor but no Soul Tether creature — the Visitor is a 5/5 flier on its own, but the deck needs the token loop to race. One-land hands with Heartwood Crafter are acceptable only on the draw with a second one-drop.
+
+### Key interactions
+
+- Casting a prepared spell unprepares the creature; Woodwork Prodigy and Stingerquill Voxmancer re-prepare at the next upkeep, Hexhaven Dueling Arena re-prepares immediately for {2}.
+- Codie copies the prepared spell as it is cast, so the copy resolves first and the original still unprepares the creature once.
+- Draconic Visitor's replacement applies to every artifact token, including the two from Tenured Tethermage and the Heartwood from Aerid Konstrari.
+- Heartwood Crafter's mana can only be spent on things other than spells from hand, which means activated abilities and prepared-spell copies — it does not cast Soul Tether.
+- Hall of Echoes keeps the land type; it can still tap for {C} the turn it does not copy.
+
+### Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Block with Voxmancer and Crafter, side in the cheap removal, race only with a Visitor draw |
+| Control | Hold Codie until you can protect it, deploy one threat at a time, and use Hall of Echoes as a threat that dodges sorcery-speed sweepers |
+| Midrange | Go wide with Heartwood before their bigger creatures land; Craterclaw Colossus trades up and tramples over |
+| Other combo | Konstrari Charm's six damage and Multiply by Zero are the interaction; the deck is faster than most five-mana engines |
+
+## Deck list (Arena import)
+
+```
+Wyrmtether Rehearsal
+Deck
+4 Heartwood Crafter
+3 Konstrari Improviser
+4 Woodwork Prodigy
+4 Pompous Battlemage
+3 Stingerquill Voxmancer
+3 Draconic Visitor
+2 Craterclaw Colossus
+2 Codie, Ravenous Codex
+1 Aerid Konstrari
+1 Tenured Tethermage
+2 Arni, Renowned Champion
+2 Curse-Marred Demon
+2 Konstrari Charm
+2 Multiply by Zero
+2 Lich's Relic
+4 Rockfall Vale
+4 Haunted Ridge
+2 Hexhaven Dueling Arena
+2 Hall of Echoes
+5 Forest
+3 Mountain
+3 Swamp
+```
