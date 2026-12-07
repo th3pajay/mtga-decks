@@ -1,0 +1,156 @@
+---
+title: "Broodstock"
+subtitle: "Sultai Renew and Offspring - exile the graveyard, copy the bodies, cash the Treasures"
+date: "2026-12-07"
+categories: ["combo", "renew", "offspring"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|---|---|
+| Format | Standard |
+| Colors | Sultai - black / green / blue |
+| Archetype | Midrange combo (graveyard exile engine, token copies, +1/+1 counters) |
+| Size | 60 cards, 24 lands |
+| Mechanics | Renew and Offspring |
+| Primary win | Counter-stacked trampling or flying attacker built out of Renewed graveyard cards |
+| Secondary win | Starscape Cleric drain, repeated by lifelink and Food life gain |
+| Nonland curve | 2 ones, 21 twos, 9 threes, 6 fours (average 2.64) |
+
+# Overview
+
+Renew and Offspring look like they belong in different decks. Renew is a graveyard mechanic: pay a cost, exile the card from your graveyard, and put counters or keyword counters on a creature. Offspring is a mana mechanic: pay extra as you cast a creature and get a 1/1 token copy of it. The bridge between them is that the exile happens on your turn, which means cards leaving your graveyard is a repeating, on-demand event that this deck is built to charge rent on twice.
+
+`Insidious Roots` and `Kheru Goldkeeper` are the two cards that make the exile profitable. Roots pays a 0/1 Plant and a +1/+1 counter on every Plant whenever one or more creature cards leave your graveyard, and it also gives every creature token you control "{T}: Add one mana of any color". Goldkeeper pays a Treasure whenever any card leaves your graveyard during your turn. So each Renew activation turns a dead card into a Treasure, a Plant, and counters, and each of those pays back the mana you spent.
+
+That is what lets the deck afford Offspring. The Offspring tax is real: `Bushy Bodyguard` with offspring costs {3}{G} for two bodies, `Starscape Cleric` costs {3}{B}{B}. Treasure from Goldkeeper and mana from Plants and `Tender Wildguide` pay it. The tokens those casts create are the bodies for the next round of counters, and they tap for mana themselves under Roots.
+
+The deck does not need to combo off in one turn. It grinds: Renew a few cards, build one attacker past the point where any block is profitable, and let the rest of the board drain with Starscape Clerics.
+
+# Approach
+
+## Game plan in three phases
+
+1. **Turns 1-3, fill the yard and put bodies down.** `Pawpatch Recruit` on one, then `Tender Wildguide`, `Bushy Bodyguard`, or `Starscape Cleric` on two. `Cache Grab` mills four and hands back a permanent, which is the cheapest way to seed Renew targets. Do not trade the early bodies; they are the carriers for counters later.
+2. **Turns 3-5, switch on the engine.** `Insidious Roots` is the priority two-drop after the first creature, followed by `Kheru Goldkeeper` at four. Every Renew activation from here on makes a Treasure and grows Plants. `Lasyd Prowler` on entry mills a card per land you control, which is usually four or five lands in the bin for its own Renew.
+3. **Turns 5+, convert.** Stack counters on one evasive creature with Champion of Dusan, Lasyd Prowler, and Sage of the Fang in that order, then attack. If the ground is stalled, switch to the drain plan: Starscape Clerics plus any lifelink source, including a sacrificed Food.
+
+## Card roles
+
+| Card | Copies | Role |
+|---|---|---|
+| Kheru Goldkeeper | 4 | Engine - 3/3 flying; Treasure on every card leaving your graveyard on your turn; its own Renew adds two +1/+1 and a flying counter |
+| Tender Wildguide | 4 | Enabler - two-mana 2/2, taps for any color, or grows itself; Offspring copies double the mana |
+| Bushy Bodyguard | 3 | Enabler - Offspring body that forages on entry; exiling three cards feeds Roots and Goldkeeper, and two counters land on it |
+| Starscape Cleric | 4 | Payoff and drain - 2/1 flying that cannot block; each life gain pings every opponent for 1, doubled by its Offspring token |
+| Sage of the Fang | 3 | Payoff - ETB counter; Renew adds a counter and then doubles the total |
+| Qarsi Revenant | 2 | Carrier - 3/3 flying deathtouch lifelink; Renew grants all three keyword counters to another creature |
+| Lasyd Prowler | 2 | Enabler and payoff - 5/5 that mills on entry; Renew adds X counters where X is lands in your graveyard |
+| Champion of Dusan | 2 | Carrier - 4/2 trample; Renew adds a +1/+1 counter and a trample counter |
+| Pawpatch Recruit | 2 | Enabler - one-mana 2/1 trample; Offspring makes a second body; grows when opponents target your creatures |
+| Alchemist's Assistant | 1 | Lifelink source - Renew adds a lifelink counter, which turns any attacker into a drain trigger |
+| Cache Grab | 3 | Fuel - mill four, return a permanent, and make a Food if a Squirrel is involved |
+| Insidious Roots | 2 | Engine - Plants and counters on every creature card leaving your graveyard; all your tokens tap for any color |
+| Squirming Emergence | 2 | Recursion - returns a nonland permanent with mana value at or below the number of permanent cards in your graveyard |
+| Bitter Triumph | 2 | Interaction - destroy a creature or planeswalker for a discarded card or 3 life |
+
+## Lands as engines
+
+| Land | Copies | What it does for the combo |
+|---|---|---|
+| Restless Cottage | 4 | Win condition land - animates as a 4/4 for {2}{B}{G}; every attack makes a Food and exiles a card from a graveyard, which is a Goldkeeper Treasure and forage fuel |
+| Wastewood Verge | 4 | Green, or black once you control a Swamp or Forest |
+| Gloomlake Verge | 4 | Blue, or black once you control an Island or Swamp |
+| Willowrush Verge | 3 | Blue, or green once you control a Forest or Island |
+| Forest / Island / Swamp | 3 each | Basic sources for the verge conditions and the early double pips |
+
+## Curve and mana
+
+Twenty-one of the thirty-six nonland cards cost two. That is the point of the deck: the whole enabler suite, both engines, and the cheapest removal all sit at two, so a three-land hand functions and a fourth land is upside rather than a requirement. Nine cards cost three, six cost four, and nothing costs more than four. Average nonland mana value is 2.64.
+
+Colored sources are fifteen black, fourteen green, and ten blue. Black is the deepest because the drain plan and Bitter Triumph need it early. Green is the second because every Renew carrier except Qarsi Revenant wants green. Blue is deliberately thin at ten sources: `Kheru Goldkeeper` is the only blue card in the deck, and it is a single pip on a four-drop, so the blue base only has to be functional by turn four.
+
+Only two cards ask for a double pip: `Qarsi Revenant` at {1}{B}{B} and `Lasyd Prowler` at {2}{G}{G}. Everything else is a single colored pip. The Verge lands are conditional, so the basic count matters: keep hands that can produce a basic Forest, Island, or Swamp early, or accept that a Verge will only make its primary color.
+
+# Gameplay strategy
+
+## Early game
+
+Open with a creature, not with a mill spell. `Pawpatch Recruit` is the best one because trample matters later. On two, `Tender Wildguide` fixes every color and can grow itself with spare taps.
+
+`Cache Grab` is the card that makes the rest of the deck work. Cast it on turn two or three when you have nothing better, take the best permanent out of the four, and put the rest in the graveyard. That is one card and four Renew bodies for two mana. If you already have a Squirrel from `Bushy Bodyguard`, Cache Grab also makes a Food, which is forage fuel.
+
+Against aggro, `Bitter Triumph` is the cheap answer; pay the 3 life rather than discarding a Renew card you still need.
+
+## Mid game and the combo turn
+
+The counter turn is the turn you have three or more Renew cards in the graveyard and eight or so mana available, usually turn five or six with a Treasure or two.
+
+1. Choose the carrier. `Qarsi Revenant` is the default because flying, deathtouch, and lifelink are already printed on it. A Starscape Cleric token also works if you need the drain.
+2. Activate `Champion of Dusan` for {1}{G}: one +1/+1 counter and a trample counter.
+3. Activate `Lasyd Prowler` for {1}{G}: X +1/+1 counters, where X is the number of land cards in your graveyard. With Prowler's own entry mill plus a Cache Grab, X is commonly four to seven.
+4. Activate `Sage of the Fang` for {3}{G}: one more counter, then double the total. Order matters - the doubling is last, so every counter added earlier is doubled.
+
+A 3/3 Qarsi Revenant that takes a Champion counter, five Prowler counters, and a Sage activation ends up with fourteen +1/+1 counters before the keyword counters. Each activation also made a Treasure through Goldkeeper and a Plant through Roots, so the chain largely pays for itself.
+
+Sage of the Fang's Renew doubles only +1/+1 counters. Ability counters - trample, flying, deathtouch, lifelink - are not doubled, which is why they go on before the doubling step if you care about the size of the total rather than the keywords.
+
+## Win condition 2
+
+`Starscape Cleric` drains one life from each opponent every time you gain life. It cannot block, and neither can its Offspring token, so both are attackers, not blockers.
+
+Every lifelink source is a drain trigger. `Qarsi Revenant` attacks for 3 and drains 3 per Cleric. `Alchemist's Assistant` renews a lifelink counter onto any attacker, Plant included. `Restless Cottage` attack triggers make a Food, and sacrificing that Food for its own "{2}, {T}, Sacrifice this artifact: You gain 3 life" ability drains another 3 per Cleric without attacking at all.
+
+Two Clerics plus one lifelink attack is six points of drain per combat, and the plan does not care about board wipes.
+
+## Mulligan guide
+
+Keep two or three lands with at least one green source, one two-mana creature, and one of `Insidious Roots`, `Kheru Goldkeeper`, or `Sage of the Fang`. A hand with only Renew cards and no way to put creatures in the graveyard is a mulligan; the deck needs fuel before it needs payoffs. One-land hands are only keepable with `Tender Wildguide` or `Pawpatch Recruit` plus a second land on top. Do not keep a hand that needs {1}{B}{B} on turn three without a Swamp or Gloomlake Verge.
+
+## Key interactions and edge cases
+
+- Renew says "Activate only as a sorcery" and Goldkeeper's Treasure trigger is restricted to your turn, so plan Renew chains for your own main phase.
+- `Insidious Roots` triggers on creature cards leaving the graveyard, not on any card. Exiling a land with `Restless Cottage` makes a Treasure through Goldkeeper but no Plant.
+- `Bushy Bodyguard` can forage by sacrificing a Food instead of exiling three cards. That is usually better when the graveyard is thin, because the three cards are the resource the rest of the deck runs on.
+- `Squirming Emergence` counts permanent cards in your graveyard, not all cards. Renew exiles shrink that count, so cast it before a big Renew chain, not after.
+- `Restless Cottage` exiling a card from a graveyard can target your own graveyard, which triggers Goldkeeper and Roots in the same attack step.
+
+## Matchups
+
+**Aggro.** The deck's early blockers are 2/1s and 2/2s, which is not enough against a fast start. Use `Bitter Triumph` on the first real threat, block with Bushy Bodyguard after it forages, and race with the drain plan. Restless Cottage is a real blocker from four mana.
+
+**Control.** Renew is resilient because it works from the graveyard, which is the one zone most sweepers do not touch. Hold `Insidious Roots` until after the first sweeper if you can, and keep a Renew card in hand rather than in the yard. Starscape Cleric drain is the win that does not require a creature to survive a turn.
+
+**Midrange.** The deck's best matchup. The counter chain outclasses any single fair creature, and Restless Cottage plus Food grinds through blockers. Save `Sage of the Fang` for the turn you can also activate Prowler.
+
+{{< pagebreak >}}
+
+# Deck list (Arena import)
+
+```
+Broodstock
+Deck
+4 Kheru Goldkeeper
+4 Tender Wildguide
+3 Bushy Bodyguard
+4 Starscape Cleric
+3 Sage of the Fang
+2 Qarsi Revenant
+2 Lasyd Prowler
+2 Champion of Dusan
+2 Pawpatch Recruit
+1 Alchemist's Assistant
+3 Cache Grab
+2 Insidious Roots
+2 Squirming Emergence
+2 Bitter Triumph
+4 Restless Cottage
+4 Wastewood Verge
+4 Gloomlake Verge
+3 Willowrush Verge
+3 Forest
+3 Island
+3 Swamp
+```

@@ -2,7 +2,6 @@
 title: "Today's Decks"
 ---
 
-Deck guides published **2026-12-06**:
+Deck guides published **2026-12-07**:
 
-- **[Now You Don't](decks/2026-12-06-now-you-don-t.html)** — Golgari (black / green) Disappear sacrifice engine  `combo` `Disappear`
-- **[Loyalty Dividend](decks/2026-12-06-loyalty-dividend.html)** — Esper (white / blue / black) Empower planeswalker combo — Reality Fracture set deck  `reality-fracture` `empower`
+- **[Broodstock](decks/2026-12-07-broodstock.html)** — Sultai Renew and Offspring - exile the graveyard, copy the bodies, cash the Treasures  `combo` `renew` `offspring`
