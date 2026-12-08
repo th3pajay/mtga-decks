@@ -1,0 +1,161 @@
+---
+title: "Muster Cadence"
+subtitle: "Jeskai recruit and prowess — a spell-thrift token engine"
+date: "2026-12-08"
+categories: ["combo", "recruit", "prowess"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|---|---|
+| Format | Standard (curated pool) |
+| Colors | Jeskai — white / blue / red |
+| Archetype | Spells tempo-combo (Recruit tokens + Prowess) |
+| Size | 60 cards, 23 lands |
+| Core engine | Recruit looters turning spare spells into Human Soldiers, plus Prowess threats |
+| Primary win | Bria, Riptide Rogue mass-prowess alpha strike with an unblockable attacker |
+| Secondary win | Recruit Soldier swarm under Bard's Company and Warleader's Call |
+| Nonland curve | 4 one-drops, 22 twos, 8 threes, 3 fours (average 2.27) |
+
+# Overview
+
+Recruit reads: draw a card, then discard a card. If you discarded a nonland card, create a 1/1 white Human Soldier. Prowess reads: this creature gets +1/+1 until end of turn whenever you cast a noncreature spell.
+
+Those two sentences are the same demand from opposite directions. Recruit pays you for holding spare noncreature cards and throwing one away. Prowess pays you for casting them. Muster Cadence is built so that a single cheap instant does all of it at once: it pumps every prowess body, it is the card you pitch to a Recruit trigger, and under Bria it makes a threat unblockable. The deck plays 37 nonland cards against 23 lands, so a Recruit trigger almost always has a nonland card to discard.
+
+The recruiters are spread across the curve on purpose. Patient Instructor recruits on entry, so it is a two-for-one on turn three: a 2/2 with vigilance plus a Soldier and a fresh card. Great Gilded Boat recruits every time you attack, which makes it the repeatable engine rather than a one-shot. The Queen of Dale recruits off the opponent's first noncreature spell each turn, punishing cantrip-heavy opponents with free Soldiers. Bard's Company is both a recruiter and the anthem that turns the Soldier tokens into real attackers.
+
+The payoff half is the prowess package. Bria, Riptide Rogue grants prowess to every other creature, so the 1/1 Soldiers made this turn are pumped by the spells you cast after them, and her second clause turns any one attacker unblockable for the turn. Bard's Company and Warleader's Call add +1/+1 to the whole board; Warleader's Call also drains one life per creature that enters, which converts each Recruit trigger into reach. Stormcatch Mentor makes instants and sorceries cost {1} less, which is what lets the deck cast two or three spells in a single combat step.
+
+The mana is Jeskai only. Six shock lands and four Restless Spire carry the early turns; the two Restless Anchorage and the singleton Rogue's Passage are the lands that actually win games.
+
+# Approach
+
+## Game plan in three phases
+
+1. **Deploy cheap threats (turns 1–3).** Opt on one, then Stormcatch Mentor, Kitsa, Agent of Atlas or Emberheart Challenger on two. Patient Instructor on three recruits, immediately digging for the next land or engine piece.
+2. **Build the token engine (turns 3–5).** Land Bard's Company or Great Gilded Boat and start attacking every turn. Attacking is the engine: Boat recruits on attack, Bard's Company recruits on entry and on attack, and every Soldier made is another body for the anthems. Warleader's Call converts each of those tokens into a point of damage.
+3. **Close with prowess (turns 5–7).** With Bria down, hold spells until combat. Cast the cheapest spell first to pump, use Bria's trigger to make the largest attacker unblockable, then cast the rest of the hand for extra power. Two or three spells is usually four to six extra damage per creature, which ends the game even through a stalled board.
+
+## Why these cards
+
+| Card | Copies | Role |
+|---|---|---|
+| Stormcatch Mentor | 4 | Engine — haste prowess body; reduces instant and sorcery costs by {1}, enabling multi-spell turns |
+| Kitsa, Otterball Elite | 4 | Engine — vigilance prowess body with a free loot every turn; copies a spell once power is 3 or more |
+| Patient Instructor | 4 | Engine — Recruit on entry; 2/2 vigilance that replaces itself with a Soldier and a card |
+| Great Gilded Boat | 2 | Engine — 4/4 Vehicle, Crew 2, Recruit on every attack; the repeatable token source |
+| The Queen of Dale | 2 | Engine — Recruit off the opponent's first noncreature spell each turn |
+| Bard's Company | 1 | Engine and payoff — anthem for the token board, Recruit on entry and on attack, flash with a Human out |
+| Bria, Riptide Rogue | 2 | Payoff — grants prowess to the whole board and makes a creature unblockable each spell |
+| Agent of Atlas | 1 | Early prowess body, 2/2 for two |
+| Emberheart Challenger | 1 | Early prowess body with haste; Valiant exiles a card when targeted |
+| Opt | 4 | Cheap spell — triggers prowess and Recruit, fixes the next draw |
+| Lightning Strike | 4 | Cheap spell and removal — three damage, clears blockers or finishes |
+| Slick Sequence | 4 | Cheap spell — two damage, and draws a card if it is not your first spell of the turn |
+| Lightning Helix | 2 | Cheap spell and removal — three damage, three life, races well |
+| Warleader's Call | 2 | Payoff — team-wide +1/+1 and one damage to each opponent per creature entering |
+
+## Lands as engines
+
+| Land | What it does for the combo |
+|---|---|
+| Restless Spire | The primary manland: {U}{R} turns it into a 2/1 Elemental with first strike on your turn, and it scries 1 whenever it attacks. It is a prowess target and a Recruit-era attacker that dodges sorcery-speed removal |
+| Restless Anchorage | {1}{W}{U} turns it into a 2/3 flying Bird, and it makes a Map token whenever it attacks. The Map is a nonland card, so it is a clean discard for the next Recruit trigger |
+| Rogue's Passage | {4}, {T}: target creature can't be blocked. This is the land that lets a single enormous prowess attacker or a pumped Soldier token connect for lethal |
+| Sacred Foundry, Hallowed Fountain, Steam Vents | Untapped tri-color fixing for two life; the deck needs white on turn three and red on turn two |
+| Plains, Island | Basics for the fetch-light mana base; the deck only needs one of each in most openers |
+
+## Curve and mana
+
+The nonland curve is deliberately compressed: four one-drops, twenty-two two-drops, eight three-drops and three four-drops, for an average mana value of 2.27. Twenty-three lands is one more than a deck this low usually wants, and that is intentional. Beyond Opt and Kitsa the deck has no card selection and no mana sinks, so hitting four lands on time matters more than trimming; the gate check confirms 0.593 probability of four lands by turn four.
+
+Color requirements are light: no card in the deck has two pips of the same color, and the heaviest requirement is a single white plus a single blue in Bard's Company. Seventeen of the twenty-three lands produce two of the deck's colors.
+
+# Gameplay strategy
+
+## Early game
+
+Lead on Opt if you have it, otherwise play the cheapest prowess body. Kitsa is the best turn-two play when you expect a long game, because her free loot every turn is a Recruit trigger without needing a Recruit card. Stormcatch Mentor is the best turn-two play when you are holding two or more cheap spells, because the cost reduction is what turns a two-spell turn into a four-spell turn later.
+
+Do not crack Opt for a land you do not need. The deck wins on card quality, and Opt is also a discard for Recruit later.
+
+## Mid game and the combo turn
+
+The deck's "combo turn" is not infinite. It is a single combat step where the number of spells cast exceeds the opponent's ability to block.
+
+1. Attack with everything except the creature you intend to make unblockable.
+2. Before blockers, cast your cheapest spell. Every prowess creature gets +1/+1, and Bria's trigger makes the chosen attacker unblockable.
+3. Continue casting in ascending cost order. Slick Sequence draws a card if it is not your first spell, which usually finds another spell.
+4. Let the unblockable attacker through, and use Rogue's Passage on any second attacker that would otherwise be chump-blocked.
+
+With Bria, Warleader's Call and Bard's Company all on the board, each Soldier token is a 3/3 with prowess, so three spells makes the team +6/+6 on the swing. That is the deck's ceiling and it usually ends the game from sixteen life.
+
+## Win condition 2
+
+The second win condition does not need Bria. Recruit tokens plus Warleader's Call is a drain engine: every Soldier entering deals one damage to each opponent, and every Soldier is a 1/1 that Bard's Company turns into a 2/2. Six tokens over two turns is six damage on top of the attack, which closes games where the opponent has stabilised the ground. Restless Spire and Restless Anchorage attack through that same board, so the "second" win is really a manland-and-token grind rather than a separate combo.
+
+## Mulligan guide
+
+- Keep any hand with two lands, a one-drop or two-drop threat and at least two cheap spells.
+- Keep one-land hands only with Opt and a two-drop.
+- Ship hands with four or more lands, or hands with no prowess creature.
+- A hand of Patient Instructor plus two spells is a keep: Instructor replaces itself and starts the engine on turn three.
+
+## Key interactions and edge cases
+
+- **Recruit needs a nonland discard.** If your hand is all lands, Recruit does nothing beyond looting. Do not fire a Recruit trigger with an empty hand and no nonland card to pitch if you can avoid it; holding one spell back is usually correct.
+- **Bria's unblockable trigger resolves before blockers.** Cast the spell in the declare attackers step so the trigger is on the stack before your opponent chooses blocks.
+- **Bard's Company has flash with a Human.** Patient Instructor, The Queen of Dale, Bria (Rogue, not Human) — the reliable Human bodies are Instructor and Queen, so hold Bard's Company for a turn where one of them is already on the board.
+- **Kitsa's copy ability needs power 3.** Prowess triggers make her a 1/3 into a 2/3 or 3/3 during your spell chain, so the copy is live on a double-spell turn.
+- **Great Gilded Boat is not a creature until crewed.** Crew 2 with a Soldier token and a prowess body, and remember the Boat recruits on attack even if it is the only attacker.
+- **Restless Spire enters tapped.** Sequence it as a tapland on turn one or two, not as the land you need for a turn-three play.
+- **Warleader's Call triggers on tokens.** Every Recruit Soldier pings for one, so a Recruit chain on the opponent's end step is also reach.
+
+## Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Race with Lightning Helix and Lightning Strike; Warleader's Call plus tokens blocks well |
+| Midrange | Grind with Recruit card selection and Kitsa; hold Bria for a three-spell turn. Rogue's Passage breaks stalls |
+| Control | Do not overextend into sweepers. Land one threat plus Bard's Company and keep two spells for the prowess turn |
+| Combo | Burn goes upstairs; the clock is turn five to seven, so use Bria's unblockable to force damage past blockers |
+
+# Iterations
+
+| Round | Change | Metrics |
+|---|---|---|
+| v1 | First pass, 61 cards (count error) | sim 50.7, synergy 71.7, T4 0.585, four lands 0.596 |
+| v2 | Cut Rally the Monastery, two Spell Pierce, Sound the Trumpets; added two Emberheart Challenger, fourth Slick Sequence | sim 58.3, synergy 71.8, T4 0.584, four lands 0.587 |
+| v3 | Two of the small prowess slots into two Great Gilded Boat for a repeatable attack recruit | sim 61.7, synergy 71.5, T4 0.591, four lands 0.593 |
+
+# Deck list (Arena import)
+
+```
+Muster Cadence
+Deck
+4 Stormcatch Mentor
+4 Kitsa, Otterball Elite
+4 Patient Instructor
+1 Agent of Atlas
+1 Emberheart Challenger
+2 Great Gilded Boat
+2 The Queen of Dale
+1 Bard's Company
+2 Bria, Riptide Rogue
+4 Opt
+4 Lightning Strike
+4 Slick Sequence
+2 Lightning Helix
+2 Warleader's Call
+4 Sacred Foundry
+4 Hallowed Fountain
+3 Steam Vents
+4 Restless Spire
+2 Restless Anchorage
+1 Rogue's Passage
+3 Plains
+2 Island
+```

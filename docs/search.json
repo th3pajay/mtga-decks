@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Today’s Decks",
     "section": "",
-    "text": "Deck guides published 2026-12-07:\n\nWyrmtether Rehearsal — Jund (black-red-green) — prepared spells into Dragon tokens reality-fracture prepared\nBroodstock — Sultai Renew and Offspring - exile the graveyard, copy the bodies, cash the Treasures combo renew offspring"
+    "text": "Deck guides published 2026-12-08:\n\nMuster Cadence — Jeskai recruit and prowess — a spell-thrift token engine combo recruit prowess"
   },
   {
     "objectID": "decks/2026-10-18-fathom-ledger.html",
@@ -8008,949 +8008,165 @@
     "text": "Matchups\n\nAggro: the deck’s cheap interaction is thin, so race with lifelink. Valgavoth ends aggro races on its own because every attack gains 9. Bitter Triumph on their best attacker plus Umbral Collar Zealot blockers is usually enough to reach turn five.\nControl: Matoya is the whole matchup. Play it before the Demon, force them to answer the draw engine, and let Joo Dee and Zealot grind out card advantage. Rogue's Passage beats their blockers.\nMidrange: the reanimation line is faster than their curve. Restless Reef trades with anything on the ground and the 9/9 flier ignores their board.\nCombo: no counterspells in the main deck, so the plan is speed: Zombify on turn four with the Demon plus Rogue's Passage the following turn is the fastest clock available."
   },
   {
-    "objectID": "decks/2026-11-26-codicil.html",
-    "href": "decks/2026-11-26-codicil.html",
-    "title": "Codicil",
+    "objectID": "decks/2026-12-08-muster-cadence.html",
+    "href": "decks/2026-12-08-muster-cadence.html",
+    "title": "Muster Cadence",
     "section": "",
-    "text": "Property\nValue\n\n\n\n\nFormat\nStandard (Reality Fracture build)\n\n\nColors\nWhite, Blue, Black\n\n\nArchetype\nSurveil and graveyard value, midrange combo\n\n\nSize\n60 cards\n\n\nPrimary win\nCounter and token swarm: Diviner of Victory and Denzilore Fatehold grow with every surveil while Saheeli, Consul of Oversight and Proft, Consulting Detective convert the same triggers into bodies and cards\n\n\nSecondary win\nReturn to the Light Realms returns every nonland permanent in the graveyard to the battlefield in one turn\n\n\n\nReality Fracture is Standard-legal, but the set still carries no arena_id in the card data. The import list below becomes playable on Arena once the set is enabled there."
+    "text": "Attribute\nValue\n\n\n\n\nFormat\nStandard (curated pool)\n\n\nColors\nJeskai — white / blue / red\n\n\nArchetype\nSpells tempo-combo (Recruit tokens + Prowess)\n\n\nSize\n60 cards, 23 lands\n\n\nCore engine\nRecruit looters turning spare spells into Human Soldiers, plus Prowess threats\n\n\nPrimary win\nBria, Riptide Rogue mass-prowess alpha strike with an unblockable attacker\n\n\nSecondary win\nRecruit Soldier swarm under Bard’s Company and Warleader’s Call\n\n\nNonland curve\n4 one-drops, 22 twos, 8 threes, 3 fours (average 2.27)"
   },
   {
-    "objectID": "decks/2026-11-26-codicil.html#game-plan-phases",
-    "href": "decks/2026-11-26-codicil.html#game-plan-phases",
-    "title": "Codicil",
-    "section": "Game plan phases",
-    "text": "Game plan phases\n\nTurns one and two: land a one-drop engine piece (Diviner of Victory or Dark Matter Manipulator) and follow with Proctor of Potential. Prefer surveil lands when the hand already has a turn-one play, since Meticulous Archive, Undercity Sewers and Shadowy Backstreet all enter tapped.\nTurns three and four: resolve Denzilore Fatehold or a flashed-in copy at end of turn, then chain creatures and cheap surveil spells. Generous Revival returns a Diviner or a Manipulator with an extra counter and is itself a graveyard card for the finish.\nTurns five and later: Saheeli turns each turn’s surveil into a Thopter, Proft converts triggers into cards, and the board attacks. Keep the graveyard count climbing toward fifteen or more nonland permanents.\nFinish: Return to the Light Realms for the mass reload, or grind out with Restless Reef plus the counter team when the reload is answered."
+    "objectID": "decks/2026-12-08-muster-cadence.html#game-plan-in-three-phases",
+    "href": "decks/2026-12-08-muster-cadence.html#game-plan-in-three-phases",
+    "title": "Muster Cadence",
+    "section": "Game plan in three phases",
+    "text": "Game plan in three phases\n\nDeploy cheap threats (turns 1–3). Opt on one, then Stormcatch Mentor, Kitsa, Agent of Atlas or Emberheart Challenger on two. Patient Instructor on three recruits, immediately digging for the next land or engine piece.\nBuild the token engine (turns 3–5). Land Bard’s Company or Great Gilded Boat and start attacking every turn. Attacking is the engine: Boat recruits on attack, Bard’s Company recruits on entry and on attack, and every Soldier made is another body for the anthems. Warleader’s Call converts each of those tokens into a point of damage.\nClose with prowess (turns 5–7). With Bria down, hold spells until combat. Cast the cheapest spell first to pump, use Bria’s trigger to make the largest attacker unblockable, then cast the rest of the hand for extra power. Two or three spells is usually four to six extra damage per creature, which ends the game even through a stalled board."
   },
   {
-    "objectID": "decks/2026-11-26-codicil.html#card-roles",
-    "href": "decks/2026-11-26-codicil.html#card-roles",
-    "title": "Codicil",
-    "section": "Card roles",
-    "text": "Card roles\n\n\n\n\n\n\n\n\nCard\nCost\nRole\n\n\n\n\nDiviner of Victory\n{U}\nPrepared one-drop; +1/+1 on every scry or surveil. Its spell Unwind History bounces a small creature and surveils 1\n\n\nProctor of Potential\n{W}{U}\nEngine; surveil 1 whenever a creature enters. Recurs itself from the graveyard for {W}{U} with a finality counter if you have scried or surveilled this turn\n\n\nDark Matter Manipulator\n{B}\nMills three on entry, then gets +2/+0 for every seven cards in your graveyard\n\n\nSemester Foreseer\n{3}{U}\nEnters prepared and surveils 1. Its spell Peer Review makes a 2/2 Cadet and surveils 1\n\n\nDenzilore Fatehold\n{1}{W}{U}{U}\nFlash flier; a +1/+1 counter on each creature you control per scry or surveil\n\n\nSaheeli, Consul of Oversight\n{3}{W}{W}\nFlying 4/4 that makes a 1/1 Thopter on your first scry or surveil each turn\n\n\nProft, Consulting Detective\n{1}{U}\nPays {2} on any scry or surveil for a counter and a card\n\n\nGallia, Tragic Host\n{1}{B}\nMenace body that returns itself from the graveyard by exiling another creature card\n\n\nGenerous Revival\n{2}{W}\nReanimation for mana value 3 or less with an extra counter, plus flashback {4}{W}\n\n\nRewrite Regrets\n{3}{B}\nReanimation up to mana value 6, and empower Jace 2 makes a Jace token that surveils\n\n\nCruel Calculations\n{2}{U}\nDraws one card per card put into a graveyard from a library this turn, counting your own mill\n\n\nHymn of the Faller\n{1}{B}\nSurveil 1 then draw, with a second card if a permanent left the battlefield\n\n\nBanishing Betrayal\n{1}{U}\nTempo answer that also surveils 1\n\n\nReturn to the Light Realms\n{7}{W}{W}\nSecondary win: every nonland permanent card in your graveyard returns to the battlefield"
+    "objectID": "decks/2026-12-08-muster-cadence.html#why-these-cards",
+    "href": "decks/2026-12-08-muster-cadence.html#why-these-cards",
+    "title": "Muster Cadence",
+    "section": "Why these cards",
+    "text": "Why these cards\n\n\n\n\n\n\n\n\nCard\nCopies\nRole\n\n\n\n\nStormcatch Mentor\n4\nEngine — haste prowess body; reduces instant and sorcery costs by {1}, enabling multi-spell turns\n\n\nKitsa, Otterball Elite\n4\nEngine — vigilance prowess body with a free loot every turn; copies a spell once power is 3 or more\n\n\nPatient Instructor\n4\nEngine — Recruit on entry; 2/2 vigilance that replaces itself with a Soldier and a card\n\n\nGreat Gilded Boat\n2\nEngine — 4/4 Vehicle, Crew 2, Recruit on every attack; the repeatable token source\n\n\nThe Queen of Dale\n2\nEngine — Recruit off the opponent’s first noncreature spell each turn\n\n\nBard’s Company\n1\nEngine and payoff — anthem for the token board, Recruit on entry and on attack, flash with a Human out\n\n\nBria, Riptide Rogue\n2\nPayoff — grants prowess to the whole board and makes a creature unblockable each spell\n\n\nAgent of Atlas\n1\nEarly prowess body, 2/2 for two\n\n\nEmberheart Challenger\n1\nEarly prowess body with haste; Valiant exiles a card when targeted\n\n\nOpt\n4\nCheap spell — triggers prowess and Recruit, fixes the next draw\n\n\nLightning Strike\n4\nCheap spell and removal — three damage, clears blockers or finishes\n\n\nSlick Sequence\n4\nCheap spell — two damage, and draws a card if it is not your first spell of the turn\n\n\nLightning Helix\n2\nCheap spell and removal — three damage, three life, races well\n\n\nWarleader’s Call\n2\nPayoff — team-wide +1/+1 and one damage to each opponent per creature entering"
   },
   {
-    "objectID": "decks/2026-11-26-codicil.html#lands-as-engines",
-    "href": "decks/2026-11-26-codicil.html#lands-as-engines",
-    "title": "Codicil",
+    "objectID": "decks/2026-12-08-muster-cadence.html#lands-as-engines",
+    "href": "decks/2026-12-08-muster-cadence.html#lands-as-engines",
+    "title": "Muster Cadence",
     "section": "Lands as engines",
-    "text": "Lands as engines\n\n\n\n\n\n\n\nLand\nFunction\n\n\n\n\nRestless Reef\nWin-condition land. Attacks as a 4/4 deathtouch Shark and mills four on attack, feeding Manipulator and the reload\n\n\nMeticulous Archive\nBlue and white source that surveils 1 on entry\n\n\nUndercity Sewers\nBlue and black source that surveils 1 on entry\n\n\nShadowy Backstreet\nWhite and black source that surveils 1 on entry\n\n\nWatery Grave, Godless Shrine, Hallowed Fountain\nUntapped three-color fixing for two life\n\n\nIsland, Plains, Swamp\nBasic slots for the one-of white and black requirements"
+    "text": "Lands as engines\n\n\n\n\n\n\n\nLand\nWhat it does for the combo\n\n\n\n\nRestless Spire\nThe primary manland: {U}{R} turns it into a 2/1 Elemental with first strike on your turn, and it scries 1 whenever it attacks. It is a prowess target and a Recruit-era attacker that dodges sorcery-speed removal\n\n\nRestless Anchorage\n{1}{W}{U} turns it into a 2/3 flying Bird, and it makes a Map token whenever it attacks. The Map is a nonland card, so it is a clean discard for the next Recruit trigger\n\n\nRogue’s Passage\n{4}, {T}: target creature can’t be blocked. This is the land that lets a single enormous prowess attacker or a pumped Soldier token connect for lethal\n\n\nSacred Foundry, Hallowed Fountain, Steam Vents\nUntapped tri-color fixing for two life; the deck needs white on turn three and red on turn two\n\n\nPlains, Island\nBasics for the fetch-light mana base; the deck only needs one of each in most openers"
   },
   {
-    "objectID": "decks/2026-11-26-codicil.html#curve-and-mana",
-    "href": "decks/2026-11-26-codicil.html#curve-and-mana",
-    "title": "Codicil",
+    "objectID": "decks/2026-12-08-muster-cadence.html#curve-and-mana",
+    "href": "decks/2026-12-08-muster-cadence.html#curve-and-mana",
+    "title": "Muster Cadence",
     "section": "Curve and mana",
-    "text": "Curve and mana\nThe deck runs 24 lands and 36 nonlands with an average mana value of 2.75. Eight one-drops and eleven two-drops mean the engine starts before most opposing decks can interact profitably.\nOnly one card costs more than five. White is the shallowest color, carried by Godless Shrine, Hallowed Fountain and one Plains; every nonbasic but the basics makes blue or black."
+    "text": "Curve and mana\nThe nonland curve is deliberately compressed: four one-drops, twenty-two two-drops, eight three-drops and three four-drops, for an average mana value of 2.27. Twenty-three lands is one more than a deck this low usually wants, and that is intentional. Beyond Opt and Kitsa the deck has no card selection and no mana sinks, so hitting four lands on time matters more than trimming; the gate check confirms 0.593 probability of four lands by turn four.\nColor requirements are light: no card in the deck has two pips of the same color, and the heaviest requirement is a single white plus a single blue in Bard’s Company. Seventeen of the twenty-three lands produce two of the deck’s colors."
   },
   {
-    "objectID": "decks/2026-11-26-codicil.html#early-game",
-    "href": "decks/2026-11-26-codicil.html#early-game",
-    "title": "Codicil",
+    "objectID": "decks/2026-12-08-muster-cadence.html#early-game",
+    "href": "decks/2026-12-08-muster-cadence.html#early-game",
+    "title": "Muster Cadence",
     "section": "Early game",
-    "text": "Early game\nOpen on a one-drop. Diviner of Victory is the better turn-one play when you have a surveil effect behind it; Dark Matter Manipulator is better when the hand is land-light, because milling three digs toward the fourth land. Turn two is Proctor of Potential whenever possible. Take the surveil taplands only on turns where you already have a one-drop."
+    "text": "Early game\nLead on Opt if you have it, otherwise play the cheapest prowess body. Kitsa is the best turn-two play when you expect a long game, because her free loot every turn is a Recruit trigger without needing a Recruit card. Stormcatch Mentor is the best turn-two play when you are holding two or more cheap spells, because the cost reduction is what turns a two-spell turn into a four-spell turn later.\nDo not crack Opt for a land you do not need. The deck wins on card quality, and Opt is also a discard for Recruit later."
   },
   {
-    "objectID": "decks/2026-11-26-codicil.html#mid-game",
-    "href": "decks/2026-11-26-codicil.html#mid-game",
-    "title": "Codicil",
-    "section": "Mid game",
-    "text": "Mid game\nDenzilore Fatehold is the pivot. Flashing it in at end of turn protects it from sorcery-speed removal and immediately converts the next surveil into a team-wide counter. Once Denzilore is down, every spell in the deck that surveils becomes a combat trick. Saheeli, Consul of Oversight is the follow-up: one Thopter per turn is not spectacular alone, but those Thopters inherit every Denzilore counter and every Diviner pump.\nGenerous Revival is the recursion valve. It brings back Diviner of Victory, Dark Matter Manipulator, Proctor of Potential or Gallia, Tragic Host with a counter, and it is itself a card in the graveyard for the finish. Flashback it later only when the extra body matters more than keeping the card in the yard for Return to the Light Realms."
+    "objectID": "decks/2026-12-08-muster-cadence.html#mid-game-and-the-combo-turn",
+    "href": "decks/2026-12-08-muster-cadence.html#mid-game-and-the-combo-turn",
+    "title": "Muster Cadence",
+    "section": "Mid game and the combo turn",
+    "text": "Mid game and the combo turn\nThe deck’s “combo turn” is not infinite. It is a single combat step where the number of spells cast exceeds the opponent’s ability to block.\n\nAttack with everything except the creature you intend to make unblockable.\nBefore blockers, cast your cheapest spell. Every prowess creature gets +1/+1, and Bria’s trigger makes the chosen attacker unblockable.\nContinue casting in ascending cost order. Slick Sequence draws a card if it is not your first spell, which usually finds another spell.\nLet the unblockable attacker through, and use Rogue’s Passage on any second attacker that would otherwise be chump-blocked.\n\nWith Bria, Warleader’s Call and Bard’s Company all on the board, each Soldier token is a 3/3 with prowess, so three spells makes the team +6/+6 on the swing. That is the deck’s ceiling and it usually ends the game from sixteen life."
   },
   {
-    "objectID": "decks/2026-11-26-codicil.html#the-combo-turn",
-    "href": "decks/2026-11-26-codicil.html#the-combo-turn",
-    "title": "Codicil",
-    "section": "The combo turn",
-    "text": "The combo turn\nThe engine turn is any turn where you stack multiple surveil triggers with Denzilore, Saheeli and Proft on the battlefield:\n\nCast a creature with Proctor of Potential out. Proctor surveils 1 on the new creature’s entry.\nEach surveil is a separate event, so Diviner of Victory pumps, Denzilore adds a counter to every creature, Saheeli makes a Thopter (once), and Proft offers a counter plus a card for {2}.\nRepeat with a second creature, then with Hymn of the Faller or Banishing Betrayal, then with Peer Review from Semester Foreseer.\nAttack with a board that has grown by four to eight counters and one or two Thopters in a single turn.\n\nTrigger Proft last, once you have decided whether the {2} is worth spending."
-  },
-  {
-    "objectID": "decks/2026-11-26-codicil.html#win-condition-two",
-    "href": "decks/2026-11-26-codicil.html#win-condition-two",
-    "title": "Codicil",
-    "section": "Win condition two",
-    "text": "Win condition two\nReturn to the Light Realms costs nine and returns every nonland permanent card from your graveyard to the battlefield. By turn eight a normal game has fifteen or more such cards in the yard, almost all of them creatures with surveil triggers. The turn it resolves, everything re-enters, every Proctor surveils again, and the board is lethal even from an empty battlefield. Rewrite Regrets can pre-load the graveyard with a reanimated Denzilore, and Cruel Calculations refills your hand on the same turn by counting the mill you have done.\nRestless Reef is a real attacker, not a utility land: two copies attack as 4/4 deathtouch Sharks, mill four each attack, and turn on Cruel Calculations for extra cards. Against decks that answer creatures with sorcery-speed sweepers, the Reef plus a reloading graveyard is often the whole game plan."
-  },
-  {
-    "objectID": "decks/2026-11-26-codicil.html#mulligan-guide",
-    "href": "decks/2026-11-26-codicil.html#mulligan-guide",
-    "title": "Codicil",
-    "section": "Mulligan guide",
-    "text": "Mulligan guide\n\nKeep hands with one or two lands that include an untapped blue or black source, a one-drop, and either Proctor of Potential or a two-mana interaction spell.\nKeep any hand with Diviner of Victory plus Proctor of Potential, even on four lands; the engine is that cheap.\nShip hands whose only lands are the three surveil taplands. Curving Meticulous Archive into Undercity Sewers into Shadowy Backstreet loses a full turn against aggro."
-  },
-  {
-    "objectID": "decks/2026-11-26-codicil.html#key-interactions-and-edge-cases",
-    "href": "decks/2026-11-26-codicil.html#key-interactions-and-edge-cases",
-    "title": "Codicil",
-    "section": "Key interactions and edge cases",
-    "text": "Key interactions and edge cases\n\nProctor of Potential returns itself with a finality counter, which exiles it instead of letting it die. Do not recur it on a turn where Generous Revival needs to rebuy it.\nSaheeli triggers only once per turn, so extra surveils make no extra Thopters. Denzilore and Diviner have no limit, so stack surveil events with Denzilore out.\nMill is not surveil. Restless Reef, Dark Matter Manipulator and Cruel Calculations fill the yard but do not trigger Diviner, Denzilore, Saheeli or Proft.\nCruel Calculations counts cards put into a graveyard from a library this turn. Target yourself, count your own mill, and cast it after the Reef has attacked.\nReturn to the Light Realms returns only nonland permanent cards. Lands stay in the graveyard, and opposing graveyards are untouched."
-  },
-  {
-    "objectID": "decks/2026-11-26-codicil.html#matchups",
-    "href": "decks/2026-11-26-codicil.html#matchups",
-    "title": "Codicil",
-    "section": "Matchups",
-    "text": "Matchups\n\n\n\n\n\n\n\nOpponent\nPlan\n\n\n\n\nAggro\nTrade with Banishing Betrayal, block with Proctor, and race with Diviner pumps. Restless Reef blocks as well as attacks\n\n\nControl\nBait sweepers with Thopters and a single Denzilore, then reload with Return to the Light Realms. Proft converts dead surveil triggers into cards\n\n\nRamp and combo\nEight one-drops and eleven two-drops mean pressure starts on turn two. Banishing Betrayal buys a turn against a key permanent\n\n\nMidrange\nGrind with Generous Revival loops and the graveyard reload"
-  },
-  {
-    "objectID": "decks/2026-11-27-undertow-armada.html",
-    "href": "decks/2026-11-27-undertow-armada.html",
-    "title": "Undertow Armada",
-    "section": "",
-    "text": "Attribute\nValue\n\n\n\n\nFormat\nStandard (MTGA)\n\n\nColors\nBlue / Black / Red / Green (four-color, black base)\n\n\nArchetype\nToken-sacrifice combo-midrange (avg spell CMC 2.9)\n\n\nSize\n60 cards, 24 lands\n\n\nPrimary win\nOne Goblin Army token, grown by every Amass trigger, made unblockable by Rogue’s Passage\n\n\nSecondary win\nBloodthirsty Conqueror plus Enduring Tenacity: any life gain loops into infinite opponent life loss\n\n\nLand win con\nRogue’s Passage (unblockable Army); Fabled Passage is also a Disappear trigger, since cracking it is a permanent leaving the battlefield"
-  },
-  {
-    "objectID": "decks/2026-11-27-undertow-armada.html#game-plan-phases",
-    "href": "decks/2026-11-27-undertow-armada.html#game-plan-phases",
-    "title": "Undertow Armada",
-    "section": "Game plan phases",
-    "text": "Game plan phases\n\n\n\n\n\n\n\nPhase\nWhat happens\n\n\n\n\nTurns 1-3\nLand a Goblin: Tidings of War or Flunkies to start the Army, Bothersome Noisemaker to tax every later spell. Rhovanion Rampager or Azog clears the road.\n\n\nTurns 3-5\nBuild the token board: Rat King and Along the Crooked Way turn the graveyard into Rats and counters, Insidious Roots turns recursion into mana Plants. Sacrifice something small every turn to keep Disappear live.\n\n\nTurns 5-7\nConvert: tap the board for Waterbend to cast above curve, suit up the Army, and either push it through Rogue’s Passage or assemble Conqueror plus Tenacity."
-  },
-  {
-    "objectID": "decks/2026-11-27-undertow-armada.html#card-roles",
-    "href": "decks/2026-11-27-undertow-armada.html#card-roles",
-    "title": "Undertow Armada",
-    "section": "Card roles",
-    "text": "Card roles\n\n\n\n\n\n\n\nCard\nRole\n\n\n\n\nBothersome Noisemaker\nTwo-drop engine: Amass 1 on every noncreature spell, and the deck runs eight of them\n\n\nGoblin-town Flunkies\nHaste clock that Amasses 1 on entry\n\n\nTidings of War\nOne-mana Amass 1 early, Amass 3 from the graveyard via Flashback\n\n\nAzog, Moria’s Ruin\nRemoval that Amasses equal to the dead creature’s power; draws a card if you controlled it\n\n\nFearsome Goblin Pair\nAmass 4 on death, so it is happy to be sacrificed\n\n\nAlong the Crooked Way\nRecursion plus Amass 1 whenever a creature card leaves your graveyard; also a Goblin and Orc menace sink\n\n\nRhovanion Rampager\nSacrifice outlet on attack, counters equal to the sacrificed power, and Amass equal to its own power when it dies\n\n\nRat King, Verminister\nDisappear body that makes a Rat every end step; taps three Rats to mass-reanimate\n\n\nFoot Mystic\nDisappear body with lifelink that makes a Ninja when it enters after a permanent left\n\n\nPutrid Pals\nDeathtouch blocker that enters with two counters when Disappear is live\n\n\nLord Dregg, Insect Invader\nFlying Disappear token maker, plus a token-to-card sacrifice outlet\n\n\nWest Wind Avatar\nSeven-mana top end: trample, sac a token or land for 3 life every attack, and draw each end step with Disappear\n\n\nKatara, Bending Prodigy\nWaterbend payoff: counters when tapped, and Waterbend 6 to draw\n\n\nNorth Pole Patrol\nUntaps another permanent, then Waterbend plus tap to lock down an attacker\n\n\nWaterbending Lesson\nDraw three, discarding only if you decline to Waterbend 2\n\n\nRuinous Waterbending\nOne-sided sweep at -2/-2 that gains life per death when Waterbent, which starts the Conqueror chain\n\n\nInsidious Roots\nEvery creature card leaving the graveyard makes a mana Plant and grows the Plants\n\n\nVengeful Bloodwitch\nAristocrat drain on every death, including your own tokens\n\n\nBloodthirsty Conqueror\nHalf of the infinite loop; also a 5/5 flying deathtouch clock\n\n\nEnduring Tenacity\nOther half of the loop; returns as an enchantment when it dies"
-  },
-  {
-    "objectID": "decks/2026-11-27-undertow-armada.html#lands-as-engines",
-    "href": "decks/2026-11-27-undertow-armada.html#lands-as-engines",
-    "title": "Undertow Armada",
-    "section": "Lands as engines",
-    "text": "Lands as engines\n\n\n\n\n\n\n\nLand\nWhat it does\n\n\n\n\nRogue’s Passage\nFour mana and a tap: target creature is unblockable. This is how a 12/12 Army actually kills\n\n\nFabled Passage\nFixes four colors and is itself a permanent leaving the battlefield, so cracking it arms every Disappear trigger\n\n\nOpulent Palace / Wastewood Verge / Temple of Malady\nBlack-green-blue and black-green fixing for the base colors\n\n\nBlood Crypt / Breeding Pool / Watery Grave\nUntapped red, green and blue access on the turns the splash matters"
-  },
-  {
-    "objectID": "decks/2026-11-27-undertow-armada.html#curve-and-mana",
-    "href": "decks/2026-11-27-undertow-armada.html#curve-and-mana",
-    "title": "Undertow Armada",
-    "section": "Curve and mana",
-    "text": "Curve and mana\nTwenty-four lands, thirty-two spells, average spell mana value 2.9. The curve is deliberately bottom-heavy: twenty-seven cards cost three or less, and only two cards cost five or more, both finishers rather than plan. Black is the primary color with twenty-three black or hybrid cards; red is a two-drop splash (Noisemaker, Flunkies, Tidings), blue is a three-drop splash (Katara, North Pole Patrol, Waterbending Lesson), green is the recursion and token color (Roots, Putrid Pals, West Wind Avatar). Because Waterbend converts spare creatures into generic mana, the deck functions on three lands far more often than the four-color frame suggests."
-  },
-  {
-    "objectID": "decks/2026-11-27-undertow-armada.html#early-game",
-    "href": "decks/2026-11-27-undertow-armada.html#early-game",
-    "title": "Undertow Armada",
-    "section": "Early game",
-    "text": "Early game\nLead with the cheapest Army builder. A turn-one Tidings of War is not wasted: it grows the Army, and its Flashback later Amasses 3 for four mana. Bothersome Noisemaker is the better two-drop when your hand holds removal or Waterbend spells, because each one adds a counter. Hold Azog until there is a creature worth killing, since Amass scales with the dead creature’s power."
-  },
-  {
-    "objectID": "decks/2026-11-27-undertow-armada.html#mid-game",
-    "href": "decks/2026-11-27-undertow-armada.html#mid-game",
-    "title": "Undertow Armada",
-    "section": "Mid game",
-    "text": "Mid game\nFrom turn three the plan is to make two permanents leave the battlefield every turn cycle: one sacrificed, one cracked or reanimated. Rhovanion Rampager attacking into a spare Rat or Plant is the cleanest repeatable sacrifice, and it triggers Disappear while growing itself. Rat King converts dead creatures into a Rat per turn, and three Rats later become a full reanimation."
-  },
-  {
-    "objectID": "decks/2026-11-27-undertow-armada.html#the-combo-turn",
-    "href": "decks/2026-11-27-undertow-armada.html#the-combo-turn",
-    "title": "Undertow Armada",
-    "section": "The combo turn",
-    "text": "The combo turn\nThe primary kill is arithmetic, not a loop. Count the Army’s counters, add Rogue’s Passage’s four mana, and attack for the whole total unblocked. Fearsome Goblin Pair dying into Amass 4, Rhovanion Rampager dying into Amass equal to its power, and a flashed-back Tidings for Amass 3 routinely add eight to twelve counters in a single turn. Waterbend those costs by tapping Plants and Rats in your second main phase, after attackers are declared, so the Army stays free to swing."
-  },
-  {
-    "objectID": "decks/2026-11-27-undertow-armada.html#win-condition-2",
-    "href": "decks/2026-11-27-undertow-armada.html#win-condition-2",
-    "title": "Undertow Armada",
+    "objectID": "decks/2026-12-08-muster-cadence.html#win-condition-2",
+    "href": "decks/2026-12-08-muster-cadence.html#win-condition-2",
+    "title": "Muster Cadence",
     "section": "Win condition 2",
-    "text": "Win condition 2\nBloodthirsty Conqueror plus Enduring Tenacity is a closed loop: Tenacity turns any life gain into opponent life loss, Conqueror turns opponent life loss back into your life gain. One point of lifegain is enough to start it, and this deck has many: Foot Mystic connecting, West Wind Avatar sacrificing a token, Ruinous Waterbending’s Waterbent death trigger, or simply a Vengeful Bloodwitch watching a token die. Both pieces are single copies, so treat them as a bonus line rather than a plan; Waterbending Lesson and Tidings of War’s Flashback dig toward them."
+    "text": "Win condition 2\nThe second win condition does not need Bria. Recruit tokens plus Warleader’s Call is a drain engine: every Soldier entering deals one damage to each opponent, and every Soldier is a 1/1 that Bard’s Company turns into a 2/2. Six tokens over two turns is six damage on top of the attack, which closes games where the opponent has stabilised the ground. Restless Spire and Restless Anchorage attack through that same board, so the “second” win is really a manland-and-token grind rather than a separate combo."
   },
   {
-    "objectID": "decks/2026-11-27-undertow-armada.html#mulligan-guide",
-    "href": "decks/2026-11-27-undertow-armada.html#mulligan-guide",
-    "title": "Undertow Armada",
+    "objectID": "decks/2026-12-08-muster-cadence.html#mulligan-guide",
+    "href": "decks/2026-12-08-muster-cadence.html#mulligan-guide",
+    "title": "Muster Cadence",
     "section": "Mulligan guide",
-    "text": "Mulligan guide\nKeep hands with two or three lands that include a black source, one cheap Goblin, and one payoff. A hand of all fixing and no engine is a mulligan even at four colors. Do not keep one-land hands hoping for Waterbend, because there is nothing to tap. Six-card hands are fine when they contain Bothersome Noisemaker plus two lands, since the Noisemaker converts every subsequent spell into counters."
+    "text": "Mulligan guide\n\nKeep any hand with two lands, a one-drop or two-drop threat and at least two cheap spells.\nKeep one-land hands only with Opt and a two-drop.\nShip hands with four or more lands, or hands with no prowess creature.\nA hand of Patient Instructor plus two spells is a keep: Instructor replaces itself and starts the engine on turn three."
   },
   {
-    "objectID": "decks/2026-11-27-undertow-armada.html#key-interactions-and-edge-cases",
-    "href": "decks/2026-11-27-undertow-armada.html#key-interactions-and-edge-cases",
-    "title": "Undertow Armada",
+    "objectID": "decks/2026-12-08-muster-cadence.html#key-interactions-and-edge-cases",
+    "href": "decks/2026-12-08-muster-cadence.html#key-interactions-and-edge-cases",
+    "title": "Muster Cadence",
     "section": "Key interactions and edge cases",
-    "text": "Key interactions and edge cases\n\nDisappear checks the whole turn, not the moment: sacrifice during combat and the trigger still fires at end of turn.\nCracking Fabled Passage, sacrificing a Map or a Food, and West Wind Avatar eating a spare land all count as permanents leaving the battlefield.\nThere is only ever one Army. Extra Amass triggers add counters to it, so never trade it away in combat; if it dies, Rhovanion Rampager’s death trigger is the cheapest way to rebuild.\nWaterbend taps creatures and artifacts for {1} each. Tapping the Army removes it from combat, so pay Waterbend costs in the second main phase.\nAlong the Crooked Way and Insidious Roots trigger on creature cards leaving the graveyard, not on spells. Rat King’s mass reanimation is the biggest single trigger in the deck.\nEnduring Tenacity returns as an enchantment when it dies, so the loop survives one removal spell; exile effects are the real answer.\nKatara only grows if she is tapped at end of turn, so attack or Waterbend with her rather than leaving her back."
+    "text": "Key interactions and edge cases\n\nRecruit needs a nonland discard. If your hand is all lands, Recruit does nothing beyond looting. Do not fire a Recruit trigger with an empty hand and no nonland card to pitch if you can avoid it; holding one spell back is usually correct.\nBria’s unblockable trigger resolves before blockers. Cast the spell in the declare attackers step so the trigger is on the stack before your opponent chooses blocks.\nBard’s Company has flash with a Human. Patient Instructor, The Queen of Dale, Bria (Rogue, not Human) — the reliable Human bodies are Instructor and Queen, so hold Bard’s Company for a turn where one of them is already on the board.\nKitsa’s copy ability needs power 3. Prowess triggers make her a 1/3 into a 2/3 or 3/3 during your spell chain, so the copy is live on a double-spell turn.\nGreat Gilded Boat is not a creature until crewed. Crew 2 with a Soldier token and a prowess body, and remember the Boat recruits on attack even if it is the only attacker.\nRestless Spire enters tapped. Sequence it as a tapland on turn one or two, not as the land you need for a turn-three play.\nWarleader’s Call triggers on tokens. Every Recruit Soldier pings for one, so a Recruit chain on the opponent’s end step is also reach."
   },
   {
-    "objectID": "decks/2026-11-27-undertow-armada.html#matchups",
-    "href": "decks/2026-11-27-undertow-armada.html#matchups",
-    "title": "Undertow Armada",
+    "objectID": "decks/2026-12-08-muster-cadence.html#matchups",
+    "href": "decks/2026-12-08-muster-cadence.html#matchups",
+    "title": "Muster Cadence",
     "section": "Matchups",
-    "text": "Matchups\nAgainst aggro, Putrid Pals and Foot Mystic trade up while Ruinous Waterbending sweeps a board of one- and two-toughness attackers and starts the lifegain chain. Against control, the deck wins through repetition: every countered engine piece is one more card in the graveyard for Rat King, and the Army survives most sweepers because it is a single large token with more than three toughness. Graveyard hate is the difficult axis, since it shuts off Along the Crooked Way, Insidious Roots and Rat King at once, so lean on the Goblin beatdown plan with Fearsome Goblin Pair and West Wind Avatar if that happens. Against combo, the clock is fast enough that Azog and Rhovanion Rampager should be aimed at the opponent’s creatures rather than held for value."
+    "text": "Matchups\n\n\n\n\n\n\n\nOpponent\nPlan\n\n\n\n\nAggro\nRace with Lightning Helix and Lightning Strike; Warleader’s Call plus tokens blocks well\n\n\nMidrange\nGrind with Recruit card selection and Kitsa; hold Bria for a three-spell turn. Rogue’s Passage breaks stalls\n\n\nControl\nDo not overextend into sweepers. Land one threat plus Bard’s Company and keep two spells for the prowess turn\n\n\nCombo\nBurn goes upstairs; the clock is turn five to seven, so use Bria’s unblockable to force damage past blockers"
   },
   {
-    "objectID": "archive.html",
-    "href": "archive.html",
-    "title": "Archive",
+    "objectID": "decks/2026-10-14-loyalty-lattice.html",
+    "href": "decks/2026-10-14-loyalty-lattice.html",
+    "title": "Loyalty Lattice",
     "section": "",
-    "text": "Card pool consumption — cycle started 2026-11-11 · 623 cards locked · Reality Fracture 81/285 remaining\n221 deck guides — newest first. Every daily deck keeps its own permanent page."
+    "text": "Attribute\nValue\n\n\n\n\nFormat\nStandard (Reality Fracture set deck)\n\n\nColors\nBlue / white / black (Esper)\n\n\nArchetype\nPlaneswalker combo — Empower loyalty engine\n\n\nSize\n60 cards, 24 lands\n\n\nFocused mechanic\nEmpower (35 cards in Reality Fracture), the Jace planeswalker token it creates, and loyalty counters\n\n\nPrimary win\nJace, Reality Sculptor’s zero-loyalty ability: with twenty-five or more loyalty counters among Jaces you control, exile all but the bottom card of each opponent’s library and let them deck themselves\n\n\nSecondary win\nSanctum Lurker turns every planeswalker into a “+2: one damage to each opponent and you gain one life” pinger that never dies, and every point of that life gain feeds Way of the Mentor, which puts a loyalty counter on each planeswalker — a board that grows and drains every single turn\n\n\nLand win con\nTheorist’s Sanctum — an Island that enters untapped once you behold a Jace and can pay two plus blue to empower Jace 2, a repeatable loyalty source for the primary win\n\n\nDeck IDs\nMTGADB deck 20 — cohesion 73.9, synergy 73.8, goldfish T4 consistency 0.637"
   },
   {
-    "objectID": "archive.html#section",
-    "href": "archive.html#section",
-    "title": "Archive",
-    "section": "2026-12-07",
-    "text": "2026-12-07\n\nWyrmtether Rehearsal — Jund (black-red-green) — prepared spells into Dragon tokens reality-fracture prepared\nBroodstock — Sultai Renew and Offspring - exile the graveyard, copy the bodies, cash the Treasures combo renew offspring"
+    "objectID": "decks/2026-10-14-loyalty-lattice.html#game-plan-in-three-phases",
+    "href": "decks/2026-10-14-loyalty-lattice.html#game-plan-in-three-phases",
+    "title": "Loyalty Lattice",
+    "section": "Game plan in three phases",
+    "text": "Game plan in three phases\n\nSeed the lattice (turns 1 to 3). One untapped basic, then the cheapest empower effects. Way of the Necromancer on turn two creates a Jace token and puts two counters on it; Theorist's Proxy is a flashed-in 0/3 that empowers Jace 3 and protects the token at instant speed; Ajani Resolute on turn one is a zero ability that gains a life every turn and grows itself off that life. From the moment you control a planeswalker, the Annex lands stop entering tapped, so this phase is also the mana-fixing phase.\nBuild the stack (turns 4 to 6). Sanctum Lurker turns every planeswalker into a pinger and makes them immortal at zero loyalty. Jace's Machinations is the biggest single loyalty swing in the deck — empower Jace 8, plus the ability to activate Jace loyalty abilities on any player’s turn at instant speed. Mindseeker Oculus, Protege's Awakening and Way of the Mind Sculptor each add four, six and five more counters. Way of the Mentor and Way of the Healer are the multipliers: Mentor converts every point of life you gain (and the Lurker gains life on every activation) into a counter on every planeswalker, while Healer gives every planeswalker “[-2]: Create a 2/2 colorless Wizard Soldier token named Cadet. Surveil 1.”\nConvert (turn six plus). With a Jace token carrying twenty-five or more counters, with Jace, Reality Sculptor on the battlefield, activate its zero ability and exile the opponent’s library down to one card. From there the opponent draws their last card and loses on the following draw step. If the Sculptor is not there yet, the Lurker board is already winning: each planeswalker pings for one and gains a life every turn, Cadets and Illusions attack, and The Theorist, Jace Beleren draws you an extra card on each opponent’s draw step while you find the kill."
   },
   {
-    "objectID": "archive.html#section-1",
-    "href": "archive.html#section-1",
-    "title": "Archive",
-    "section": "2026-12-06",
-    "text": "2026-12-06\n\nNow You Don’t — Golgari (black / green) Disappear sacrifice engine combo Disappear\nLoyalty Dividend — Esper (white / blue / black) Empower planeswalker combo — Reality Fracture set deck reality-fracture empower"
+    "objectID": "decks/2026-10-14-loyalty-lattice.html#card-roles",
+    "href": "decks/2026-10-14-loyalty-lattice.html#card-roles",
+    "title": "Loyalty Lattice",
+    "section": "Card roles",
+    "text": "Card roles\n\n\n\n\n\n\n\n\nCard\nCopies\nRole\n\n\n\n\nSanctum Lurker\n4\nLinchpin — 3/2 for three that empowers Jace 1 on entry, then keeps every planeswalker alive at zero loyalty and gives them all a “+2: deal 1 damage to each opponent and you gain 1 life” ability\n\n\nThe Theorist, Jace Beleren\n3\nEngine and Jace — draws a card at the beginning of each opponent’s draw step, makes 1/1 Illusion tokens with its plus ability, and its ultimate dumps the hand onto the whole board as +1/+1 counters\n\n\nJace, Reality Sculptor\n2\nWin condition — its plus ability empowers Jace X where X is your Island count, its minus three softens attackers, and its zero ability exiles all but the bottom card of each opponent’s library at twenty-five loyalty\n\n\nAjani Resolute\n2\nEngine — two-mana planeswalker whose zero ability gains a life, which grows Ajani itself and every other planeswalker with Way of the Mentor out; also a source of 2/2 Cat Soldier tokens later\n\n\nLiliana the Faultless\n2\nEngine — one-mana 1/1 that gains a life every time another creature or planeswalker enters, which every empower spell triggers\n\n\nMindseeker Oculus\n2\nEnabler — three-mana 2/1 that empowers Jace 4 on entry, the cheapest big counter swing in the set\n\n\nTheorist’s Proxy\n2\nEnabler and protection — flash 0/3 that empowers Jace 3 at instant speed, and can be sacrificed so the next spell cannot be countered\n\n\nWay of the Mentor\n3\nMultiplier — empowers Jace 5 on entry, then puts a loyalty counter on each planeswalker every time you gain life\n\n\nWay of the Necromancer\n3\nEnabler — two-mana enchantment that empowers Jace 2 on entry and adds a loyalty counter to each planeswalker whenever a creature you control dies\n\n\nWay of the Mind Sculptor\n2\nEnabler and draw — empowers Jace 5 on entry, then draws a card whenever you activate a loyalty ability that removed two or more counters\n\n\nWay of the Healer\n1\nWin condition 2 enabler — empowers Jace 5 and grants every planeswalker “[-2]: create a 2/2 Cadet token, surveil 1”\n\n\nJace’s Machinations\n4\nThe big swing — instant that empowers Jace 8 and lets you activate Jace loyalty abilities on any player’s turn at instant speed\n\n\nProtege’s Awakening\n2\nEnabler — four mana, empower Jace 6, draw a card\n\n\nVraska’s Final Mercy\n2\nRemoval and win fuel — two mana, pay two life for either “destroy target creature or planeswalker” or “empower Jace 6”\n\n\nFatehold Charm\n2\nFlexibility — two mana instant: draw a card and empower Jace 2, bounce a creature or spell, or give the team +1/+2"
   },
   {
-    "objectID": "archive.html#section-2",
-    "href": "archive.html#section-2",
-    "title": "Archive",
-    "section": "2026-12-05",
-    "text": "2026-12-05\n\nVigorbloom Vigil — Naya (white / green / red) Elder Sphinx lifegain-counter combo — Reality Fracture set deck reality-fracture sphinx\nSnackrifice — Four-color Food combo - Ragost, Deft Gastronaut and Ygra, Eater of All combo Food"
+    "objectID": "decks/2026-10-14-loyalty-lattice.html#lands-as-engines",
+    "href": "decks/2026-10-14-loyalty-lattice.html#lands-as-engines",
+    "title": "Loyalty Lattice",
+    "section": "Lands as engines",
+    "text": "Lands as engines\n\n\n\n\n\n\n\nLand\nWhat it does for the combo\n\n\n\n\nTheorist’s Sanctum\nThe land half of the win condition. It is an Island, it enters untapped if you behold a Jace (choose one you control or reveal a Jace card from your hand — the deck has five Jaces), and for two plus blue it empowers Jace 2 on any turn. That is a free loyalty counter pair every single turn out of a land slot, and it is what pushes a nineteen-counter board over the twenty-five threshold\n\n\nFatehold Annex\nWhite-blue dual that enters untapped once you control a planeswalker — which an empower spell guarantees from turn two\n\n\nTheorix Annex\nBlue-black dual on the same condition, paying for Sanctum Lurker, Way of the Necromancer and Vraska’s Final Mercy\n\n\nMeticulous Commons\nWhite-black dual on the same condition, covering the black half of the Ways and the white half of Way of the Mentor\n\n\nDeserted Beach\nBlue-white dual that enters untapped once you control two other lands, so it is live before the first planeswalker lands\n\n\nShipwreck Marsh\nBlue-black dual on the same two-land condition\n\n\nIsland, Plains, Swamp\nThe untapped basics. Four Islands pay for the blue-heavy curve and make Jace, Reality Sculptor’s plus ability large; two Plains and a Swamp cover the white and black halves"
   },
   {
-    "objectID": "archive.html#section-3",
-    "href": "archive.html#section-3",
-    "title": "Archive",
-    "section": "2026-12-04",
-    "text": "2026-12-04\n\nOverclock the Wilds — Red-Green — Power-up counters combo power-up\nMireglass Salvage — Sultai (black / green / blue) surveil-mill threshold combo — Reality Fracture set deck reality-fracture surveil"
+    "objectID": "decks/2026-10-14-loyalty-lattice.html#curve-and-mana",
+    "href": "decks/2026-10-14-loyalty-lattice.html#curve-and-mana",
+    "title": "Loyalty Lattice",
+    "section": "Curve and mana",
+    "text": "Curve and mana\n36 nonland cards and 24 lands, average nonland mana value 2.97 — two ones, eleven twos, thirteen threes, six fours and four fives. The deck wants a turn-one play almost always and a turn-two empower effect in most games, then spends the mid game on four- and five-mana engines.\nThe mana base is blue with white and black support: eighteen blue sources, eleven white and ten black. Blue is that deep on purpose. It pays for a heavy blue top end (The Theorist and Jace, Reality Sculptor both cost two blue, and the Sculptor’s plus ability counts Islands), and it is the colour that the Annex cycle and Shipwreck Marsh share.\nThe six Annex and Commons lands all enter untapped once you control a planeswalker, so the first empower spell of the game is also the moment the mana base comes online. Run the basics first: turn one should be an untapped basic or a Deserted Beach, never a tapped Annex. After the first Jace lands, all six duals are free."
   },
   {
-    "objectID": "archive.html#section-4",
-    "href": "archive.html#section-4",
-    "title": "Archive",
-    "section": "2026-12-03",
-    "text": "2026-12-03\n\nTidewrought Tempo — Temur (blue / red / green) prepared-spell ritual combo — Reality Fracture set deck reality-fracture prepared\nGnomecoming — W/B/R/G attack-trigger combo — Anim Pakal, Arabella, and extra combat steps combo attack-matters"
+    "objectID": "decks/2026-10-14-loyalty-lattice.html#early-game-turns-1-to-3",
+    "href": "decks/2026-10-14-loyalty-lattice.html#early-game-turns-1-to-3",
+    "title": "Loyalty Lattice",
+    "section": "Early game (turns 1 to 3)",
+    "text": "Early game (turns 1 to 3)\n\nTurn 1: Liliana the Faultless is the best one-drop — a 1/1 that gains a life every time a creature or planeswalker enters, which is the deck’s entire game plan arriving early. Ajani Resolute is the other option: a two-mana planeswalker that gains a life every turn and grows itself.\nTurn 2: Way of the Necromancer is the cheapest way to put a Jace token (and two counters) on the battlefield, and it turns every future trade into a loyalty counter on every planeswalker. Theorist's Proxy at flash speed is the safe version: hold up two mana, and if the opponent does nothing relevant, empower Jace 3 at end of turn.\nTurn 3: Sanctum Lurker is the priority. It makes the board of planeswalkers permanent and turns each of them into a pinger. Mindseeker Oculus (empower Jace 4) and Fatehold Charm (draw a card, empower Jace 2) are the backup plays.\nEvery one of those spells also untaps your Annex lands for the rest of the game. Treat the first empower spell of the game as the mana-fixing play, not just the engine play."
   },
   {
-    "objectID": "archive.html#section-5",
-    "href": "archive.html#section-5",
-    "title": "Archive",
-    "section": "2026-12-02",
-    "text": "2026-12-02\n\nChromawave — Five-color Mobilize, Survival, and Vivid combo Mobilize Survival Vivid\nChalkfire Drill — Jeskai (white / blue / red) empower-prowess combo — Reality Fracture set deck reality-fracture empower"
+    "objectID": "decks/2026-10-14-loyalty-lattice.html#mid-game-turns-4-to-6",
+    "href": "decks/2026-10-14-loyalty-lattice.html#mid-game-turns-4-to-6",
+    "title": "Loyalty Lattice",
+    "section": "Mid game (turns 4 to 6)",
+    "text": "Mid game (turns 4 to 6)\n\nJace's Machinations is the turn the clock starts. Eight counters in one instant, plus instant-speed loyalty activation for the rest of the turn — with Sanctum Lurker down that means a ping and a life point for every planeswalker even on the opponent’s turn.\nWay of the Mentor doubles the value of every ping, every Ajani activation and every Liliana trigger. Cast it before the next batch of empower spells, not after.\nThe Theorist, Jace Beleren is the card-advantage engine: it draws on each opponent’s draw step, so holding mana for Theorist's Proxy or a charm costs you nothing in the long run.\nHold Vraska's Final Mercy for the mode you actually need. Two life for “destroy target creature or planeswalker” is a bargain against a resolved threat; two life for empower Jace 6 is a bargain when you are two counters short of the combo.\nJace, Reality Sculptor’s minus three is a real defensive play: every creature that attacks you or a planeswalker you control gets minus five minus zero until your next turn. It buys the extra turn the deck needs."
   },
   {
-    "objectID": "archive.html#section-6",
-    "href": "archive.html#section-6",
-    "title": "Archive",
-    "section": "2026-12-01",
-    "text": "2026-12-01\n\nSap and Scale — Naya (red / green / white) Heartwood-token combo — Reality Fracture set deck reality-fracture heartwood\nGraze the Archives — Five-color explore, lifegain and Lesson engine combo Explore Lifegain Lesson"
+    "objectID": "decks/2026-10-14-loyalty-lattice.html#the-combo-turn",
+    "href": "decks/2026-10-14-loyalty-lattice.html#the-combo-turn",
+    "title": "Loyalty Lattice",
+    "section": "The combo turn",
+    "text": "The combo turn\n\nHave Jace, Reality Sculptor on the battlefield and a Jace token (or any Jace) with a stack of loyalty counters. Sanctum Lurker is strongly preferred, because it keeps every planeswalker alive at zero loyalty and adds the ping ability.\nCount the loyalty among all Jaces you control. Common contributions: Jace's Machinations eight, Protege's Awakening six, Way of the Mind Sculptor five, Way of the Mentor five, Mindseeker Oculus four, Theorist's Proxy three, Way of the Necromancer two, Vraska's Final Mercy six, Fatehold Charm two, Theorist's Sanctum two per activation, and the Sculptor’s own plus ability for one per Island.\nTwo or three empower spells plus a Sanctum activation is normally enough. When the total reaches twenty-five, activate Jace, Reality Sculptor’s zero ability: exile all but the bottom card of each opponent’s library.\nThe opponent is not decked immediately — they still have one card. They draw it, then lose on their next draw step. In the meantime the Lurker board keeps pinging and gaining life, so there is no window where they can race back.\nIf the combo is disrupted, you have not lost anything. The empower spells left a board of planeswalkers, the Ways keep growing them, and Way of the Healer keeps making 2/2 Cadets every turn."
   },
   {
-    "objectID": "archive.html#section-7",
-    "href": "archive.html#section-7",
-    "title": "Archive",
-    "section": "2026-11-30",
-    "text": "2026-11-30\n\nQuillfire Muster — Jund (black / red / green) Elder Sphinx noncombat-damage combo — Reality Fracture set deck reality-fracture sphinx\nProphet’s Draft — White / Blue / Black / Green Surveil and Discover combo — Standard combo Surveil Discover"
+    "objectID": "decks/2026-10-14-loyalty-lattice.html#win-condition-2-the-lurker-board",
+    "href": "decks/2026-10-14-loyalty-lattice.html#win-condition-2-the-lurker-board",
+    "title": "Loyalty Lattice",
+    "section": "Win condition 2: the Lurker board",
+    "text": "Win condition 2: the Lurker board\nSanctum Lurker turns every planeswalker — the token from an empower spell, The Theorist, Jace Reality Sculptor, Ajani Resolute — into a permanent that deals one damage to each opponent and gains you a life for two loyalty counters. In a normal game the deck fields between three and six planeswalkers, so that is three to six damage a turn from permanents the opponent cannot kill by attacking them to zero loyalty. Way of the Mentor adds a counter to every one of them on each of those life gains, Way of the Necromancer adds another counter every time a Cadet or Illusion chump-blocks, and Way of the Healer makes every planeswalker a Cadet factory at minus two. The result is a board that grows while it drains; The Theorist, Jace Beleren’s ultimate then converts the hand into +1/+1 counters on every creature for a lethal swing."
   },
   {
-    "objectID": "archive.html#section-8",
-    "href": "archive.html#section-8",
-    "title": "Archive",
-    "section": "2026-11-29",
-    "text": "2026-11-29\n\nWays and Means — Esper (white / blue / black) empower-loyalty combo — Reality Fracture set deck reality-fracture empower\nEmberbeard Opera — Naya — Storied, Flurry and Survival combo Storied Flurry Survival"
+    "objectID": "decks/2026-10-14-loyalty-lattice.html#mulligan-guide",
+    "href": "decks/2026-10-14-loyalty-lattice.html#mulligan-guide",
+    "title": "Loyalty Lattice",
+    "section": "Mulligan guide",
+    "text": "Mulligan guide\n\nKeep: two or three lands with at least one untapped basic, plus a cheap empower effect (Way of the Necromancer, Theorist's Proxy, Mindseeker Oculus) and one payoff or multiplier (Sanctum Lurker, Way of the Mentor, Jace's Machinations).\nKeep on six: one basic land plus Liliana the Faultless or Ajani Resolute and two more lands. A turn-one lifegain engine is a functional start.\nTrim: hands with four or more lands but nothing to cast under three mana; hands that are all defence; one-land hands with no one-drop.\nDo not go to five looking for Jace's Machinations. The deck’s floor is cheap empower spells, and the Ways and Lurkers are the cards that make them matter."
   },
   {
-    "objectID": "archive.html#section-9",
-    "href": "archive.html#section-9",
-    "title": "Archive",
-    "section": "2026-11-28",
-    "text": "2026-11-28\n\nSpoiled Syllabus — Sultai mill, Food and Lessons — Master Pakku decking engine combo Mill Lesson Food\nKothfall Stampede — Green-white-red landfall combo — Reality Fracture set deck reality-fracture landfall"
+    "objectID": "decks/2026-10-14-loyalty-lattice.html#key-interactions-and-edge-cases",
+    "href": "decks/2026-10-14-loyalty-lattice.html#key-interactions-and-edge-cases",
+    "title": "Loyalty Lattice",
+    "section": "Key interactions and edge cases",
+    "text": "Key interactions and edge cases\n\nA planeswalker at zero loyalty is not dead here. Sanctum Lurker stops your planeswalkers from being put into graveyards for having zero loyalty. Costs that remove loyalty cannot be paid below zero, but a cost that adds counters — the Lurker’s granted plus-two, Jace, Reality Sculptor’s plus one — is always payable, so a zero-loyalty planeswalker keeps working.\nEmpower targets a Jace token, not a Jace card. “Put counters on a Jace token you control; if you do not control one, first create a blue Jace planeswalker token.” The Theorist, Jace Beleren is a Jace for the loyalty-count and for beholding, but the counters from empower land on the token.\nWay of the Mentor and Sanctum Lurker are the engine pair. The Lurker’s ping gains a life on every activation, and Mentor converts every life gain into a counter on each planeswalker. Ajani Resolute’s zero ability and Liliana the Faultless’s enters-trigger do the same job on their own.\nWay of the Necromancer wants bodies, not bombs. It only triggers when a creature dies, so Cadets, Illusions and Cat Soldiers are the fuel — chump-blocking is often a loyalty counter on every planeswalker.\nBehold a Jace is a cost, not a sacrifice. Theorist’s Sanctum either chooses a Jace you control or reveals a Jace card from your hand; the permanent stays. Casting the Sanctum with a Jace in hand makes it an untapped Island.\nJace’s Machinations lifts timing, not the once-per-turn rule. Each planeswalker still activates one loyalty ability per turn, but with the instant it can activate on the opponent’s turn as well.\nThe last-card rule. Jace, Reality Sculptor leaves the opponent exactly one library card. That player draws it and then loses on the following draw. If they have a way to skip draws or shuffle back in, keep the Lurker board attacking; the ping-plus-Cadets plan does not care.\nVraska’s Final Mercy always costs two life, whichever mode you pick. Do not fire it at three life against a deck with reach."
   },
   {
-    "objectID": "archive.html#section-10",
-    "href": "archive.html#section-10",
-    "title": "Archive",
-    "section": "2026-11-27",
-    "text": "2026-11-27\n\nUndertow Armada — Blue / Black / Red / Green — Amass × Disappear × Waterbending: a token-sacrifice engine that pays for its spells by tapping its own board combo Amass Disappear Waterbending\nCadet Cadence — White-blue-red prepared tempo combo — Reality Fracture set deck reality-fracture prepared"
-  },
-  {
-    "objectID": "archive.html#section-11",
-    "href": "archive.html#section-11",
-    "title": "Archive",
-    "section": "2026-11-26",
-    "text": "2026-11-26\n\nCodicil — Esper (WUB) surveil and graveyard reanimation reality-fracture surveil\nClue Crew — Four-color artifact combo — Clue, Teamwork, Job select combo clue teamwork job-select"
-  },
-  {
-    "objectID": "archive.html#section-12",
-    "href": "archive.html#section-12",
-    "title": "Archive",
-    "section": "2026-11-25",
-    "text": "2026-11-25\n\nSanguine Static — Mardu (black / red / white) prepared-attrition combo - Reality Fracture set deck reality-fracture prepared\nReignition — Rakdos firebending combo — combat-step mana into extra combat steps combo Firebending"
-  },
-  {
-    "objectID": "archive.html#section-13",
-    "href": "archive.html#section-13",
-    "title": "Archive",
-    "section": "2026-11-24",
-    "text": "2026-11-24\n\nShadowstep Clause — Orzhov (white / black) Sneak tempo combo combo sneak\nGlasswing Cipher — White / blue / black surveil-sphinx combo — Reality Fracture set deck reality-fracture sphinx"
-  },
-  {
-    "objectID": "archive.html#section-14",
-    "href": "archive.html#section-14",
-    "title": "Archive",
-    "section": "2026-11-23",
-    "text": "2026-11-23\n\nWarpfeed Chorus — R/U/G/W — Warp × Convoke × Delirium combo warp convoke delirium\nTether and Talon — Red / green / blue prepared-heartwood combo — Reality Fracture set deck reality-fracture prepared"
-  },
-  {
-    "objectID": "archive.html#section-15",
-    "href": "archive.html#section-15",
-    "title": "Archive",
-    "section": "2026-11-22",
-    "text": "2026-11-22\n\nHeartwood Foundry — Temur (red / green / blue) Heartwood artifact-token combo — Reality Fracture set deck reality-fracture heartwood\nDocket Combustion — Rakdos (black / red) firebending × solved-Case combo combo firebending solved"
-  },
-  {
-    "objectID": "archive.html#section-16",
-    "href": "archive.html#section-16",
-    "title": "Archive",
-    "section": "2026-11-21",
-    "text": "2026-11-21\n\nSanctum Spine — Sultai (blue / black / green) empower-loyalty combo — Reality Fracture set deck reality-fracture empower\nNightsoil Nursery — Dimir (Blue-Black) — Threshold × Offspring combo threshold offspring"
-  },
-  {
-    "objectID": "archive.html#section-17",
-    "href": "archive.html#section-17",
-    "title": "Archive",
-    "section": "2026-11-20",
-    "text": "2026-11-20\n\nGravechoir — Blue-Black-Red-Green | Threshold x Harmonize combo Threshold Harmonize\nFatehold Rehearsal — White-Blue-Black prepared surveil — the Reality Fracture sphinx deck reality-fracture sphinx"
-  },
-  {
-    "objectID": "archive.html#section-18",
-    "href": "archive.html#section-18",
-    "title": "Archive",
-    "section": "2026-11-19",
-    "text": "2026-11-19\n\nScribewyrm — Blue-Red-Green Prepared x Dragon tokens — the Reality Fracture set identity deck reality-fracture prepared\nGrave Plot — White, Blue, Black, Green — Plot x Delirium x Surveil combo Plot Delirium Surveil"
-  },
-  {
-    "objectID": "archive.html#section-19",
-    "href": "archive.html#section-19",
-    "title": "Archive",
-    "section": "2026-11-18",
-    "text": "2026-11-18\n\nTetherforge Aviary — Naya (red / green / white) Heartwood artifact-token combo — Reality Fracture set identity deck reality-fracture heartwood\nChain of Custody — Esper (white-blue-black) Investigate — Clue artifacts as the engine, the army and the win combo Investigate"
-  },
-  {
-    "objectID": "archive.html#section-20",
-    "href": "archive.html#section-20",
-    "title": "Archive",
-    "section": "2026-11-17",
-    "text": "2026-11-17\n\nWaywright Parade — White-Red-Green Empower x planeswalker loyalty — Reality Fracture set identity deck reality-fracture empower\nBlightcrown Mob — Black-Red — Blight combo blight"
-  },
-  {
-    "objectID": "archive.html#section-21",
-    "href": "archive.html#section-21",
-    "title": "Archive",
-    "section": "2026-11-16",
-    "text": "2026-11-16\n\nRotbloom Harvest — Sultai surveil-mill — Reality Fracture reality-fracture surveil\nBargain Bin — Golgari Bargain — Food is the currency, Squirrels are the change combo Bargain"
-  },
-  {
-    "objectID": "archive.html#section-22",
-    "href": "archive.html#section-22",
-    "title": "Archive",
-    "section": "2026-11-15",
-    "text": "2026-11-15\n\nSutured Skies — Bant (white / blue / green) prepared-spell counters combo — Reality Fracture reality-fracture prepared\nHoofbeat Holiday — Naya (WGR) | Saddle + Celebration combo Saddle Celebration"
-  },
-  {
-    "objectID": "archive.html#section-23",
-    "href": "archive.html#section-23",
-    "title": "Archive",
-    "section": "2026-11-14",
-    "text": "2026-11-14\n\nSphinx Quillstorm — Jund (black / red / green) Elder Sphinx legends + Heartwood-to-Dragon combo — Reality Fracture reality-fracture sphinx\nAbove Suspicion — Dimir (blue / black) surveil-reanimator combo combo surveil"
-  },
-  {
-    "objectID": "archive.html#section-24",
-    "href": "archive.html#section-24",
-    "title": "Archive",
-    "section": "2026-11-13",
-    "text": "2026-11-13\n\nSilt Cartography — Esper (white / blue / black) surveil-mill threshold combo — Reality Fracture reality-fracture surveil\nCorpse Census — WUBG — Morbid x Surveil combo morbid surveil"
-  },
-  {
-    "objectID": "archive.html#section-25",
-    "href": "archive.html#section-25",
-    "title": "Archive",
-    "section": "2026-11-12",
-    "text": "2026-11-12\n\nSpark Annuity — Esper (white / blue / black) empower-loyalty combo — Reality Fracture reality-fracture empower\nBlight the Levy — Mardu blight and mobilize combo — conscript the tokens, blight the conscripts, drain the table combo Blight Mobilize"
-  },
-  {
-    "objectID": "archive.html#section-26",
-    "href": "archive.html#section-26",
-    "title": "Archive",
-    "section": "2026-11-11",
-    "text": "2026-11-11\n\nTetherwright — Temur (blue / red / green) Heartwood-artifact combo — Reality Fracture reality-fracture heartwood\nRotmarket — Black-Red — Blight combo blight"
-  },
-  {
-    "objectID": "archive.html#section-27",
-    "href": "archive.html#section-27",
-    "title": "Archive",
-    "section": "2026-11-10",
-    "text": "2026-11-10\n\nVerses Prepared — Jund (black / red / green) prepared-spell aggro-combo — Reality Fracture reality-fracture prepared\nNothing Left Behind — White, black, red and green — Void, Evoke and attack triggers combo void evoke attack-matters"
-  },
-  {
-    "objectID": "archive.html#section-28",
-    "href": "archive.html#section-28",
-    "title": "Archive",
-    "section": "2026-11-09",
-    "text": "2026-11-09\n\nRot Reprise — Four-color blight and flashback: your own tokens are the fuel combo blight flashback\nEmber Quill Council — Jund (black / red / green) Sphinx drain aggro — Reality Fracture reality-fracture sphinx"
-  },
-  {
-    "objectID": "archive.html#section-29",
-    "href": "archive.html#section-29",
-    "title": "Archive",
-    "section": "2026-11-08",
-    "text": "2026-11-08\n\nOverdue Notice — Sultai (Blue-Black-Green) — Mill combo Mill\nAftersight — Esper (white / blue / black) surveil-scry engine with prepared payloads — Reality Fracture reality-fracture surveil"
-  },
-  {
-    "objectID": "archive.html#section-30",
-    "href": "archive.html#section-30",
-    "title": "Archive",
-    "section": "2026-11-07",
-    "text": "2026-11-07\n\nTimberwing — Naya artifact-token dragons — Reality Fracture reality-fracture heartwood\nGraveskim — Four-colour connive and fathomless descent — loot the yard, then cash it in combo connive graveyard"
-  },
-  {
-    "objectID": "archive.html#section-31",
-    "href": "archive.html#section-31",
-    "title": "Archive",
-    "section": "2026-11-06",
-    "text": "2026-11-06\n\nLoyalty Overdraft — Esper (White-Blue-Black) empower-loyalty combo - Reality Fracture reality-fracture empower\nEscalator Clause — Naya power-up and tiered combo — pay more, get more combo Power-up Tiered"
-  },
-  {
-    "objectID": "archive.html#section-32",
-    "href": "archive.html#section-32",
-    "title": "Archive",
-    "section": "2026-11-05",
-    "text": "2026-11-05\n\nStirrup Storm — Naya (White-Red-Green) Saddle attack-trigger combo combo Saddle\nSinew and Stone — White / Green / Black toughness combo — Doran walls, Ghalta alpha strike, Reality Fracture set deck reality-fracture toughness"
-  },
-  {
-    "objectID": "archive.html#section-33",
-    "href": "archive.html#section-33",
-    "title": "Archive",
-    "section": "2026-11-04",
-    "text": "2026-11-04\n\nSecond Helping — Five-color (WUBRG) — Forage x Evoke combo Forage Evoke\nCounterwake — Temur (Green-Blue-Red) empower-loyalty combo - Reality Fracture reality-fracture empower"
-  },
-  {
-    "objectID": "archive.html#section-34",
-    "href": "archive.html#section-34",
-    "title": "Archive",
-    "section": "2026-11-03",
-    "text": "2026-11-03\n\nVigorbloom Conclave — White-Green lifegain, Cadets and an Elder Sphinx drain (Reality Fracture) reality-fracture sphinx\nBullion Riot — Rakdos — Treasure tokens converted into artifact creature tokens combo treasure token-creation"
-  },
-  {
-    "objectID": "archive.html#section-35",
-    "href": "archive.html#section-35",
-    "title": "Archive",
-    "section": "2026-11-02",
-    "text": "2026-11-02\n\nCloaked Column — Mardu Disguise x Mobilize x Alliance combo — every token is a burn trigger combo Disguise Mobilize Alliance\nCadet Muster — White-Blue-Black prepared Cadet engine (Reality Fracture) reality-fracture wizards"
-  },
-  {
-    "objectID": "archive.html#section-36",
-    "href": "archive.html#section-36",
-    "title": "Archive",
-    "section": "2026-11-01",
-    "text": "2026-11-01\n\nQuickstep Crescendo — Izzet prowess storm: every cheap spell pays two bodies at once, and the last one is unblockable combo Prowess\nDress Rehearsal — Temur Prepared - the Soul Tether artifact engine (Reality Fracture) reality-fracture prepared"
-  },
-  {
-    "objectID": "archive.html#section-37",
-    "href": "archive.html#section-37",
-    "title": "Archive",
-    "section": "2026-10-31",
-    "text": "2026-10-31\n\nUnderstory — Sultai descend aggro — Akawalli, the Seething Tower and Souls of the Lost combo descend\nDeepwater Litany — Sultai surveil-reanimation: a prepared engine that reanimates for free every turn — Reality Fracture reality-fracture surveil"
-  },
-  {
-    "objectID": "archive.html#section-38",
-    "href": "archive.html#section-38",
-    "title": "Archive",
-    "section": "2026-10-30",
-    "text": "2026-10-30\n\nSanctum Static — Esper loyalty engine: empower a Jace token every turn, then let Sanctum Lurker turn every planeswalker into a repeating drain — Reality Fracture reality-fracture empower\nRekindle the Lineage — Jeskai (White-Blue-Red) - Behold x Flashback x Vivid combo behold flashback vivid"
-  },
-  {
-    "objectID": "archive.html#section-39",
-    "href": "archive.html#section-39",
-    "title": "Archive",
-    "section": "2026-10-29",
-    "text": "2026-10-29\n\nScorchline Skirmish — Jeskai haste-trample pressure: pump spells that draw cards, and a land that adds two attackers — Reality Fracture reality-fracture aggro\nBartered Bedrock — Jund (Black-Red-Green) — Earthbend x Bargain combo Earthbend Bargain"
-  },
-  {
-    "objectID": "archive.html#section-40",
-    "href": "archive.html#section-40",
-    "title": "Archive",
-    "section": "2026-10-28",
-    "text": "2026-10-28\n\nTeeming Presence — Naya creature-count combo: a token swarm that casts its own spells for free — Reality Fracture reality-fracture combo\nHoardmouth — Blue-Red-Green — Behold a Dragon and Treasure combo Behold"
-  },
-  {
-    "objectID": "archive.html#section-41",
-    "href": "archive.html#section-41",
-    "title": "Archive",
-    "section": "2026-10-27",
-    "text": "2026-10-27\n\nVanish on Cue — Blue, Black, Green, Red — Prepared x Disappear combo prepared disappear\nSpark Tithe — Mardu empower: Cadet fodder, Beast forge and a Jace-token drain — Reality Fracture reality-fracture empower"
-  },
-  {
-    "objectID": "archive.html#section-42",
-    "href": "archive.html#section-42",
-    "title": "Archive",
-    "section": "2026-10-26",
-    "text": "2026-10-26\n\nMolten Marginalia — Jeskai prepared spells, prowess fliers and a Molten Tide finish — Reality Fracture reality-fracture prepared\nFace Value — Jeskai (Blue / White / Red) — Disguise x Investigate x Power-up combo Power-up Disguise Investigate"
-  },
-  {
-    "objectID": "archive.html#section-43",
-    "href": "archive.html#section-43",
-    "title": "Archive",
-    "section": "2026-10-25",
-    "text": "2026-10-25\n\nSphinxwake — Esper surveil-counters with the Elder Sphinx legends — Reality Fracture reality-fracture sphinx\nQuicksand Chorus — Four-colour landfall burn — sixteen payoffs, one land drop at a time combo landfall"
-  },
-  {
-    "objectID": "archive.html#section-44",
-    "href": "archive.html#section-44",
-    "title": "Archive",
-    "section": "2026-10-24",
-    "text": "2026-10-24\n\nRefrain and Ruin — Jund prepared-prowess storm — Reality Fracture reality-fracture prepared\nLoose Change Leviathan — Five-color Treasure x Increment x Void combo — crack the coin, feed the counters combo treasure increment void"
-  },
-  {
-    "objectID": "archive.html#section-45",
-    "href": "archive.html#section-45",
-    "title": "Archive",
-    "section": "2026-10-23",
-    "text": "2026-10-23\n\nSapwood Foundry — Naya prepared-artifact combo — Reality Fracture reality-fracture heartwood\nChart the Redline — White-Blue-Black-Red | Discover, Plan counters and Start your engines! combo Discover Plan counter Start your engines!"
-  },
-  {
-    "objectID": "archive.html#section-46",
-    "href": "archive.html#section-46",
-    "title": "Archive",
-    "section": "2026-10-22",
-    "text": "2026-10-22\n\nSaddle, Sift, Surge — Green-white-blue-black Mount, Mill and Power-up engine combo Mount Mill Power-up\nOmit Everything — Sultai self-mill combo — Reality Fracture reality-fracture surveil"
-  },
-  {
-    "objectID": "archive.html#section-47",
-    "href": "archive.html#section-47",
-    "title": "Archive",
-    "section": "2026-10-21",
-    "text": "2026-10-21\n\nLoyalty Loophole — Blue-Black-Red empower combo — Reality Fracture reality-fracture empower\nDrydock Overclock — Five-colour Station combo — charge counters doubled, hulls online ahead of schedule combo Station"
-  },
-  {
-    "objectID": "archive.html#section-48",
-    "href": "archive.html#section-48",
-    "title": "Archive",
-    "section": "2026-10-20",
-    "text": "2026-10-20\n\nTerra Ascendant — Green / white / blue landfall-loyalty engine — Empower x landfall x lifegain reality-fracture empower\nDouble Entry — Five-color card-draw combo — Vnwxt doubles every draw and Homunculus Horde compounds it combo card-draw"
-  },
-  {
-    "objectID": "archive.html#section-49",
-    "href": "archive.html#section-49",
-    "title": "Archive",
-    "section": "2026-10-19",
-    "text": "2026-10-19\n\nQuill Cadence — Four-color attack-trigger burn built on Reality Fracture’s prepared and empower mechanics reality-fracture sphinx\nFieldwork Syllabus — Bant (W/U/G) — Explore × Prepared combo explore prepared"
-  },
-  {
-    "objectID": "archive.html#section-50",
-    "href": "archive.html#section-50",
-    "title": "Archive",
-    "section": "2026-10-18",
-    "text": "2026-10-18\n\nTarget Practice — Jeskai Valiant blink combo - target your own creatures and get paid twice combo Valiant Blink\nFathom Ledger — Esper surveil and graveyard value — Reality Fracture set deck reality-fracture surveil"
-  },
-  {
-    "objectID": "archive.html#section-51",
-    "href": "archive.html#section-51",
-    "title": "Archive",
-    "section": "2026-10-17",
-    "text": "2026-10-17\n\nWarpquake — Boros Warp — white and red, warp re-entries turned into drain combo warp\nHeartwood Hatchlings — Temur Heartwood artifacts — Reality Fracture set deck reality-fracture heartwood"
-  },
-  {
-    "objectID": "archive.html#section-52",
-    "href": "archive.html#section-52",
-    "title": "Archive",
-    "section": "2026-10-16",
-    "text": "2026-10-16\n\nTidepool Tithe — Esper (White / Blue / Black) — Lifegain x Waterbending x Impending combo Lifegain Waterbending Impending\nCrypt Curriculum — Esper surveil and graveyard — Reality Fracture set deck reality-fracture surveil"
-  },
-  {
-    "objectID": "archive.html#section-53",
-    "href": "archive.html#section-53",
-    "title": "Archive",
-    "section": "2026-10-15",
-    "text": "2026-10-15\n\nPrep Rally — Grixis prepared spells — Reality Fracture set deck reality-fracture prepared\nEverything Must Go — Five-color (WUBRG) — Sacrifice combo Sacrifice"
-  },
-  {
-    "objectID": "archive.html#section-54",
-    "href": "archive.html#section-54",
-    "title": "Archive",
-    "section": "2026-10-14",
-    "text": "2026-10-14\n\nRide the Rot — Sultai sacrifice, graveyard and saddle combo — Sacrifice x Graveyard x Saddle combo sacrifice graveyard saddle\nLoyalty Lattice — Blue / white / black empower superfriends — Empower x loyalty counters x Jace reality-fracture empower"
-  },
-  {
-    "objectID": "archive.html#section-55",
-    "href": "archive.html#section-55",
-    "title": "Archive",
-    "section": "2026-10-13",
-    "text": "2026-10-13\n\nRehearsed Ruin — Black / red / green prepared combo — Prepared x Heartwood x Threshold reality-fracture prepared\nPlot Hole — White / blue / black / green attrition combo — Graveyard x Void x Plot combo Graveyard Void Plot"
-  },
-  {
-    "objectID": "archive.html#section-56",
-    "href": "archive.html#section-56",
-    "title": "Archive",
-    "section": "2026-10-12",
-    "text": "2026-10-12\n\nVeiled Cavalry — Five-colour Disguise x Saddle — face-down 2/2s ride the mounts, then flip for the burn combo disguise saddle\nSecond Breakfast Raid — White-Blue-Green Hobbit burglar company — recruit swarms, Halfling copies and a flying finish hobbit halflings"
-  },
-  {
-    "objectID": "archive.html#section-57",
-    "href": "archive.html#section-57",
-    "title": "Archive",
-    "section": "2026-10-11",
-    "text": "2026-10-11\n\nFlicker Clock — WUBG Impending x Blink — Duskmourn Overlords cast cheap, then flickered for the win combo Impending Blink\nFire and Feather — White-Blue-Red Wizards x spell-ping x Lake-town fliers — The Hobbit set identity deck hobbit wizards"
-  },
-  {
-    "objectID": "archive.html#section-58",
-    "href": "archive.html#section-58",
-    "title": "Archive",
-    "section": "2026-10-10",
-    "text": "2026-10-10\n\nTerracotta Charge — White-Black-Red-Green (no blue) — Attack matters × Earthbend combo attack-matters earthbend\nRavenhill Rally — WUG Recruit Company x draw-two payoffs x Eagles — The Hobbit set identity deck hobbit recruit"
-  },
-  {
-    "objectID": "archive.html#section-59",
-    "href": "archive.html#section-59",
-    "title": "Archive",
-    "section": "2026-10-09",
-    "text": "2026-10-09\n\nClachan Stampede — Naya (White / Green / Red) — Behold × Mount × Morbid combo behold mount morbid\nAnvil Anthem — WUR Storied Dwarves x Equipment x Men of Dale — The Hobbit set identity deck hobbit dwarves"
-  },
-  {
-    "objectID": "archive.html#section-60",
-    "href": "archive.html#section-60",
-    "title": "Archive",
-    "section": "2026-10-08",
-    "text": "2026-10-08\n\nSpectrum Stampede — Gruul landfall and vivid combo — a colour-count engine in red and green combo landfall vivid\nHoardwyrm — Jund (B/R/G) Dragons and Treasures — Smaug’s hoard engine, Standard legal hobbit smaug"
-  },
-  {
-    "objectID": "archive.html#section-61",
-    "href": "archive.html#section-61",
-    "title": "Archive",
-    "section": "2026-10-07",
-    "text": "2026-10-07\n\nWarren Muster — Jund (B/R/G) Goblin amass — one Army, recurring counter events, drained through The Great Goblin hobbit amass\nBedrock Uprising — Jund (Black-Red-Green) — Earthbend combo Earthbend"
-  },
-  {
-    "objectID": "archive.html#section-62",
-    "href": "archive.html#section-62",
-    "title": "Archive",
-    "section": "2026-10-06",
-    "text": "2026-10-06\n\nTap Dance — WUBG — Blink/Flicker × Convoke combo blink convoke\nLeaf and Landfall — Bant (G/U/W) landfall Elves — every land drop makes an Elf, and each new Elf makes the next land drop better hobbit elves"
-  },
-  {
-    "objectID": "archive.html#section-63",
-    "href": "archive.html#section-63",
-    "title": "Archive",
-    "section": "2026-10-05",
-    "text": "2026-10-05\n\nGold and Granite — Naya (R/W/G) Storied Dwarves and Equipment — ten artifacts arm the company and every legend cashes them in hobbit dwarves\nCharged Into the Void — Mardu Station x Void — Spacecraft charge counters and leave-the-battlefield payoffs combo Station Void"
-  },
-  {
-    "objectID": "archive.html#section-64",
-    "href": "archive.html#section-64",
-    "title": "Archive",
-    "section": "2026-10-04",
-    "text": "2026-10-04\n\nWeaving Suspicion — WUBR (White/Blue/Black/Red) — Eerie enchants, Suspect menace, and Web-slinging spiders in one aggro shell combo eerie suspect web-slinging\nCinderhoard — Grixis (U/B/R) Dragons and Treasures — Smaug’s hoard engine ramps, draws and burns hobbit smaug"
-  },
-  {
-    "objectID": "archive.html#section-65",
-    "href": "archive.html#section-65",
-    "title": "Archive",
-    "section": "2026-10-03",
-    "text": "2026-10-03\n\nHammer and Heritage — Red-White Storied Dwarves — Equipment, Sagas and The Lonely Mountain hobbit dwarves\nGraveyard Shift — Mardu (W/B/R) Job select equipment plus flashback token swarms combo job-select flashback token-creation"
-  },
-  {
-    "objectID": "archive.html#section-66",
-    "href": "archive.html#section-66",
-    "title": "Archive",
-    "section": "2026-10-02",
-    "text": "2026-10-02\n\nHaggle the Horizon — Temur Bargain × Exhaust × Explore combo — Sita Varma and Loot, the Pathfinder combo bargain exhaust explore\nDrumbeat Horde — Jund (B/R/G) Goblin amass — one Army, endless counters, drained through The Great Goblin hobbit amass"
-  },
-  {
-    "objectID": "archive.html#section-67",
-    "href": "archive.html#section-67",
-    "title": "Archive",
-    "section": "2026-10-01",
-    "text": "2026-10-01\n\nWargwake — Jund (B/G/R) Wolf and Bear tribal — ferocious payoffs fed by landfall counters and a Mirkwood engine hobbit wolves\nCloak and Celerity — Esper (White / Blue / Black) Eerie enchantment engine with Disguise bodies and a Max speed finish combo eerie disguise max speed"
-  },
-  {
-    "objectID": "archive.html#section-68",
-    "href": "archive.html#section-68",
-    "title": "Archive",
-    "section": "2026-09-30",
-    "text": "2026-09-30\n\nExhaust Manifold — Glint-Eye (U/B/R/G) Tap-Out Grind — Exhaust engines, a rolling Mill clock and Teamwork tap costs combo mill teamwork exhaust\nEvergreen Requiem — Sultai (Blue / Black / Green) legendary-Elf graveyard engine — landfall Elf swarm, and a Thranduil that borrows the activated abilities of dead Elves hobbit elves"
-  },
-  {
-    "objectID": "archive.html#section-69",
-    "href": "archive.html#section-69",
-    "title": "Archive",
-    "section": "2026-09-29",
-    "text": "2026-09-29\n\nWingsong — Bant (W/U/G) Aerial Tempo — the Esgaroth recruit engine feeding draw-trigger payoffs hobbit eagles\nOvertake at Midnight — Four-color (W/U/B/R) Speed — Start your engines! aggro with a sacrifice drain loop combo start-your-engines"
-  },
-  {
-    "objectID": "archive.html#section-70",
-    "href": "archive.html#section-70",
-    "title": "Archive",
-    "section": "2026-09-28",
-    "text": "2026-09-28\n\nTidewater Tally — White / Blue / Black / Red / Green +1/+1 Counters x Surveil x Waterbending combo +1/+1 Counters Surveil Waterbending\nStoryforge — Naya (R/W/G) Storied Dwarves — Equipment engine with a green artifact splash hobbit dwarves"
-  },
-  {
-    "objectID": "archive.html#section-71",
-    "href": "archive.html#section-71",
-    "title": "Archive",
-    "section": "2026-09-27",
-    "text": "2026-09-27\n\nRace the Reaper — Blue, black, red and green — Fathomless descent x Manifest dread x Max speed: mill your own permanents to grow the graveyard, then race the clock to kill combo Fathomless descent Manifest dread Max speed\nMolten Mint — Red / Black / Green Smaug Dragon x Treasure — The Hobbit set identity deck hobbit smaug"
-  },
-  {
-    "objectID": "archive.html#section-72",
-    "href": "archive.html#section-72",
-    "title": "Archive",
-    "section": "2026-09-26",
-    "text": "2026-09-26\n\nDeep-Down Thunder — Black and red with a green splash - amass Goblins, a growing Army, and a Goblin Noble that turns every counter into damage hobbit amass\nBoneyard Bloom — Sultai (Blue, Black, Green) — Renew combo renew"
-  },
-  {
-    "objectID": "archive.html#section-73",
-    "href": "archive.html#section-73",
-    "title": "Archive",
-    "section": "2026-09-25",
-    "text": "2026-09-25\n\nVerdant Liege — Green and blue with a black splash - Elf legends, landfall tokens, and lands that attack hobbit elves\nStoke the Veins — Black / Red / Green Firebending x Infusion — Jund attack-trigger combo combo Firebending Infusion"
-  },
-  {
-    "objectID": "archive.html#section-74",
-    "href": "archive.html#section-74",
-    "title": "Archive",
-    "section": "2026-09-24",
-    "text": "2026-09-24\n\nSongsteel — Red / White with a blue splash — Storied Dwarves, Equipment, and the enduring story hobbit dwarves\nPyre Parade — White / Black / Red Celebration x Firebending — Mardu token-burst midrange combo Celebration Firebending"
-  },
-  {
-    "objectID": "archive.html#section-75",
-    "href": "archive.html#section-75",
-    "title": "Archive",
-    "section": "2026-09-23",
-    "text": "2026-09-23\n\nTallywurm — Green / White (two colors) — +1/+1 counters, fed by landfall, cashed in by Ouroboroid combo counters\nCinder and Coin — Black / Red / Green Smaug Dragon x Treasure — The Hobbit set identity deck hobbit smaug"
-  },
-  {
-    "objectID": "archive.html#section-76",
-    "href": "archive.html#section-76",
-    "title": "Archive",
-    "section": "2026-09-22",
-    "text": "2026-09-22\n\nSack and Sunder — Black / Red / Green (three colors) — Goblin amass sacrifice engine into The Great Goblin burn hobbit amass\nFirefeeding — Five-color (WUBRG) — Forage × Firebending × Warp combo Forage Firebending Warp"
-  },
-  {
-    "objectID": "archive.html#section-77",
-    "href": "archive.html#section-77",
-    "title": "Archive",
-    "section": "2026-09-21",
-    "text": "2026-09-21\n\nRedline Alibi — Rakdos (Black-Red) | Max speed x Suspect combo max-speed suspect\nLoam and Legend — Green / Blue / White (three colors) — Hobbit Elf legends and landfall tokens with a counter-overrun land hobbit elves"
-  },
-  {
-    "objectID": "archive.html#section-78",
-    "href": "archive.html#section-78",
-    "title": "Archive",
-    "section": "2026-09-20",
-    "text": "2026-09-20\n\nNow You See Them — Four colors (white / blue / black / green) — Convoke x Disappear combo convoke disappear\nAnvil Verse — Red / White / Blue (three colors) — Storied Dwarves with Equipment counters and a token win hobbit dwarves"
-  },
-  {
-    "objectID": "archive.html#section-79",
-    "href": "archive.html#section-79",
-    "title": "Archive",
-    "section": "2026-09-19",
-    "text": "2026-09-19\n\nWardrum Warband — Black / Red / Green (three colors) — Goblin amass counters into The Great Goblin burn hobbit amass\nBreak Ground — Five colors (white / blue / black / red / green) — Token creation x Start your engines! x Earthbend combo Token creation Start your engines! Earthbend"
-  },
-  {
-    "objectID": "archive.html#section-80",
-    "href": "archive.html#section-80",
-    "title": "Archive",
-    "section": "2026-09-18",
-    "text": "2026-09-18\n\nIncognito Incendiary — Naya (White, Red, Green) — Disguise x Valiant combo Disguise Valiant\nHoardwake — Blue / Black / Red (three colors) — Hobbit Treasure engine into Dragon payoffs hobbit smaug"
-  },
-  {
-    "objectID": "archive.html#section-81",
-    "href": "archive.html#section-81",
-    "title": "Archive",
-    "section": "2026-09-17",
-    "text": "2026-09-17\n\nMuster Roll — White / Blue / Black (three colors) — Hobbit recruit tokens and second-draw payoffs hobbit recruit\nGift Economy — Black / Red / White (three colors) — a Gift build-around that turns every promised gift into a drain trigger combo gift"
-  },
-  {
-    "objectID": "archive.html#section-82",
-    "href": "archive.html#section-82",
-    "title": "Archive",
-    "section": "2026-09-16",
-    "text": "2026-09-16\n\nWhiskerquake — White / Red / Green (three colors) - Valiant Mice meeting Earthbend land-awakening, with a counters bridge between them combo Valiant Earthbend\nAnvil Chorus — Red / White / Blue (three colors) — Storied Dwarf equipment swarm with a token-into-counters payoff, built on The Hobbit set hobbit dwarves"
-  },
-  {
-    "objectID": "archive.html#section-83",
-    "href": "archive.html#section-83",
-    "title": "Archive",
-    "section": "2026-09-15",
-    "text": "2026-09-15\n\nPalimpsest — WUBR four-color — Flashback x Discover combo Flashback Discover\nEavesong — White / Blue / Black / Green (four colors) — legendary-Elf landfall engine with the Bard draw-and-token package, built on The Hobbit set hobbit elves"
-  },
-  {
-    "objectID": "archive.html#section-84",
-    "href": "archive.html#section-84",
-    "title": "Archive",
-    "section": "2026-09-14",
-    "text": "2026-09-14\n\nVanishing Act — Four-color (WUBG) | Investigate, Sneak and Disappear combo investigate sneak disappear\nChitter and Burn — Rakdos core with a green trample splash (Black / Red / Green) — Amass Goblins x The Great Goblin counter-burn, built on The Hobbit set hobbit amass"
-  },
-  {
-    "objectID": "archive.html#section-85",
-    "href": "archive.html#section-85",
-    "title": "Archive",
-    "section": "2026-09-13",
-    "text": "2026-09-13\n\nWilderland Howl — Golgari core with a red splash (Black / Green / Red) — Wilderlands Bears x the ferocious Warg pack, built on The Hobbit set hobbit bears\nNightveil Offering — Five-color (White / Blue / Black / Red / Green) — an Eerie x Sneak x Sacrifice Ninja drain deck combo Eerie Sneak Sacrifice"
-  },
-  {
-    "objectID": "archive.html#section-86",
-    "href": "archive.html#section-86",
-    "title": "Archive",
-    "section": "2026-09-12",
-    "text": "2026-09-12\n\nHammerhone Saga — Mardu (Red / White / Black) — Storied Dwarves x Equipment, built on The Hobbit set identity hobbit dwarves\nGilded Reprise — Mardu (Black / Red / White) — a Treasure-and-flashback celebration engine combo celebration flashback treasure"
-  },
-  {
-    "objectID": "archive.html#section-87",
-    "href": "archive.html#section-87",
-    "title": "Archive",
-    "section": "2026-09-11",
-    "text": "2026-09-11\n\nHoardfire — Jund (Black / Red / Green) — Smaug treasure-hoard burn from The Hobbit set hobbit smaug\nBrave the Heist — Five-color (WUBRG) — Valiant x Connive x Treasure: target your own creatures, hoard the pay, spend it on dragons combo valiant connive treasure"
-  },
-  {
-    "objectID": "archive.html#section-88",
-    "href": "archive.html#section-88",
-    "title": "Archive",
-    "section": "2026-09-10",
-    "text": "2026-09-10\n\nCompound Interest — Temur Increment x Expend x Delirium combo — mana thresholds that compound into trample damage combo increment expend delirium\nBellow and Burn — Jund (Black / Red / Green) — Amass Goblins counter-burn engine from The Hobbit set hobbit amass"
-  },
-  {
-    "objectID": "archive.html#section-89",
-    "href": "archive.html#section-89",
-    "title": "Archive",
-    "section": "2026-09-09",
-    "text": "2026-09-09\n\nSilvan Surge — Sultai (Blue / Black / Green) — Elf-legend landfall engine from The Hobbit set hobbit elves\nPrismatic Departure — GUBR (Green / Blue / Black / Red) - Disappear x Vivid x Spree rainbow sacrifice engine combo disappear vivid spree"
-  },
-  {
-    "objectID": "archive.html#section-90",
-    "href": "archive.html#section-90",
-    "title": "Archive",
-    "section": "2026-09-08",
-    "text": "2026-09-08\n\nTwice-Told Tales — Jeskai (White / Red / Blue) — Storied Dwarf copy-trigger company from The Hobbit set hobbit dwarves\nPlot Twist — Simic (Blue / Green) — Plot combo plot"
-  },
-  {
-    "objectID": "archive.html#section-91",
-    "href": "archive.html#section-91",
-    "title": "Archive",
-    "section": "2026-09-07",
-    "text": "2026-09-07\n\nWyrmgold — Jund (Black / Red / Green) — Smaug hoard-burn with doubled dragon damage, from The Hobbit set hobbit smaug\nDeathwatch — Jund sacrifice × morbid — death-drain engine with end-step growth combo sacrifice morbid"
-  },
-  {
-    "objectID": "archive.html#section-92",
-    "href": "archive.html#section-92",
-    "title": "Archive",
-    "section": "2026-09-06",
-    "text": "2026-09-06\n\nGoblin Growth — Jund (Black / Red / Green) — Amass Goblins × counter-doubling from The Hobbit set hobbit amass\nCold Case Haunting — WUBRG (five-color) | Eerie x Clue combo Eerie Clue"
-  },
-  {
-    "objectID": "archive.html#section-93",
-    "href": "archive.html#section-93",
-    "title": "Archive",
-    "section": "2026-09-05",
-    "text": "2026-09-05\n\nWeb Slingback — Green-white | Web-slinging — bounce a tapped creature, cast Spiders for cheap, and overrun combo web-slinging\nGreenwood Ledger — Sultai (Blue / Black / Green) — Elf-legend lore engine from The Hobbit set hobbit elves"
-  },
-  {
-    "objectID": "archive.html#section-94",
-    "href": "archive.html#section-94",
-    "title": "Archive",
-    "section": "2026-09-04",
-    "text": "2026-09-04\n\nSteel and Saga — Jeskai (Red / White / Blue) — Storied Dwarf ETB-engine from The Hobbit set hobbit dwarves\nCounterargument — White-blue-black-green | Repartee x Increment — spell-slinging +1/+1 counters combo repartee increment"
-  },
-  {
-    "objectID": "archive.html#section-95",
-    "href": "archive.html#section-95",
-    "title": "Archive",
-    "section": "2026-09-03",
-    "text": "2026-09-03\n\nScale and Coin — Grixis (UBR) Smaug Dragon × Treasure — The Hobbit set identity deck hobbit smaug\nRequiem Mass — Orzhov Endure x Sacrifice — every death makes the choir louder combo endure sacrifice"
-  },
-  {
-    "objectID": "archive.html#section-96",
-    "href": "archive.html#section-96",
-    "title": "Archive",
-    "section": "2026-09-02",
-    "text": "2026-09-02\n\nLandwarp — White-Black-Red-Green (WBRG) — Landfall × Warp × Sneak combo landfall warp sneak\nAmass to Arms — Mardu (WBR) Amass Goblins — The Hobbit set identity deck hobbit amass"
-  },
-  {
-    "objectID": "archive.html#section-97",
-    "href": "archive.html#section-97",
-    "title": "Archive",
-    "section": "2026-09-01",
-    "text": "2026-09-01\n\nPaid in Blood — WUBRG | Sacrifice combo sacrifice\nMoon and Dale — Bant-Black (WUBG) Elf Legends — The Hobbit set identity deck hobbit elves"
-  },
-  {
-    "objectID": "archive.html#section-98",
-    "href": "archive.html#section-98",
-    "title": "Archive",
-    "section": "2026-08-31",
-    "text": "2026-08-31\n\nBanner Fall — Red / Black — Token creation × Mobilize engine combo token-creation mobilize\nBalin’s Company — Jeskai (W/U/R) Storied Dwarf Combo — The Hobbit set identity deck hobbit dwarves"
-  },
-  {
-    "objectID": "archive.html#section-99",
-    "href": "archive.html#section-99",
-    "title": "Archive",
-    "section": "2026-08-30",
-    "text": "2026-08-30\n\nEmberfall — Five-color (WUBRG) — Landfall × Eerie × Firebending engine combo landfall eerie firebending\nDragon’s Ledger — Jund (B/R/G) Smaug Treasure-Dragon — The Hobbit set identity deck hobbit smaug"
-  },
-  {
-    "objectID": "archive.html#section-100",
-    "href": "archive.html#section-100",
-    "title": "Archive",
-    "section": "2026-08-29",
-    "text": "2026-08-29\n\nStoried Company — Red / White / Blue Jeskai — Storied Dwarf equipment engine (The Hobbit set identity deck) hobbit dwarves\nCook the Books — White / Black / Red / Green — Food × Forage × Discover engine combo food forage discover"
-  },
-  {
-    "objectID": "archive.html#section-101",
-    "href": "archive.html#section-101",
-    "title": "Archive",
-    "section": "2026-08-28",
-    "text": "2026-08-28\n\nUnder the Mountain — Black / Red / Blue Grixis — amass Goblin sacrifice engine (The Hobbit set identity deck) hobbit amass\nSunstar Vigil — WUBRG | Station x Lifegain x Solved combo station lifegain solved"
-  },
-  {
-    "objectID": "archive.html#section-102",
-    "href": "archive.html#section-102",
-    "title": "Archive",
-    "section": "2026-08-27",
-    "text": "2026-08-27\n\nFang and Fur — Green / Blue / Black Beornings — Bear and Warg landfall engine (The Hobbit set identity deck) hobbit beornings\nChromatic Caper — WUBRG (White, Blue, Black, Red, Green) | Vivid x Plot x Alliance combo vivid plot alliance"
-  },
-  {
-    "objectID": "archive.html#section-103",
-    "href": "archive.html#section-103",
-    "title": "Archive",
-    "section": "2026-08-26",
-    "text": "2026-08-26\n\nWing and Coin — Black / Red / White Smaug Dragon x Treasure — The Hobbit set identity deck hobbit smaug\nLifespark — WURG (White, Blue, Red, Green) | Infusion x Prowess combo infusion prowess\nCase Fire — Red / White / Blue / Black — Raid × Solved × Evoke fusion (MKM Cases + Lorwyn Eclipsed Incarnations + Fire Nation raid) combo raid solved evoke"
-  },
-  {
-    "objectID": "archive.html#section-104",
-    "href": "archive.html#section-104",
-    "title": "Archive",
-    "section": "2026-08-25",
-    "text": "2026-08-25\n\nSwarm Calculus — WURG Alliance x Increment combo — every creature counts, every spell compounds combo Alliance Increment\nSilvan Springtide — Black / Green / Blue / White Elf Legends x Landfall Swarm — The Hobbit set identity deck hobbit elves"
-  },
-  {
-    "objectID": "archive.html#section-105",
-    "href": "archive.html#section-105",
-    "title": "Archive",
-    "section": "2026-08-24",
-    "text": "2026-08-24\n\nHearth and Hammer — White / Red / Blue Storied Dwarves x Sagas — The Hobbit set identity deck hobbit dwarves\nGrave Team Six — Sultai — Fathomless descent × Teamwork combo fathomless-descent teamwork"
-  },
-  {
-    "objectID": "archive.html#section-106",
-    "href": "archive.html#section-106",
-    "title": "Archive",
-    "section": "2026-08-23",
-    "text": "2026-08-23\n\nGilded Horde — Black / Red / Green Amass Goblins x Smaug Treasure — The Hobbit set identity deck hobbit amass\nDeath by Committee — Black-Red-Green (Jund) — Sacrifice × Teamwork Combo combo sacrifice teamwork"
-  },
-  {
-    "objectID": "archive.html#section-107",
-    "href": "archive.html#section-107",
-    "title": "Archive",
-    "section": "2026-08-22",
-    "text": "2026-08-22\n\nSpiderweb Landslide — WUBRG (White–Blue–Black–Red–Green) — Landfall Burn & Spider Voltron Combo hobbit elves\nFertile Chorus — Sultai Renew x Convoke combo — mill, pump the choir, and tap it for free spells combo renew convoke"
-  },
-  {
-    "objectID": "archive.html#section-108",
-    "href": "archive.html#section-108",
-    "title": "Archive",
-    "section": "2026-08-21",
-    "text": "2026-08-21\n\nMirkwood Menagerie — WUBG (White–Blue–Black–Green) — Ferocious & Landfall Menagerie Combo hobbit elves\nKindle the Archive — Five-color Vivid × Firebending × Surveil — flashback burn combo vivid firebending surveil"
-  },
-  {
-    "objectID": "archive.html#section-109",
-    "href": "archive.html#section-109",
-    "title": "Archive",
-    "section": "2026-08-20",
-    "text": "2026-08-20\n\nThieves of the Crooked Way — BRU Amass Goblins x Graveyard Theft — The Hobbit set combo deck hobbit amass goblins theft\nThe Rewritten Stampede — WURG (4-color) | Saddle × Plan counter × Convoke combo saddle convoke"
+    "objectID": "decks/2026-10-14-loyalty-lattice.html#matchups",
+    "href": "decks/2026-10-14-loyalty-lattice.html#matchups",
+    "title": "Loyalty Lattice",
+    "section": "Matchups",
+    "text": "Matchups\n\nAggro: the deck’s early bodies are 1/1s and 0/3s, so the opening turns are about survival, not tempo. Ajani Resolute and Liliana the Faultless gain the life back, Jace, Reality Sculptor’s minus three makes attacking into the board miserable, and once Sanctum Lurker arrives pressure stops mattering — the board pings back every turn and cannot be killed.\nMidrange: this is the best matchup. The deck out-grows whatever the opponent plays, because the Ways add counters every turn and the empower spells never spend a card on the engine itself. Save Vraska's Final Mercy for the one threat that actually blocks the combo.\nControl: the value sits on enchantments and planeswalkers rather than on spells, so counterspells trade down. Theorist's Proxy can be sacrificed to make the next spell uncounterable, and Way of the Mentor and Way of the Necromancer are the survivals after a sweeper because they keep the rebuilt board growing.\nCombo and graveyard decks: the deck has no graveyard interaction beyond Fatehold Charm and Vraska’s Final Mercy, so racing with the Lurker board plus the Jace deck-out is the plan. The Theorist, Jace Beleren’s draw step trigger means the deck finds its kill quickly against decks that do not pressure life totals.\nArtifact and enchantment removal: Way of the Healer and Way of the Necromancer are the expendable pieces; Way of the Mentor and Sanctum Lurker are the ones worth protecting with Theorist's Proxy’s sacrifice ability or by simply doubling up.\n\nReality Fracture is Standard-legal but still carries no arena_id in the data, so the import list becomes playable on Arena once the set is enabled there."
   },
   {
     "objectID": "decks/2026-09-04-steel-and-saga.html",
@@ -9037,88 +8253,956 @@
     "text": "Matchups\n\nAggro (fliers, lifegain, cats): Dáin, Lord of the Iron Hills taxes every attack, Thorin wards the blockers, and Patient Instructor stalls the ground; Balin wheels find Burst Lightning and Smaug’s Fury, and the Fíli token swarm races.\nMidrange (landfall, counters): the trigger engine out-grows a mid board — Dáin Ironfoot double strike closes fast and The Lonely Mountain spends the late mana; Garrison’s power tracks the widening board.\nControl: the ward stack (Thorin plus Mattock) makes spot removal and counterspells cost double, Kíli and Dáin’s Company restock after sweepers, and Balin punishes any tapped-out turn. Play toward the wheel rather than the voltron.\nCombo and big mana: this deck is the aggressor — storied comes online before most engines, and a turn-five Balin wheel usually ends the game before the opponent’s payoff lands."
   },
   {
-    "objectID": "decks/2026-10-14-loyalty-lattice.html",
-    "href": "decks/2026-10-14-loyalty-lattice.html",
-    "title": "Loyalty Lattice",
+    "objectID": "archive.html",
+    "href": "archive.html",
+    "title": "Archive",
     "section": "",
-    "text": "Attribute\nValue\n\n\n\n\nFormat\nStandard (Reality Fracture set deck)\n\n\nColors\nBlue / white / black (Esper)\n\n\nArchetype\nPlaneswalker combo — Empower loyalty engine\n\n\nSize\n60 cards, 24 lands\n\n\nFocused mechanic\nEmpower (35 cards in Reality Fracture), the Jace planeswalker token it creates, and loyalty counters\n\n\nPrimary win\nJace, Reality Sculptor’s zero-loyalty ability: with twenty-five or more loyalty counters among Jaces you control, exile all but the bottom card of each opponent’s library and let them deck themselves\n\n\nSecondary win\nSanctum Lurker turns every planeswalker into a “+2: one damage to each opponent and you gain one life” pinger that never dies, and every point of that life gain feeds Way of the Mentor, which puts a loyalty counter on each planeswalker — a board that grows and drains every single turn\n\n\nLand win con\nTheorist’s Sanctum — an Island that enters untapped once you behold a Jace and can pay two plus blue to empower Jace 2, a repeatable loyalty source for the primary win\n\n\nDeck IDs\nMTGADB deck 20 — cohesion 73.9, synergy 73.8, goldfish T4 consistency 0.637"
+    "text": "Card pool consumption — cycle started 2026-11-11 · 635 cards locked · Reality Fracture 81/285 remaining\n222 deck guides — newest first. Every daily deck keeps its own permanent page."
   },
   {
-    "objectID": "decks/2026-10-14-loyalty-lattice.html#game-plan-in-three-phases",
-    "href": "decks/2026-10-14-loyalty-lattice.html#game-plan-in-three-phases",
-    "title": "Loyalty Lattice",
-    "section": "Game plan in three phases",
-    "text": "Game plan in three phases\n\nSeed the lattice (turns 1 to 3). One untapped basic, then the cheapest empower effects. Way of the Necromancer on turn two creates a Jace token and puts two counters on it; Theorist's Proxy is a flashed-in 0/3 that empowers Jace 3 and protects the token at instant speed; Ajani Resolute on turn one is a zero ability that gains a life every turn and grows itself off that life. From the moment you control a planeswalker, the Annex lands stop entering tapped, so this phase is also the mana-fixing phase.\nBuild the stack (turns 4 to 6). Sanctum Lurker turns every planeswalker into a pinger and makes them immortal at zero loyalty. Jace's Machinations is the biggest single loyalty swing in the deck — empower Jace 8, plus the ability to activate Jace loyalty abilities on any player’s turn at instant speed. Mindseeker Oculus, Protege's Awakening and Way of the Mind Sculptor each add four, six and five more counters. Way of the Mentor and Way of the Healer are the multipliers: Mentor converts every point of life you gain (and the Lurker gains life on every activation) into a counter on every planeswalker, while Healer gives every planeswalker “[-2]: Create a 2/2 colorless Wizard Soldier token named Cadet. Surveil 1.”\nConvert (turn six plus). With a Jace token carrying twenty-five or more counters, with Jace, Reality Sculptor on the battlefield, activate its zero ability and exile the opponent’s library down to one card. From there the opponent draws their last card and loses on the following draw step. If the Sculptor is not there yet, the Lurker board is already winning: each planeswalker pings for one and gains a life every turn, Cadets and Illusions attack, and The Theorist, Jace Beleren draws you an extra card on each opponent’s draw step while you find the kill."
+    "objectID": "archive.html#section",
+    "href": "archive.html#section",
+    "title": "Archive",
+    "section": "2026-12-08",
+    "text": "2026-12-08\n\nMuster Cadence — Jeskai recruit and prowess — a spell-thrift token engine combo recruit prowess"
   },
   {
-    "objectID": "decks/2026-10-14-loyalty-lattice.html#card-roles",
-    "href": "decks/2026-10-14-loyalty-lattice.html#card-roles",
-    "title": "Loyalty Lattice",
+    "objectID": "archive.html#section-1",
+    "href": "archive.html#section-1",
+    "title": "Archive",
+    "section": "2026-12-07",
+    "text": "2026-12-07\n\nWyrmtether Rehearsal — Jund (black-red-green) — prepared spells into Dragon tokens reality-fracture prepared\nBroodstock — Sultai Renew and Offspring - exile the graveyard, copy the bodies, cash the Treasures combo renew offspring"
+  },
+  {
+    "objectID": "archive.html#section-2",
+    "href": "archive.html#section-2",
+    "title": "Archive",
+    "section": "2026-12-06",
+    "text": "2026-12-06\n\nNow You Don’t — Golgari (black / green) Disappear sacrifice engine combo Disappear\nLoyalty Dividend — Esper (white / blue / black) Empower planeswalker combo — Reality Fracture set deck reality-fracture empower"
+  },
+  {
+    "objectID": "archive.html#section-3",
+    "href": "archive.html#section-3",
+    "title": "Archive",
+    "section": "2026-12-05",
+    "text": "2026-12-05\n\nVigorbloom Vigil — Naya (white / green / red) Elder Sphinx lifegain-counter combo — Reality Fracture set deck reality-fracture sphinx\nSnackrifice — Four-color Food combo - Ragost, Deft Gastronaut and Ygra, Eater of All combo Food"
+  },
+  {
+    "objectID": "archive.html#section-4",
+    "href": "archive.html#section-4",
+    "title": "Archive",
+    "section": "2026-12-04",
+    "text": "2026-12-04\n\nOverclock the Wilds — Red-Green — Power-up counters combo power-up\nMireglass Salvage — Sultai (black / green / blue) surveil-mill threshold combo — Reality Fracture set deck reality-fracture surveil"
+  },
+  {
+    "objectID": "archive.html#section-5",
+    "href": "archive.html#section-5",
+    "title": "Archive",
+    "section": "2026-12-03",
+    "text": "2026-12-03\n\nTidewrought Tempo — Temur (blue / red / green) prepared-spell ritual combo — Reality Fracture set deck reality-fracture prepared\nGnomecoming — W/B/R/G attack-trigger combo — Anim Pakal, Arabella, and extra combat steps combo attack-matters"
+  },
+  {
+    "objectID": "archive.html#section-6",
+    "href": "archive.html#section-6",
+    "title": "Archive",
+    "section": "2026-12-02",
+    "text": "2026-12-02\n\nChromawave — Five-color Mobilize, Survival, and Vivid combo Mobilize Survival Vivid\nChalkfire Drill — Jeskai (white / blue / red) empower-prowess combo — Reality Fracture set deck reality-fracture empower"
+  },
+  {
+    "objectID": "archive.html#section-7",
+    "href": "archive.html#section-7",
+    "title": "Archive",
+    "section": "2026-12-01",
+    "text": "2026-12-01\n\nSap and Scale — Naya (red / green / white) Heartwood-token combo — Reality Fracture set deck reality-fracture heartwood\nGraze the Archives — Five-color explore, lifegain and Lesson engine combo Explore Lifegain Lesson"
+  },
+  {
+    "objectID": "archive.html#section-8",
+    "href": "archive.html#section-8",
+    "title": "Archive",
+    "section": "2026-11-30",
+    "text": "2026-11-30\n\nQuillfire Muster — Jund (black / red / green) Elder Sphinx noncombat-damage combo — Reality Fracture set deck reality-fracture sphinx\nProphet’s Draft — White / Blue / Black / Green Surveil and Discover combo — Standard combo Surveil Discover"
+  },
+  {
+    "objectID": "archive.html#section-9",
+    "href": "archive.html#section-9",
+    "title": "Archive",
+    "section": "2026-11-29",
+    "text": "2026-11-29\n\nWays and Means — Esper (white / blue / black) empower-loyalty combo — Reality Fracture set deck reality-fracture empower\nEmberbeard Opera — Naya — Storied, Flurry and Survival combo Storied Flurry Survival"
+  },
+  {
+    "objectID": "archive.html#section-10",
+    "href": "archive.html#section-10",
+    "title": "Archive",
+    "section": "2026-11-28",
+    "text": "2026-11-28\n\nSpoiled Syllabus — Sultai mill, Food and Lessons — Master Pakku decking engine combo Mill Lesson Food\nKothfall Stampede — Green-white-red landfall combo — Reality Fracture set deck reality-fracture landfall"
+  },
+  {
+    "objectID": "archive.html#section-11",
+    "href": "archive.html#section-11",
+    "title": "Archive",
+    "section": "2026-11-27",
+    "text": "2026-11-27\n\nUndertow Armada — Blue / Black / Red / Green — Amass × Disappear × Waterbending: a token-sacrifice engine that pays for its spells by tapping its own board combo Amass Disappear Waterbending\nCadet Cadence — White-blue-red prepared tempo combo — Reality Fracture set deck reality-fracture prepared"
+  },
+  {
+    "objectID": "archive.html#section-12",
+    "href": "archive.html#section-12",
+    "title": "Archive",
+    "section": "2026-11-26",
+    "text": "2026-11-26\n\nCodicil — Esper (WUB) surveil and graveyard reanimation reality-fracture surveil\nClue Crew — Four-color artifact combo — Clue, Teamwork, Job select combo clue teamwork job-select"
+  },
+  {
+    "objectID": "archive.html#section-13",
+    "href": "archive.html#section-13",
+    "title": "Archive",
+    "section": "2026-11-25",
+    "text": "2026-11-25\n\nSanguine Static — Mardu (black / red / white) prepared-attrition combo - Reality Fracture set deck reality-fracture prepared\nReignition — Rakdos firebending combo — combat-step mana into extra combat steps combo Firebending"
+  },
+  {
+    "objectID": "archive.html#section-14",
+    "href": "archive.html#section-14",
+    "title": "Archive",
+    "section": "2026-11-24",
+    "text": "2026-11-24\n\nShadowstep Clause — Orzhov (white / black) Sneak tempo combo combo sneak\nGlasswing Cipher — White / blue / black surveil-sphinx combo — Reality Fracture set deck reality-fracture sphinx"
+  },
+  {
+    "objectID": "archive.html#section-15",
+    "href": "archive.html#section-15",
+    "title": "Archive",
+    "section": "2026-11-23",
+    "text": "2026-11-23\n\nWarpfeed Chorus — R/U/G/W — Warp × Convoke × Delirium combo warp convoke delirium\nTether and Talon — Red / green / blue prepared-heartwood combo — Reality Fracture set deck reality-fracture prepared"
+  },
+  {
+    "objectID": "archive.html#section-16",
+    "href": "archive.html#section-16",
+    "title": "Archive",
+    "section": "2026-11-22",
+    "text": "2026-11-22\n\nHeartwood Foundry — Temur (red / green / blue) Heartwood artifact-token combo — Reality Fracture set deck reality-fracture heartwood\nDocket Combustion — Rakdos (black / red) firebending × solved-Case combo combo firebending solved"
+  },
+  {
+    "objectID": "archive.html#section-17",
+    "href": "archive.html#section-17",
+    "title": "Archive",
+    "section": "2026-11-21",
+    "text": "2026-11-21\n\nSanctum Spine — Sultai (blue / black / green) empower-loyalty combo — Reality Fracture set deck reality-fracture empower\nNightsoil Nursery — Dimir (Blue-Black) — Threshold × Offspring combo threshold offspring"
+  },
+  {
+    "objectID": "archive.html#section-18",
+    "href": "archive.html#section-18",
+    "title": "Archive",
+    "section": "2026-11-20",
+    "text": "2026-11-20\n\nGravechoir — Blue-Black-Red-Green | Threshold x Harmonize combo Threshold Harmonize\nFatehold Rehearsal — White-Blue-Black prepared surveil — the Reality Fracture sphinx deck reality-fracture sphinx"
+  },
+  {
+    "objectID": "archive.html#section-19",
+    "href": "archive.html#section-19",
+    "title": "Archive",
+    "section": "2026-11-19",
+    "text": "2026-11-19\n\nScribewyrm — Blue-Red-Green Prepared x Dragon tokens — the Reality Fracture set identity deck reality-fracture prepared\nGrave Plot — White, Blue, Black, Green — Plot x Delirium x Surveil combo Plot Delirium Surveil"
+  },
+  {
+    "objectID": "archive.html#section-20",
+    "href": "archive.html#section-20",
+    "title": "Archive",
+    "section": "2026-11-18",
+    "text": "2026-11-18\n\nTetherforge Aviary — Naya (red / green / white) Heartwood artifact-token combo — Reality Fracture set identity deck reality-fracture heartwood\nChain of Custody — Esper (white-blue-black) Investigate — Clue artifacts as the engine, the army and the win combo Investigate"
+  },
+  {
+    "objectID": "archive.html#section-21",
+    "href": "archive.html#section-21",
+    "title": "Archive",
+    "section": "2026-11-17",
+    "text": "2026-11-17\n\nWaywright Parade — White-Red-Green Empower x planeswalker loyalty — Reality Fracture set identity deck reality-fracture empower\nBlightcrown Mob — Black-Red — Blight combo blight"
+  },
+  {
+    "objectID": "archive.html#section-22",
+    "href": "archive.html#section-22",
+    "title": "Archive",
+    "section": "2026-11-16",
+    "text": "2026-11-16\n\nRotbloom Harvest — Sultai surveil-mill — Reality Fracture reality-fracture surveil\nBargain Bin — Golgari Bargain — Food is the currency, Squirrels are the change combo Bargain"
+  },
+  {
+    "objectID": "archive.html#section-23",
+    "href": "archive.html#section-23",
+    "title": "Archive",
+    "section": "2026-11-15",
+    "text": "2026-11-15\n\nSutured Skies — Bant (white / blue / green) prepared-spell counters combo — Reality Fracture reality-fracture prepared\nHoofbeat Holiday — Naya (WGR) | Saddle + Celebration combo Saddle Celebration"
+  },
+  {
+    "objectID": "archive.html#section-24",
+    "href": "archive.html#section-24",
+    "title": "Archive",
+    "section": "2026-11-14",
+    "text": "2026-11-14\n\nSphinx Quillstorm — Jund (black / red / green) Elder Sphinx legends + Heartwood-to-Dragon combo — Reality Fracture reality-fracture sphinx\nAbove Suspicion — Dimir (blue / black) surveil-reanimator combo combo surveil"
+  },
+  {
+    "objectID": "archive.html#section-25",
+    "href": "archive.html#section-25",
+    "title": "Archive",
+    "section": "2026-11-13",
+    "text": "2026-11-13\n\nSilt Cartography — Esper (white / blue / black) surveil-mill threshold combo — Reality Fracture reality-fracture surveil\nCorpse Census — WUBG — Morbid x Surveil combo morbid surveil"
+  },
+  {
+    "objectID": "archive.html#section-26",
+    "href": "archive.html#section-26",
+    "title": "Archive",
+    "section": "2026-11-12",
+    "text": "2026-11-12\n\nSpark Annuity — Esper (white / blue / black) empower-loyalty combo — Reality Fracture reality-fracture empower\nBlight the Levy — Mardu blight and mobilize combo — conscript the tokens, blight the conscripts, drain the table combo Blight Mobilize"
+  },
+  {
+    "objectID": "archive.html#section-27",
+    "href": "archive.html#section-27",
+    "title": "Archive",
+    "section": "2026-11-11",
+    "text": "2026-11-11\n\nTetherwright — Temur (blue / red / green) Heartwood-artifact combo — Reality Fracture reality-fracture heartwood\nRotmarket — Black-Red — Blight combo blight"
+  },
+  {
+    "objectID": "archive.html#section-28",
+    "href": "archive.html#section-28",
+    "title": "Archive",
+    "section": "2026-11-10",
+    "text": "2026-11-10\n\nVerses Prepared — Jund (black / red / green) prepared-spell aggro-combo — Reality Fracture reality-fracture prepared\nNothing Left Behind — White, black, red and green — Void, Evoke and attack triggers combo void evoke attack-matters"
+  },
+  {
+    "objectID": "archive.html#section-29",
+    "href": "archive.html#section-29",
+    "title": "Archive",
+    "section": "2026-11-09",
+    "text": "2026-11-09\n\nRot Reprise — Four-color blight and flashback: your own tokens are the fuel combo blight flashback\nEmber Quill Council — Jund (black / red / green) Sphinx drain aggro — Reality Fracture reality-fracture sphinx"
+  },
+  {
+    "objectID": "archive.html#section-30",
+    "href": "archive.html#section-30",
+    "title": "Archive",
+    "section": "2026-11-08",
+    "text": "2026-11-08\n\nOverdue Notice — Sultai (Blue-Black-Green) — Mill combo Mill\nAftersight — Esper (white / blue / black) surveil-scry engine with prepared payloads — Reality Fracture reality-fracture surveil"
+  },
+  {
+    "objectID": "archive.html#section-31",
+    "href": "archive.html#section-31",
+    "title": "Archive",
+    "section": "2026-11-07",
+    "text": "2026-11-07\n\nTimberwing — Naya artifact-token dragons — Reality Fracture reality-fracture heartwood\nGraveskim — Four-colour connive and fathomless descent — loot the yard, then cash it in combo connive graveyard"
+  },
+  {
+    "objectID": "archive.html#section-32",
+    "href": "archive.html#section-32",
+    "title": "Archive",
+    "section": "2026-11-06",
+    "text": "2026-11-06\n\nLoyalty Overdraft — Esper (White-Blue-Black) empower-loyalty combo - Reality Fracture reality-fracture empower\nEscalator Clause — Naya power-up and tiered combo — pay more, get more combo Power-up Tiered"
+  },
+  {
+    "objectID": "archive.html#section-33",
+    "href": "archive.html#section-33",
+    "title": "Archive",
+    "section": "2026-11-05",
+    "text": "2026-11-05\n\nStirrup Storm — Naya (White-Red-Green) Saddle attack-trigger combo combo Saddle\nSinew and Stone — White / Green / Black toughness combo — Doran walls, Ghalta alpha strike, Reality Fracture set deck reality-fracture toughness"
+  },
+  {
+    "objectID": "archive.html#section-34",
+    "href": "archive.html#section-34",
+    "title": "Archive",
+    "section": "2026-11-04",
+    "text": "2026-11-04\n\nSecond Helping — Five-color (WUBRG) — Forage x Evoke combo Forage Evoke\nCounterwake — Temur (Green-Blue-Red) empower-loyalty combo - Reality Fracture reality-fracture empower"
+  },
+  {
+    "objectID": "archive.html#section-35",
+    "href": "archive.html#section-35",
+    "title": "Archive",
+    "section": "2026-11-03",
+    "text": "2026-11-03\n\nVigorbloom Conclave — White-Green lifegain, Cadets and an Elder Sphinx drain (Reality Fracture) reality-fracture sphinx\nBullion Riot — Rakdos — Treasure tokens converted into artifact creature tokens combo treasure token-creation"
+  },
+  {
+    "objectID": "archive.html#section-36",
+    "href": "archive.html#section-36",
+    "title": "Archive",
+    "section": "2026-11-02",
+    "text": "2026-11-02\n\nCloaked Column — Mardu Disguise x Mobilize x Alliance combo — every token is a burn trigger combo Disguise Mobilize Alliance\nCadet Muster — White-Blue-Black prepared Cadet engine (Reality Fracture) reality-fracture wizards"
+  },
+  {
+    "objectID": "archive.html#section-37",
+    "href": "archive.html#section-37",
+    "title": "Archive",
+    "section": "2026-11-01",
+    "text": "2026-11-01\n\nQuickstep Crescendo — Izzet prowess storm: every cheap spell pays two bodies at once, and the last one is unblockable combo Prowess\nDress Rehearsal — Temur Prepared - the Soul Tether artifact engine (Reality Fracture) reality-fracture prepared"
+  },
+  {
+    "objectID": "archive.html#section-38",
+    "href": "archive.html#section-38",
+    "title": "Archive",
+    "section": "2026-10-31",
+    "text": "2026-10-31\n\nUnderstory — Sultai descend aggro — Akawalli, the Seething Tower and Souls of the Lost combo descend\nDeepwater Litany — Sultai surveil-reanimation: a prepared engine that reanimates for free every turn — Reality Fracture reality-fracture surveil"
+  },
+  {
+    "objectID": "archive.html#section-39",
+    "href": "archive.html#section-39",
+    "title": "Archive",
+    "section": "2026-10-30",
+    "text": "2026-10-30\n\nSanctum Static — Esper loyalty engine: empower a Jace token every turn, then let Sanctum Lurker turn every planeswalker into a repeating drain — Reality Fracture reality-fracture empower\nRekindle the Lineage — Jeskai (White-Blue-Red) - Behold x Flashback x Vivid combo behold flashback vivid"
+  },
+  {
+    "objectID": "archive.html#section-40",
+    "href": "archive.html#section-40",
+    "title": "Archive",
+    "section": "2026-10-29",
+    "text": "2026-10-29\n\nScorchline Skirmish — Jeskai haste-trample pressure: pump spells that draw cards, and a land that adds two attackers — Reality Fracture reality-fracture aggro\nBartered Bedrock — Jund (Black-Red-Green) — Earthbend x Bargain combo Earthbend Bargain"
+  },
+  {
+    "objectID": "archive.html#section-41",
+    "href": "archive.html#section-41",
+    "title": "Archive",
+    "section": "2026-10-28",
+    "text": "2026-10-28\n\nTeeming Presence — Naya creature-count combo: a token swarm that casts its own spells for free — Reality Fracture reality-fracture combo\nHoardmouth — Blue-Red-Green — Behold a Dragon and Treasure combo Behold"
+  },
+  {
+    "objectID": "archive.html#section-42",
+    "href": "archive.html#section-42",
+    "title": "Archive",
+    "section": "2026-10-27",
+    "text": "2026-10-27\n\nVanish on Cue — Blue, Black, Green, Red — Prepared x Disappear combo prepared disappear\nSpark Tithe — Mardu empower: Cadet fodder, Beast forge and a Jace-token drain — Reality Fracture reality-fracture empower"
+  },
+  {
+    "objectID": "archive.html#section-43",
+    "href": "archive.html#section-43",
+    "title": "Archive",
+    "section": "2026-10-26",
+    "text": "2026-10-26\n\nMolten Marginalia — Jeskai prepared spells, prowess fliers and a Molten Tide finish — Reality Fracture reality-fracture prepared\nFace Value — Jeskai (Blue / White / Red) — Disguise x Investigate x Power-up combo Power-up Disguise Investigate"
+  },
+  {
+    "objectID": "archive.html#section-44",
+    "href": "archive.html#section-44",
+    "title": "Archive",
+    "section": "2026-10-25",
+    "text": "2026-10-25\n\nSphinxwake — Esper surveil-counters with the Elder Sphinx legends — Reality Fracture reality-fracture sphinx\nQuicksand Chorus — Four-colour landfall burn — sixteen payoffs, one land drop at a time combo landfall"
+  },
+  {
+    "objectID": "archive.html#section-45",
+    "href": "archive.html#section-45",
+    "title": "Archive",
+    "section": "2026-10-24",
+    "text": "2026-10-24\n\nRefrain and Ruin — Jund prepared-prowess storm — Reality Fracture reality-fracture prepared\nLoose Change Leviathan — Five-color Treasure x Increment x Void combo — crack the coin, feed the counters combo treasure increment void"
+  },
+  {
+    "objectID": "archive.html#section-46",
+    "href": "archive.html#section-46",
+    "title": "Archive",
+    "section": "2026-10-23",
+    "text": "2026-10-23\n\nSapwood Foundry — Naya prepared-artifact combo — Reality Fracture reality-fracture heartwood\nChart the Redline — White-Blue-Black-Red | Discover, Plan counters and Start your engines! combo Discover Plan counter Start your engines!"
+  },
+  {
+    "objectID": "archive.html#section-47",
+    "href": "archive.html#section-47",
+    "title": "Archive",
+    "section": "2026-10-22",
+    "text": "2026-10-22\n\nSaddle, Sift, Surge — Green-white-blue-black Mount, Mill and Power-up engine combo Mount Mill Power-up\nOmit Everything — Sultai self-mill combo — Reality Fracture reality-fracture surveil"
+  },
+  {
+    "objectID": "archive.html#section-48",
+    "href": "archive.html#section-48",
+    "title": "Archive",
+    "section": "2026-10-21",
+    "text": "2026-10-21\n\nLoyalty Loophole — Blue-Black-Red empower combo — Reality Fracture reality-fracture empower\nDrydock Overclock — Five-colour Station combo — charge counters doubled, hulls online ahead of schedule combo Station"
+  },
+  {
+    "objectID": "archive.html#section-49",
+    "href": "archive.html#section-49",
+    "title": "Archive",
+    "section": "2026-10-20",
+    "text": "2026-10-20\n\nTerra Ascendant — Green / white / blue landfall-loyalty engine — Empower x landfall x lifegain reality-fracture empower\nDouble Entry — Five-color card-draw combo — Vnwxt doubles every draw and Homunculus Horde compounds it combo card-draw"
+  },
+  {
+    "objectID": "archive.html#section-50",
+    "href": "archive.html#section-50",
+    "title": "Archive",
+    "section": "2026-10-19",
+    "text": "2026-10-19\n\nQuill Cadence — Four-color attack-trigger burn built on Reality Fracture’s prepared and empower mechanics reality-fracture sphinx\nFieldwork Syllabus — Bant (W/U/G) — Explore × Prepared combo explore prepared"
+  },
+  {
+    "objectID": "archive.html#section-51",
+    "href": "archive.html#section-51",
+    "title": "Archive",
+    "section": "2026-10-18",
+    "text": "2026-10-18\n\nTarget Practice — Jeskai Valiant blink combo - target your own creatures and get paid twice combo Valiant Blink\nFathom Ledger — Esper surveil and graveyard value — Reality Fracture set deck reality-fracture surveil"
+  },
+  {
+    "objectID": "archive.html#section-52",
+    "href": "archive.html#section-52",
+    "title": "Archive",
+    "section": "2026-10-17",
+    "text": "2026-10-17\n\nWarpquake — Boros Warp — white and red, warp re-entries turned into drain combo warp\nHeartwood Hatchlings — Temur Heartwood artifacts — Reality Fracture set deck reality-fracture heartwood"
+  },
+  {
+    "objectID": "archive.html#section-53",
+    "href": "archive.html#section-53",
+    "title": "Archive",
+    "section": "2026-10-16",
+    "text": "2026-10-16\n\nTidepool Tithe — Esper (White / Blue / Black) — Lifegain x Waterbending x Impending combo Lifegain Waterbending Impending\nCrypt Curriculum — Esper surveil and graveyard — Reality Fracture set deck reality-fracture surveil"
+  },
+  {
+    "objectID": "archive.html#section-54",
+    "href": "archive.html#section-54",
+    "title": "Archive",
+    "section": "2026-10-15",
+    "text": "2026-10-15\n\nPrep Rally — Grixis prepared spells — Reality Fracture set deck reality-fracture prepared\nEverything Must Go — Five-color (WUBRG) — Sacrifice combo Sacrifice"
+  },
+  {
+    "objectID": "archive.html#section-55",
+    "href": "archive.html#section-55",
+    "title": "Archive",
+    "section": "2026-10-14",
+    "text": "2026-10-14\n\nRide the Rot — Sultai sacrifice, graveyard and saddle combo — Sacrifice x Graveyard x Saddle combo sacrifice graveyard saddle\nLoyalty Lattice — Blue / white / black empower superfriends — Empower x loyalty counters x Jace reality-fracture empower"
+  },
+  {
+    "objectID": "archive.html#section-56",
+    "href": "archive.html#section-56",
+    "title": "Archive",
+    "section": "2026-10-13",
+    "text": "2026-10-13\n\nRehearsed Ruin — Black / red / green prepared combo — Prepared x Heartwood x Threshold reality-fracture prepared\nPlot Hole — White / blue / black / green attrition combo — Graveyard x Void x Plot combo Graveyard Void Plot"
+  },
+  {
+    "objectID": "archive.html#section-57",
+    "href": "archive.html#section-57",
+    "title": "Archive",
+    "section": "2026-10-12",
+    "text": "2026-10-12\n\nVeiled Cavalry — Five-colour Disguise x Saddle — face-down 2/2s ride the mounts, then flip for the burn combo disguise saddle\nSecond Breakfast Raid — White-Blue-Green Hobbit burglar company — recruit swarms, Halfling copies and a flying finish hobbit halflings"
+  },
+  {
+    "objectID": "archive.html#section-58",
+    "href": "archive.html#section-58",
+    "title": "Archive",
+    "section": "2026-10-11",
+    "text": "2026-10-11\n\nFlicker Clock — WUBG Impending x Blink — Duskmourn Overlords cast cheap, then flickered for the win combo Impending Blink\nFire and Feather — White-Blue-Red Wizards x spell-ping x Lake-town fliers — The Hobbit set identity deck hobbit wizards"
+  },
+  {
+    "objectID": "archive.html#section-59",
+    "href": "archive.html#section-59",
+    "title": "Archive",
+    "section": "2026-10-10",
+    "text": "2026-10-10\n\nTerracotta Charge — White-Black-Red-Green (no blue) — Attack matters × Earthbend combo attack-matters earthbend\nRavenhill Rally — WUG Recruit Company x draw-two payoffs x Eagles — The Hobbit set identity deck hobbit recruit"
+  },
+  {
+    "objectID": "archive.html#section-60",
+    "href": "archive.html#section-60",
+    "title": "Archive",
+    "section": "2026-10-09",
+    "text": "2026-10-09\n\nClachan Stampede — Naya (White / Green / Red) — Behold × Mount × Morbid combo behold mount morbid\nAnvil Anthem — WUR Storied Dwarves x Equipment x Men of Dale — The Hobbit set identity deck hobbit dwarves"
+  },
+  {
+    "objectID": "archive.html#section-61",
+    "href": "archive.html#section-61",
+    "title": "Archive",
+    "section": "2026-10-08",
+    "text": "2026-10-08\n\nSpectrum Stampede — Gruul landfall and vivid combo — a colour-count engine in red and green combo landfall vivid\nHoardwyrm — Jund (B/R/G) Dragons and Treasures — Smaug’s hoard engine, Standard legal hobbit smaug"
+  },
+  {
+    "objectID": "archive.html#section-62",
+    "href": "archive.html#section-62",
+    "title": "Archive",
+    "section": "2026-10-07",
+    "text": "2026-10-07\n\nWarren Muster — Jund (B/R/G) Goblin amass — one Army, recurring counter events, drained through The Great Goblin hobbit amass\nBedrock Uprising — Jund (Black-Red-Green) — Earthbend combo Earthbend"
+  },
+  {
+    "objectID": "archive.html#section-63",
+    "href": "archive.html#section-63",
+    "title": "Archive",
+    "section": "2026-10-06",
+    "text": "2026-10-06\n\nTap Dance — WUBG — Blink/Flicker × Convoke combo blink convoke\nLeaf and Landfall — Bant (G/U/W) landfall Elves — every land drop makes an Elf, and each new Elf makes the next land drop better hobbit elves"
+  },
+  {
+    "objectID": "archive.html#section-64",
+    "href": "archive.html#section-64",
+    "title": "Archive",
+    "section": "2026-10-05",
+    "text": "2026-10-05\n\nGold and Granite — Naya (R/W/G) Storied Dwarves and Equipment — ten artifacts arm the company and every legend cashes them in hobbit dwarves\nCharged Into the Void — Mardu Station x Void — Spacecraft charge counters and leave-the-battlefield payoffs combo Station Void"
+  },
+  {
+    "objectID": "archive.html#section-65",
+    "href": "archive.html#section-65",
+    "title": "Archive",
+    "section": "2026-10-04",
+    "text": "2026-10-04\n\nWeaving Suspicion — WUBR (White/Blue/Black/Red) — Eerie enchants, Suspect menace, and Web-slinging spiders in one aggro shell combo eerie suspect web-slinging\nCinderhoard — Grixis (U/B/R) Dragons and Treasures — Smaug’s hoard engine ramps, draws and burns hobbit smaug"
+  },
+  {
+    "objectID": "archive.html#section-66",
+    "href": "archive.html#section-66",
+    "title": "Archive",
+    "section": "2026-10-03",
+    "text": "2026-10-03\n\nHammer and Heritage — Red-White Storied Dwarves — Equipment, Sagas and The Lonely Mountain hobbit dwarves\nGraveyard Shift — Mardu (W/B/R) Job select equipment plus flashback token swarms combo job-select flashback token-creation"
+  },
+  {
+    "objectID": "archive.html#section-67",
+    "href": "archive.html#section-67",
+    "title": "Archive",
+    "section": "2026-10-02",
+    "text": "2026-10-02\n\nHaggle the Horizon — Temur Bargain × Exhaust × Explore combo — Sita Varma and Loot, the Pathfinder combo bargain exhaust explore\nDrumbeat Horde — Jund (B/R/G) Goblin amass — one Army, endless counters, drained through The Great Goblin hobbit amass"
+  },
+  {
+    "objectID": "archive.html#section-68",
+    "href": "archive.html#section-68",
+    "title": "Archive",
+    "section": "2026-10-01",
+    "text": "2026-10-01\n\nWargwake — Jund (B/G/R) Wolf and Bear tribal — ferocious payoffs fed by landfall counters and a Mirkwood engine hobbit wolves\nCloak and Celerity — Esper (White / Blue / Black) Eerie enchantment engine with Disguise bodies and a Max speed finish combo eerie disguise max speed"
+  },
+  {
+    "objectID": "archive.html#section-69",
+    "href": "archive.html#section-69",
+    "title": "Archive",
+    "section": "2026-09-30",
+    "text": "2026-09-30\n\nExhaust Manifold — Glint-Eye (U/B/R/G) Tap-Out Grind — Exhaust engines, a rolling Mill clock and Teamwork tap costs combo mill teamwork exhaust\nEvergreen Requiem — Sultai (Blue / Black / Green) legendary-Elf graveyard engine — landfall Elf swarm, and a Thranduil that borrows the activated abilities of dead Elves hobbit elves"
+  },
+  {
+    "objectID": "archive.html#section-70",
+    "href": "archive.html#section-70",
+    "title": "Archive",
+    "section": "2026-09-29",
+    "text": "2026-09-29\n\nWingsong — Bant (W/U/G) Aerial Tempo — the Esgaroth recruit engine feeding draw-trigger payoffs hobbit eagles\nOvertake at Midnight — Four-color (W/U/B/R) Speed — Start your engines! aggro with a sacrifice drain loop combo start-your-engines"
+  },
+  {
+    "objectID": "archive.html#section-71",
+    "href": "archive.html#section-71",
+    "title": "Archive",
+    "section": "2026-09-28",
+    "text": "2026-09-28\n\nTidewater Tally — White / Blue / Black / Red / Green +1/+1 Counters x Surveil x Waterbending combo +1/+1 Counters Surveil Waterbending\nStoryforge — Naya (R/W/G) Storied Dwarves — Equipment engine with a green artifact splash hobbit dwarves"
+  },
+  {
+    "objectID": "archive.html#section-72",
+    "href": "archive.html#section-72",
+    "title": "Archive",
+    "section": "2026-09-27",
+    "text": "2026-09-27\n\nRace the Reaper — Blue, black, red and green — Fathomless descent x Manifest dread x Max speed: mill your own permanents to grow the graveyard, then race the clock to kill combo Fathomless descent Manifest dread Max speed\nMolten Mint — Red / Black / Green Smaug Dragon x Treasure — The Hobbit set identity deck hobbit smaug"
+  },
+  {
+    "objectID": "archive.html#section-73",
+    "href": "archive.html#section-73",
+    "title": "Archive",
+    "section": "2026-09-26",
+    "text": "2026-09-26\n\nDeep-Down Thunder — Black and red with a green splash - amass Goblins, a growing Army, and a Goblin Noble that turns every counter into damage hobbit amass\nBoneyard Bloom — Sultai (Blue, Black, Green) — Renew combo renew"
+  },
+  {
+    "objectID": "archive.html#section-74",
+    "href": "archive.html#section-74",
+    "title": "Archive",
+    "section": "2026-09-25",
+    "text": "2026-09-25\n\nVerdant Liege — Green and blue with a black splash - Elf legends, landfall tokens, and lands that attack hobbit elves\nStoke the Veins — Black / Red / Green Firebending x Infusion — Jund attack-trigger combo combo Firebending Infusion"
+  },
+  {
+    "objectID": "archive.html#section-75",
+    "href": "archive.html#section-75",
+    "title": "Archive",
+    "section": "2026-09-24",
+    "text": "2026-09-24\n\nSongsteel — Red / White with a blue splash — Storied Dwarves, Equipment, and the enduring story hobbit dwarves\nPyre Parade — White / Black / Red Celebration x Firebending — Mardu token-burst midrange combo Celebration Firebending"
+  },
+  {
+    "objectID": "archive.html#section-76",
+    "href": "archive.html#section-76",
+    "title": "Archive",
+    "section": "2026-09-23",
+    "text": "2026-09-23\n\nTallywurm — Green / White (two colors) — +1/+1 counters, fed by landfall, cashed in by Ouroboroid combo counters\nCinder and Coin — Black / Red / Green Smaug Dragon x Treasure — The Hobbit set identity deck hobbit smaug"
+  },
+  {
+    "objectID": "archive.html#section-77",
+    "href": "archive.html#section-77",
+    "title": "Archive",
+    "section": "2026-09-22",
+    "text": "2026-09-22\n\nSack and Sunder — Black / Red / Green (three colors) — Goblin amass sacrifice engine into The Great Goblin burn hobbit amass\nFirefeeding — Five-color (WUBRG) — Forage × Firebending × Warp combo Forage Firebending Warp"
+  },
+  {
+    "objectID": "archive.html#section-78",
+    "href": "archive.html#section-78",
+    "title": "Archive",
+    "section": "2026-09-21",
+    "text": "2026-09-21\n\nRedline Alibi — Rakdos (Black-Red) | Max speed x Suspect combo max-speed suspect\nLoam and Legend — Green / Blue / White (three colors) — Hobbit Elf legends and landfall tokens with a counter-overrun land hobbit elves"
+  },
+  {
+    "objectID": "archive.html#section-79",
+    "href": "archive.html#section-79",
+    "title": "Archive",
+    "section": "2026-09-20",
+    "text": "2026-09-20\n\nNow You See Them — Four colors (white / blue / black / green) — Convoke x Disappear combo convoke disappear\nAnvil Verse — Red / White / Blue (three colors) — Storied Dwarves with Equipment counters and a token win hobbit dwarves"
+  },
+  {
+    "objectID": "archive.html#section-80",
+    "href": "archive.html#section-80",
+    "title": "Archive",
+    "section": "2026-09-19",
+    "text": "2026-09-19\n\nWardrum Warband — Black / Red / Green (three colors) — Goblin amass counters into The Great Goblin burn hobbit amass\nBreak Ground — Five colors (white / blue / black / red / green) — Token creation x Start your engines! x Earthbend combo Token creation Start your engines! Earthbend"
+  },
+  {
+    "objectID": "archive.html#section-81",
+    "href": "archive.html#section-81",
+    "title": "Archive",
+    "section": "2026-09-18",
+    "text": "2026-09-18\n\nIncognito Incendiary — Naya (White, Red, Green) — Disguise x Valiant combo Disguise Valiant\nHoardwake — Blue / Black / Red (three colors) — Hobbit Treasure engine into Dragon payoffs hobbit smaug"
+  },
+  {
+    "objectID": "archive.html#section-82",
+    "href": "archive.html#section-82",
+    "title": "Archive",
+    "section": "2026-09-17",
+    "text": "2026-09-17\n\nMuster Roll — White / Blue / Black (three colors) — Hobbit recruit tokens and second-draw payoffs hobbit recruit\nGift Economy — Black / Red / White (three colors) — a Gift build-around that turns every promised gift into a drain trigger combo gift"
+  },
+  {
+    "objectID": "archive.html#section-83",
+    "href": "archive.html#section-83",
+    "title": "Archive",
+    "section": "2026-09-16",
+    "text": "2026-09-16\n\nWhiskerquake — White / Red / Green (three colors) - Valiant Mice meeting Earthbend land-awakening, with a counters bridge between them combo Valiant Earthbend\nAnvil Chorus — Red / White / Blue (three colors) — Storied Dwarf equipment swarm with a token-into-counters payoff, built on The Hobbit set hobbit dwarves"
+  },
+  {
+    "objectID": "archive.html#section-84",
+    "href": "archive.html#section-84",
+    "title": "Archive",
+    "section": "2026-09-15",
+    "text": "2026-09-15\n\nPalimpsest — WUBR four-color — Flashback x Discover combo Flashback Discover\nEavesong — White / Blue / Black / Green (four colors) — legendary-Elf landfall engine with the Bard draw-and-token package, built on The Hobbit set hobbit elves"
+  },
+  {
+    "objectID": "archive.html#section-85",
+    "href": "archive.html#section-85",
+    "title": "Archive",
+    "section": "2026-09-14",
+    "text": "2026-09-14\n\nVanishing Act — Four-color (WUBG) | Investigate, Sneak and Disappear combo investigate sneak disappear\nChitter and Burn — Rakdos core with a green trample splash (Black / Red / Green) — Amass Goblins x The Great Goblin counter-burn, built on The Hobbit set hobbit amass"
+  },
+  {
+    "objectID": "archive.html#section-86",
+    "href": "archive.html#section-86",
+    "title": "Archive",
+    "section": "2026-09-13",
+    "text": "2026-09-13\n\nWilderland Howl — Golgari core with a red splash (Black / Green / Red) — Wilderlands Bears x the ferocious Warg pack, built on The Hobbit set hobbit bears\nNightveil Offering — Five-color (White / Blue / Black / Red / Green) — an Eerie x Sneak x Sacrifice Ninja drain deck combo Eerie Sneak Sacrifice"
+  },
+  {
+    "objectID": "archive.html#section-87",
+    "href": "archive.html#section-87",
+    "title": "Archive",
+    "section": "2026-09-12",
+    "text": "2026-09-12\n\nHammerhone Saga — Mardu (Red / White / Black) — Storied Dwarves x Equipment, built on The Hobbit set identity hobbit dwarves\nGilded Reprise — Mardu (Black / Red / White) — a Treasure-and-flashback celebration engine combo celebration flashback treasure"
+  },
+  {
+    "objectID": "archive.html#section-88",
+    "href": "archive.html#section-88",
+    "title": "Archive",
+    "section": "2026-09-11",
+    "text": "2026-09-11\n\nHoardfire — Jund (Black / Red / Green) — Smaug treasure-hoard burn from The Hobbit set hobbit smaug\nBrave the Heist — Five-color (WUBRG) — Valiant x Connive x Treasure: target your own creatures, hoard the pay, spend it on dragons combo valiant connive treasure"
+  },
+  {
+    "objectID": "archive.html#section-89",
+    "href": "archive.html#section-89",
+    "title": "Archive",
+    "section": "2026-09-10",
+    "text": "2026-09-10\n\nCompound Interest — Temur Increment x Expend x Delirium combo — mana thresholds that compound into trample damage combo increment expend delirium\nBellow and Burn — Jund (Black / Red / Green) — Amass Goblins counter-burn engine from The Hobbit set hobbit amass"
+  },
+  {
+    "objectID": "archive.html#section-90",
+    "href": "archive.html#section-90",
+    "title": "Archive",
+    "section": "2026-09-09",
+    "text": "2026-09-09\n\nSilvan Surge — Sultai (Blue / Black / Green) — Elf-legend landfall engine from The Hobbit set hobbit elves\nPrismatic Departure — GUBR (Green / Blue / Black / Red) - Disappear x Vivid x Spree rainbow sacrifice engine combo disappear vivid spree"
+  },
+  {
+    "objectID": "archive.html#section-91",
+    "href": "archive.html#section-91",
+    "title": "Archive",
+    "section": "2026-09-08",
+    "text": "2026-09-08\n\nTwice-Told Tales — Jeskai (White / Red / Blue) — Storied Dwarf copy-trigger company from The Hobbit set hobbit dwarves\nPlot Twist — Simic (Blue / Green) — Plot combo plot"
+  },
+  {
+    "objectID": "archive.html#section-92",
+    "href": "archive.html#section-92",
+    "title": "Archive",
+    "section": "2026-09-07",
+    "text": "2026-09-07\n\nWyrmgold — Jund (Black / Red / Green) — Smaug hoard-burn with doubled dragon damage, from The Hobbit set hobbit smaug\nDeathwatch — Jund sacrifice × morbid — death-drain engine with end-step growth combo sacrifice morbid"
+  },
+  {
+    "objectID": "archive.html#section-93",
+    "href": "archive.html#section-93",
+    "title": "Archive",
+    "section": "2026-09-06",
+    "text": "2026-09-06\n\nGoblin Growth — Jund (Black / Red / Green) — Amass Goblins × counter-doubling from The Hobbit set hobbit amass\nCold Case Haunting — WUBRG (five-color) | Eerie x Clue combo Eerie Clue"
+  },
+  {
+    "objectID": "archive.html#section-94",
+    "href": "archive.html#section-94",
+    "title": "Archive",
+    "section": "2026-09-05",
+    "text": "2026-09-05\n\nWeb Slingback — Green-white | Web-slinging — bounce a tapped creature, cast Spiders for cheap, and overrun combo web-slinging\nGreenwood Ledger — Sultai (Blue / Black / Green) — Elf-legend lore engine from The Hobbit set hobbit elves"
+  },
+  {
+    "objectID": "archive.html#section-95",
+    "href": "archive.html#section-95",
+    "title": "Archive",
+    "section": "2026-09-04",
+    "text": "2026-09-04\n\nSteel and Saga — Jeskai (Red / White / Blue) — Storied Dwarf ETB-engine from The Hobbit set hobbit dwarves\nCounterargument — White-blue-black-green | Repartee x Increment — spell-slinging +1/+1 counters combo repartee increment"
+  },
+  {
+    "objectID": "archive.html#section-96",
+    "href": "archive.html#section-96",
+    "title": "Archive",
+    "section": "2026-09-03",
+    "text": "2026-09-03\n\nScale and Coin — Grixis (UBR) Smaug Dragon × Treasure — The Hobbit set identity deck hobbit smaug\nRequiem Mass — Orzhov Endure x Sacrifice — every death makes the choir louder combo endure sacrifice"
+  },
+  {
+    "objectID": "archive.html#section-97",
+    "href": "archive.html#section-97",
+    "title": "Archive",
+    "section": "2026-09-02",
+    "text": "2026-09-02\n\nLandwarp — White-Black-Red-Green (WBRG) — Landfall × Warp × Sneak combo landfall warp sneak\nAmass to Arms — Mardu (WBR) Amass Goblins — The Hobbit set identity deck hobbit amass"
+  },
+  {
+    "objectID": "archive.html#section-98",
+    "href": "archive.html#section-98",
+    "title": "Archive",
+    "section": "2026-09-01",
+    "text": "2026-09-01\n\nPaid in Blood — WUBRG | Sacrifice combo sacrifice\nMoon and Dale — Bant-Black (WUBG) Elf Legends — The Hobbit set identity deck hobbit elves"
+  },
+  {
+    "objectID": "archive.html#section-99",
+    "href": "archive.html#section-99",
+    "title": "Archive",
+    "section": "2026-08-31",
+    "text": "2026-08-31\n\nBanner Fall — Red / Black — Token creation × Mobilize engine combo token-creation mobilize\nBalin’s Company — Jeskai (W/U/R) Storied Dwarf Combo — The Hobbit set identity deck hobbit dwarves"
+  },
+  {
+    "objectID": "archive.html#section-100",
+    "href": "archive.html#section-100",
+    "title": "Archive",
+    "section": "2026-08-30",
+    "text": "2026-08-30\n\nEmberfall — Five-color (WUBRG) — Landfall × Eerie × Firebending engine combo landfall eerie firebending\nDragon’s Ledger — Jund (B/R/G) Smaug Treasure-Dragon — The Hobbit set identity deck hobbit smaug"
+  },
+  {
+    "objectID": "archive.html#section-101",
+    "href": "archive.html#section-101",
+    "title": "Archive",
+    "section": "2026-08-29",
+    "text": "2026-08-29\n\nStoried Company — Red / White / Blue Jeskai — Storied Dwarf equipment engine (The Hobbit set identity deck) hobbit dwarves\nCook the Books — White / Black / Red / Green — Food × Forage × Discover engine combo food forage discover"
+  },
+  {
+    "objectID": "archive.html#section-102",
+    "href": "archive.html#section-102",
+    "title": "Archive",
+    "section": "2026-08-28",
+    "text": "2026-08-28\n\nUnder the Mountain — Black / Red / Blue Grixis — amass Goblin sacrifice engine (The Hobbit set identity deck) hobbit amass\nSunstar Vigil — WUBRG | Station x Lifegain x Solved combo station lifegain solved"
+  },
+  {
+    "objectID": "archive.html#section-103",
+    "href": "archive.html#section-103",
+    "title": "Archive",
+    "section": "2026-08-27",
+    "text": "2026-08-27\n\nFang and Fur — Green / Blue / Black Beornings — Bear and Warg landfall engine (The Hobbit set identity deck) hobbit beornings\nChromatic Caper — WUBRG (White, Blue, Black, Red, Green) | Vivid x Plot x Alliance combo vivid plot alliance"
+  },
+  {
+    "objectID": "archive.html#section-104",
+    "href": "archive.html#section-104",
+    "title": "Archive",
+    "section": "2026-08-26",
+    "text": "2026-08-26\n\nWing and Coin — Black / Red / White Smaug Dragon x Treasure — The Hobbit set identity deck hobbit smaug\nLifespark — WURG (White, Blue, Red, Green) | Infusion x Prowess combo infusion prowess\nCase Fire — Red / White / Blue / Black — Raid × Solved × Evoke fusion (MKM Cases + Lorwyn Eclipsed Incarnations + Fire Nation raid) combo raid solved evoke"
+  },
+  {
+    "objectID": "archive.html#section-105",
+    "href": "archive.html#section-105",
+    "title": "Archive",
+    "section": "2026-08-25",
+    "text": "2026-08-25\n\nSwarm Calculus — WURG Alliance x Increment combo — every creature counts, every spell compounds combo Alliance Increment\nSilvan Springtide — Black / Green / Blue / White Elf Legends x Landfall Swarm — The Hobbit set identity deck hobbit elves"
+  },
+  {
+    "objectID": "archive.html#section-106",
+    "href": "archive.html#section-106",
+    "title": "Archive",
+    "section": "2026-08-24",
+    "text": "2026-08-24\n\nHearth and Hammer — White / Red / Blue Storied Dwarves x Sagas — The Hobbit set identity deck hobbit dwarves\nGrave Team Six — Sultai — Fathomless descent × Teamwork combo fathomless-descent teamwork"
+  },
+  {
+    "objectID": "archive.html#section-107",
+    "href": "archive.html#section-107",
+    "title": "Archive",
+    "section": "2026-08-23",
+    "text": "2026-08-23\n\nGilded Horde — Black / Red / Green Amass Goblins x Smaug Treasure — The Hobbit set identity deck hobbit amass\nDeath by Committee — Black-Red-Green (Jund) — Sacrifice × Teamwork Combo combo sacrifice teamwork"
+  },
+  {
+    "objectID": "archive.html#section-108",
+    "href": "archive.html#section-108",
+    "title": "Archive",
+    "section": "2026-08-22",
+    "text": "2026-08-22\n\nSpiderweb Landslide — WUBRG (White–Blue–Black–Red–Green) — Landfall Burn & Spider Voltron Combo hobbit elves\nFertile Chorus — Sultai Renew x Convoke combo — mill, pump the choir, and tap it for free spells combo renew convoke"
+  },
+  {
+    "objectID": "archive.html#section-109",
+    "href": "archive.html#section-109",
+    "title": "Archive",
+    "section": "2026-08-21",
+    "text": "2026-08-21\n\nMirkwood Menagerie — WUBG (White–Blue–Black–Green) — Ferocious & Landfall Menagerie Combo hobbit elves\nKindle the Archive — Five-color Vivid × Firebending × Surveil — flashback burn combo vivid firebending surveil"
+  },
+  {
+    "objectID": "archive.html#section-110",
+    "href": "archive.html#section-110",
+    "title": "Archive",
+    "section": "2026-08-20",
+    "text": "2026-08-20\n\nThieves of the Crooked Way — BRU Amass Goblins x Graveyard Theft — The Hobbit set combo deck hobbit amass goblins theft\nThe Rewritten Stampede — WURG (4-color) | Saddle × Plan counter × Convoke combo saddle convoke"
+  },
+  {
+    "objectID": "decks/2026-11-27-undertow-armada.html",
+    "href": "decks/2026-11-27-undertow-armada.html",
+    "title": "Undertow Armada",
+    "section": "",
+    "text": "Attribute\nValue\n\n\n\n\nFormat\nStandard (MTGA)\n\n\nColors\nBlue / Black / Red / Green (four-color, black base)\n\n\nArchetype\nToken-sacrifice combo-midrange (avg spell CMC 2.9)\n\n\nSize\n60 cards, 24 lands\n\n\nPrimary win\nOne Goblin Army token, grown by every Amass trigger, made unblockable by Rogue’s Passage\n\n\nSecondary win\nBloodthirsty Conqueror plus Enduring Tenacity: any life gain loops into infinite opponent life loss\n\n\nLand win con\nRogue’s Passage (unblockable Army); Fabled Passage is also a Disappear trigger, since cracking it is a permanent leaving the battlefield"
+  },
+  {
+    "objectID": "decks/2026-11-27-undertow-armada.html#game-plan-phases",
+    "href": "decks/2026-11-27-undertow-armada.html#game-plan-phases",
+    "title": "Undertow Armada",
+    "section": "Game plan phases",
+    "text": "Game plan phases\n\n\n\n\n\n\n\nPhase\nWhat happens\n\n\n\n\nTurns 1-3\nLand a Goblin: Tidings of War or Flunkies to start the Army, Bothersome Noisemaker to tax every later spell. Rhovanion Rampager or Azog clears the road.\n\n\nTurns 3-5\nBuild the token board: Rat King and Along the Crooked Way turn the graveyard into Rats and counters, Insidious Roots turns recursion into mana Plants. Sacrifice something small every turn to keep Disappear live.\n\n\nTurns 5-7\nConvert: tap the board for Waterbend to cast above curve, suit up the Army, and either push it through Rogue’s Passage or assemble Conqueror plus Tenacity."
+  },
+  {
+    "objectID": "decks/2026-11-27-undertow-armada.html#card-roles",
+    "href": "decks/2026-11-27-undertow-armada.html#card-roles",
+    "title": "Undertow Armada",
     "section": "Card roles",
-    "text": "Card roles\n\n\n\n\n\n\n\n\nCard\nCopies\nRole\n\n\n\n\nSanctum Lurker\n4\nLinchpin — 3/2 for three that empowers Jace 1 on entry, then keeps every planeswalker alive at zero loyalty and gives them all a “+2: deal 1 damage to each opponent and you gain 1 life” ability\n\n\nThe Theorist, Jace Beleren\n3\nEngine and Jace — draws a card at the beginning of each opponent’s draw step, makes 1/1 Illusion tokens with its plus ability, and its ultimate dumps the hand onto the whole board as +1/+1 counters\n\n\nJace, Reality Sculptor\n2\nWin condition — its plus ability empowers Jace X where X is your Island count, its minus three softens attackers, and its zero ability exiles all but the bottom card of each opponent’s library at twenty-five loyalty\n\n\nAjani Resolute\n2\nEngine — two-mana planeswalker whose zero ability gains a life, which grows Ajani itself and every other planeswalker with Way of the Mentor out; also a source of 2/2 Cat Soldier tokens later\n\n\nLiliana the Faultless\n2\nEngine — one-mana 1/1 that gains a life every time another creature or planeswalker enters, which every empower spell triggers\n\n\nMindseeker Oculus\n2\nEnabler — three-mana 2/1 that empowers Jace 4 on entry, the cheapest big counter swing in the set\n\n\nTheorist’s Proxy\n2\nEnabler and protection — flash 0/3 that empowers Jace 3 at instant speed, and can be sacrificed so the next spell cannot be countered\n\n\nWay of the Mentor\n3\nMultiplier — empowers Jace 5 on entry, then puts a loyalty counter on each planeswalker every time you gain life\n\n\nWay of the Necromancer\n3\nEnabler — two-mana enchantment that empowers Jace 2 on entry and adds a loyalty counter to each planeswalker whenever a creature you control dies\n\n\nWay of the Mind Sculptor\n2\nEnabler and draw — empowers Jace 5 on entry, then draws a card whenever you activate a loyalty ability that removed two or more counters\n\n\nWay of the Healer\n1\nWin condition 2 enabler — empowers Jace 5 and grants every planeswalker “[-2]: create a 2/2 Cadet token, surveil 1”\n\n\nJace’s Machinations\n4\nThe big swing — instant that empowers Jace 8 and lets you activate Jace loyalty abilities on any player’s turn at instant speed\n\n\nProtege’s Awakening\n2\nEnabler — four mana, empower Jace 6, draw a card\n\n\nVraska’s Final Mercy\n2\nRemoval and win fuel — two mana, pay two life for either “destroy target creature or planeswalker” or “empower Jace 6”\n\n\nFatehold Charm\n2\nFlexibility — two mana instant: draw a card and empower Jace 2, bounce a creature or spell, or give the team +1/+2"
+    "text": "Card roles\n\n\n\n\n\n\n\nCard\nRole\n\n\n\n\nBothersome Noisemaker\nTwo-drop engine: Amass 1 on every noncreature spell, and the deck runs eight of them\n\n\nGoblin-town Flunkies\nHaste clock that Amasses 1 on entry\n\n\nTidings of War\nOne-mana Amass 1 early, Amass 3 from the graveyard via Flashback\n\n\nAzog, Moria’s Ruin\nRemoval that Amasses equal to the dead creature’s power; draws a card if you controlled it\n\n\nFearsome Goblin Pair\nAmass 4 on death, so it is happy to be sacrificed\n\n\nAlong the Crooked Way\nRecursion plus Amass 1 whenever a creature card leaves your graveyard; also a Goblin and Orc menace sink\n\n\nRhovanion Rampager\nSacrifice outlet on attack, counters equal to the sacrificed power, and Amass equal to its own power when it dies\n\n\nRat King, Verminister\nDisappear body that makes a Rat every end step; taps three Rats to mass-reanimate\n\n\nFoot Mystic\nDisappear body with lifelink that makes a Ninja when it enters after a permanent left\n\n\nPutrid Pals\nDeathtouch blocker that enters with two counters when Disappear is live\n\n\nLord Dregg, Insect Invader\nFlying Disappear token maker, plus a token-to-card sacrifice outlet\n\n\nWest Wind Avatar\nSeven-mana top end: trample, sac a token or land for 3 life every attack, and draw each end step with Disappear\n\n\nKatara, Bending Prodigy\nWaterbend payoff: counters when tapped, and Waterbend 6 to draw\n\n\nNorth Pole Patrol\nUntaps another permanent, then Waterbend plus tap to lock down an attacker\n\n\nWaterbending Lesson\nDraw three, discarding only if you decline to Waterbend 2\n\n\nRuinous Waterbending\nOne-sided sweep at -2/-2 that gains life per death when Waterbent, which starts the Conqueror chain\n\n\nInsidious Roots\nEvery creature card leaving the graveyard makes a mana Plant and grows the Plants\n\n\nVengeful Bloodwitch\nAristocrat drain on every death, including your own tokens\n\n\nBloodthirsty Conqueror\nHalf of the infinite loop; also a 5/5 flying deathtouch clock\n\n\nEnduring Tenacity\nOther half of the loop; returns as an enchantment when it dies"
   },
   {
-    "objectID": "decks/2026-10-14-loyalty-lattice.html#lands-as-engines",
-    "href": "decks/2026-10-14-loyalty-lattice.html#lands-as-engines",
-    "title": "Loyalty Lattice",
+    "objectID": "decks/2026-11-27-undertow-armada.html#lands-as-engines",
+    "href": "decks/2026-11-27-undertow-armada.html#lands-as-engines",
+    "title": "Undertow Armada",
     "section": "Lands as engines",
-    "text": "Lands as engines\n\n\n\n\n\n\n\nLand\nWhat it does for the combo\n\n\n\n\nTheorist’s Sanctum\nThe land half of the win condition. It is an Island, it enters untapped if you behold a Jace (choose one you control or reveal a Jace card from your hand — the deck has five Jaces), and for two plus blue it empowers Jace 2 on any turn. That is a free loyalty counter pair every single turn out of a land slot, and it is what pushes a nineteen-counter board over the twenty-five threshold\n\n\nFatehold Annex\nWhite-blue dual that enters untapped once you control a planeswalker — which an empower spell guarantees from turn two\n\n\nTheorix Annex\nBlue-black dual on the same condition, paying for Sanctum Lurker, Way of the Necromancer and Vraska’s Final Mercy\n\n\nMeticulous Commons\nWhite-black dual on the same condition, covering the black half of the Ways and the white half of Way of the Mentor\n\n\nDeserted Beach\nBlue-white dual that enters untapped once you control two other lands, so it is live before the first planeswalker lands\n\n\nShipwreck Marsh\nBlue-black dual on the same two-land condition\n\n\nIsland, Plains, Swamp\nThe untapped basics. Four Islands pay for the blue-heavy curve and make Jace, Reality Sculptor’s plus ability large; two Plains and a Swamp cover the white and black halves"
+    "text": "Lands as engines\n\n\n\n\n\n\n\nLand\nWhat it does\n\n\n\n\nRogue’s Passage\nFour mana and a tap: target creature is unblockable. This is how a 12/12 Army actually kills\n\n\nFabled Passage\nFixes four colors and is itself a permanent leaving the battlefield, so cracking it arms every Disappear trigger\n\n\nOpulent Palace / Wastewood Verge / Temple of Malady\nBlack-green-blue and black-green fixing for the base colors\n\n\nBlood Crypt / Breeding Pool / Watery Grave\nUntapped red, green and blue access on the turns the splash matters"
   },
   {
-    "objectID": "decks/2026-10-14-loyalty-lattice.html#curve-and-mana",
-    "href": "decks/2026-10-14-loyalty-lattice.html#curve-and-mana",
-    "title": "Loyalty Lattice",
+    "objectID": "decks/2026-11-27-undertow-armada.html#curve-and-mana",
+    "href": "decks/2026-11-27-undertow-armada.html#curve-and-mana",
+    "title": "Undertow Armada",
     "section": "Curve and mana",
-    "text": "Curve and mana\n36 nonland cards and 24 lands, average nonland mana value 2.97 — two ones, eleven twos, thirteen threes, six fours and four fives. The deck wants a turn-one play almost always and a turn-two empower effect in most games, then spends the mid game on four- and five-mana engines.\nThe mana base is blue with white and black support: eighteen blue sources, eleven white and ten black. Blue is that deep on purpose. It pays for a heavy blue top end (The Theorist and Jace, Reality Sculptor both cost two blue, and the Sculptor’s plus ability counts Islands), and it is the colour that the Annex cycle and Shipwreck Marsh share.\nThe six Annex and Commons lands all enter untapped once you control a planeswalker, so the first empower spell of the game is also the moment the mana base comes online. Run the basics first: turn one should be an untapped basic or a Deserted Beach, never a tapped Annex. After the first Jace lands, all six duals are free."
+    "text": "Curve and mana\nTwenty-four lands, thirty-two spells, average spell mana value 2.9. The curve is deliberately bottom-heavy: twenty-seven cards cost three or less, and only two cards cost five or more, both finishers rather than plan. Black is the primary color with twenty-three black or hybrid cards; red is a two-drop splash (Noisemaker, Flunkies, Tidings), blue is a three-drop splash (Katara, North Pole Patrol, Waterbending Lesson), green is the recursion and token color (Roots, Putrid Pals, West Wind Avatar). Because Waterbend converts spare creatures into generic mana, the deck functions on three lands far more often than the four-color frame suggests."
   },
   {
-    "objectID": "decks/2026-10-14-loyalty-lattice.html#early-game-turns-1-to-3",
-    "href": "decks/2026-10-14-loyalty-lattice.html#early-game-turns-1-to-3",
-    "title": "Loyalty Lattice",
-    "section": "Early game (turns 1 to 3)",
-    "text": "Early game (turns 1 to 3)\n\nTurn 1: Liliana the Faultless is the best one-drop — a 1/1 that gains a life every time a creature or planeswalker enters, which is the deck’s entire game plan arriving early. Ajani Resolute is the other option: a two-mana planeswalker that gains a life every turn and grows itself.\nTurn 2: Way of the Necromancer is the cheapest way to put a Jace token (and two counters) on the battlefield, and it turns every future trade into a loyalty counter on every planeswalker. Theorist's Proxy at flash speed is the safe version: hold up two mana, and if the opponent does nothing relevant, empower Jace 3 at end of turn.\nTurn 3: Sanctum Lurker is the priority. It makes the board of planeswalkers permanent and turns each of them into a pinger. Mindseeker Oculus (empower Jace 4) and Fatehold Charm (draw a card, empower Jace 2) are the backup plays.\nEvery one of those spells also untaps your Annex lands for the rest of the game. Treat the first empower spell of the game as the mana-fixing play, not just the engine play."
+    "objectID": "decks/2026-11-27-undertow-armada.html#early-game",
+    "href": "decks/2026-11-27-undertow-armada.html#early-game",
+    "title": "Undertow Armada",
+    "section": "Early game",
+    "text": "Early game\nLead with the cheapest Army builder. A turn-one Tidings of War is not wasted: it grows the Army, and its Flashback later Amasses 3 for four mana. Bothersome Noisemaker is the better two-drop when your hand holds removal or Waterbend spells, because each one adds a counter. Hold Azog until there is a creature worth killing, since Amass scales with the dead creature’s power."
   },
   {
-    "objectID": "decks/2026-10-14-loyalty-lattice.html#mid-game-turns-4-to-6",
-    "href": "decks/2026-10-14-loyalty-lattice.html#mid-game-turns-4-to-6",
-    "title": "Loyalty Lattice",
-    "section": "Mid game (turns 4 to 6)",
-    "text": "Mid game (turns 4 to 6)\n\nJace's Machinations is the turn the clock starts. Eight counters in one instant, plus instant-speed loyalty activation for the rest of the turn — with Sanctum Lurker down that means a ping and a life point for every planeswalker even on the opponent’s turn.\nWay of the Mentor doubles the value of every ping, every Ajani activation and every Liliana trigger. Cast it before the next batch of empower spells, not after.\nThe Theorist, Jace Beleren is the card-advantage engine: it draws on each opponent’s draw step, so holding mana for Theorist's Proxy or a charm costs you nothing in the long run.\nHold Vraska's Final Mercy for the mode you actually need. Two life for “destroy target creature or planeswalker” is a bargain against a resolved threat; two life for empower Jace 6 is a bargain when you are two counters short of the combo.\nJace, Reality Sculptor’s minus three is a real defensive play: every creature that attacks you or a planeswalker you control gets minus five minus zero until your next turn. It buys the extra turn the deck needs."
+    "objectID": "decks/2026-11-27-undertow-armada.html#mid-game",
+    "href": "decks/2026-11-27-undertow-armada.html#mid-game",
+    "title": "Undertow Armada",
+    "section": "Mid game",
+    "text": "Mid game\nFrom turn three the plan is to make two permanents leave the battlefield every turn cycle: one sacrificed, one cracked or reanimated. Rhovanion Rampager attacking into a spare Rat or Plant is the cleanest repeatable sacrifice, and it triggers Disappear while growing itself. Rat King converts dead creatures into a Rat per turn, and three Rats later become a full reanimation."
   },
   {
-    "objectID": "decks/2026-10-14-loyalty-lattice.html#the-combo-turn",
-    "href": "decks/2026-10-14-loyalty-lattice.html#the-combo-turn",
-    "title": "Loyalty Lattice",
+    "objectID": "decks/2026-11-27-undertow-armada.html#the-combo-turn",
+    "href": "decks/2026-11-27-undertow-armada.html#the-combo-turn",
+    "title": "Undertow Armada",
     "section": "The combo turn",
-    "text": "The combo turn\n\nHave Jace, Reality Sculptor on the battlefield and a Jace token (or any Jace) with a stack of loyalty counters. Sanctum Lurker is strongly preferred, because it keeps every planeswalker alive at zero loyalty and adds the ping ability.\nCount the loyalty among all Jaces you control. Common contributions: Jace's Machinations eight, Protege's Awakening six, Way of the Mind Sculptor five, Way of the Mentor five, Mindseeker Oculus four, Theorist's Proxy three, Way of the Necromancer two, Vraska's Final Mercy six, Fatehold Charm two, Theorist's Sanctum two per activation, and the Sculptor’s own plus ability for one per Island.\nTwo or three empower spells plus a Sanctum activation is normally enough. When the total reaches twenty-five, activate Jace, Reality Sculptor’s zero ability: exile all but the bottom card of each opponent’s library.\nThe opponent is not decked immediately — they still have one card. They draw it, then lose on their next draw step. In the meantime the Lurker board keeps pinging and gaining life, so there is no window where they can race back.\nIf the combo is disrupted, you have not lost anything. The empower spells left a board of planeswalkers, the Ways keep growing them, and Way of the Healer keeps making 2/2 Cadets every turn."
+    "text": "The combo turn\nThe primary kill is arithmetic, not a loop. Count the Army’s counters, add Rogue’s Passage’s four mana, and attack for the whole total unblocked. Fearsome Goblin Pair dying into Amass 4, Rhovanion Rampager dying into Amass equal to its power, and a flashed-back Tidings for Amass 3 routinely add eight to twelve counters in a single turn. Waterbend those costs by tapping Plants and Rats in your second main phase, after attackers are declared, so the Army stays free to swing."
   },
   {
-    "objectID": "decks/2026-10-14-loyalty-lattice.html#win-condition-2-the-lurker-board",
-    "href": "decks/2026-10-14-loyalty-lattice.html#win-condition-2-the-lurker-board",
-    "title": "Loyalty Lattice",
-    "section": "Win condition 2: the Lurker board",
-    "text": "Win condition 2: the Lurker board\nSanctum Lurker turns every planeswalker — the token from an empower spell, The Theorist, Jace Reality Sculptor, Ajani Resolute — into a permanent that deals one damage to each opponent and gains you a life for two loyalty counters. In a normal game the deck fields between three and six planeswalkers, so that is three to six damage a turn from permanents the opponent cannot kill by attacking them to zero loyalty. Way of the Mentor adds a counter to every one of them on each of those life gains, Way of the Necromancer adds another counter every time a Cadet or Illusion chump-blocks, and Way of the Healer makes every planeswalker a Cadet factory at minus two. The result is a board that grows while it drains; The Theorist, Jace Beleren’s ultimate then converts the hand into +1/+1 counters on every creature for a lethal swing."
+    "objectID": "decks/2026-11-27-undertow-armada.html#win-condition-2",
+    "href": "decks/2026-11-27-undertow-armada.html#win-condition-2",
+    "title": "Undertow Armada",
+    "section": "Win condition 2",
+    "text": "Win condition 2\nBloodthirsty Conqueror plus Enduring Tenacity is a closed loop: Tenacity turns any life gain into opponent life loss, Conqueror turns opponent life loss back into your life gain. One point of lifegain is enough to start it, and this deck has many: Foot Mystic connecting, West Wind Avatar sacrificing a token, Ruinous Waterbending’s Waterbent death trigger, or simply a Vengeful Bloodwitch watching a token die. Both pieces are single copies, so treat them as a bonus line rather than a plan; Waterbending Lesson and Tidings of War’s Flashback dig toward them."
   },
   {
-    "objectID": "decks/2026-10-14-loyalty-lattice.html#mulligan-guide",
-    "href": "decks/2026-10-14-loyalty-lattice.html#mulligan-guide",
-    "title": "Loyalty Lattice",
+    "objectID": "decks/2026-11-27-undertow-armada.html#mulligan-guide",
+    "href": "decks/2026-11-27-undertow-armada.html#mulligan-guide",
+    "title": "Undertow Armada",
     "section": "Mulligan guide",
-    "text": "Mulligan guide\n\nKeep: two or three lands with at least one untapped basic, plus a cheap empower effect (Way of the Necromancer, Theorist's Proxy, Mindseeker Oculus) and one payoff or multiplier (Sanctum Lurker, Way of the Mentor, Jace's Machinations).\nKeep on six: one basic land plus Liliana the Faultless or Ajani Resolute and two more lands. A turn-one lifegain engine is a functional start.\nTrim: hands with four or more lands but nothing to cast under three mana; hands that are all defence; one-land hands with no one-drop.\nDo not go to five looking for Jace's Machinations. The deck’s floor is cheap empower spells, and the Ways and Lurkers are the cards that make them matter."
+    "text": "Mulligan guide\nKeep hands with two or three lands that include a black source, one cheap Goblin, and one payoff. A hand of all fixing and no engine is a mulligan even at four colors. Do not keep one-land hands hoping for Waterbend, because there is nothing to tap. Six-card hands are fine when they contain Bothersome Noisemaker plus two lands, since the Noisemaker converts every subsequent spell into counters."
   },
   {
-    "objectID": "decks/2026-10-14-loyalty-lattice.html#key-interactions-and-edge-cases",
-    "href": "decks/2026-10-14-loyalty-lattice.html#key-interactions-and-edge-cases",
-    "title": "Loyalty Lattice",
+    "objectID": "decks/2026-11-27-undertow-armada.html#key-interactions-and-edge-cases",
+    "href": "decks/2026-11-27-undertow-armada.html#key-interactions-and-edge-cases",
+    "title": "Undertow Armada",
     "section": "Key interactions and edge cases",
-    "text": "Key interactions and edge cases\n\nA planeswalker at zero loyalty is not dead here. Sanctum Lurker stops your planeswalkers from being put into graveyards for having zero loyalty. Costs that remove loyalty cannot be paid below zero, but a cost that adds counters — the Lurker’s granted plus-two, Jace, Reality Sculptor’s plus one — is always payable, so a zero-loyalty planeswalker keeps working.\nEmpower targets a Jace token, not a Jace card. “Put counters on a Jace token you control; if you do not control one, first create a blue Jace planeswalker token.” The Theorist, Jace Beleren is a Jace for the loyalty-count and for beholding, but the counters from empower land on the token.\nWay of the Mentor and Sanctum Lurker are the engine pair. The Lurker’s ping gains a life on every activation, and Mentor converts every life gain into a counter on each planeswalker. Ajani Resolute’s zero ability and Liliana the Faultless’s enters-trigger do the same job on their own.\nWay of the Necromancer wants bodies, not bombs. It only triggers when a creature dies, so Cadets, Illusions and Cat Soldiers are the fuel — chump-blocking is often a loyalty counter on every planeswalker.\nBehold a Jace is a cost, not a sacrifice. Theorist’s Sanctum either chooses a Jace you control or reveals a Jace card from your hand; the permanent stays. Casting the Sanctum with a Jace in hand makes it an untapped Island.\nJace’s Machinations lifts timing, not the once-per-turn rule. Each planeswalker still activates one loyalty ability per turn, but with the instant it can activate on the opponent’s turn as well.\nThe last-card rule. Jace, Reality Sculptor leaves the opponent exactly one library card. That player draws it and then loses on the following draw. If they have a way to skip draws or shuffle back in, keep the Lurker board attacking; the ping-plus-Cadets plan does not care.\nVraska’s Final Mercy always costs two life, whichever mode you pick. Do not fire it at three life against a deck with reach."
+    "text": "Key interactions and edge cases\n\nDisappear checks the whole turn, not the moment: sacrifice during combat and the trigger still fires at end of turn.\nCracking Fabled Passage, sacrificing a Map or a Food, and West Wind Avatar eating a spare land all count as permanents leaving the battlefield.\nThere is only ever one Army. Extra Amass triggers add counters to it, so never trade it away in combat; if it dies, Rhovanion Rampager’s death trigger is the cheapest way to rebuild.\nWaterbend taps creatures and artifacts for {1} each. Tapping the Army removes it from combat, so pay Waterbend costs in the second main phase.\nAlong the Crooked Way and Insidious Roots trigger on creature cards leaving the graveyard, not on spells. Rat King’s mass reanimation is the biggest single trigger in the deck.\nEnduring Tenacity returns as an enchantment when it dies, so the loop survives one removal spell; exile effects are the real answer.\nKatara only grows if she is tapped at end of turn, so attack or Waterbend with her rather than leaving her back."
   },
   {
-    "objectID": "decks/2026-10-14-loyalty-lattice.html#matchups",
-    "href": "decks/2026-10-14-loyalty-lattice.html#matchups",
-    "title": "Loyalty Lattice",
+    "objectID": "decks/2026-11-27-undertow-armada.html#matchups",
+    "href": "decks/2026-11-27-undertow-armada.html#matchups",
+    "title": "Undertow Armada",
     "section": "Matchups",
-    "text": "Matchups\n\nAggro: the deck’s early bodies are 1/1s and 0/3s, so the opening turns are about survival, not tempo. Ajani Resolute and Liliana the Faultless gain the life back, Jace, Reality Sculptor’s minus three makes attacking into the board miserable, and once Sanctum Lurker arrives pressure stops mattering — the board pings back every turn and cannot be killed.\nMidrange: this is the best matchup. The deck out-grows whatever the opponent plays, because the Ways add counters every turn and the empower spells never spend a card on the engine itself. Save Vraska's Final Mercy for the one threat that actually blocks the combo.\nControl: the value sits on enchantments and planeswalkers rather than on spells, so counterspells trade down. Theorist's Proxy can be sacrificed to make the next spell uncounterable, and Way of the Mentor and Way of the Necromancer are the survivals after a sweeper because they keep the rebuilt board growing.\nCombo and graveyard decks: the deck has no graveyard interaction beyond Fatehold Charm and Vraska’s Final Mercy, so racing with the Lurker board plus the Jace deck-out is the plan. The Theorist, Jace Beleren’s draw step trigger means the deck finds its kill quickly against decks that do not pressure life totals.\nArtifact and enchantment removal: Way of the Healer and Way of the Necromancer are the expendable pieces; Way of the Mentor and Sanctum Lurker are the ones worth protecting with Theorist's Proxy’s sacrifice ability or by simply doubling up.\n\nReality Fracture is Standard-legal but still carries no arena_id in the data, so the import list becomes playable on Arena once the set is enabled there."
+    "text": "Matchups\nAgainst aggro, Putrid Pals and Foot Mystic trade up while Ruinous Waterbending sweeps a board of one- and two-toughness attackers and starts the lifegain chain. Against control, the deck wins through repetition: every countered engine piece is one more card in the graveyard for Rat King, and the Army survives most sweepers because it is a single large token with more than three toughness. Graveyard hate is the difficult axis, since it shuts off Along the Crooked Way, Insidious Roots and Rat King at once, so lean on the Goblin beatdown plan with Fearsome Goblin Pair and West Wind Avatar if that happens. Against combo, the clock is fast enough that Azog and Rhovanion Rampager should be aimed at the opponent’s creatures rather than held for value."
+  },
+  {
+    "objectID": "decks/2026-11-26-codicil.html",
+    "href": "decks/2026-11-26-codicil.html",
+    "title": "Codicil",
+    "section": "",
+    "text": "Property\nValue\n\n\n\n\nFormat\nStandard (Reality Fracture build)\n\n\nColors\nWhite, Blue, Black\n\n\nArchetype\nSurveil and graveyard value, midrange combo\n\n\nSize\n60 cards\n\n\nPrimary win\nCounter and token swarm: Diviner of Victory and Denzilore Fatehold grow with every surveil while Saheeli, Consul of Oversight and Proft, Consulting Detective convert the same triggers into bodies and cards\n\n\nSecondary win\nReturn to the Light Realms returns every nonland permanent in the graveyard to the battlefield in one turn\n\n\n\nReality Fracture is Standard-legal, but the set still carries no arena_id in the card data. The import list below becomes playable on Arena once the set is enabled there."
+  },
+  {
+    "objectID": "decks/2026-11-26-codicil.html#game-plan-phases",
+    "href": "decks/2026-11-26-codicil.html#game-plan-phases",
+    "title": "Codicil",
+    "section": "Game plan phases",
+    "text": "Game plan phases\n\nTurns one and two: land a one-drop engine piece (Diviner of Victory or Dark Matter Manipulator) and follow with Proctor of Potential. Prefer surveil lands when the hand already has a turn-one play, since Meticulous Archive, Undercity Sewers and Shadowy Backstreet all enter tapped.\nTurns three and four: resolve Denzilore Fatehold or a flashed-in copy at end of turn, then chain creatures and cheap surveil spells. Generous Revival returns a Diviner or a Manipulator with an extra counter and is itself a graveyard card for the finish.\nTurns five and later: Saheeli turns each turn’s surveil into a Thopter, Proft converts triggers into cards, and the board attacks. Keep the graveyard count climbing toward fifteen or more nonland permanents.\nFinish: Return to the Light Realms for the mass reload, or grind out with Restless Reef plus the counter team when the reload is answered."
+  },
+  {
+    "objectID": "decks/2026-11-26-codicil.html#card-roles",
+    "href": "decks/2026-11-26-codicil.html#card-roles",
+    "title": "Codicil",
+    "section": "Card roles",
+    "text": "Card roles\n\n\n\n\n\n\n\n\nCard\nCost\nRole\n\n\n\n\nDiviner of Victory\n{U}\nPrepared one-drop; +1/+1 on every scry or surveil. Its spell Unwind History bounces a small creature and surveils 1\n\n\nProctor of Potential\n{W}{U}\nEngine; surveil 1 whenever a creature enters. Recurs itself from the graveyard for {W}{U} with a finality counter if you have scried or surveilled this turn\n\n\nDark Matter Manipulator\n{B}\nMills three on entry, then gets +2/+0 for every seven cards in your graveyard\n\n\nSemester Foreseer\n{3}{U}\nEnters prepared and surveils 1. Its spell Peer Review makes a 2/2 Cadet and surveils 1\n\n\nDenzilore Fatehold\n{1}{W}{U}{U}\nFlash flier; a +1/+1 counter on each creature you control per scry or surveil\n\n\nSaheeli, Consul of Oversight\n{3}{W}{W}\nFlying 4/4 that makes a 1/1 Thopter on your first scry or surveil each turn\n\n\nProft, Consulting Detective\n{1}{U}\nPays {2} on any scry or surveil for a counter and a card\n\n\nGallia, Tragic Host\n{1}{B}\nMenace body that returns itself from the graveyard by exiling another creature card\n\n\nGenerous Revival\n{2}{W}\nReanimation for mana value 3 or less with an extra counter, plus flashback {4}{W}\n\n\nRewrite Regrets\n{3}{B}\nReanimation up to mana value 6, and empower Jace 2 makes a Jace token that surveils\n\n\nCruel Calculations\n{2}{U}\nDraws one card per card put into a graveyard from a library this turn, counting your own mill\n\n\nHymn of the Faller\n{1}{B}\nSurveil 1 then draw, with a second card if a permanent left the battlefield\n\n\nBanishing Betrayal\n{1}{U}\nTempo answer that also surveils 1\n\n\nReturn to the Light Realms\n{7}{W}{W}\nSecondary win: every nonland permanent card in your graveyard returns to the battlefield"
+  },
+  {
+    "objectID": "decks/2026-11-26-codicil.html#lands-as-engines",
+    "href": "decks/2026-11-26-codicil.html#lands-as-engines",
+    "title": "Codicil",
+    "section": "Lands as engines",
+    "text": "Lands as engines\n\n\n\n\n\n\n\nLand\nFunction\n\n\n\n\nRestless Reef\nWin-condition land. Attacks as a 4/4 deathtouch Shark and mills four on attack, feeding Manipulator and the reload\n\n\nMeticulous Archive\nBlue and white source that surveils 1 on entry\n\n\nUndercity Sewers\nBlue and black source that surveils 1 on entry\n\n\nShadowy Backstreet\nWhite and black source that surveils 1 on entry\n\n\nWatery Grave, Godless Shrine, Hallowed Fountain\nUntapped three-color fixing for two life\n\n\nIsland, Plains, Swamp\nBasic slots for the one-of white and black requirements"
+  },
+  {
+    "objectID": "decks/2026-11-26-codicil.html#curve-and-mana",
+    "href": "decks/2026-11-26-codicil.html#curve-and-mana",
+    "title": "Codicil",
+    "section": "Curve and mana",
+    "text": "Curve and mana\nThe deck runs 24 lands and 36 nonlands with an average mana value of 2.75. Eight one-drops and eleven two-drops mean the engine starts before most opposing decks can interact profitably.\nOnly one card costs more than five. White is the shallowest color, carried by Godless Shrine, Hallowed Fountain and one Plains; every nonbasic but the basics makes blue or black."
+  },
+  {
+    "objectID": "decks/2026-11-26-codicil.html#early-game",
+    "href": "decks/2026-11-26-codicil.html#early-game",
+    "title": "Codicil",
+    "section": "Early game",
+    "text": "Early game\nOpen on a one-drop. Diviner of Victory is the better turn-one play when you have a surveil effect behind it; Dark Matter Manipulator is better when the hand is land-light, because milling three digs toward the fourth land. Turn two is Proctor of Potential whenever possible. Take the surveil taplands only on turns where you already have a one-drop."
+  },
+  {
+    "objectID": "decks/2026-11-26-codicil.html#mid-game",
+    "href": "decks/2026-11-26-codicil.html#mid-game",
+    "title": "Codicil",
+    "section": "Mid game",
+    "text": "Mid game\nDenzilore Fatehold is the pivot. Flashing it in at end of turn protects it from sorcery-speed removal and immediately converts the next surveil into a team-wide counter. Once Denzilore is down, every spell in the deck that surveils becomes a combat trick. Saheeli, Consul of Oversight is the follow-up: one Thopter per turn is not spectacular alone, but those Thopters inherit every Denzilore counter and every Diviner pump.\nGenerous Revival is the recursion valve. It brings back Diviner of Victory, Dark Matter Manipulator, Proctor of Potential or Gallia, Tragic Host with a counter, and it is itself a card in the graveyard for the finish. Flashback it later only when the extra body matters more than keeping the card in the yard for Return to the Light Realms."
+  },
+  {
+    "objectID": "decks/2026-11-26-codicil.html#the-combo-turn",
+    "href": "decks/2026-11-26-codicil.html#the-combo-turn",
+    "title": "Codicil",
+    "section": "The combo turn",
+    "text": "The combo turn\nThe engine turn is any turn where you stack multiple surveil triggers with Denzilore, Saheeli and Proft on the battlefield:\n\nCast a creature with Proctor of Potential out. Proctor surveils 1 on the new creature’s entry.\nEach surveil is a separate event, so Diviner of Victory pumps, Denzilore adds a counter to every creature, Saheeli makes a Thopter (once), and Proft offers a counter plus a card for {2}.\nRepeat with a second creature, then with Hymn of the Faller or Banishing Betrayal, then with Peer Review from Semester Foreseer.\nAttack with a board that has grown by four to eight counters and one or two Thopters in a single turn.\n\nTrigger Proft last, once you have decided whether the {2} is worth spending."
+  },
+  {
+    "objectID": "decks/2026-11-26-codicil.html#win-condition-two",
+    "href": "decks/2026-11-26-codicil.html#win-condition-two",
+    "title": "Codicil",
+    "section": "Win condition two",
+    "text": "Win condition two\nReturn to the Light Realms costs nine and returns every nonland permanent card from your graveyard to the battlefield. By turn eight a normal game has fifteen or more such cards in the yard, almost all of them creatures with surveil triggers. The turn it resolves, everything re-enters, every Proctor surveils again, and the board is lethal even from an empty battlefield. Rewrite Regrets can pre-load the graveyard with a reanimated Denzilore, and Cruel Calculations refills your hand on the same turn by counting the mill you have done.\nRestless Reef is a real attacker, not a utility land: two copies attack as 4/4 deathtouch Sharks, mill four each attack, and turn on Cruel Calculations for extra cards. Against decks that answer creatures with sorcery-speed sweepers, the Reef plus a reloading graveyard is often the whole game plan."
+  },
+  {
+    "objectID": "decks/2026-11-26-codicil.html#mulligan-guide",
+    "href": "decks/2026-11-26-codicil.html#mulligan-guide",
+    "title": "Codicil",
+    "section": "Mulligan guide",
+    "text": "Mulligan guide\n\nKeep hands with one or two lands that include an untapped blue or black source, a one-drop, and either Proctor of Potential or a two-mana interaction spell.\nKeep any hand with Diviner of Victory plus Proctor of Potential, even on four lands; the engine is that cheap.\nShip hands whose only lands are the three surveil taplands. Curving Meticulous Archive into Undercity Sewers into Shadowy Backstreet loses a full turn against aggro."
+  },
+  {
+    "objectID": "decks/2026-11-26-codicil.html#key-interactions-and-edge-cases",
+    "href": "decks/2026-11-26-codicil.html#key-interactions-and-edge-cases",
+    "title": "Codicil",
+    "section": "Key interactions and edge cases",
+    "text": "Key interactions and edge cases\n\nProctor of Potential returns itself with a finality counter, which exiles it instead of letting it die. Do not recur it on a turn where Generous Revival needs to rebuy it.\nSaheeli triggers only once per turn, so extra surveils make no extra Thopters. Denzilore and Diviner have no limit, so stack surveil events with Denzilore out.\nMill is not surveil. Restless Reef, Dark Matter Manipulator and Cruel Calculations fill the yard but do not trigger Diviner, Denzilore, Saheeli or Proft.\nCruel Calculations counts cards put into a graveyard from a library this turn. Target yourself, count your own mill, and cast it after the Reef has attacked.\nReturn to the Light Realms returns only nonland permanent cards. Lands stay in the graveyard, and opposing graveyards are untouched."
+  },
+  {
+    "objectID": "decks/2026-11-26-codicil.html#matchups",
+    "href": "decks/2026-11-26-codicil.html#matchups",
+    "title": "Codicil",
+    "section": "Matchups",
+    "text": "Matchups\n\n\n\n\n\n\n\nOpponent\nPlan\n\n\n\n\nAggro\nTrade with Banishing Betrayal, block with Proctor, and race with Diviner pumps. Restless Reef blocks as well as attacks\n\n\nControl\nBait sweepers with Thopters and a single Denzilore, then reload with Return to the Light Realms. Proft converts dead surveil triggers into cards\n\n\nRamp and combo\nEight one-drops and eleven two-drops mean pressure starts on turn two. Banishing Betrayal buys a turn against a key permanent\n\n\nMidrange\nGrind with Generous Revival loops and the graveyard reload"
   },
   {
     "objectID": "decks/2026-10-04-cinderhoard.html",

@@ -2,7 +2,6 @@
 title: "Today's Decks"
 ---
 
-Deck guides published **2026-12-07**:
+Deck guides published **2026-12-08**:
 
-- **[Wyrmtether Rehearsal](decks/2026-12-07-wyrmtether-rehearsal.html)** — Jund (black-red-green) — prepared spells into Dragon tokens  `reality-fracture` `prepared`
-- **[Broodstock](decks/2026-12-07-broodstock.html)** — Sultai Renew and Offspring - exile the graveyard, copy the bodies, cash the Treasures  `combo` `renew` `offspring`
+- **[Muster Cadence](decks/2026-12-08-muster-cadence.html)** — Jeskai recruit and prowess — a spell-thrift token engine  `combo` `recruit` `prowess`
