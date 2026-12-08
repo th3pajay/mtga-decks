@@ -1,0 +1,187 @@
+---
+title: "Cold Read"
+subtitle: "Esper (white / blue / black) prepared-surveil token combo — Reality Fracture set deck"
+date: "2026-12-08"
+categories: ["reality-fracture", "surveil"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|-----------|-------|
+| Format | Standard (MTGA), 60 cards, 25 lands |
+| Colors | White / Blue / Black (Esper) |
+| Archetype | Prepared-spell plus surveil trigger engine, average nonland mana value 3.14 |
+| Size | 60 cards: 25 creatures, 2 planeswalkers, 8 other spells, 25 lands |
+| Primary win | Cadets and Thopters. Peer Review makes a 2/2 Cadet and surveils, Proctor of Potential turns every token entering into another surveil, and Denzilore Fatehold plus Prudent Fateseer convert each surveil into counters and power. Codie copies every prepared spell, so one Peer Review cast is two Cadets and two surveils |
+| Secondary win | Emrakul, the Exigent Doom. Exile it from hand for three mana to turn a land into a two-mana source, then cast a 12/12 flying trample with ward for three permanents; the cast untaps all your lands |
+| Land in the win | Hexhaven Dueling Arena re-prepares an attacker for two mana, which is another Peer Review or Unwind History every turn from Diviner of Victory, Prudent Fateseer or Fatehold Chronologist |
+| Deck score | 90.7 overall (synergy 72.0, cohesion 72.0, sim win rate 56.7, turn-four consistency 0.676) |
+
+# Overview
+
+Reality Fracture's prepared cycle gives blue and white creatures whose back face is a real spell. Three carry Peer Review, two mana for a 2/2 Cadet and a surveil; the fourth is Diviner of Victory, a one-mana 1/1 with Unwind History, a bounce plus surveil. This deck plays three of the four.
+
+Normally a prepared creature is a one-shot. Two cards break that. Hexhaven Dueling Arena pays two mana to make an attacker prepared again, so a single Diviner bounces and surveils every turn. Codie, Ravenous Codex copies the prepared spell, so one Peer Review cast is two Cadets and two surveils.
+
+Surveil is where the deck stops being fair. Proctor of Potential surveils on every creature entering, so each Cadet and each Thopter is another surveil. Denzilore Fatehold puts a plus-one counter on the whole team for each scry or surveil, Prudent Fateseer adds plus one power, Diviner grows by one per surveil, and Saheeli, Consul of Oversight turns the first surveil of each turn into a flying Thopter, which is another Proctor trigger.
+
+The engine is cheap: eleven two-drops and four one-drops, nothing above four in the engine itself. Black is a splash for Uldaros Theorix, which replays a card of each type from the graveyard for free, and for Vraska's Final Mercy.
+
+Reality Fracture is Standard-legal but still carries no arena_id in the card data, so this import list becomes playable on Arena once the set is enabled there.
+
+# Approach
+
+## Game plan phases
+
+| Phase | What happens |
+|-------|--------------|
+| Turn 1 | Diviner of Victory. It enters prepared, so Unwind History is live from the first untap. |
+| Turn 2 | Proctor of Potential is the engine; Fatehold Chronologist is the clock. Either starts the surveil chain. |
+| Turn 3 | Prudent Fateseer or Codie. Codie first with two prepared creatures, Fateseer first on a wide board. |
+| Turn 4 | Denzilore Fatehold. From here every surveil is a team-wide counter. |
+| Turn 5-6 | Saheeli and the second Denzilore, then attack with everything that flies. |
+| Turn 7+ | Uldaros Theorix replays the graveyard, Emrakul closes. |
+
+## Card roles
+
+| Card | Count | Mana | Role |
+|------|-------|------|------|
+| Diviner of Victory | 4 | {U} | 1/1 that enters prepared, grows by one per scry or surveil. Unwind History bounces a creature with mana value three or less and surveils one. |
+| Fatehold Chronologist | 4 | {1}{W/U} | Flying 1/2 that enters prepared with Peer Review. Two mana for a flier that becomes two Cadets under Codie. |
+| Prudent Fateseer | 4 | {1}{W/U}{W/U} | 1/4, enters prepared. The first scry or surveil each turn gives the team plus one power. Peer Review is its spell. |
+| Proctor of Potential | 3 | {W}{U} | 3/1. Surveil one whenever this or another creature enters; reanimates itself for one white and one blue if you scried or surveilled this turn. |
+| Denzilore Fatehold | 3 | {1}{W}{U}{U} | Flash 3/4 flier. Every scry or surveil puts a plus-one counter on each creature you control. |
+| Saheeli, Consul of Oversight | 2 | {3}{W}{W} | 4/4 flier. First scry or surveil each turn makes a 1/1 flying Thopter, which is another Proctor trigger. |
+| Codie, Ravenous Codex | 2 | {3} | 1/4 artifact that copies every prepared spell you cast. Its five-color ability re-prepares the whole board. |
+| Uldaros Theorix | 2 | {3}{U}{B}{B} | 5/5 flier. On cast, exile up to one card of each type from your graveyard, copy them, and cast any number with total mana value six or less for free. |
+| Emrakul, the Exigent Doom | 1 | {10} | 12/12 flying trample, ward for three permanents. Exile it from hand for three mana to make a land tap for two; the cast untaps all your lands. |
+| The Theorist, Jace Beleren | 2 | {2}{U}{U} | Three-loyalty Jace. Draws on each opponent draw step, makes Illusions at plus one, minus six is a hand-sized team pump. Turns the Annex lands on untapped. |
+| Recursive Recruitment | 2 | {2}{U}{B} | Two Cadets and two Proctor surveils, then flashback for six. |
+| Fatehold Charm | 2 | {W}{U} | Modal instant: draw a card and empower, bounce a spell or creature, or team plus one plus two. |
+| Your Fate Ends Here | 2 | {2}{W} | Destroys a creature or planeswalker with mana value three or more, then surveils one. |
+| Countersculpt | 1 | {U}{U} | Hard counter, cheaper with a Jace in hand or on board. |
+| Vraska's Final Mercy | 1 | {B}{B} | Two life for unconditional destroy. |
+
+## Lands as engines
+
+| Land | Count | Role |
+|------|-------|------|
+| Deserted Beach | 4 | White-blue dual, untapped from the third land on. |
+| Shipwreck Marsh | 4 | Blue-black dual on the same condition. |
+| Fatehold Annex | 2 | White-blue dual, untapped while you control a planeswalker. |
+| Theorix Annex | 2 | Blue-black dual on the same condition. |
+| Meticulous Commons | 1 | White-black dual on the same condition. |
+| Theorist's Sanctum | 2 | Island that enters untapped while you behold a Jace. Two mana plus a tap empowers Jace 2 every turn, feeding the minus six. |
+| Hexhaven Dueling Arena | 2 | Two mana and a tap makes an attacker prepared again, so a Diviner or Fateseer recasts its spell every turn. |
+| Island | 4 | Blue is the deepest requirement at eighteen sources. |
+| Plains / Swamp | 3 / 1 | The last white sources and the single black basic. |
+
+## Curve and mana
+
+Thirty-five nonland cards, average nonland mana value 3.14, twenty-five lands. Eighteen blue sources, ten white, eight black.
+
+| Mana value | 1 | 2 | 3 | 4 | 5 | 6 | 10 |
+|-----------|---|---|---|---|---|----|----|
+| Cards | 4 | 11 | 8 | 7 | 2 | 2 | 1 |
+
+Twenty-five lands is deliberate. The engine is mana-hungry once Hexhaven and the prepared spells start repeating, and the only expensive card pays for its own acceleration.
+
+# Gameplay strategy
+
+## Early game
+
+Turn one is Diviner of Victory or a tapland, and Diviner is usually right: it enters prepared, so turn two is a bounce plus a surveil that already pumps it.
+
+Turn two wants Proctor of Potential, because everything after it is worth more. Fatehold Chronologist is the fallback when the hand is short on action.
+
+## Mid game
+
+Denzilore Fatehold is the turn-four play in nearly every game. Sequence it after the token makers: a Cadet made before Denzilore gets counters from every later surveil, one made after gets nothing until the next surveil.
+
+Prudent Fateseer's trigger is once per turn, so the first surveil matters most. Hold a second Peer Review until after combat if the team is already lethal.
+
+Hexhaven from turn four is the long game: two mana to re-prepare a Diviner is a bounce plus a surveil, which is a counter on every creature under Denzilore.
+
+## The combo turn
+
+1. Codie and at least two prepared creatures are on the battlefield.
+2. Cast Peer Review from Prudent Fateseer. Codie copies it: two Cadets, two surveils.
+3. Each Cadet is a Proctor trigger, so the same cast is four surveil events.
+4. Denzilore adds four counters to each creature, Fateseer adds plus one power, Diviner grows by four, and the first surveil made a Thopter for Saheeli.
+5. Cast the second prepared spell; Codie copies that too. With Hexhaven, untap and do it again.
+6. Six tokens under Denzilore is usually twelve to eighteen damage on the swing that matters.
+
+## Win condition 2
+
+Emrakul answers a board stall. Three mana exiles it from hand and gives a land "{T}: Add {C}{C}" until it is cast, which is two mana a turn; casting it untaps every land you control, so Countersculpt or a Fatehold Charm stays up. The 12/12 flies, tramples, and its ward asks for three permanents, which a token deck can pay and most opponents cannot.
+
+The third route is The Theorist, Jace Beleren: plus one for two turns, then minus six to draw three and put a counter on each creature for every card in hand. Theorist's Sanctum speeds this up by empowering Jace two a turn.
+
+## Mulligan guide
+
+Keep two or three lands with a one-drop or two-drop and an engine piece; Diviner plus Proctor is the ideal opener, and any hand with Proctor and two prepared creatures is a keep on three lands. Ship hands with no blue source, hands that are only removal and lands, and one-landers.
+
+## Key interactions and edge cases
+
+- Prepared is consumed by casting the copy, so Hexhaven or Codie's five-color ability is what re-arms the creature.
+- Codie copies the spell but does not re-prepare the creature. The doubling is one extra copy, not a loop.
+- Proctor sees its own enter trigger, so it surveils the turn it lands and its reanimation condition is already met.
+- Denzilore is flash: cast it at the end of their turn and it has counters before it ever attacks.
+- Saheeli's Thopter trigger is once per turn, not once per surveil. Do not sandbag surveils for more fliers.
+- Hexhaven's two-mana activation needs a creature that attacked this turn; the four-mana version works on any creature. Only creatures with prepare spells can become prepared.
+- Uldaros casts the copies free only while total mana value stays at six or less, and permanent spells cast this way become tokens.
+- Emrakul's ward is a sacrifice, so a token board covers it and a creatureless board does not.
+
+## Matchups
+
+| Opponent | Plan |
+|----------|------|
+| Mono-Red Aggro | Proctor and Cadets chump while surveilling; Denzilore makes them real blockers. Save Your Fate Ends Here for their payoff. |
+| Mono-Green Landfall | Unwind History on the big attacker every turn via Hexhaven is the matchup. Diviner is the MVP. |
+| Dimir Excruciator | Discard punishes the four-drops. Lead on Proctor and Diviner and keep Uldaros as the reload. |
+| Jeskai Lessons | Countersculpt the lesson payoff; Fatehold Charm's bounce mode is often better than the draw. |
+| 4c Control | The hardest one. One engine piece at a time, force the sweeper with Cadets, then commit Saheeli and Denzilore. |
+| Lifegain | Race with fliers and finish with Emrakul. A 12/12 does not care about their life total. |
+
+# Iterations
+
+| Round | Change | Metrics |
+|-------|--------|---------|
+| v1 | Initial build: 25 lands, three Proctor, three Denzilore, two Saheeli, two Codie, Emrakul slot held by a second Countersculpt | sim 59.0, T4 0.685, P(4 lands) 0.705, synergy 72.2 |
+| v2 | Minus one Countersculpt, plus one Emrakul. The counter suite still had four interaction spells, and the deck needed a kill that ignores a clogged ground | sim 59.0 to 56.7, T4 0.685 to 0.676, P(4 lands) 0.705 to 0.674, synergy 72.2 to 72.0 |
+
+v2 passes every gate: size 60, Standard legal, zero rotating cards, sim 56.7 against a 52 floor, synergy 72.0 against 70, turn-four consistency 0.676 against 0.55, four lands by turn four at 0.674 against 0.55. The swap cost about two points of simulated win rate and bought a second win condition the simulation does not model.
+
+# Deck list (Arena import)
+
+```
+Cold Read
+Deck
+4 Diviner of Victory
+4 Fatehold Chronologist
+4 Prudent Fateseer
+3 Proctor of Potential
+3 Denzilore Fatehold
+2 Saheeli, Consul of Oversight
+2 Codie, Ravenous Codex
+2 Uldaros Theorix
+1 Emrakul, the Exigent Doom
+2 Recursive Recruitment
+2 Fatehold Charm
+2 Your Fate Ends Here
+1 Countersculpt
+1 Vraska's Final Mercy
+2 The Theorist, Jace Beleren
+4 Deserted Beach
+4 Shipwreck Marsh
+2 Fatehold Annex
+2 Theorix Annex
+1 Meticulous Commons
+2 Theorist's Sanctum
+2 Hexhaven Dueling Arena
+4 Island
+3 Plains
+1 Swamp
+```

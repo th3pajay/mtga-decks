@@ -5,3 +5,4 @@ title: "Today's Decks"
 Deck guides published **2026-12-08**:
 
 - **[Muster Cadence](decks/2026-12-08-muster-cadence.html)** — Jeskai recruit and prowess — a spell-thrift token engine  `combo` `recruit` `prowess`
+- **[Cold Read](decks/2026-12-08-cold-read.html)** — Esper (white / blue / black) prepared-surveil token combo — Reality Fracture set deck  `reality-fracture` `surveil`
