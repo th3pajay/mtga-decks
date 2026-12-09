@@ -1,0 +1,161 @@
+---
+title: "Tetherline Forge"
+subtitle: "Jund (black / red / green) Heartwood artifact-ramp combo — Reality Fracture set deck"
+date: "2026-12-09"
+categories: ["reality-fracture", "heartwood"]
+---
+
+
+## At a glance
+
+| | |
+|---|---|
+| Format | Standard (Reality Fracture, set code `fra`) |
+| Colors | Black, Red, Green |
+| Archetype | Heartwood artifact ramp with the prepared Soul Tether engine |
+| Size | 60 cards, 23 lands |
+| Primary win | Craterclaw Colossus lands on a board of Heartwood artifacts and turns the whole team into trample damage |
+| Secondary win | Ingris Stingerquill and Aerid Konstrari attack for one damage per attacker to each opponent, grinded out over several turns |
+| Land as win condition | Hall of Echoes becomes a copy of Craterclaw Colossus for {5}; Hexhaven Dueling Arena re-prepares an attacker so Soul Tether fires a second time in the same turn |
+
+## Overview
+
+Reality Fracture's prepared mechanic puts a spell on a creature: while it is prepared you may cast a copy of that spell, and doing so unprepares the creature. The Soul Tether cycle makes that repeatable. Heartwood Crafter enters prepared, Konstrari Improviser enters prepared, and Woodwork Prodigy becomes prepared again at the beginning of every upkeep. Each of them can cast Soul Tether, create a Heartwood token — a red and green artifact with "{T}: Add {R} or {G}" — and in the Prodigy's case do it again next turn.
+
+That is the engine: one card, one free artifact per turn, and the artifact is also a mana rock. Codie, Ravenous Codex copies every prepared spell, so a single Soul Tether copy becomes two Heartwoods. Hexhaven Dueling Arena makes a creature that attacked this turn prepared for {2}, which is the cheapest second Soul Tether in a turn.
+
+The payoff is artifact count. Craterclaw Colossus enters with haste and gives the team trample and +X/+0 where X is the number of artifacts you control; Craftwork Crusher is a 7/5 trampler that also kills a blocker or draws a card; Hungering Puppetbeast eats spare Heartwoods for +1/+1 counters; Aerid Konstrari makes a Heartwood on entering and on dying and pumps itself by the artifact count. Hall of Echoes is the land that joins the kill: for {5} it becomes a copy of your best creature, and the legend rule does not apply to your permanents that turn.
+
+## Approach
+
+### Game plan
+
+1. Turns one and two: deploy cheap artifact bodies. Heartwood Crafter, Marwyn, the Clearcutter, Lich's Relic and Afterthought Sentry all cost one or two mana and all count as artifacts the payoffs care about.
+2. Turns three and four: establish the loop. Woodwork Prodigy is the engine; Tenured Tethermage converts a spare land into two Heartwoods; Codie doubles every prepared spell. Aerid Konstrari is the first real threat.
+3. Turns five and later: land Craterclaw Colossus or Craftwork Crusher, attack with trample, and keep {5} open for Hall of Echoes when the opponent taps out.
+
+### Card roles
+
+| Card | Cost | Role |
+|---|---|---|
+| Heartwood Crafter | G | One-mana 1/1 that enters prepared; its Soul Tether copy makes a Heartwood; taps for colorless mana that cannot pay for spells from hand |
+| Marwyn, the Clearcutter | R | One-mana 2/1 that eats a spare Heartwood or land to draw a card |
+| Lich's Relic | B | One-mana artifact; paying {2} on entry destroys a creature or planeswalker, and it leaves a +2/+1 Equipment behind |
+| Konstrari Improviser | 1 R/G | Two-mana 2/2 that enters prepared for a Heartwood |
+| Afterthought Sentry | 2 | Two-mana 2/2 artifact; mana sink for flying; exiles graveyard cards when it attacks |
+| Konstrari Charm | R G | Six damage to a flier, two counters and trample, or three colorless mana |
+| Woodwork Prodigy | 2 R/G | Three-mana 3/3 that re-prepares every upkeep — the engine |
+| Tenured Tethermage | 1 R G | Sacrifices a land for two tapped Heartwoods; taps two artifacts for four +1/+1 counters across two activations |
+| Codie, Ravenous Codex | 3 | Copies every prepared spell you cast; the five-color activation is not reachable in this manabase, the copy clause is the whole card here |
+| Ingris Stingerquill | B R R | Three-mana 1/4 flier; every attacker pings each opponent for 1; {4} makes a hasty Cadet |
+| Wrath of the Bloodmane | 2 R | Four damage to a creature or planeswalker, often for {1}{R} with a legend on board |
+| Aerid Konstrari | 1 R G G | 5/4 flier; Heartwood on entering and on dying; {6} makes a Heartwood and pumps by artifact count |
+| Traxos, Scourge Eternal | 4 | 5/4 trampler that untaps whenever you cast an artifact or creature spell |
+| Hungering Puppetbeast | 3 G G | 5/5 artifact; Heartwood on entry; eats artifacts for counters and a keyword |
+| Wrecking Gecko | 4 G | 5/5 artifact with ward {2}; a late mana sink adds +4/+4 and trample |
+| Craterclaw Colossus | 4 R R R | Haste 5/5 artifact; the team gains trample and +X/+0 where X is your artifact count |
+| Craftwork Crusher | 3 R R G G | 7/5 trampling artifact; on entry, two of: four damage, a 2/2 Cadet, a card |
+
+### Lands as engines
+
+| Land | Count | What it does here |
+|---|---|---|
+| Rockfall Vale | 4 | Red-green dual, untapped from turn three |
+| Haunted Ridge | 4 | Black-red dual, untapped from turn three; the main black source |
+| Hexhaven Dueling Arena | 2 | {2}, {T}: a creature that attacked this turn becomes prepared — a second Soul Tether in the same turn |
+| Hall of Echoes | 1 | {5}: becomes a copy of a creature you control; copies Craterclaw Colossus or Aerid Konstrari |
+| Forest, Mountain, Swamp | 12 | Colored sources for the Jund split |
+
+### Curve and mana
+
+| Mana value | Cards | Count |
+|---|---|---|
+| 1 | Heartwood Crafter, Marwyn the Clearcutter, Lich's Relic | 8 |
+| 2 | Konstrari Improviser, Afterthought Sentry, Konstrari Charm | 7 |
+| 3 | Woodwork Prodigy, Tenured Tethermage, Codie, Ingris Stingerquill, Wrath of the Bloodmane | 12 |
+| 4 | Aerid Konstrari, Traxos, Scourge Eternal | 4 |
+| 5 | Hungering Puppetbeast, Wrecking Gecko | 3 |
+| 7 | Craterclaw Colossus, Craftwork Crusher | 3 |
+
+Twenty-three lands: nine green sources, eleven red sources and eight black sources, counting the duals on both sides. Black is a splash on four cards, one of which costs a single black mana, so the deck can function on a Forest-and-Mountain draw. Seventeen cards cost three or less.
+
+## Gameplay strategy
+
+### Early game
+
+Lead with Heartwood Crafter on one: it blocks, it taps for colorless mana, and its Soul Tether copy is the first Heartwood. Against red decks Marwyn trades with any one-drop and turns a spare Heartwood into a card later. Do not fire Soul Tether on turn two just because it is available — a Heartwood that taps for red and green is worth more once Aerid Konstrari or Craterclaw Colossus is in hand.
+
+### Mid game
+
+Woodwork Prodigy on three is the priority. From that point the deck adds one Heartwood per turn without spending a card, and Codie turns each of those into two. Tenured Tethermage is the burst play: sacrifice a land you no longer need for two tapped Heartwoods, then use every artifact on the board to put counters on it. Aerid Konstrari attacks in the air and leaves a Heartwood behind when it dies, which is the deck's most reliable two-for-one.
+
+### The combo turn
+
+Upkeep: Woodwork Prodigy becomes prepared. Main phase one: cast Soul Tether from the Prodigy (Heartwood one), let Codie copy it (Heartwood two). Attack with everything. Second main phase: pay {2} and tap Hexhaven Dueling Arena targeting the Prodigy, which attacked this turn, so it becomes prepared again; cast Soul Tether a second time for Heartwoods three and four. Four artifacts from one creature in one turn, and the Colossus you cast afterwards gives the team +4/+0 and trample on top of its own body.
+
+### Win condition 2
+
+Without a Colossus the deck still closes. Ingris Stingerquill turns every attacker into a point of damage to each opponent, so a board of five artifacts-that-are-creatures and a pair of Cadets is five to eight damage a turn through any blocker. Aerid Konstrari's {6} activation makes a Heartwood and adds one power per artifact, which is a repeatable finisher once the board is wide. Hall of Echoes copies whichever of them is largest and attacks as an extra body that also triggers Ingris.
+
+### Mulligan guide
+
+Keep hands with a one-drop, three lands and a three-drop. Keep any hand with Woodwork Prodigy plus two lands and a two-mana play. Ship one-land hands without Heartwood Crafter, and ship hands whose only action costs five or more. Lich's Relic without a black source is a two-mana 2/2 Equipment — acceptable, not a reason to mulligan.
+
+### Key interactions
+
+- Casting a prepared spell unprepares the creature. Woodwork Prodigy re-prepares on your next upkeep; Hexhaven Dueling Arena re-prepares immediately for {2} in your second main phase.
+- Codie copies the prepared spell as it is cast, so the copy resolves first and the original still unprepares the creature once.
+- Heartwood Crafter's {T}: Add {C} cannot be spent on spells from your hand — it pays for Hexhaven Dueling Arena activations, Equipment costs and other activated abilities.
+- Craterclaw Colossus counts artifacts, not artifact creatures: Heartwoods, Lich's Relic, Afterthought Sentry and Traxos all add to X.
+- Hall of Echoes keeps its land type when it copies; it can still tap for colorless mana on a turn it does not activate.
+- Traxos, Scourge Eternal does not untap in your untap step; every artifact or creature spell you cast untaps it again, which the deck does every turn.
+
+### Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Block with Crafter and Marwyn, use Wrath of the Bloodmane on their best attacker, and race only with an Aerid Konstrari draw |
+| Control | Deploy one threat at a time, hold Codie until you can protect it, and use Hall of Echoes as a threat that survives sorcery-speed sweepers |
+| Midrange | Go wide with Heartwoods before their bigger creatures land; Craterclaw Colossus trades up and tramples over |
+| Other combo | Konstrari Charm's six damage and Wrath of the Bloodmane are the interaction; the deck is faster than most five-mana engines |
+
+## Iterations
+
+| Round | Change | Metric movement |
+|---|---|---|
+| v1 | 23 lands with 3 Overgrown Farmland; all gates passed, but the land only taps for green or white, leaving six black sources | sim 56.7, synergy 71.2, T4 0.591, P(4 lands) 0.583 |
+| v2 | -3 Overgrown Farmland, +3 Swamp: black sources six to eight, no dead white land | T4 0.591 → 0.592, P(4 lands) 0.583 → 0.597, sim 56.7 → 56.3, synergy 71.2 → 70.85 |
+| v3 | -2 Afterthought Sentry, +2 Pia, Determined Rebuilder; reverted — a fourth three-drop crowded the curve for one extra artifact body | sim 57.3, synergy 70.92, T4 0.587 |
+
+Final list is v2: sim 56.3, synergy 70.85, T4 0.592, P(4 lands) 0.597, all seven gates passing.
+
+## Deck list (Arena import)
+
+```
+Tetherline Forge
+Deck
+4 Heartwood Crafter
+4 Konstrari Improviser
+4 Woodwork Prodigy
+2 Tenured Tethermage
+2 Marwyn, the Clearcutter
+2 Lich's Relic
+2 Afterthought Sentry
+2 Codie, Ravenous Codex
+2 Ingris Stingerquill
+3 Aerid Konstrari
+1 Traxos, Scourge Eternal
+2 Hungering Puppetbeast
+1 Wrecking Gecko
+2 Craterclaw Colossus
+1 Craftwork Crusher
+2 Wrath of the Bloodmane
+1 Konstrari Charm
+4 Rockfall Vale
+4 Haunted Ridge
+5 Forest
+3 Mountain
+4 Swamp
+2 Hexhaven Dueling Arena
+1 Hall of Echoes
+```
