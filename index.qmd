@@ -2,7 +2,6 @@
 title: "Today's Decks"
 ---
 
-Deck guides published **2026-12-08**:
+Deck guides published **2026-12-09**:
 
-- **[Muster Cadence](decks/2026-12-08-muster-cadence.html)** — Jeskai recruit and prowess — a spell-thrift token engine  `combo` `recruit` `prowess`
-- **[Cold Read](decks/2026-12-08-cold-read.html)** — Esper (white / blue / black) prepared-surveil token combo — Reality Fracture set deck  `reality-fracture` `surveil`
+- **[Ratline](decks/2026-12-09-ratline.html)** — Jund sacrifice combo — Rat tokens, drain payoffs, and the Cottage that swings  `combo` `sacrifice`

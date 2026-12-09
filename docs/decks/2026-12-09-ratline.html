@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2026-12-09">
+
+<title>Ratline – MTG Decks — Daily Standard Guides</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-a8dd2cfac03084eab458e3b1c626e1f0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">MTG Decks — Daily Standard Guides</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Today</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../archive.html"> 
+<span class="menu-text">Archive</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#at-a-glance" id="toc-at-a-glance" class="nav-link active" data-scroll-target="#at-a-glance">At a glance</a></li>
+  <li><a href="#overview" id="toc-overview" class="nav-link" data-scroll-target="#overview">Overview</a></li>
+  <li><a href="#approach" id="toc-approach" class="nav-link" data-scroll-target="#approach">Approach</a>
+  <ul class="collapse">
+  <li><a href="#game-plan-in-three-phases" id="toc-game-plan-in-three-phases" class="nav-link" data-scroll-target="#game-plan-in-three-phases">Game plan in three phases</a></li>
+  <li><a href="#why-these-cards" id="toc-why-these-cards" class="nav-link" data-scroll-target="#why-these-cards">Why these cards</a></li>
+  <li><a href="#lands-as-engines" id="toc-lands-as-engines" class="nav-link" data-scroll-target="#lands-as-engines">Lands as engines</a></li>
+  <li><a href="#curve-and-mana" id="toc-curve-and-mana" class="nav-link" data-scroll-target="#curve-and-mana">Curve and mana</a></li>
+  </ul></li>
+  <li><a href="#gameplay-strategy" id="toc-gameplay-strategy" class="nav-link" data-scroll-target="#gameplay-strategy">Gameplay strategy</a>
+  <ul class="collapse">
+  <li><a href="#early-game-turns-13" id="toc-early-game-turns-13" class="nav-link" data-scroll-target="#early-game-turns-13">Early game (turns 1–3)</a></li>
+  <li><a href="#mid-game-turns-46" id="toc-mid-game-turns-46" class="nav-link" data-scroll-target="#mid-game-turns-46">Mid game (turns 4–6)</a></li>
+  <li><a href="#the-combo-turn" id="toc-the-combo-turn" class="nav-link" data-scroll-target="#the-combo-turn">The combo turn</a></li>
+  <li><a href="#win-condition-2-the-rat-swarm" id="toc-win-condition-2-the-rat-swarm" class="nav-link" data-scroll-target="#win-condition-2-the-rat-swarm">Win condition 2: the Rat swarm</a></li>
+  <li><a href="#mulligan-guide" id="toc-mulligan-guide" class="nav-link" data-scroll-target="#mulligan-guide">Mulligan guide</a></li>
+  <li><a href="#key-interactions-and-edge-cases" id="toc-key-interactions-and-edge-cases" class="nav-link" data-scroll-target="#key-interactions-and-edge-cases">Key interactions and edge cases</a></li>
+  <li><a href="#matchups" id="toc-matchups" class="nav-link" data-scroll-target="#matchups">Matchups</a></li>
+  </ul></li>
+  <li><a href="#iterations" id="toc-iterations" class="nav-link" data-scroll-target="#iterations">Iterations</a></li>
+  <li><a href="#deck-list-arena-import" id="toc-deck-list-arena-import" class="nav-link" data-scroll-target="#deck-list-arena-import">Deck list (Arena import)</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Ratline</h1>
+<p class="subtitle lead">Jund sacrifice combo — Rat tokens, drain payoffs, and the Cottage that swings</p>
+  <div class="quarto-categories">
+    <div class="quarto-category">combo</div>
+    <div class="quarto-category">sacrifice</div>
+  </div>
+  </div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 9, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="at-a-glance" class="level1">
+<h1>At a glance</h1>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Format</td>
+<td>Standard</td>
+</tr>
+<tr class="even">
+<td>Colors</td>
+<td>Jund — black / red / green</td>
+</tr>
+<tr class="odd">
+<td>Archetype</td>
+<td>Aggro-sacrifice combo (Aristocrats)</td>
+</tr>
+<tr class="even">
+<td>Size</td>
+<td>60 cards, 24 lands</td>
+</tr>
+<tr class="odd">
+<td>Core engine</td>
+<td>Totentanz, Swarm Piper + repeatable sacrifice outlets + death-drain payoffs</td>
+</tr>
+<tr class="even">
+<td>Primary win</td>
+<td>Death drain: every creature that dies turns into life loss, chained through recursion</td>
+</tr>
+<tr class="odd">
+<td>Secondary win</td>
+<td>Rat swarm combat — Song of Totentanz, Restless Cottage, and unblockable Rats</td>
+</tr>
+<tr class="even">
+<td>Nonland curve</td>
+<td>10 one-drops, 4 twos, 20 threes, 2 fours (average 2.39)</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="overview" class="level1">
+<h1>Overview</h1>
+<p>Ratline is a Jund deck where creatures are ammunition, not assets. Everything in the deck is pointed at one question: how many times can you make something die this turn? Each death is paid for twice — once by the sacrifice effect, once by the drain payoff — and the bodies come back through two separate recursion engines.</p>
+<p>The engine has three layers.</p>
+<ul>
+<li><strong>Fodder that replaces itself.</strong> <code>Harried Spearguard</code> and <code>Nezumi Linkbreaker</code> are one-mana creatures that leave a token behind when they die. <code>Totentanz, Swarm Piper</code> turns <em>every</em> nontoken death into a 1/1 Rat, so sacrificing a body produces two bodies.</li>
+<li><strong>Outlets that pay.</strong> <code>Sawblade Skinripper</code> eats a creature for a +1/+1 counter and then converts every permanent you sacrificed that turn into direct damage at end of turn. <code>Immersturm Predator</code> sacrifices for free and grows. <code>Cauldron of Essence</code> sacrifices a creature and returns a creature card from your graveyard to the battlefield — and because the sacrifice is a cost, the creature you just killed is a legal target for its own ability.</li>
+<li><strong>Payoffs that convert deaths to damage.</strong> <code>Susurian Voidborn</code> and <code>Cauldron of Essence</code> turn each death into one point; <code>Arnyn, Deathbloom Botanist</code> turns each 1/1 Rat death into <em>two</em> points; <code>Sawblade Skinripper</code> turns the whole turn’s sacrifices into one big hit.</li>
+</ul>
+<p>On top of that sits recursion: <code>Alesha, Who Laughs at Fate</code> returns a sacrificed creature every combat, and <code>Cauldron of Essence</code> re-buys one every activation. The loop is not infinite, but it is cheap and repeatable — the deck wins by running the same three bodies through the grinder four or five times.</p>
+</section>
+<section id="approach" class="level1">
+<h1>Approach</h1>
+<section id="game-plan-in-three-phases" class="level2">
+<h2 class="anchored" data-anchor-id="game-plan-in-three-phases">Game plan in three phases</h2>
+<ol type="1">
+<li><strong>Establish the furnace (turns 1–3):</strong> land a one-drop that leaves a token, then <code>Totentanz, Swarm Piper</code> or <code>Sawblade Skinripper</code>. Do not trade creatures away for no value — every body you lose should produce a token or drain a life.</li>
+<li><strong>Start the cycle (turns 3–5):</strong> <code>Cauldron of Essence</code> or <code>Alesha</code> converts dead creatures back into live ones. From here each turn should include at least one sacrifice, which turns on Skinripper’s end-step damage and the drain payoffs.</li>
+<li><strong>Close:</strong> either grind the opponent out through drain (<code>Susurian Voidborn</code>, <code>Cauldron of Essence</code>, <code>Arnyn</code>) or, if the board stalls, flip to combat — <code>Song of Totentanz</code> makes a hasty Rat pack, <code>Totentanz</code> grants deathtouch, <code>Secret Tunnel</code> makes two of them unblockable, and <code>Restless Cottage</code> joins as a 4/4.</li>
+</ol>
+</section>
+<section id="why-these-cards" class="level2">
+<h2 class="anchored" data-anchor-id="why-these-cards">Why these cards</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Card</th>
+<th>Copies</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Harried Spearguard</td>
+<td>4</td>
+<td>Fodder — haste 1/1 that leaves a Rat when it dies</td>
+</tr>
+<tr class="even">
+<td>Nezumi Linkbreaker</td>
+<td>3</td>
+<td>Fodder — 1/1 that leaves a Mercenary token (outlaw)</td>
+</tr>
+<tr class="odd">
+<td>Totentanz, Swarm Piper</td>
+<td>4</td>
+<td>Engine — every nontoken death makes a Rat; also grants attacking Rats deathtouch</td>
+</tr>
+<tr class="even">
+<td>Sawblade Skinripper</td>
+<td>3</td>
+<td>Outlet and payoff — sacrifice for counters, then damage equal to permanents sacrificed this turn</td>
+</tr>
+<tr class="odd">
+<td>Alesha, Who Laughs at Fate</td>
+<td>3</td>
+<td>Recursion — attack, then return a creature card with mana value up to Alesha’s power at end of turn</td>
+</tr>
+<tr class="even">
+<td>Susurian Voidborn</td>
+<td>3</td>
+<td>Payoff — each creature or artifact death drains 1 (also castable via warp)</td>
+</tr>
+<tr class="odd">
+<td>Arnyn, Deathbloom Botanist</td>
+<td>2</td>
+<td>Payoff — each 1/1 death drains 2; deathtouch blocker</td>
+</tr>
+<tr class="even">
+<td>Vampire Nighthawk</td>
+<td>2</td>
+<td>Body — flying, deathtouch, lifelink; a Vampire for the drain plan</td>
+</tr>
+<tr class="odd">
+<td>Immersturm Predator</td>
+<td>1</td>
+<td>Outlet — free sacrifice for indestructible, grows when it taps</td>
+</tr>
+<tr class="even">
+<td>Killmonger, Scourge of Wakanda</td>
+<td>1</td>
+<td>Removal engine — sacrifice a creature to destroy any nonland permanent</td>
+</tr>
+<tr class="odd">
+<td>Cauldron of Essence</td>
+<td>3</td>
+<td>Engine — death drain plus sacrifice-and-reanimate</td>
+</tr>
+<tr class="even">
+<td>Betrayer’s Bargain</td>
+<td>2</td>
+<td>Removal — 5 damage; sacrifice a creature or pay 2 as the alternative cost</td>
+</tr>
+<tr class="odd">
+<td>Corrupted Conviction</td>
+<td>2</td>
+<td>Card flow — sacrifice a creature, draw two at instant speed</td>
+</tr>
+<tr class="even">
+<td>Fanatical Offering</td>
+<td>2</td>
+<td>Card flow — sacrifice an artifact or creature, draw two and make a Map</td>
+</tr>
+<tr class="odd">
+<td>Song of Totentanz</td>
+<td>1</td>
+<td>Finisher — X hasty Rats, and the whole team gains haste</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="lands-as-engines" class="level2">
+<h2 class="anchored" data-anchor-id="lands-as-engines">Lands as engines</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Land</th>
+<th>What it does for the combo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Restless Cottage</td>
+<td>Animates into a 4/4 Horror for <code>{2}{B}{G}</code> and attacks; on attack it makes a Food token (artifact fodder for Fanatical Offering) and exiles a graveyard card</td>
+</tr>
+<tr class="even">
+<td>Secret Tunnel</td>
+<td><code>{4}, {T}</code>: two creatures that share a creature type can’t be blocked — turns two Rats into a guaranteed drain-plus-damage swing</td>
+</tr>
+<tr class="odd">
+<td>Blood Crypt / Stomping Ground / Blooming Marsh</td>
+<td>Untapped black and red early, green for Cauldron; turn-one Harried Spearguard and turn-three Totentanz both want untapped mana</td>
+</tr>
+<tr class="even">
+<td>Swamp / Mountain / Forest</td>
+<td>Basic-heavy by design: 10 basics let the deck run off pain-free, fetchable mana</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="curve-and-mana" class="level2">
+<h2 class="anchored" data-anchor-id="curve-and-mana">Curve and mana</h2>
+<p>24 lands: 4 Blood Crypt, 4 Swamp, 4 Mountain, 3 Blooming Marsh, 3 Stomping Ground, 3 Restless Cottage, 2 Forest, 1 Secret Tunnel. Black is the primary color (15 sources), red is the secondary (11), green is a splash for <code>Cauldron of Essence</code> and <code>Killmonger</code> (11).</p>
+<p>The nonland curve is 10 one-drops, 4 twos, 20 threes, 2 fours. That is deliberately top-light: <code>Cauldron of Essence</code> at three is the most expensive engine piece, and the deck’s power comes from repeating cheap effects rather than from a single haymaker. A hand that curves one-drop into three-drop into sacrifice outlet is a keep in almost every matchup.</p>
+</section>
+</section>
+<section id="gameplay-strategy" class="level1">
+<h1>Gameplay strategy</h1>
+<section id="early-game-turns-13" class="level2">
+<h2 class="anchored" data-anchor-id="early-game-turns-13">Early game (turns 1–3)</h2>
+<ul>
+<li><strong>Turn 1:</strong> Harried Spearguard is the best play — it attacks immediately and replaces itself later. Nezumi Linkbreaker is the black equivalent and its Mercenary counts as an outlaw. Hold <code>Corrupted Conviction</code> unless you need the cards.</li>
+<li><strong>Turn 2:</strong> Nothing at two mana except removal and card flow, so hold up <code>Betrayer's Bargain</code> or fire a <code>Fanatical Offering</code> on a token. Do not sacrifice a real creature for cards on turn two.</li>
+<li><strong>Turn 3:</strong> <code>Totentanz, Swarm Piper</code> first, <code>Sawblade Skinripper</code> second, <code>Cauldron of Essence</code> third. Totentanz makes every later sacrifice profitable.</li>
+</ul>
+</section>
+<section id="mid-game-turns-46" class="level2">
+<h2 class="anchored" data-anchor-id="mid-game-turns-46">Mid game (turns 4–6)</h2>
+<ul>
+<li>Find at least one sacrifice every turn. Skinripper’s end-step trigger counts <em>all</em> permanents sacrificed that turn, including Food and Map tokens, so a Cauldron activation plus a Fanatical Offering is four or five points of damage.</li>
+<li><code>Alesha, Who Laughs at Fate</code> should attack whenever she can. Raid returns a creature card with mana value up to her power, and she grows on attack, so by turn five she rebuys a two- or three-drop. Returning <code>Totentanz</code> or <code>Sawblade Skinripper</code> beats returning a token maker.</li>
+<li>Hold <code>Secret Tunnel</code> until you have two Rats and four mana open. Two unblockable Rats is not a win alone, but with <code>Totentanz</code>’s deathtouch activation it kills any blocker-based stabilization.</li>
+</ul>
+</section>
+<section id="the-combo-turn" class="level2">
+<h2 class="anchored" data-anchor-id="the-combo-turn">The combo turn</h2>
+<p>The full sequence, with five mana available and Totentanz plus Cauldron of Essence on board:</p>
+<ol type="1">
+<li>Attack with everything, including an animated Restless Cottage. Cottage makes a Food on attack.</li>
+<li>Activate <code>Cauldron of Essence</code> (<code>{1}{B}{G}</code>, tap, sacrifice a creature): the sacrifice triggers Totentanz (a Rat appears) and Cauldron’s own drain (each opponent loses 1, you gain 1). Target the creature you just sacrificed — it is already in the graveyard when targets are chosen — and it returns to the battlefield.</li>
+<li>Sacrifice the new Rat to <code>Sawblade Skinripper</code> (<code>{2}</code>) for a +1/+1 counter. Rat death triggers Arnyn for 2 and Susurian for 1.</li>
+<li>End of turn: Skinripper deals damage equal to the number of permanents sacrificed this turn (in this line, four) to any target.</li>
+<li>Next turn, <code>Alesha</code> returns whatever is still in the graveyard and the loop restarts. The loop is mana-limited, not infinite — two or three cycles usually ends the game.</li>
+</ol>
+</section>
+<section id="win-condition-2-the-rat-swarm" class="level2">
+<h2 class="anchored" data-anchor-id="win-condition-2-the-rat-swarm">Win condition 2: the Rat swarm</h2>
+<p><code>Song of Totentanz</code> for X=4 or 5 creates a hasty Rat pack out of nowhere. With <code>Totentanz, Swarm Piper</code> already on board, <code>{1}{B}</code> gives one attacking Rat deathtouch, so a single unblocked Rat kills a blocker and survives nothing. The real finisher is <code>Secret Tunnel</code>: two Rats, four mana, no blocks. Add <code>Restless Cottage</code> as a 4/4 and the deck has a genuine combat plan that does not need a single drain trigger.</p>
+</section>
+<section id="mulligan-guide" class="level2">
+<h2 class="anchored" data-anchor-id="mulligan-guide">Mulligan guide</h2>
+<ul>
+<li><strong>Keep:</strong> two or three lands with black and red, a one-drop, and either Totentanz or a sacrifice outlet.</li>
+<li><strong>Keep (aggressive):</strong> one land plus two one-drops is acceptable on the play only if the rest of the hand has a three-drop and a two-mana play.</li>
+<li><strong>Trim:</strong> hands with no black source; hands of only three-drops; hands where the only creatures are payoffs (Susurian, Arnyn) with no fodder.</li>
+<li>The deck mulligans well because it needs a curve, not specific cards — but <code>Totentanz, Swarm Piper</code> is the single card most worth keeping.</li>
+</ul>
+</section>
+<section id="key-interactions-and-edge-cases" class="level2">
+<h2 class="anchored" data-anchor-id="key-interactions-and-edge-cases">Key interactions and edge cases</h2>
+<ul>
+<li><strong>Cauldron of Essence can return the creature it just ate.</strong> Sacrifice is a cost, so the sacrificed card is in the graveyard before targets are chosen. This is the deck’s most important rules interaction.</li>
+<li><strong>Arnyn wants 1/1s.</strong> Rat and Mercenary tokens have power or toughness 1 or less, so each one that dies drains 2. Sacrifice a token before a pumped Skinripper.</li>
+<li><strong>Sawblade Skinripper counts permanents, not just creatures.</strong> Food from Restless Cottage and Maps from Fanatical Offering add to the end-step damage.</li>
+<li><strong>Killmonger’s enter trigger is optional.</strong> If nothing is worth destroying, keep the body; with two or more creature cards in the graveyard he is a 5/4 for four mana.</li>
+<li><strong>Alesha’s return is capped by her power.</strong> Base power 2 returns two-drops; after one attack she returns three-drops. Do not count on her to rebuy <code>Immersturm Predator</code> or <code>Killmonger</code> early.</li>
+<li><strong>Restless Cottage enters tapped.</strong> Do not run it out on turn one if you need a one-drop.</li>
+</ul>
+</section>
+<section id="matchups" class="level2">
+<h2 class="anchored" data-anchor-id="matchups">Matchups</h2>
+<ul>
+<li><strong>Aggro:</strong> the deck races well because every trade is a drain trigger. Block with Arnyn (deathtouch), trade Spearguards, let the drain work, and use Vampire Nighthawk to stabilize a ground stall.</li>
+<li><strong>Control:</strong> do not overextend into a sweeper. Alesha and Cauldron rebuild from the graveyard. Save <code>Song of Totentanz</code> for the turn after their wipe.</li>
+<li><strong>Midrange:</strong> the grind is favorable — your creatures come back and theirs do not. Killmonger answers one problem permanent; Betrayer’s Bargain kills almost anything for two mana.</li>
+<li><strong>Graveyard hate:</strong> recursion is a bonus, not the plan. Fodder that leaves tokens and the drain payoffs still work with an empty graveyard; pivot to the Rat swarm.</li>
+<li><strong>Combo:</strong> there is no countermagic here. The plan is speed, pressure, and killing the combo creature with Betrayer’s Bargain or Killmonger.</li>
+</ul>
+</section>
+</section>
+<section id="iterations" class="level1">
+<h1>Iterations</h1>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Round</th>
+<th>Change</th>
+<th>Sim win rate</th>
+<th>Synergy</th>
+<th>Goldfish T4</th>
+<th>P(4 lands T4)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>v1</td>
+<td>Recursion-heavy first list with a slow top end</td>
+<td>45.7</td>
+<td>72.4</td>
+<td>0.646</td>
+<td>0.638</td>
+</tr>
+<tr class="even">
+<td>v2</td>
+<td>Cut slow recursion for interaction and faster payoffs</td>
+<td>58.7</td>
+<td>72.8</td>
+<td>0.622</td>
+<td>0.609</td>
+</tr>
+</tbody>
+</table>
+<p>v1 → v2: sim 45.7 → 58.7, synergy 72.4 → 72.8, T4 0.646 → 0.622, P(4 lands) 0.638 → 0.609. The lower T4 and land numbers are the cost of trimming two lands’ worth of consistency for real interaction; both stay comfortably above the gate.</p>
+</section>
+<section id="deck-list-arena-import" class="level1">
+<h1>Deck list (Arena import)</h1>
+<pre><code>Ratline
+Deck
+4 Harried Spearguard
+3 Nezumi Linkbreaker
+4 Totentanz, Swarm Piper
+3 Sawblade Skinripper
+3 Alesha, Who Laughs at Fate
+3 Susurian Voidborn
+2 Arnyn, Deathbloom Botanist
+2 Vampire Nighthawk
+1 Immersturm Predator
+1 Killmonger, Scourge of Wakanda
+3 Cauldron of Essence
+2 Betrayer's Bargain
+2 Corrupted Conviction
+2 Fanatical Offering
+1 Song of Totentanz
+3 Blooming Marsh
+4 Blood Crypt
+3 Stomping Ground
+3 Restless Cottage
+1 Secret Tunnel
+4 Swamp
+4 Mountain
+2 Forest</code></pre>
+
+
+</section>
+
+</main> <!-- /main -->
+<script data-goatcounter="https://th3pajay.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>From th3pajay — a new Standard deck guide every morning</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p><a href="https://github.com/th3pajay/mtga-decks">Source on GitHub</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

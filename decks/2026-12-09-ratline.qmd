@@ -1,0 +1,170 @@
+---
+title: "Ratline"
+subtitle: "Jund sacrifice combo — Rat tokens, drain payoffs, and the Cottage that swings"
+date: "2026-12-09"
+categories: ["combo", "sacrifice"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|---|---|
+| Format | Standard |
+| Colors | Jund — black / red / green |
+| Archetype | Aggro-sacrifice combo (Aristocrats) |
+| Size | 60 cards, 24 lands |
+| Core engine | Totentanz, Swarm Piper + repeatable sacrifice outlets + death-drain payoffs |
+| Primary win | Death drain: every creature that dies turns into life loss, chained through recursion |
+| Secondary win | Rat swarm combat — Song of Totentanz, Restless Cottage, and unblockable Rats |
+| Nonland curve | 10 one-drops, 4 twos, 20 threes, 2 fours (average 2.39) |
+
+# Overview
+
+Ratline is a Jund deck where creatures are ammunition, not assets. Everything in the deck is pointed at one question: how many times can you make something die this turn? Each death is paid for twice — once by the sacrifice effect, once by the drain payoff — and the bodies come back through two separate recursion engines.
+
+The engine has three layers.
+
+- **Fodder that replaces itself.** `Harried Spearguard` and `Nezumi Linkbreaker` are one-mana creatures that leave a token behind when they die. `Totentanz, Swarm Piper` turns *every* nontoken death into a 1/1 Rat, so sacrificing a body produces two bodies.
+- **Outlets that pay.** `Sawblade Skinripper` eats a creature for a +1/+1 counter and then converts every permanent you sacrificed that turn into direct damage at end of turn. `Immersturm Predator` sacrifices for free and grows. `Cauldron of Essence` sacrifices a creature and returns a creature card from your graveyard to the battlefield — and because the sacrifice is a cost, the creature you just killed is a legal target for its own ability.
+- **Payoffs that convert deaths to damage.** `Susurian Voidborn` and `Cauldron of Essence` turn each death into one point; `Arnyn, Deathbloom Botanist` turns each 1/1 Rat death into *two* points; `Sawblade Skinripper` turns the whole turn's sacrifices into one big hit.
+
+On top of that sits recursion: `Alesha, Who Laughs at Fate` returns a sacrificed creature every combat, and `Cauldron of Essence` re-buys one every activation. The loop is not infinite, but it is cheap and repeatable — the deck wins by running the same three bodies through the grinder four or five times.
+
+# Approach
+
+## Game plan in three phases
+
+1. **Establish the furnace (turns 1–3):** land a one-drop that leaves a token, then `Totentanz, Swarm Piper` or `Sawblade Skinripper`. Do not trade creatures away for no value — every body you lose should produce a token or drain a life.
+2. **Start the cycle (turns 3–5):** `Cauldron of Essence` or `Alesha` converts dead creatures back into live ones. From here each turn should include at least one sacrifice, which turns on Skinripper's end-step damage and the drain payoffs.
+3. **Close:** either grind the opponent out through drain (`Susurian Voidborn`, `Cauldron of Essence`, `Arnyn`) or, if the board stalls, flip to combat — `Song of Totentanz` makes a hasty Rat pack, `Totentanz` grants deathtouch, `Secret Tunnel` makes two of them unblockable, and `Restless Cottage` joins as a 4/4.
+
+## Why these cards
+
+| Card | Copies | Role |
+|---|---|---|
+| Harried Spearguard | 4 | Fodder — haste 1/1 that leaves a Rat when it dies |
+| Nezumi Linkbreaker | 3 | Fodder — 1/1 that leaves a Mercenary token (outlaw) |
+| Totentanz, Swarm Piper | 4 | Engine — every nontoken death makes a Rat; also grants attacking Rats deathtouch |
+| Sawblade Skinripper | 3 | Outlet and payoff — sacrifice for counters, then damage equal to permanents sacrificed this turn |
+| Alesha, Who Laughs at Fate | 3 | Recursion — attack, then return a creature card with mana value up to Alesha's power at end of turn |
+| Susurian Voidborn | 3 | Payoff — each creature or artifact death drains 1 (also castable via warp) |
+| Arnyn, Deathbloom Botanist | 2 | Payoff — each 1/1 death drains 2; deathtouch blocker |
+| Vampire Nighthawk | 2 | Body — flying, deathtouch, lifelink; a Vampire for the drain plan |
+| Immersturm Predator | 1 | Outlet — free sacrifice for indestructible, grows when it taps |
+| Killmonger, Scourge of Wakanda | 1 | Removal engine — sacrifice a creature to destroy any nonland permanent |
+| Cauldron of Essence | 3 | Engine — death drain plus sacrifice-and-reanimate |
+| Betrayer's Bargain | 2 | Removal — 5 damage; sacrifice a creature or pay 2 as the alternative cost |
+| Corrupted Conviction | 2 | Card flow — sacrifice a creature, draw two at instant speed |
+| Fanatical Offering | 2 | Card flow — sacrifice an artifact or creature, draw two and make a Map |
+| Song of Totentanz | 1 | Finisher — X hasty Rats, and the whole team gains haste |
+
+## Lands as engines
+
+| Land | What it does for the combo |
+|---|---|
+| Restless Cottage | Animates into a 4/4 Horror for `{2}{B}{G}` and attacks; on attack it makes a Food token (artifact fodder for Fanatical Offering) and exiles a graveyard card |
+| Secret Tunnel | `{4}, {T}`: two creatures that share a creature type can't be blocked — turns two Rats into a guaranteed drain-plus-damage swing |
+| Blood Crypt / Stomping Ground / Blooming Marsh | Untapped black and red early, green for Cauldron; turn-one Harried Spearguard and turn-three Totentanz both want untapped mana |
+| Swamp / Mountain / Forest | Basic-heavy by design: 10 basics let the deck run off pain-free, fetchable mana |
+
+## Curve and mana
+
+24 lands: 4 Blood Crypt, 4 Swamp, 4 Mountain, 3 Blooming Marsh, 3 Stomping Ground, 3 Restless Cottage, 2 Forest, 1 Secret Tunnel. Black is the primary color (15 sources), red is the secondary (11), green is a splash for `Cauldron of Essence` and `Killmonger` (11).
+
+The nonland curve is 10 one-drops, 4 twos, 20 threes, 2 fours. That is deliberately top-light: `Cauldron of Essence` at three is the most expensive engine piece, and the deck's power comes from repeating cheap effects rather than from a single haymaker. A hand that curves one-drop into three-drop into sacrifice outlet is a keep in almost every matchup.
+
+# Gameplay strategy
+
+## Early game (turns 1–3)
+
+- **Turn 1:** Harried Spearguard is the best play — it attacks immediately and replaces itself later. Nezumi Linkbreaker is the black equivalent and its Mercenary counts as an outlaw. Hold `Corrupted Conviction` unless you need the cards.
+- **Turn 2:** Nothing at two mana except removal and card flow, so hold up `Betrayer's Bargain` or fire a `Fanatical Offering` on a token. Do not sacrifice a real creature for cards on turn two.
+- **Turn 3:** `Totentanz, Swarm Piper` first, `Sawblade Skinripper` second, `Cauldron of Essence` third. Totentanz makes every later sacrifice profitable.
+
+## Mid game (turns 4–6)
+
+- Find at least one sacrifice every turn. Skinripper's end-step trigger counts *all* permanents sacrificed that turn, including Food and Map tokens, so a Cauldron activation plus a Fanatical Offering is four or five points of damage.
+- `Alesha, Who Laughs at Fate` should attack whenever she can. Raid returns a creature card with mana value up to her power, and she grows on attack, so by turn five she rebuys a two- or three-drop. Returning `Totentanz` or `Sawblade Skinripper` beats returning a token maker.
+- Hold `Secret Tunnel` until you have two Rats and four mana open. Two unblockable Rats is not a win alone, but with `Totentanz`'s deathtouch activation it kills any blocker-based stabilization.
+
+## The combo turn
+
+The full sequence, with five mana available and Totentanz plus Cauldron of Essence on board:
+
+1. Attack with everything, including an animated Restless Cottage. Cottage makes a Food on attack.
+2. Activate `Cauldron of Essence` (`{1}{B}{G}`, tap, sacrifice a creature): the sacrifice triggers Totentanz (a Rat appears) and Cauldron's own drain (each opponent loses 1, you gain 1). Target the creature you just sacrificed — it is already in the graveyard when targets are chosen — and it returns to the battlefield.
+3. Sacrifice the new Rat to `Sawblade Skinripper` (`{2}`) for a +1/+1 counter. Rat death triggers Arnyn for 2 and Susurian for 1.
+4. End of turn: Skinripper deals damage equal to the number of permanents sacrificed this turn (in this line, four) to any target.
+5. Next turn, `Alesha` returns whatever is still in the graveyard and the loop restarts. The loop is mana-limited, not infinite — two or three cycles usually ends the game.
+
+## Win condition 2: the Rat swarm
+
+`Song of Totentanz` for X=4 or 5 creates a hasty Rat pack out of nowhere. With `Totentanz, Swarm Piper` already on board, `{1}{B}` gives one attacking Rat deathtouch, so a single unblocked Rat kills a blocker and survives nothing. The real finisher is `Secret Tunnel`: two Rats, four mana, no blocks. Add `Restless Cottage` as a 4/4 and the deck has a genuine combat plan that does not need a single drain trigger.
+
+## Mulligan guide
+
+- **Keep:** two or three lands with black and red, a one-drop, and either Totentanz or a sacrifice outlet.
+- **Keep (aggressive):** one land plus two one-drops is acceptable on the play only if the rest of the hand has a three-drop and a two-mana play.
+- **Trim:** hands with no black source; hands of only three-drops; hands where the only creatures are payoffs (Susurian, Arnyn) with no fodder.
+- The deck mulligans well because it needs a curve, not specific cards — but `Totentanz, Swarm Piper` is the single card most worth keeping.
+
+## Key interactions and edge cases
+
+- **Cauldron of Essence can return the creature it just ate.** Sacrifice is a cost, so the sacrificed card is in the graveyard before targets are chosen. This is the deck's most important rules interaction.
+- **Arnyn wants 1/1s.** Rat and Mercenary tokens have power or toughness 1 or less, so each one that dies drains 2. Sacrifice a token before a pumped Skinripper.
+- **Sawblade Skinripper counts permanents, not just creatures.** Food from Restless Cottage and Maps from Fanatical Offering add to the end-step damage.
+- **Killmonger's enter trigger is optional.** If nothing is worth destroying, keep the body; with two or more creature cards in the graveyard he is a 5/4 for four mana.
+- **Alesha's return is capped by her power.** Base power 2 returns two-drops; after one attack she returns three-drops. Do not count on her to rebuy `Immersturm Predator` or `Killmonger` early.
+- **Restless Cottage enters tapped.** Do not run it out on turn one if you need a one-drop.
+
+## Matchups
+
+- **Aggro:** the deck races well because every trade is a drain trigger. Block with Arnyn (deathtouch), trade Spearguards, let the drain work, and use Vampire Nighthawk to stabilize a ground stall.
+- **Control:** do not overextend into a sweeper. Alesha and Cauldron rebuild from the graveyard. Save `Song of Totentanz` for the turn after their wipe.
+- **Midrange:** the grind is favorable — your creatures come back and theirs do not. Killmonger answers one problem permanent; Betrayer's Bargain kills almost anything for two mana.
+- **Graveyard hate:** recursion is a bonus, not the plan. Fodder that leaves tokens and the drain payoffs still work with an empty graveyard; pivot to the Rat swarm.
+- **Combo:** there is no countermagic here. The plan is speed, pressure, and killing the combo creature with Betrayer's Bargain or Killmonger.
+
+# Iterations
+
+| Round | Change | Sim win rate | Synergy | Goldfish T4 | P(4 lands T4) |
+|---|---|---|---|---|---|
+| v1 | Recursion-heavy first list with a slow top end | 45.7 | 72.4 | 0.646 | 0.638 |
+| v2 | Cut slow recursion for interaction and faster payoffs | 58.7 | 72.8 | 0.622 | 0.609 |
+
+v1 → v2: sim 45.7 → 58.7, synergy 72.4 → 72.8, T4 0.646 → 0.622, P(4 lands) 0.638 → 0.609. The lower T4 and land numbers are the cost of trimming two lands' worth of consistency for real interaction; both stay comfortably above the gate.
+
+```{=typst}
+#pagebreak()
+```
+
+# Deck list (Arena import)
+
+```
+Ratline
+Deck
+4 Harried Spearguard
+3 Nezumi Linkbreaker
+4 Totentanz, Swarm Piper
+3 Sawblade Skinripper
+3 Alesha, Who Laughs at Fate
+3 Susurian Voidborn
+2 Arnyn, Deathbloom Botanist
+2 Vampire Nighthawk
+1 Immersturm Predator
+1 Killmonger, Scourge of Wakanda
+3 Cauldron of Essence
+2 Betrayer's Bargain
+2 Corrupted Conviction
+2 Fanatical Offering
+1 Song of Totentanz
+3 Blooming Marsh
+4 Blood Crypt
+3 Stomping Ground
+3 Restless Cottage
+1 Secret Tunnel
+4 Swamp
+4 Mountain
+2 Forest
+```
