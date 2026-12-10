@@ -1,0 +1,142 @@
+---
+title: "Heist on Horseback"
+subtitle: "Gruul — Mount and Raid"
+date: "2026-12-10"
+categories: ["combo", "mount", "raid"]
+---
+
+
+## At a glance
+
+| | |
+|---|---|
+| Format | Standard (60 cards) |
+| Colors | Red and Green |
+| Archetype | Aggro-midrange combo |
+| Size | 60 maindeck, 37 spells, 23 lands |
+| Primary win | Saddled Mounts attacking every turn, trample damage through a wide board |
+| Secondary win | Earthbent lands attacking in Bumi's extra combat, plus unblockable Rogue's Passage beatdown |
+
+## Overview
+
+Raid rewards you for having attacked; Mount rewards you for having tapped creatures to saddle. Both want the same thing, an attack step with bodies to spare, so the deck weaponizes the gap between them. Cheap creatures exist to be tapped for saddle costs, saddled Mounts exist to hit harder and draw cards, and the postcombat main phase is where Raid creatures get cast so their enters-the-battlefield triggers are already on.
+
+The engine is the saddle loop: tap fodder, trigger an attack-while-saddled bonus, then convert the tapped fodder into value. Hemosymbic Mite makes that literal. Tapping it for a saddle cost fires its own trigger, so saddling pumps the Mount you are about to swing with. Ornery Tumblewagg turns the same tap into counters, doubling them on the attack. Nothing in the deck is dead weight: every creature either saddles, gets saddled, or pays you for attacking.
+
+## Approach
+
+### Game plan phases
+
+| Phase | Turns | What you are doing |
+|---|---|---|
+| Setup | 1-2 | Land a one-drop body, hold up mana, cast Ruby or Searslicer Goblin |
+| First swing | 3-4 | A Mount lands, gets saddled by the one-drop, attacks; Raid creatures come down postcombat |
+| Snowball | 5-6 | Tumblewagg doubles counters, Drover Grizzly hands out trample, Bitter Work and Gila Courser refill |
+| Finish | 6+ | Bumi or Calamity converts the board into lethal, Rogue's Passage clears the last blocker |
+
+### Card roles
+
+| Role | Cards | Notes |
+|---|---|---|
+| Saddle fodder and pump | Hemosymbic Mite x4 | Tapping it for saddle pumps another creature by its power |
+| Ramp and fixing | Llanowar Elves x2, Ruby, Daring Tracker x3 | Ruby taps for red or green and grows to 3/4 on the swing |
+| Counter engine | Ornery Tumblewagg x4, District Mascot x1 | Tumblewagg puts a counter at combat, then doubles counters when it attacks saddled |
+| Mounts that draw | Gila Courser x2, Strongbox Raider x2 | Both exile cards you can play, so the attack refunds itself |
+| Raid payoffs | Searslicer Goblin x3, Goblin Boarders x2 | Goblin every end step, plus a 4/3 for three when cast after combat |
+| Trample and reach | Drover Grizzly x2, Venomsac Lagac x3 | Grizzly gives the team trample; Lagac trades with anything via deathtouch |
+| Card advantage engine | Bitter Work x2, Jolene, Plundering Pugilist x2 | Both trigger on attacking with power 4 or greater, which is most of the deck |
+| Finishers | Bumi, Unleashed x2, Calamity, Galloping Inferno x1 | Land creatures, extra combat, token copies of the saddler |
+| Interaction | Throw from the Saddle x2 | Removal that also adds a counter to a Mount |
+
+### Lands as engines
+
+| Land | Count | What it does for the deck |
+|---|---|---|
+| Rocky Roads | 3 | Untapped with a Mount out, taps for red, and sacrifices into a 1/1 Pilot that saddles as though its power were 2 greater. A land that pays saddle costs |
+| Rogue's Passage | 1 | Makes the saddled attacker unblockable, which is how the finishing damage gets through |
+| Bucolic Ranch | 3 | Any color for Mount spells, and digs a Mount off the top for three mana |
+| Thornspire Verge | 4 | Red first, green once a Forest or Mountain is down |
+| Rockfall Vale | 4 | Untapped from turn three onward, both colors |
+| Bleeding Woods | 2 | Untapped once somebody is at 13 or less life, which is usually you on the play |
+
+### Curve and mana
+
+Twenty-three lands with nine red-green duals. The curve is 7 one-drops, 11 two-drops, 14 three-drops, 5 cards at four or more, and the average mana value is 2.57. That shape matters: the deck needs to attack on turn three, and it needs four lands on turn four to hold a saddle plus a postcombat Raid creature.
+
+## Gameplay strategy
+
+### Early game
+
+Lead with Hemosymbic Mite or Llanowar Elves. On turn three the ideal sequence is a Mount plus a body to saddle it, then attack. Venomsac Lagac is the safest opener because deathtouch means nothing blocks profitably, and its saddle cost of two is easy to pay with a Mite and a District Mascot. Keep Rocky Roads in your opener only if you already have a Mount to turn it on.
+
+### Mid game
+
+This is where the deck converts. Cast Raid creatures in the second main phase, never the first: Goblin Boarders only gets its counter, and Strongbox Raider only exiles cards, if you have already attacked. Jolene and Bitter Work both trigger on attacking with power 4 or greater, so sequence them before combat only if you need the Treasure or the card immediately. Every attack should produce a token, a card, or a counter.
+
+### The combo turn
+
+The pattern is tap, saddle, swing, refill:
+
+1. Precombat main: saddle Drover Grizzly with Hemosymbic Mite. The Mite tap pumps the Grizzly to 5/3 or whatever the second body is, and the team gains trample when Grizzly attacks saddled.
+2. Combat: attack with everything. Tumblewagg doubles the counters on your best body, Gila Courser exiles a card, Jolene makes a Treasure.
+3. Postcombat main: cast Searslicer Goblin and Goblin Boarders. Boarders arrives as a 4/3 with its Raid counter; Bitter Work draws for the power-4 attack.
+4. End step: Searslicer creates a Goblin, which is next turn's saddle fodder.
+
+Calamity, Galloping Inferno closes games from that position: attack saddled, copy the creature that saddled it twice, and both tokens arrive tapped and attacking. Copying a pumped Hemosymbic Mite or a Tumblewagg with counters on it is the difference between a swing and lethal.
+
+### Win condition two
+
+Bumi, Unleashed earthbends four on arrival, turning any land into a 4/4 creature with haste and four counters. When Bumi connects, all your lands untap and you get an additional combat phase in which only land creatures can attack, so the earthbent land swings again. Bitter Work's exhaust ability does the same job for four mana, and the two together give you two land attackers in one turn. Rogue's Passage makes whichever one is biggest unblockable for four mana.
+
+### Mulligan guide
+
+Keep any hand with two or three lands, a one-drop, and a Mount. Keep Rocky Roads hands only with a Mount already present. Ship hands with five or more lands, hands with no creature under three mana, and hands that cannot produce green by turn two. One-land hands are only keepable with Llanowar Elves or Ruby plus a two-drop.
+
+### Key interactions
+
+- Saddle only as a sorcery. All saddling happens in your precombat main phase, so plan the tap before you decide attackers.
+- Creatures tapped for saddle cannot attack. Hemosymbic Mite is the exception you want, because its trigger fires on the tap.
+- Raid checks whether you attacked this turn, so an extra combat phase does not double Raid triggers. It does give Bumi's land another attack.
+- Throw from the Saddle puts a counter on a Mount instead of a temporary bonus, so cast it on Ornery Tumblewagg before combat and Tumblewagg doubles that counter later.
+- District Mascot enters as a 1/1 with its counter and can sacrifice two counters to destroy an artifact, which matters against Equipment and Treasure-based decks.
+- Bitter Work's exhaust is a sorcery-speed ability: earthbend in your main phase, then attack with the land creature.
+
+### Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Trade with Venomsac Lagac and Throw from the Saddle, then win the race with trample and extra combat |
+| Control | Do not overextend into sweepers. Hold Bitter Work and Gila Courser for the post-sweeper rebuild, and keep one threat in hand |
+| Midrange | Tumblewagg counters and Bumi's second combat beat bigger boards; Rogue's Passage answers a single blocker |
+| Combo | Race. The deck goldfishes fast, and Rogue's Passage turns a 5-power attacker into unblockable damage |
+
+## Deck list (Arena import)
+
+```
+Heist on Horseback
+Deck
+4 Hemosymbic Mite
+2 Llanowar Elves
+1 District Mascot
+4 Ornery Tumblewagg
+3 Venomsac Lagac
+3 Ruby, Daring Tracker
+3 Searslicer Goblin
+2 Throw from the Saddle
+2 Goblin Boarders
+2 Drover Grizzly
+2 Bitter Work
+2 Jolene, Plundering Pugilist
+2 Gila Courser
+2 Strongbox Raider
+2 Bumi, Unleashed
+1 Calamity, Galloping Inferno
+4 Rockfall Vale
+4 Thornspire Verge
+2 Bleeding Woods
+3 Rocky Roads
+3 Bucolic Ranch
+1 Rogue's Passage
+4 Forest
+2 Mountain
+```

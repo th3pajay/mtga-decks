@@ -2,7 +2,6 @@
 title: "Today's Decks"
 ---
 
-Deck guides published **2026-12-09**:
+Deck guides published **2026-12-10**:
 
-- **[Tetherline Forge](decks/2026-12-09-tetherline-forge.html)** — Jund (black / red / green) Heartwood artifact-ramp combo — Reality Fracture set deck  `reality-fracture` `heartwood`
-- **[Ratline](decks/2026-12-09-ratline.html)** — Jund sacrifice combo — Rat tokens, drain payoffs, and the Cottage that swings  `combo` `sacrifice`
+- **[Heist on Horseback](decks/2026-12-10-heist-on-horseback.html)** — Gruul — Mount and Raid  `combo` `mount` `raid`
