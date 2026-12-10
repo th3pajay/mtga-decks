@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2026-12-10">
+
+<title>Marginalia – MTG Decks — Daily Standard Guides</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-a8dd2cfac03084eab458e3b1c626e1f0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">MTG Decks — Daily Standard Guides</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Today</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../archive.html"> 
+<span class="menu-text">Archive</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#at-a-glance" id="toc-at-a-glance" class="nav-link active" data-scroll-target="#at-a-glance">At a glance</a></li>
+  <li><a href="#overview" id="toc-overview" class="nav-link" data-scroll-target="#overview">Overview</a></li>
+  <li><a href="#approach" id="toc-approach" class="nav-link" data-scroll-target="#approach">Approach</a></li>
+  <li><a href="#gameplay-strategy" id="toc-gameplay-strategy" class="nav-link" data-scroll-target="#gameplay-strategy">Gameplay strategy</a></li>
+  <li><a href="#iterations" id="toc-iterations" class="nav-link" data-scroll-target="#iterations">Iterations</a></li>
+  <li><a href="#deck-list-arena-import" id="toc-deck-list-arena-import" class="nav-link" data-scroll-target="#deck-list-arena-import">Deck list (Arena import)</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Marginalia</h1>
+<p class="subtitle lead">Esper (white / blue / black) surveil-mill combo — Reality Fracture set deck</p>
+  <div class="quarto-categories">
+    <div class="quarto-category">reality-fracture</div>
+    <div class="quarto-category">surveil</div>
+  </div>
+  </div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 10, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="at-a-glance" class="level2">
+<h2 class="anchored" data-anchor-id="at-a-glance">At a glance</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td>Format</td>
+<td>Standard (Reality Fracture, set code <code>fra</code>)</td>
+</tr>
+<tr class="even">
+<td>Colors</td>
+<td>White, Blue, Black</td>
+</tr>
+<tr class="odd">
+<td>Archetype</td>
+<td>Surveil engine, +1/+1 counter swarm, library-emptying alternate win</td>
+</tr>
+<tr class="even">
+<td>Size</td>
+<td>60 cards, 23 lands</td>
+</tr>
+<tr class="odd">
+<td>Primary win</td>
+<td>Every surveil trigger puts a +1/+1 counter on every creature you control (Denzilore Fatehold), so a board of one- and two-drops becomes lethal; Hall of Echoes copies the largest of them for the last five points</td>
+</tr>
+<tr class="even">
+<td>Secondary win</td>
+<td>Empty your own library with surveil and mill, keep Fblthp, Impossibly Lost unblockable with Tetsuko Umezawa, and its combat-damage trigger wins the game outright</td>
+</tr>
+<tr class="odd">
+<td>Land as win condition</td>
+<td>Hall of Echoes, {5}: becomes a copy of target creature you control, with the legend rule off for the turn</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="overview" class="level2">
+<h2 class="anchored" data-anchor-id="overview">Overview</h2>
+<p>Reality Fracture’s surveil suite is the cheapest repeatable card selection in Standard, and the set pays for it twice. Denzilore Fatehold turns every scry or surveil into a +1/+1 counter on each creature you control. Proft, Consulting Detective turns the same trigger into a card for {2}. Saheeli, Consul of Oversight turns it into a 1/1 flier once a turn. Meanwhile cards that enter the battlefield feed the surveil: Proctor of Potential surveils on its own entry and on every other creature you control, Liliana the Repentant mills two on the same event, and Eye of Jace surveils on upkeep.</p>
+<p>The engine is Proctor of Potential. It is a two-mana 3/1 that surveils whenever a creature enters, and for {W}{U} it returns itself from the graveyard to the battlefield — legal on any turn you have scried or surveilled, which is every turn once the deck is running. Each return is another creature entry: another surveil, another mill trigger from Liliana, another counter on the whole team from Denzilore. Two mana per turn buys a growing board and a shrinking library.</p>
+<p>The library shrinking is the second win. Fblthp, Impossibly Lost draws two cards whenever an opponent is dealt combat damage on your turn, and if your library is empty at that moment you win the game. Tetsuko Umezawa, Fugitive makes every creature with power or toughness 1 or less unblockable, which is exactly Fblthp, exactly the Illusions from The Theorist, and exactly the Thopters from Saheeli. Surveil and mill do the rest: the deck’s own card selection is the clock.</p>
+<p>One note on the set pool: Reality Fracture’s surveil cards sit almost entirely inside the rotation’s used-card list, so this build spends 20 of its 25 overlap names on the engine, the payoffs and the manabase. Only four slots were still unlocked: Fblthp, Tetsuko, Graft Surgeon and Silence the Echo.</p>
+</section>
+<section id="approach" class="level2">
+<h2 class="anchored" data-anchor-id="approach">Approach</h2>
+<section id="game-plan" class="level3">
+<h3 class="anchored" data-anchor-id="game-plan">Game plan</h3>
+<ol type="1">
+<li>Turns one and two: land a surveil trigger. Dark Matter Manipulator mills three on entry; Proctor of Potential surveils and attacks for three; Eye of Jace on one surveils every upkeep. Hold Countersculpt and Fatehold Charm for the first thing worth answering.</li>
+<li>Turns three and four: deploy Denzilore Fatehold (flash means it can arrive at the end of their turn) and start chaining entries. Recursive Recruitment makes two bodies, which is two surveils, two mill triggers and two counters on everything.</li>
+<li>Turns five and later: either attack with a board that is now larger than anything they can block, or dig with Proft and The Theorist until the library is short enough that Fblthp finishes it.</li>
+</ol>
+</section>
+<section id="card-roles" class="level3">
+<h3 class="anchored" data-anchor-id="card-roles">Card roles</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Card</th>
+<th>Cost</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Eye of Jace</td>
+<td>1</td>
+<td>Upkeep surveil 1; at seven cards in the graveyard it cashes in for two damage to each opponent</td>
+</tr>
+<tr class="even">
+<td>Dark Matter Manipulator</td>
+<td>B</td>
+<td>One-mana 1/2 that mills three on entry and grows +2/+0 for every seven cards in your graveyard</td>
+</tr>
+<tr class="odd">
+<td>Proctor of Potential</td>
+<td>W U</td>
+<td>The engine: 3/1, surveil on every creature entry, returns from the graveyard for {W}{U} after any surveil</td>
+</tr>
+<tr class="even">
+<td>Liliana the Repentant</td>
+<td>1 B</td>
+<td>Mills two whenever another creature or planeswalker enters; the exhaust reanimation is a late-game bonus</td>
+</tr>
+<tr class="odd">
+<td>Proft, Consulting Detective</td>
+<td>1 U</td>
+<td>Pays {2} on each surveil for a +1/+1 counter and a card — the deck’s draw engine</td>
+</tr>
+<tr class="even">
+<td>Tetsuko Umezawa, Fugitive</td>
+<td>1 U</td>
+<td>Makes 1-power or 1-toughness creatures unblockable; the Fblthp, Thopter and Illusion enabler</td>
+</tr>
+<tr class="odd">
+<td>Fblthp, Impossibly Lost</td>
+<td>1 U</td>
+<td>Draws two on combat damage and wins the game if the library is empty; shuffles itself back for a second pass</td>
+</tr>
+<tr class="even">
+<td>Enlightened Confidant</td>
+<td>1 W</td>
+<td>Lifelink body; the end-step surveil recurs cheap cards once you have gained life</td>
+</tr>
+<tr class="odd">
+<td>Silence the Echo</td>
+<td>1 B</td>
+<td>Two-mana unconditional creature or planeswalker removal, paid for with a spare body</td>
+</tr>
+<tr class="even">
+<td>Countersculpt</td>
+<td>U U</td>
+<td>Counters a spell and empowers Jace 1, which leaves a Jace planeswalker token behind</td>
+</tr>
+<tr class="odd">
+<td>Fatehold Charm</td>
+<td>W U</td>
+<td>Modal: draw plus empower Jace 2, bounce a spell or creature, or a team pump</td>
+</tr>
+<tr class="even">
+<td>Graft Surgeon</td>
+<td>2 W</td>
+<td>Enters with a counter and hands its counters to another creature when it dies</td>
+</tr>
+<tr class="odd">
+<td>Your Fate Ends Here</td>
+<td>2 W</td>
+<td>Kills anything with mana value 3 or more and surveils on the way out</td>
+</tr>
+<tr class="even">
+<td>Chandra, Chill of Compliance</td>
+<td>1 U U</td>
+<td>Three-loyalty planeswalker: +1 surveil, +1 blue mana for noncreature spells, soft removal on -X</td>
+</tr>
+<tr class="odd">
+<td>Denzilore Fatehold</td>
+<td>1 W U U</td>
+<td>Flash 3/4 flier that puts a +1/+1 counter on each creature you control for every scry or surveil</td>
+</tr>
+<tr class="even">
+<td>Recursive Recruitment</td>
+<td>2 U B</td>
+<td>Two 2/2 Cadets, which is two surveil triggers; flashback once the library is in the graveyard</td>
+</tr>
+<tr class="odd">
+<td>The Theorist, Jace Beleren</td>
+<td>2 U U</td>
+<td>Draws on every opponent draw step, makes 1/1 Illusions with +1, and the -6 ends games on a wide board</td>
+</tr>
+<tr class="even">
+<td>Saheeli, Consul of Oversight</td>
+<td>3 W W</td>
+<td>4/4 flier that makes a Thopter on the first surveil of each turn</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="lands-as-engines" class="level3">
+<h3 class="anchored" data-anchor-id="lands-as-engines">Lands as engines</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Land</th>
+<th>Count</th>
+<th>What it does here</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Deserted Beach</td>
+<td>4</td>
+<td>White-blue dual, untapped from the third land</td>
+</tr>
+<tr class="even">
+<td>Shipwreck Marsh</td>
+<td>4</td>
+<td>Blue-black dual, untapped from the third land; the main black source</td>
+</tr>
+<tr class="odd">
+<td>Fatehold Annex</td>
+<td>3</td>
+<td>White-blue dual that enters untapped once you control a planeswalker — The Theorist, Chandra and the Jace tokens all qualify</td>
+</tr>
+<tr class="even">
+<td>Theorix Annex</td>
+<td>2</td>
+<td>Blue-black on the same planeswalker condition</td>
+</tr>
+<tr class="odd">
+<td>Meticulous Commons</td>
+<td>1</td>
+<td>White-black on the same condition</td>
+</tr>
+<tr class="even">
+<td>Hall of Echoes</td>
+<td>1</td>
+<td>{5}: becomes a copy of your best creature; copies Denzilore at end of turn or an unblockable Fblthp on the winning attack</td>
+</tr>
+<tr class="odd">
+<td>Plains, Island, Swamp</td>
+<td>8</td>
+<td>Colored sources for the Esper split</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="curve-and-mana" class="level3">
+<h3 class="anchored" data-anchor-id="curve-and-mana">Curve and mana</h3>
+<p>Three cards at one mana, twenty-one at two, four at three, seven at four and Saheeli at five. Twenty-three lands: sixteen blue sources, eleven white and nine black, counting duals both ways. Blue is the base; black is a nine-source splash for Liliana the Repentant, Dark Matter Manipulator, Recursive Recruitment and Silence the Echo, none of which costs more than one black mana. Twenty-four cards cost two or less, so the deck functions on two lands and a two-drop while it finds its third.</p>
+</section>
+</section>
+<section id="gameplay-strategy" class="level2">
+<h2 class="anchored" data-anchor-id="gameplay-strategy">Gameplay strategy</h2>
+<section id="early-game" class="level3">
+<h3 class="anchored" data-anchor-id="early-game">Early game</h3>
+<p>Turn one is Eye of Jace or Dark Matter Manipulator, both of which start the graveyard without spending a card on the plan. Turn two is Proctor of Potential: it surveils on entry, attacks for three, and every later creature is another surveil. It dies to almost anything, which is fine — it returns from the graveyard for {W}{U} after any surveil, and the return is a fresh trigger.</p>
+<p>Do not crack Eye of Jace early. It is a free surveil every upkeep, and at seven cards in the graveyard it sacrifices itself for two damage to each opponent and two life.</p>
+</section>
+<section id="mid-game" class="level3">
+<h3 class="anchored" data-anchor-id="mid-game">Mid game</h3>
+<p>Denzilore Fatehold on four is the pivot. Flash matters: cast it at the end of their turn, untap, play two creatures, and that is two surveils and two counters on every creature you control including Denzilore. Each Recursive Recruitment afterwards is four power across two bodies plus two counters on the team.</p>
+<p>Proft is the card advantage half of the same trigger. Once you have three surveils a turn, {2} per trigger is a real cost, so pay only with mana left after combat — the counter is a bonus, the card is the point.</p>
+</section>
+<section id="the-combo-turn" class="level3">
+<h3 class="anchored" data-anchor-id="the-combo-turn">The combo turn</h3>
+<p>The loop: Proctor of Potential in the graveyard, four mana up, Denzilore on the battlefield. Pay {W}{U} to return Proctor with a finality counter. Its entry surveils, which puts a counter on each creature you control and lets Proft draw for {2}. Attack with everything. The finality counter exiles Proctor instead of letting it die, so return it on your own turn when nothing can block it, never as a blocker.</p>
+<p>Saheeli and The Theorist add two more bodies the same turn, a Thopter and an Illusion, both unblockable with Tetsuko. Hall of Echoes for {5} copies whichever creature is largest after the counters land, and the legend rule is off for the turn, so a second Denzilore is legal.</p>
+</section>
+<section id="win-condition-2" class="level3">
+<h3 class="anchored" data-anchor-id="win-condition-2">Win condition 2</h3>
+<p>Fblthp, Impossibly Lost is a one-card alternate win. It is a 1/1, so Tetsuko makes it unblockable; every hit draws two, and the surveil and mill turn those draws into a countdown. Liliana mills two per creature entry, Proctor loops entries, Dark Matter Manipulator mills three. When the library is empty, one unblockable Fblthp hit wins the game. Fblthp shuffles itself back into the library after the trigger, so the second copy is a second shot, not a dead card.</p>
+</section>
+<section id="mulligan-guide" class="level3">
+<h3 class="anchored" data-anchor-id="mulligan-guide">Mulligan guide</h3>
+<p>Keep two or three lands plus a two-drop that surveils or mills: Proctor, Dark Matter Manipulator, Eye of Jace, Liliana. Keep any hand with Denzilore and two lands. Ship hands with no surveil trigger, hands that need both black and double blue by turn four, and one-land hands without Eye of Jace. Countersculpt plus Fatehold Charm and four lands is a mulligan: the deck wins by triggering surveil, not by answering.</p>
+</section>
+<section id="key-interactions" class="level3">
+<h3 class="anchored" data-anchor-id="key-interactions">Key interactions</h3>
+<ul>
+<li>Proctor of Potential can only return itself on a turn you have scried or surveilled. Eye of Jace’s upkeep trigger satisfies that before your main phase.</li>
+<li>Denzilore triggers on scry as well as surveil, so one surveil is one card for Proft and one counter for the team.</li>
+<li>Fatehold Charm’s first mode empowers Jace 2. With no Jace it creates the blue Jace token with “-1: Surveil 1” and “-3: Draw a card” — which turns on Fatehold Annex, Theorix Annex and Meticulous Commons for the rest of the game.</li>
+<li>Countersculpt’s additional cost is beholding a Jace or paying {1}; the Jace token it leaves behind is the same token the Annex cycle wants, so countering a spell often fixes your mana.</li>
+<li>Hall of Echoes taps for colorless mana. It cannot cast a single colored spell in the deck, so treat it as a spell land, not a source.</li>
+</ul>
+</section>
+<section id="matchups" class="level3">
+<h3 class="anchored" data-anchor-id="matchups">Matchups</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Opponent</th>
+<th>Plan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Aggro</td>
+<td>Trade with Proctor and Graft Surgeon, Silence the Echo and Your Fate Ends Here their best attacker, race only with Denzilore plus two bodies</td>
+</tr>
+<tr class="even">
+<td>Control</td>
+<td>One engine at a time, hold Countersculpt for their sweeper, and remember Hall of Echoes survives sorcery-speed removal</td>
+</tr>
+<tr class="odd">
+<td>Midrange</td>
+<td>Go wide before their four-drops land; Fatehold Charm’s bounce mode clears a blocker</td>
+</tr>
+<tr class="even">
+<td>Other combo</td>
+<td>Six pieces of interaction and a fast clock; Countersculpt their engine piece rather than tapping out for Saheeli</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="iterations" class="level2">
+<h2 class="anchored" data-anchor-id="iterations">Iterations</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Round</th>
+<th>Change</th>
+<th>Metric movement</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>v1</td>
+<td>First build, 23 lands, no planeswalkers</td>
+<td>62 cards (size gate failed), sim 51.3, synergy 69.9, T4 0.563, P(4 lands) 0.557</td>
+</tr>
+<tr class="even">
+<td>v2</td>
+<td>Cut 2 cards to reach 60; -Surveillance Phantasm, -Divining Duelist, -2 Infinite Coursework, +2 Chandra, Chill of Compliance</td>
+<td>sim 51.3 to 54.7, synergy 69.9 to 69.8, T4 0.589, P(4 lands) 0.599 — synergy still short</td>
+</tr>
+<tr class="odd">
+<td>v3</td>
+<td>Added The Theorist, Recursive Recruitment, Fatehold Charm for the soft slots, rebuilt the manabase on the Annex cycle</td>
+<td>sim 55.3, synergy 71.7, T4 0.613, P(4 lands) 0.634, all seven gates pass</td>
+</tr>
+</tbody>
+</table>
+<p>The final list is v3. v2 had the interaction but not the card advantage; The Theorist drawing on every opponent draw step and Recursive Recruitment turning one card into two surveil triggers is what moved the simulation from 51 to 55.</p>
+</section>
+<section id="deck-list-arena-import" class="level2">
+<h2 class="anchored" data-anchor-id="deck-list-arena-import">Deck list (Arena import)</h2>
+<pre><code>Marginalia
+Deck
+4 Proctor of Potential
+3 Liliana the Repentant
+2 Dark Matter Manipulator
+3 Denzilore Fatehold
+2 Saheeli, Consul of Oversight
+2 Proft, Consulting Detective
+2 The Theorist, Jace Beleren
+2 Fblthp, Impossibly Lost
+2 Tetsuko Umezawa, Fugitive
+1 Graft Surgeon
+2 Enlightened Confidant
+2 Your Fate Ends Here
+2 Silence the Echo
+2 Countersculpt
+2 Recursive Recruitment
+2 Fatehold Charm
+1 Eye of Jace
+1 Chandra, Chill of Compliance
+4 Deserted Beach
+4 Shipwreck Marsh
+3 Fatehold Annex
+2 Theorix Annex
+1 Meticulous Commons
+1 Hall of Echoes
+3 Plains
+3 Island
+2 Swamp</code></pre>
+
+
+</section>
+
+</main> <!-- /main -->
+<script data-goatcounter="https://th3pajay.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>From th3pajay — a new Standard deck guide every morning</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p><a href="https://github.com/th3pajay/mtga-decks">Source on GitHub</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

@@ -1,0 +1,165 @@
+---
+title: "Marginalia"
+subtitle: "Esper (white / blue / black) surveil-mill combo — Reality Fracture set deck"
+date: "2026-12-10"
+categories: ["reality-fracture", "surveil"]
+---
+
+
+## At a glance
+
+| | |
+|---|---|
+| Format | Standard (Reality Fracture, set code `fra`) |
+| Colors | White, Blue, Black |
+| Archetype | Surveil engine, +1/+1 counter swarm, library-emptying alternate win |
+| Size | 60 cards, 23 lands |
+| Primary win | Every surveil trigger puts a +1/+1 counter on every creature you control (Denzilore Fatehold), so a board of one- and two-drops becomes lethal; Hall of Echoes copies the largest of them for the last five points |
+| Secondary win | Empty your own library with surveil and mill, keep Fblthp, Impossibly Lost unblockable with Tetsuko Umezawa, and its combat-damage trigger wins the game outright |
+| Land as win condition | Hall of Echoes, {5}: becomes a copy of target creature you control, with the legend rule off for the turn |
+
+## Overview
+
+Reality Fracture's surveil suite is the cheapest repeatable card selection in Standard, and the set pays for it twice. Denzilore Fatehold turns every scry or surveil into a +1/+1 counter on each creature you control. Proft, Consulting Detective turns the same trigger into a card for {2}. Saheeli, Consul of Oversight turns it into a 1/1 flier once a turn. Meanwhile cards that enter the battlefield feed the surveil: Proctor of Potential surveils on its own entry and on every other creature you control, Liliana the Repentant mills two on the same event, and Eye of Jace surveils on upkeep.
+
+The engine is Proctor of Potential. It is a two-mana 3/1 that surveils whenever a creature enters, and for {W}{U} it returns itself from the graveyard to the battlefield — legal on any turn you have scried or surveilled, which is every turn once the deck is running. Each return is another creature entry: another surveil, another mill trigger from Liliana, another counter on the whole team from Denzilore. Two mana per turn buys a growing board and a shrinking library.
+
+The library shrinking is the second win. Fblthp, Impossibly Lost draws two cards whenever an opponent is dealt combat damage on your turn, and if your library is empty at that moment you win the game. Tetsuko Umezawa, Fugitive makes every creature with power or toughness 1 or less unblockable, which is exactly Fblthp, exactly the Illusions from The Theorist, and exactly the Thopters from Saheeli. Surveil and mill do the rest: the deck's own card selection is the clock.
+
+One note on the set pool: Reality Fracture's surveil cards sit almost entirely inside the rotation's used-card list, so this build spends 20 of its 25 overlap names on the engine, the payoffs and the manabase. Only four slots were still unlocked: Fblthp, Tetsuko, Graft Surgeon and Silence the Echo.
+
+## Approach
+
+### Game plan
+
+1. Turns one and two: land a surveil trigger. Dark Matter Manipulator mills three on entry; Proctor of Potential surveils and attacks for three; Eye of Jace on one surveils every upkeep. Hold Countersculpt and Fatehold Charm for the first thing worth answering.
+2. Turns three and four: deploy Denzilore Fatehold (flash means it can arrive at the end of their turn) and start chaining entries. Recursive Recruitment makes two bodies, which is two surveils, two mill triggers and two counters on everything.
+3. Turns five and later: either attack with a board that is now larger than anything they can block, or dig with Proft and The Theorist until the library is short enough that Fblthp finishes it.
+
+### Card roles
+
+| Card | Cost | Role |
+|---|---|---|
+| Eye of Jace | 1 | Upkeep surveil 1; at seven cards in the graveyard it cashes in for two damage to each opponent |
+| Dark Matter Manipulator | B | One-mana 1/2 that mills three on entry and grows +2/+0 for every seven cards in your graveyard |
+| Proctor of Potential | W U | The engine: 3/1, surveil on every creature entry, returns from the graveyard for {W}{U} after any surveil |
+| Liliana the Repentant | 1 B | Mills two whenever another creature or planeswalker enters; the exhaust reanimation is a late-game bonus |
+| Proft, Consulting Detective | 1 U | Pays {2} on each surveil for a +1/+1 counter and a card — the deck's draw engine |
+| Tetsuko Umezawa, Fugitive | 1 U | Makes 1-power or 1-toughness creatures unblockable; the Fblthp, Thopter and Illusion enabler |
+| Fblthp, Impossibly Lost | 1 U | Draws two on combat damage and wins the game if the library is empty; shuffles itself back for a second pass |
+| Enlightened Confidant | 1 W | Lifelink body; the end-step surveil recurs cheap cards once you have gained life |
+| Silence the Echo | 1 B | Two-mana unconditional creature or planeswalker removal, paid for with a spare body |
+| Countersculpt | U U | Counters a spell and empowers Jace 1, which leaves a Jace planeswalker token behind |
+| Fatehold Charm | W U | Modal: draw plus empower Jace 2, bounce a spell or creature, or a team pump |
+| Graft Surgeon | 2 W | Enters with a counter and hands its counters to another creature when it dies |
+| Your Fate Ends Here | 2 W | Kills anything with mana value 3 or more and surveils on the way out |
+| Chandra, Chill of Compliance | 1 U U | Three-loyalty planeswalker: +1 surveil, +1 blue mana for noncreature spells, soft removal on -X |
+| Denzilore Fatehold | 1 W U U | Flash 3/4 flier that puts a +1/+1 counter on each creature you control for every scry or surveil |
+| Recursive Recruitment | 2 U B | Two 2/2 Cadets, which is two surveil triggers; flashback once the library is in the graveyard |
+| The Theorist, Jace Beleren | 2 U U | Draws on every opponent draw step, makes 1/1 Illusions with +1, and the -6 ends games on a wide board |
+| Saheeli, Consul of Oversight | 3 W W | 4/4 flier that makes a Thopter on the first surveil of each turn |
+
+### Lands as engines
+
+| Land | Count | What it does here |
+|---|---|---|
+| Deserted Beach | 4 | White-blue dual, untapped from the third land |
+| Shipwreck Marsh | 4 | Blue-black dual, untapped from the third land; the main black source |
+| Fatehold Annex | 3 | White-blue dual that enters untapped once you control a planeswalker — The Theorist, Chandra and the Jace tokens all qualify |
+| Theorix Annex | 2 | Blue-black on the same planeswalker condition |
+| Meticulous Commons | 1 | White-black on the same condition |
+| Hall of Echoes | 1 | {5}: becomes a copy of your best creature; copies Denzilore at end of turn or an unblockable Fblthp on the winning attack |
+| Plains, Island, Swamp | 8 | Colored sources for the Esper split |
+
+### Curve and mana
+
+Three cards at one mana, twenty-one at two, four at three, seven at four and Saheeli at five. Twenty-three lands: sixteen blue sources, eleven white and nine black, counting duals both ways. Blue is the base; black is a nine-source splash for Liliana the Repentant, Dark Matter Manipulator, Recursive Recruitment and Silence the Echo, none of which costs more than one black mana. Twenty-four cards cost two or less, so the deck functions on two lands and a two-drop while it finds its third.
+
+## Gameplay strategy
+
+### Early game
+
+Turn one is Eye of Jace or Dark Matter Manipulator, both of which start the graveyard without spending a card on the plan. Turn two is Proctor of Potential: it surveils on entry, attacks for three, and every later creature is another surveil. It dies to almost anything, which is fine — it returns from the graveyard for {W}{U} after any surveil, and the return is a fresh trigger.
+
+Do not crack Eye of Jace early. It is a free surveil every upkeep, and at seven cards in the graveyard it sacrifices itself for two damage to each opponent and two life.
+
+### Mid game
+
+Denzilore Fatehold on four is the pivot. Flash matters: cast it at the end of their turn, untap, play two creatures, and that is two surveils and two counters on every creature you control including Denzilore. Each Recursive Recruitment afterwards is four power across two bodies plus two counters on the team.
+
+Proft is the card advantage half of the same trigger. Once you have three surveils a turn, {2} per trigger is a real cost, so pay only with mana left after combat — the counter is a bonus, the card is the point.
+
+### The combo turn
+
+The loop: Proctor of Potential in the graveyard, four mana up, Denzilore on the battlefield. Pay {W}{U} to return Proctor with a finality counter. Its entry surveils, which puts a counter on each creature you control and lets Proft draw for {2}. Attack with everything. The finality counter exiles Proctor instead of letting it die, so return it on your own turn when nothing can block it, never as a blocker.
+
+Saheeli and The Theorist add two more bodies the same turn, a Thopter and an Illusion, both unblockable with Tetsuko. Hall of Echoes for {5} copies whichever creature is largest after the counters land, and the legend rule is off for the turn, so a second Denzilore is legal.
+
+### Win condition 2
+
+Fblthp, Impossibly Lost is a one-card alternate win. It is a 1/1, so Tetsuko makes it unblockable; every hit draws two, and the surveil and mill turn those draws into a countdown. Liliana mills two per creature entry, Proctor loops entries, Dark Matter Manipulator mills three. When the library is empty, one unblockable Fblthp hit wins the game. Fblthp shuffles itself back into the library after the trigger, so the second copy is a second shot, not a dead card.
+
+### Mulligan guide
+
+Keep two or three lands plus a two-drop that surveils or mills: Proctor, Dark Matter Manipulator, Eye of Jace, Liliana. Keep any hand with Denzilore and two lands. Ship hands with no surveil trigger, hands that need both black and double blue by turn four, and one-land hands without Eye of Jace. Countersculpt plus Fatehold Charm and four lands is a mulligan: the deck wins by triggering surveil, not by answering.
+
+### Key interactions
+
+- Proctor of Potential can only return itself on a turn you have scried or surveilled. Eye of Jace's upkeep trigger satisfies that before your main phase.
+- Denzilore triggers on scry as well as surveil, so one surveil is one card for Proft and one counter for the team.
+- Fatehold Charm's first mode empowers Jace 2. With no Jace it creates the blue Jace token with "-1: Surveil 1" and "-3: Draw a card" — which turns on Fatehold Annex, Theorix Annex and Meticulous Commons for the rest of the game.
+- Countersculpt's additional cost is beholding a Jace or paying {1}; the Jace token it leaves behind is the same token the Annex cycle wants, so countering a spell often fixes your mana.
+- Hall of Echoes taps for colorless mana. It cannot cast a single colored spell in the deck, so treat it as a spell land, not a source.
+
+### Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Trade with Proctor and Graft Surgeon, Silence the Echo and Your Fate Ends Here their best attacker, race only with Denzilore plus two bodies |
+| Control | One engine at a time, hold Countersculpt for their sweeper, and remember Hall of Echoes survives sorcery-speed removal |
+| Midrange | Go wide before their four-drops land; Fatehold Charm's bounce mode clears a blocker |
+| Other combo | Six pieces of interaction and a fast clock; Countersculpt their engine piece rather than tapping out for Saheeli |
+
+## Iterations
+
+| Round | Change | Metric movement |
+|---|---|---|
+| v1 | First build, 23 lands, no planeswalkers | 62 cards (size gate failed), sim 51.3, synergy 69.9, T4 0.563, P(4 lands) 0.557 |
+| v2 | Cut 2 cards to reach 60; -Surveillance Phantasm, -Divining Duelist, -2 Infinite Coursework, +2 Chandra, Chill of Compliance | sim 51.3 to 54.7, synergy 69.9 to 69.8, T4 0.589, P(4 lands) 0.599 — synergy still short |
+| v3 | Added The Theorist, Recursive Recruitment, Fatehold Charm for the soft slots, rebuilt the manabase on the Annex cycle | sim 55.3, synergy 71.7, T4 0.613, P(4 lands) 0.634, all seven gates pass |
+
+The final list is v3. v2 had the interaction but not the card advantage; The Theorist drawing on every opponent draw step and Recursive Recruitment turning one card into two surveil triggers is what moved the simulation from 51 to 55.
+
+## Deck list (Arena import)
+
+```
+Marginalia
+Deck
+4 Proctor of Potential
+3 Liliana the Repentant
+2 Dark Matter Manipulator
+3 Denzilore Fatehold
+2 Saheeli, Consul of Oversight
+2 Proft, Consulting Detective
+2 The Theorist, Jace Beleren
+2 Fblthp, Impossibly Lost
+2 Tetsuko Umezawa, Fugitive
+1 Graft Surgeon
+2 Enlightened Confidant
+2 Your Fate Ends Here
+2 Silence the Echo
+2 Countersculpt
+2 Recursive Recruitment
+2 Fatehold Charm
+1 Eye of Jace
+1 Chandra, Chill of Compliance
+4 Deserted Beach
+4 Shipwreck Marsh
+3 Fatehold Annex
+2 Theorix Annex
+1 Meticulous Commons
+1 Hall of Echoes
+3 Plains
+3 Island
+2 Swamp
+```
