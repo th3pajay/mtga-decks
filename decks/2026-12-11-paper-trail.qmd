@@ -1,0 +1,152 @@
+---
+title: "Paper Trail"
+subtitle: "Esper Clues combo — investigate, sacrifice, poison"
+date: "2026-12-11"
+categories: ["combo", "clue"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|---|---|
+| Format | Standard (curated pool) |
+| Colors | Esper — white / blue / black |
+| Archetype | Midrange combo (Clue tokens, artifact sacrifice) |
+| Size | 60 cards, 24 lands |
+| Core engine | Investigate density plus Clue sacrifice outlets |
+| Primary win | Persuasive Interrogators: five Clue sacrifices deal ten poison counters |
+| Secondary win | Teysa Spirits and Guidelight Synergist fliers, with Restless Fortress draining on attack |
+| Nonland curve | 8 one-drops, 10 twos, 14 threes, 2 fours, 2 sixes (average 2.5) |
+
+# Overview
+
+Paper Trail is an Esper deck built on a single resource: Clue tokens. Every Clue is an artifact that can be sacrificed for `{2}` to draw a card, and this deck makes that transaction cheaper, wider, and lethal.
+
+Three cards form the spine of the engine:
+
+- **Forensic Gadgeteer** investigates every time you cast an artifact spell, and cuts `{1}` off the activation cost of all your artifact abilities. With it in play a Clue costs `{1}` to crack instead of `{2}`, and Esoteric Duplicator costs `{2}` to cast.
+- **Esoteric Duplicator** is itself a Clue, and it watches every sacrifice you make: pay `{2}` when an artifact dies and you get a token copy of it at the next end step. Sacrifice a Clue, rebuy the Clue. The board never runs dry.
+- **Persuasive Interrogators** converts that loop into a kill. Every Clue you sacrifice gives a target opponent two poison counters, and ten poison counters lose the game. Five sacrifices is the whole win condition.
+
+The rest of the deck is investigation density and sacrifice payoffs. Novice Inspector, Wojek Investigator, Alquist Proft, Obsessive Pursuit and Deduce create Clues on their own. Teysa turns each Clue death into a flying Spirit, Alquist turns Clues into cards and life, Obsessive Pursuit turns pre-combat sacrifices into counters and lifelink, and Golbez surveils on every artifact entry. Case of the Pilfered Proof is the force multiplier: once solved, every token you create arrives with an extra Clue attached, so Teysa's Spirits, Duplicator's copies, Fountainport's Fish and Restless Anchorage's Maps all come with a Clue stapled on.
+
+# Approach
+
+## Game plan in three phases
+
+1. **Turn 1–3, build the paper stack.** Deploy cheap investigators and accumulate Clues. Novice Inspector and Callous Inspector come down on turn one; Deduce and Obsessive Pursuit add Clues while replacing themselves or applying pressure; Forensic Gadgeteer upgrades every later artifact into another Clue. Do not crack Clues early unless you are short on lands or need a specific card. Each Clue in play is a poison counter waiting to happen and an artifact for Golbez and Guidelight Synergist.
+2. **Turn 4–6, convert Clues into cards and Spirits.** Solve Case of the Pilfered Proof by reaching three Detectives. Sacrifice Clues to Alquist Proft for a large draw, trigger Teysa for a flying Spirit, and let Esoteric Duplicator return the Clue at end of turn. Golbez recycles a dead Detective to hand while the artifact count climbs.
+3. **Turn 6 onward, close.** With Persuasive Interrogators on the battlefield, sacrifice five Clues in one turn: ten poison counters, game over. If the Gorgon is answered, the beatdown plan takes over — Spirits and Guidelight Synergist fly over most boards while Restless Fortress drains two life per attack.
+
+## Card roles
+
+| Card | Copies | Role |
+|---|---|---|
+| Novice Inspector | 4 | One-drop investigator, Detective for the Case |
+| Callous Inspector | 2 | One-drop Clue on death, menace chip damage |
+| Forensic Gadgeteer | 3 | Engine — Clue on every artifact spell, `{1}` discount on artifact activations |
+| Wojek Investigator | 2 | Repeatable investigation, flying vigilance body |
+| Alquist Proft, Master Sleuth | 3 | Sacrifice outlet — Clue for cards and life, Detective |
+| Teysa, Opulent Oligarch | 3 | Payoff — Clue death makes a flying Spirit, end-step investigation |
+| Golbez, Crystal Collector | 2 | Engine and drain — surveil on artifact entry, recursion plus life loss at eight artifacts |
+| Persuasive Interrogators | 2 | Primary win — two poison counters per Clue sacrificed |
+| Guidelight Synergist | 2 | Win condition two — flier that grows with the artifact count |
+| Esoteric Duplicator | 3 | Engine — rebuys sacrificed Clues as token copies |
+| Case of the Pilfered Proof | 2 | Multiplier — solved, every token creation adds a Clue |
+| Obsessive Pursuit | 2 | Clue each upkeep, counters and lifelink for pre-combat sacrifices |
+| Deduce | 2 | Cheap draw plus investigate |
+| Toxin Analysis | 2 | Removal plus investigate, deathtouch and lifelink in a pinch |
+| Get Lost | 2 | Hard removal for creatures, planeswalkers and enchantments |
+
+## Lands as engines
+
+| Land | Copies | Function |
+|---|---|---|
+| Hallowed Fountain | 4 | Untapped white and blue for turn-one plays |
+| Watery Grave | 4 | Untapped blue and black |
+| Godless Shrine | 4 | Untapped white and black |
+| Meticulous Archive | 2 | White and blue plus surveil to filter |
+| Undercity Sewers | 2 | Blue and black plus surveil |
+| Shadowy Backstreet | 2 | White and black plus surveil |
+| Restless Fortress | 2 | Win condition land — animates as a 1/4 Nightmare that drains two life per attack |
+| Restless Reef | 2 | Attacker — 4/4 deathtouch Shark that mills four on attack |
+| Restless Anchorage | 1 | Flying attacker that makes a Map token, doubled into a Clue by the Case |
+| Fountainport | 1 | Token sacrifice draw, emergency Fish, Treasure ramp |
+
+## Curve and mana
+
+The nonland curve is deliberately flat: 8 one-drops, 10 twos, 14 threes, 2 fours, 2 sixes, averaging 2.5 mana. Twenty-four lands with sixteen black sources, fifteen blue and fifteen white support the double black on Persuasive Interrogators and the `{W}{U}` on Alquist's ability. Only the three surveil lands enter tapped unconditionally.
+
+# Gameplay strategy
+
+## Early game
+
+Curve out. Novice Inspector on one is the ideal start; Callous Inspector is the aggressive alternative and its death trigger still leaves a Clue behind. On two, Deduce keeps the hand moving, Obsessive Pursuit starts a Clue per upkeep, or Golbez begins surveilling. Turn three is where the deck separates: Forensic Gadgeteer makes every subsequent artifact spell a Clue, while Alquist Proft or Teysa start converting the stockpile into cards and Spirits. Keep the first Clue or two in play — cracking one for a card is the fallback when you are stuck on two lands, not the default line.
+
+## The combo turn
+
+The kill needs Persuasive Interrogators in play and five Clues available.
+
+1. Cast Persuasive Interrogators for `{4}{B}{B}`. It investigates on entry, so it replaces one of its own five Clues.
+2. Sacrifice Clues one at a time. Each sacrifice triggers two poison counters on the opponent and draws a card, so the Clues pay for themselves.
+3. With Forensic Gadgeteer in play each Clue costs `{1}`; without it the full chain costs `{10}`. Plan the turn around the discount.
+4. If Esoteric Duplicator is in play, pay `{2}` per sacrifice to get each Clue back at end of turn, which keeps the engine running for a second Interrogators or for the beatdown plan.
+
+Against a removal-heavy opponent, hold the Gorgon until you can chain the sacrifices in the same turn. A 5/6 for six that untaps with no Clues is a bad rate; a 5/6 that immediately deals ten poison is the game.
+
+## Win condition two
+
+The backup plan is a flying army. Teysa makes a 1/1 flying Spirit the first time each turn a Clue leaves the battlefield, and with the Case solved that same trigger also leaves a Clue behind. Guidelight Synergist is a 0/4 flier that gets +1/+0 for every artifact you control, so a board of six Clues makes it a 6/4. Restless Fortress, Restless Reef and Restless Anchorage all attack as lands, and Fortress drains two life every time it does. Obsessive Pursuit rewards sacrificing Clues before combat by putting that many +1/+1 counters on an attacker, with lifelink once you have sacrificed three or more.
+
+## Mulligan guide
+
+Keep hands with two or three lands and at least two cheap investigators. Novice Inspector, Deduce, Forensic Gadgeteer and three lands is a snap keep. Ship hands with no one-drop and no two-drop, and ship hands that need blue and black on curve but only have white sources.
+
+## Key interactions
+
+- **Clue sacrifice is an activated ability, not a spell.** Sacrifice Clues before combat to grow an Obsessive Pursuit attacker, then attack with the pumped creature and the Restless lands.
+- **Esoteric Duplicator copies the artifact as it last existed.** Sacrificing a Clue token gives a Clue token copy, not a card.
+- **Case of the Pilfered Proof needs three Detectives.** The deck's Detectives are Novice Inspector, Forensic Gadgeteer, Wojek Investigator, Alquist Proft and Persuasive Interrogators. Teysa, Golbez and Callous Inspector do not count.
+- **Teysa's Spirit trigger is once per turn.** Crack one Clue early in the turn to bank the Spirit, then chain the rest.
+- **Forensic Gadgeteer's discount applies to every artifact's activated ability.** Alquist is not an artifact, so his ability stays at full cost; the discount is for Clue cracking, Fountainport and Esoteric Duplicator's own activation.
+- **Golbez wants eight artifacts at end of turn.** Clue tokens count. Do not crack the whole board in your second main phase if you still want his drain.
+
+## Matchups
+
+- **Aggro:** Toxin Analysis and Get Lost buy the early turns, and Callous Inspector blocks well. Teysa's deathtouch matters here. Race with Spirits and the Fortress drain rather than waiting for the poison kill.
+- **Control:** Hold Clues and cast Interrogators with counter backup or after the opponent taps out. Alquist Proft's draw keeps the hand full, and Esoteric Duplicator punishes spot removal on artifacts.
+- **Midrange:** Their threats are bigger, yours are wider. Guidelight Synergist grows off a board they cannot attack profitably, and Restless Reef trades with anything once animated, so use it as a blocker before you use it as a clock.
+- **Combo:** No dedicated disruption beyond Get Lost for creatures and planeswalkers. Win the poison race; the deck goldfishes the ten counters quickly when left alone.
+
+# Deck list (Arena import)
+
+```
+Paper Trail
+Deck
+4 Novice Inspector
+2 Callous Inspector
+3 Forensic Gadgeteer
+2 Wojek Investigator
+3 Alquist Proft, Master Sleuth
+3 Teysa, Opulent Oligarch
+2 Golbez, Crystal Collector
+2 Persuasive Interrogators
+2 Guidelight Synergist
+3 Esoteric Duplicator
+2 Case of the Pilfered Proof
+2 Obsessive Pursuit
+2 Deduce
+2 Toxin Analysis
+2 Get Lost
+4 Hallowed Fountain
+4 Watery Grave
+4 Godless Shrine
+2 Meticulous Archive
+2 Undercity Sewers
+2 Shadowy Backstreet
+2 Restless Fortress
+2 Restless Reef
+1 Restless Anchorage
+1 Fountainport
+```
