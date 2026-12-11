@@ -1,0 +1,149 @@
+---
+title: "Soundcheck"
+subtitle: "Bant (white / blue / green) prepared-spell combo — Reality Fracture set deck"
+date: "2026-12-11"
+categories: ["reality-fracture", "prepared"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|-----------|-------|
+| Format | Standard (Reality Fracture, set code `fra`) |
+| Colors | White, Blue, Green |
+| Archetype | Prepared-spell value combo, average nonland mana value 2.14 |
+| Size | 60 cards: 24 creatures, 12 other spells, 24 lands |
+| Primary win | Every prepared creature replays its spell every turn, and Codie copies each one, so Seed Suture piles +1/+1 counters onto evasive attackers faster than any deck can block them |
+| Secondary win | Hall of Echoes turns into a copy of the biggest counter-loaded attacker for the last unblocked swing |
+| Land as win condition | Hall of Echoes, {5}: this land becomes a copy of target creature you control until end of turn, legend rule waived |
+| Deck score | 82.2 overall (synergy 70.7, sim win rate 61.0, goldfish turn-four consistency 0.629, P(4 lands by turn 4) 0.636) |
+
+# Overview
+
+Reality Fracture's flagship mechanic is prepared: a creature enters prepared or re-prepares on its own trigger, and while prepared you may cast a copy of its spell, which unprepares it. The DFC bodies in this deck each carry a spell worth casting every single turn, so the deck is a machine that converts creatures into repeatable spell casts. Codie, Ravenous Codex turns that repetition up: whenever you cast a prepared spell, Codie copies it, so a one-mana Seed Suture puts two counters and gains two life, and a Soul Tether makes two Heartwood mana artifacts instead of one.
+
+The mana engine is the second half. Heartwood Crafter is a one-drop that enters prepared and taps for colorless mana restricted to spells not cast from hand - exactly what a prepared spell is. Konstrari Improviser and Woodwork Prodigy add Heartwood tokens through Soul Tether, and those tokens tap for red or green, which pays for the next round of Soul Tether copies. The deck never runs out of mana to spend on its own prepared spells; it only runs out of creatures to hold the spells, which is what the token makers fix.
+
+The kill is not a single infinite loop. It is a double-strike body (Quill-Blade Laureate, Twofold Intent) or a flying body (Blossom-Blessed Angel, Fatehold Chronologist) receiving one or two counters per turn from Seed Suture copies while Vigorbloom Vanguard gives the whole counter team vigilance. Four turns of that is lethal, and Codie halves the number of turns needed.
+
+# Approach
+
+## Game plan phases
+
+| Phase | What happens |
+|-------|--------------|
+| Turns 1-2 | Land a prepared one-drop (Heartwood Crafter, Emergency Phytomedic, Elite Interceptor) and start casting its spell immediately. Hold Quill-Blade Laureate for a turn where it can attack. |
+| Turns 3-4 | Deploy Codie and Woodwork Prodigy. From here each upkeep re-prepares the Prodigy, each end step keeps Codie copying, and Seed Suture counters start landing on a single evasive attacker. |
+| Turns 5+ | Convert counters into damage: Vanguard gives vigilance so the counter carriers can attack and still block, Hall of Echoes doubles the biggest one, and Swords to Plowshares clears the one blocker that matters. |
+| Attrition plan | If the opponent stabilises, the deck pivots to Peer Review Cadet tokens plus Spiritcall Enthusiast, which becomes prepared every time a token enters and keeps casting Scrollboost. |
+
+## Card roles
+
+| Role | Cards | What it does |
+|------|-------|--------------|
+| Prepared one-drops | Heartwood Crafter (4), Emergency Phytomedic (2), Elite Interceptor (4), Diviner of Victory (1) | Bodies that start prepared, so the engine is online on turn one. Crafter taps for colorless that only pays for prepared spells; Interceptor's Rejoinder taps or untaps a creature and draws. |
+| Prepared bodies with upside | Konstrari Improviser (3), Vigorbloom Vanguard (2), Fatehold Chronologist (2), Quill-Blade Laureate (4) | Improviser is a 2/2 for two, Vanguard gives every counter creature vigilance, Chronologist flies and its Peer Review makes a 2/2 Cadet plus surveil 1, Laureate is a 1/1 double striker that can grant double strike again. |
+| Re-preparing engines | Woodwork Prodigy (3), Codie, Ravenous Codex (2) | Prodigy re-prepares in every upkeep. Codie is the multiplier: the first prepared spell you cast each turn is copied, and Codie is also a 1/4 blocker that survives most early attacks. |
+| Counter payoff | Blossom-Blessed Angel (2), Prudent Fateseer (1) | Angel is a 2/4 flying vigilance body that keeps growing. Fateseer turns each scry or surveil into +1/+0 for the team, once per turn. |
+| Token and value package | Spiritcall Enthusiast (2), Vastlands Scavenger (1) | Enthusiast re-prepares whenever a token enters, which chains off Cadets and Inklings. Scavenger is a 4/4 deathtouch that mills seven and reanimates a creature with Bind to Life, recovering a milled Codie or Prodigy. |
+| Interaction | Emeritus of Truce (3) | A 3/3 that makes a 1/1 flying Inkling and becomes prepared when behind on creatures; its Swords to Plowshares exiles any creature for one mana. |
+
+## Lands as engines
+
+| Land | Count | Role |
+|------|-------|------|
+| Deserted Beach | 4 | White and blue source, untapped from turn three onward once two other lands are out. Casts Interceptor, Laureate and Chronologist on curve. |
+| Overgrown Farmland | 4 | Green and white source on the same condition. The most important land in the deck because it casts green one-drops and white three-drops. |
+| Hall of Echoes | 1 | The land that closes games: five mana makes it a copy of your best creature, with the legend rule switched off, so a second counter-loaded Laureate or Angel attacks out of nowhere. |
+| Forest / Plains / Island | 6 / 6 / 3 | Basic support. Six Forests carry the green one-drops, six Plains carry the double-white Swords and the Angel, three Islands cover Diviner of Victory and the blue halves of the hybrid costs. |
+
+## Curve and mana
+
+| Mana value | Count | Cards |
+|------------|-------|-------|
+| 1 | 11 | Heartwood Crafter, Emergency Phytomedic, Elite Interceptor, Diviner of Victory |
+| 2 | 11 | Konstrari Improviser, Vigorbloom Vanguard, Fatehold Chronologist, Quill-Blade Laureate |
+| 3 | 12 | Woodwork Prodigy, Codie, Emeritus of Truce, Spiritcall Enthusiast, Prudent Fateseer, Vastlands Scavenger |
+| 4 | 2 | Blossom-Blessed Angel |
+
+Thirty-six nonland cards at an average mana value of 2.14, with no card above four. Twenty-four lands produce fourteen white sources, ten green sources, seven blue sources and one colorless. The blue count is deliberately thin because only Diviner of Victory needs a real blue symbol; every other blue card in the deck is a hybrid that white or green can pay.
+
+# Gameplay strategy
+
+## Early game
+
+Lead with the cheapest prepared body, not the biggest one. Heartwood Crafter on turn one is the ideal opener: it enters prepared, its Soul Tether copy costs three mana, and its own tap ability pays colorless toward that cost because a prepared spell is not cast from hand. Emergency Phytomedic and Elite Interceptor are the next best one-drops; Phytomedic's Seed Suture starts the counter count on an evasive body, and Interceptor's Rejoinder keeps the hand full.
+
+Turn two is where the deck decides its shape. Against creature decks, Konstrari Improviser and Vigorbloom Vanguard build a board that can block. Against slower decks, Quill-Blade Laureate into a turn three Twofold Intent is the fastest clock in the deck. Do not cast a prepared spell just because it is available: hold Seed Suture until the counters land on a creature that can actually attack.
+
+## Mid game
+
+Woodwork Prodigy and Codie are the two cards that turn a board into an engine. Prodigy re-prepares every upkeep for free, so it produces a Heartwood token every turn for three mana; Codie copies the first prepared spell each turn, doubling whichever effect is most relevant. The usual order is Codie first, then Seed Suture copies onto one flier, then Vanguard to give that flier vigilance.
+
+Every Heartwood token is a red and green source, so the deck stops needing lands around turn five. That is the point to start casting two or three prepared spells per turn: Soul Tether to keep the artifact count up, Seed Suture to keep counters coming, Rejoinder or Scrollboost to keep the board ahead in combat.
+
+## The combo turn
+
+The turn that ends games usually looks like this: Codie on board, a counter-loaded flier, and five or more mana available. Cast Seed Suture from the prepared Angel - Codie copies it, so the target gets two counters and you gain two life. Cast Twofold Intent from the Laureate, copy it onto a second attacker. Then activate Hall of Echoes for five, copying whichever creature has the most counters. That is a second double-striking or flying attacker out of a land, with the legend rule waived so two legendary copies can coexist.
+
+Against decks that can block, the same turn includes Swords to Plowshares from Emeritus of Truce, which exiles the one creature that could trade. Exile removal matters here: it also stops the opponent's recursion.
+
+## Win condition 2
+
+When the board stalls, the deck goes wide instead of tall. Fatehold Chronologist casts Peer Review every turn for a 2/2 Cadet plus surveil 1. Spiritcall Enthusiast becomes prepared whenever a token enters, so each new Cadet also re-arms Scrollboost, which gives two creatures +2/+2. Prudent Fateseer converts the surveil from Peer Review into +1/+0 for the whole team. That is a second, independent path that does not need Codie or the counter engine.
+
+Vastlands Scavenger is the reset button for this plan: Bind to Life mills seven and returns a creature from among them, so a milled Codie or Woodwork Prodigy comes straight back. Only one copy is played because the effect is expensive at five mana, but it is the reason the deck can win a long game after a sweeper.
+
+## Mulligan guide
+
+Keep hands with two to four lands, at least one green source and one white source, and at least one prepared creature that costs one or two. A hand with Codie and Woodwork Prodigy but no one-drop is a mulligan: the deck needs a body before it needs a multiplier.
+
+Ship hands with fewer than two lands, hands with only Hall of Echoes as a land, and hands where the only creature costs four. Six-card hands are fine if they contain a one-drop and three lands; the deck's curve is low enough that it recovers quickly.
+
+## Key interactions and edge cases
+
+- Prepared spells are not cast from hand, so Heartwood Crafter's colorless mana pays for them. It cannot pay for the creature spells you draw.
+- Codie copies the spell, not the creature. The copy resolves separately, so Seed Suture's copy can target a different creature than the original.
+- Codie's five-color activated ability is not reachable in this manabase; the deck plays Codie purely for the copy trigger and the 1/4 body. Do not hold mana for it.
+- A creature only becomes prepared if it has a prepare spell. Hall of Echoes copies a creature, and the copy is a land that is a creature until end of turn, not a prepared permanent.
+- Vigorbloom Vanguard's vigilance applies to every creature with a +1/+1 counter, including Cadet tokens that received a Seed Suture counter.
+- Emeritus of Truce's enters trigger can target yourself for the Inkling; do that when you need a token for Spiritcall Enthusiast rather than a blocker.
+- Unwind History returns a creature with mana value three or less to hand. It is the answer to cheap must-kill creatures and it triggers Diviner's +1/+1 and Fateseer's team pump through its surveil.
+
+## Matchups
+
+| Opponent | Plan |
+|----------|------|
+| Fast aggro | Trade early with Interceptor and Improviser, land Vanguard so counter carriers block and attack, and use Swords on the biggest threat. Vigilance is the whole matchup. |
+| Midrange | Codie plus Seed Suture out-grinds most fair boards. Save Hall of Echoes for the turn you can attack with everything. |
+| Control | Cast prepared spells on their end step where possible, keep Codie alive with Swords backup, and win with the token plan after their sweepers. Prepared spells cost no cards from hand, so the deck rebuilds faster than it looks. |
+| Combo | The deck has no counterspells; the plan is speed. Laureate plus Twofold Intent is the fastest clock available, and Swords exiles a combo creature rather than letting it die. |
+
+# Deck list (Arena import)
+
+```
+Soundcheck
+Deck
+4 Heartwood Crafter
+3 Konstrari Improviser
+3 Woodwork Prodigy
+2 Emergency Phytomedic
+2 Blossom-Blessed Angel
+2 Vigorbloom Vanguard
+1 Diviner of Victory
+2 Fatehold Chronologist
+1 Prudent Fateseer
+2 Codie, Ravenous Codex
+4 Elite Interceptor
+4 Quill-Blade Laureate
+3 Emeritus of Truce
+2 Spiritcall Enthusiast
+1 Vastlands Scavenger
+4 Deserted Beach
+4 Overgrown Farmland
+1 Hall of Echoes
+6 Forest
+6 Plains
+3 Island
+```

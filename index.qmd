@@ -4,4 +4,5 @@ title: "Today's Decks"
 
 Deck guides published **2026-12-11**:
 
+- **[Soundcheck](decks/2026-12-11-soundcheck.html)** — Bant (white / blue / green) prepared-spell combo — Reality Fracture set deck  `reality-fracture` `prepared`
 - **[Paper Trail](decks/2026-12-11-paper-trail.html)** — Esper Clues combo — investigate, sacrifice, poison  `combo` `clue`
