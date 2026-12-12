@@ -1,0 +1,147 @@
+---
+title: "Landslide Ledger"
+subtitle: "Abzan (W/B/G) — Earthbend + Blink + Plan counters"
+date: "2026-12-12"
+categories: ["combo", "earthbend", "blink", "plan-counter"]
+---
+
+
+## At a glance
+
+| | |
+|---|---|
+| Format | Standard |
+| Colors | White, Black, Green (23 lands: 10 Forest, 6 Plains, 3 Swamp, 2 Ba Sing Se, Rogue's Passage, Northampton Farm) |
+| Archetype | Midrange combo |
+| Size | 60 |
+| Primary win | Animated land creatures attacking with trample |
+| Secondary win | Dai Li Agents attack drain |
+
+## Overview
+
+Earthbend is the engine, blink is the crank, plan counters are the clock.
+
+Earthbend turns a land you control into a 0/0 creature with haste that is still a land, then puts N +1/+1 counters on it. The same clause returns that land to the battlefield tapped whenever it dies or is exiled, so an animated land never really leaves you. Every earthbend is therefore two things at once: a hasty attacker this turn, and a land drop that fires landfall.
+
+Blink is the reason the engine repeats. White's cheap flicker effects (Daydream, Parting Gust, Getaway Glamer) target creatures, and an animated land is a creature. Exiling one returns it tapped as a land, which is a landfall trigger; blinking a creature with an earthbend enters trigger (Toph, Earth Kingdom General, Badgermole, Dai Li Agents) simply earthbends again. Ennis, Debate Moderator does the same job on a body, and Haru, Hidden Talent turns every Ally that re-enters into another earthbend.
+
+Plan enchantments convert that repetition into cards and size. Claim the Kingdom adds a plan counter on every landfall and a +1/+1 counter to a creature, then hands out an indestructible counter at the fourth. Political Triumph adds a plan counter on every creature entering, scries, and at the fourth counter draws a card and puts a +1/+1 counter on each creature you control. Both are sacrificed at their threshold, so the deck wants multiples, not one.
+
+The deck wins with lands. Land creatures with counters attack for real damage, Badgermole and Synchronized Charge give them trample, and Rogue's Passage makes the biggest one unblockable. Dai Li Agents is the alternate kill: each attack drains every opponent for the number of creatures you control with +1/+1 counters, which is most of your board by the mid game.
+
+## Approach
+
+### Game plan phases
+
+| Phase | Turns | What you are doing |
+|---|---|---|
+| Setup | 1–2 | Land, one-drop Plan or Earthen Ally, hold up cheap blink |
+| Engine | 3–4 | Toph or Earth Kingdom General plus an earthbend spell; animate a land and attack |
+| Loop | 5+ | Blink the earthbend creatures, re-animate lands, cash plan counters |
+| Close | 6+ | Trample land creatures, Rogue's Passage, Dai Li Agents drain |
+
+### Card roles
+
+| Role | Cards | Notes |
+|---|---|---|
+| Earthbend bodies | Toph, the Blind Bandit; Earth Kingdom General; Badgermole; Dai Li Agents | All earthbend on entry, so every blink is another animation |
+| Earthbend spells | Earthbending Lesson; Rockalanche; Ba Sing Se | Lesson gives 4 counters for four mana; Rockalanche scales with Forests and flashes back |
+| Blink | Daydream; Parting Gust; Getaway Glamer; Ennis, Debate Moderator | Daydream and Parting Gust also add a +1/+1 counter |
+| Plan payoffs | Claim the Kingdom; Political Triumph | Landfall counter plus creature-entry counter |
+| Counters and reach | Synchronized Charge; Haru, Hidden Talent; Earthen Ally | Vigilance and trample, extra earthbends, cheap Ally bodies |
+| Finishers | Dai Li Agents; Rogue's Passage | Drain on attack, unblockable land creature |
+
+### Lands as engines
+
+| Land | What it does for the combo |
+|---|---|
+| Ba Sing Se | Two mana and a tap earthbends 2 at sorcery speed. It is a land that makes land creatures, every turn, without spending a card |
+| Rogue's Passage | Makes the animated land or Toph unblockable; the attack is the win |
+| Northampton Farm | Exiles a creature you own for one mana, then returns it for two and a sacrifice: a land-slot blink that re-triggers earthbend |
+| Forest | Feeds Rockalanche's X and every green cost |
+| Plains, Swamp | Splash for the white blink package and the black drain |
+
+### Curve and mana
+
+| CMC | Count | Cards |
+|---|---|---|
+| 1 | 10 | Political Triumph, Daydream, Getaway Glamer, Earthen Ally |
+| 2 | 13 | Claim the Kingdom, Parting Gust, Haru, Ennis, Rockalanche, Synchronized Charge |
+| 3 | 5 | Toph, the Blind Bandit, Earthbender Ascension |
+| 4 | 5 | Earth Kingdom General, Earthbending Lesson |
+| 5 | 4 | Badgermole, Dai Li Agents |
+| Land | 23 | |
+
+Average nonland cost is 2.46. The white cards are all one or two mana on purpose: six Plains and two Ba Sing Se are the only white sources, so the deck never wants to hold a four-drop blink. Green is the base, black is a two-card splash for Dai Li Agents.
+
+## Gameplay strategy
+
+### Early game
+
+Land, then a one-drop. Political Triumph on turn one is the best opening: it starts counting every creature that enters for the rest of the game. Earthen Ally is the backup one-drop and an Ally, so it turns on Haru later. Do not lead with Earthbending Lesson; four mana for four counters is a turn-four play, not a turn-two plan.
+
+### Mid game and the combo turn
+
+The standard engine turn is land, Toph (earthbend 2), attack with the land for 2. From there, every blink is value:
+
+1. Blink Toph with Daydream. She re-enters, earthbends 2 again, and returns with an extra +1/+1 counter. Political Triumph gets a plan counter, Haru gets another earthbend.
+2. Blink an animated land with Parting Gust. It comes back tapped, which triggers Claim the Kingdom (counter plus plan counter) and Earthbender Ascension's quest counter.
+3. Attack with the animated lands. Badgermole or Synchronized Charge gives them trample; Rogue's Passage makes the largest one unblockable.
+
+A full turn with a blink spell, an earthbend body and Claim the Kingdom is four or more plan counters, which means the Claim the Kingdom payoff (indestructible counter) lands on the same turn or the next.
+
+### Win condition 2
+
+Dai Li Agents drains on attack: each opponent loses X and you gain X, where X is the number of creatures you control with +1/+1 counters. Earthbend naturally produces that board, and Dai Li Agents animates two lands by itself when it enters. Two attacks with five counter creatures is 10 life per opponent without any combat damage.
+
+### Mulligan guide
+
+Keep hands with two or three lands, one green source, and either an earthbend body or Political Triumph. Six-card hands are fine if they have Toph plus a blink spell. Ship hands with no green source, and ship hands that are all blink and no earthbend: the blink spells do nothing without something to flicker.
+
+### Key interactions and edge cases
+
+- Earthbend's return clause is part of the earthbend effect, not a separate ability on the land. If the animated land dies or is exiled, it comes back tapped. That is why blinking your own animated land is safe.
+- An animated land that leaves the battlefield returns as a plain land. Counters are gone, the animation is gone. Re-animate it with Ba Sing Se or another earthbend.
+- Daydream on an animated land returns it immediately with one +1/+1 counter, so the earthbend return clause finds nothing in exile. You still get the landfall trigger.
+- Toph's power is the number of +1/+1 counters on lands you control, not her own counters. Blinking lands away shrinks her; blinking her keeps her counters and re-triggers the earthbend.
+- Parting Gust can be cast on an opponent's nontoken creature. Promising the gift means the creature is exiled permanently, which is the deck's only hard answer to a big threat.
+- Haru counts Allies, not creatures. Toph, Earth Kingdom General, Earthen Ally and Haru are the Ally base.
+- Earthbender Ascension fetches a basic land on entry, which is an extra landfall trigger for Claim the Kingdom on the same turn.
+
+### Matchups
+
+| Opponent | Plan |
+|---|---|
+| Fast aggro | Trade early with Parting Gust and Getaway Glamer's destroy mode; Earth Kingdom General's lifegain matters |
+| Control | Hold blink for end of turn, keep Claim the Kingdom online, win with an unblockable land creature rather than a wide board |
+| Other midrange | You out-card them: Political Triumph and Claim the Kingdom both convert one card into several |
+| Combo | Dai Li Agents is the fast clock; race with trample land creatures and use Parting Gust on their engine creature |
+
+## Deck list (Arena import)
+
+```
+Landslide Ledger
+Deck
+3 Toph, the Blind Bandit
+3 Earth Kingdom General
+2 Badgermole
+2 Dai Li Agents
+2 Haru, Hidden Talent
+2 Ennis, Debate Moderator
+2 Earthen Ally
+3 Claim the Kingdom
+3 Political Triumph
+3 Daydream
+3 Parting Gust
+2 Getaway Glamer
+2 Earthbending Lesson
+2 Rockalanche
+2 Earthbender Ascension
+1 Synchronized Charge
+2 Ba Sing Se
+1 Rogue's Passage
+1 Northampton Farm
+10 Forest
+6 Plains
+3 Swamp
+```
