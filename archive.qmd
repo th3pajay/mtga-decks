@@ -2,12 +2,13 @@
 title: "Archive"
 ---
 
-**Card pool consumption** — cycle started 2026-11-11 · **705** cards locked · **Reality Fracture 75/285** remaining
+**Card pool consumption** — cycle started 2026-11-11 · **711** cards locked · **Reality Fracture 69/285** remaining
 
-**230 deck guides** — newest first. Every daily deck keeps its own permanent page.
+**231 deck guides** — newest first. Every daily deck keeps its own permanent page.
 
 ## 2026-12-12
 
+- **[Spark Squatters](decks/2026-12-12-spark-squatters.html)** — Esper (white / blue / black) empower-loyalty combo — Reality Fracture set deck  `reality-fracture` `empower`
 - **[Landslide Ledger](decks/2026-12-12-landslide-ledger.html)** — Abzan (W/B/G) — Earthbend + Blink + Plan counters  `combo` `earthbend` `blink` `plan-counter`
 
 ## 2026-12-11

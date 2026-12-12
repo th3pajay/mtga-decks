@@ -4,4 +4,5 @@ title: "Today's Decks"
 
 Deck guides published **2026-12-12**:
 
+- **[Spark Squatters](decks/2026-12-12-spark-squatters.html)** — Esper (white / blue / black) empower-loyalty combo — Reality Fracture set deck  `reality-fracture` `empower`
 - **[Landslide Ledger](decks/2026-12-12-landslide-ledger.html)** — Abzan (W/B/G) — Earthbend + Blink + Plan counters  `combo` `earthbend` `blink` `plan-counter`

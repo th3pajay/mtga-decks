@@ -1,0 +1,164 @@
+---
+title: "Spark Squatters"
+subtitle: "Esper (white / blue / black) empower-loyalty combo — Reality Fracture set deck"
+date: "2026-12-12"
+categories: ["reality-fracture", "empower"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|-----------|-------|
+| Format | Standard (Reality Fracture, set code `fra`; the set carries no arena_id in the data yet) |
+| Colors | White, Blue, Black |
+| Archetype | Empower-loyalty control combo, average nonland mana value 3.36 |
+| Size | 60 cards: 12 creatures, 10 planeswalkers, 14 other spells, 24 lands |
+| Primary win | Sanctum Lurker grants every planeswalker "[+2]: This planeswalker deals 1 damage to each opponent and you gain 1 life", so three planeswalkers drain the table every turn and never die at 0 loyalty |
+| Secondary win | Jace, Reality Sculptor's 0 ability exiles all but the bottom card of each opponent's library once twenty-five or more loyalty sits among Jaces you control |
+| Land as win condition | Theorist's Sanctum, {2}{U}, {T}: Empower Jace 2 — the land builds the loyalty the mill ultimate needs |
+| Deck score | 90.2 overall (synergy 72.7, sim win rate 55.3, goldfish turn-four consistency 0.641, P(4 lands by turn 4) 0.624) |
+
+# Overview
+
+Empower puts N loyalty counters on a planeswalker you control, and if you control none it first creates a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card". That clause is the deck: every empower spell is also a planeswalker, because the token is a planeswalker.
+
+Sanctum Lurker is the payoff. Three mana for a 3/2 that empowers Jace 1 on entry, keeps your planeswalkers on the battlefield at zero loyalty, and grants each of them a plus-two ability that pings every opponent for one and gains you one life. A zero-loyalty planeswalker cannot use a minus ability, but it can use the plus-two, so nothing on your board dies to its own loyalty.
+
+Jace, Reality Sculptor is the finish. Its plus-one empowers for the number of Islands you control, which includes Theorist's Sanctum because that land's type line is Island. Its zero ability is a hard win: with twenty-five or more loyalty among Jaces you control, each opponent keeps only the bottom card of their library.
+
+Black keeps the deck alive long enough to get there. Overwrite the Multiverse exiles every creature and converts the count into loyalty on a fresh Jace, Garruk grinds creatures and hands, and Extended Absence exiles any creature or planeswalker and drains one, which also grows Ajani Resolute.
+
+# Approach
+
+## Game plan phases
+
+| Phase | What happens |
+|-------|--------------|
+| Turns 1-2 | No one-drop exists in the list, so the first play is turn two: Campus Crier as a 3/1 body, Ajani Resolute, Tomik, or holding up Fatehold Charm. Take the 3/1 against creature decks. |
+| Turns 3-4 | Sanctum Lurker turns the deck on. Every empower spell from here adds a planeswalker token that cannot be killed by loyalty loss and pings for one per turn. The Theorist draws a card on each opponent's draw step. |
+| Turns 5-7 | Stack planeswalkers: Jace, Reality Sculptor plus one, Way of the Mind Sculptor for five counters, then count loyalty toward twenty-five while holding up Countersculpt. |
+| Finish | Either the plus-two ping army drains the opponent over four to six turns, or Reality Sculptor's zero ability empties both libraries. Overwrite the Multiverse resets a losing board into a large Jace. |
+
+## Card roles
+
+| Role | Cards | What it does |
+|------|-------|--------------|
+| The engine | Sanctum Lurker (4) | Empowers Jace 1 on entry, stops your planeswalkers being put into graveyards at zero loyalty, and gives each of them the plus-two drain. Everything else is built to give this card planeswalkers to arm. |
+| Empower sources | Campus Crier (4), Fatehold Charm (4), Countersculpt (3), Way of the Mind Sculptor (3), Overwrite the Multiverse (2), Teyo (2) | Campus Crier empowers 2 from the graveyard for {1}, so it is a body early and a counter engine later. Fatehold Charm draws a card and empowers 2 at instant speed. Countersculpt counters a spell and empowers 1. Way of the Mind Sculptor empowers 5 on entry. Overwrite empowers for every creature it exiles. Teyo adds a loyalty counter at flash speed. |
+| Planeswalker bodies | The Theorist (4), Jace, Reality Sculptor (2), Ajani Resolute (2), Garruk, Veiled Butcher (2) | The Theorist is the card advantage: a card on each opponent's draw step, 1/1 Illusions, and a minus-two bounce. Ajani grows a loyalty counter every time you gain life, which the Lurker ping does on every activation. Garruk is removal, edicts and discard. |
+| Interaction | Extended Absence (2), Countersculpt (3), Fatehold Charm (4) | Extended Absence exiles any creature or planeswalker for four and drains one, which triggers Ajani. Fatehold Charm's second mode returns a spell or creature to hand, answering a combo piece or a resolved threat. |
+| Protection | Tomik, Orzhov Lawmage (2) | No more than one creature can attack each planeswalker you control each combat. Against go-wide decks that buys the two turns the loyalty count needs. |
+
+## Lands as engines
+
+| Land | Count | Role |
+|------|-------|------|
+| Theorist's Sanctum | 3 | The win-condition land. It is an Island, so it feeds Jace, Reality Sculptor's plus-one, and its {2}{U} activation empowers Jace 2 every turn. Enters tapped unless you behold a Jace, which the deck almost always can. |
+| Deserted Beach | 4 | White and blue, untapped from turn three once two other lands are down. Casts Fatehold Charm, Countersculpt and The Theorist on curve. |
+| Shipwreck Marsh | 4 | Blue and black on the same condition. Pays for Sanctum Lurker, Garruk and Overwrite the Multiverse. |
+| Fatehold Annex | 4 | White and blue, untapped if you control a planeswalker — the deck's normal state from turn three. |
+| Theorix Annex | 3 | Blue and black, same planeswalker condition. |
+| Meticulous Commons | 2 | White and black, same condition. Casts Extended Absence and the double-black spells. |
+| Plains / Island / Swamp | 2 / 1 / 1 | Basic support so the Annex cycle has something to sit next to on turn two. |
+
+## Curve and mana
+
+| Mana value | Count | Cards |
+|------------|-------|-------|
+| 2 | 15 | Campus Crier, Tomik, Ajani Resolute, Fatehold Charm, Countersculpt |
+| 3 | 4 | Sanctum Lurker |
+| 4 | 8 | Teyo, The Theorist, Extended Absence |
+| 5 | 7 | Jace, Reality Sculptor, Garruk, Way of the Mind Sculptor |
+| 6 | 2 | Overwrite the Multiverse |
+
+Thirty-six nonlands at an average mana value of 3.36 and no one-drops: the deck trades speed for staying power. It wants four lands on turn four with white and blue, then adds planeswalkers from turn five. Twenty-four lands give roughly twelve white, nineteen blue and ten black sources, which is why double-blue is easy and double-black wants the Marsh or the Swamp first.
+
+# Gameplay strategy
+
+## Early game
+
+The first two turns are about not dying. Campus Crier is the best turn-two play against creature decks, and exiling it from the graveyard for {1} later empowers Jace 2. Against slower decks, Ajani Resolute is better, because every point of life gained afterwards adds a loyalty counter to Ajani.
+
+Do not run out a planeswalker on turn three without Sanctum Lurker in hand or on board. A Jace token at three loyalty with no Lurker dies to one removal spell; the same token with a Lurker out is a permanent one-damage-per-turn engine.
+
+## Mid game
+
+Lurker plus any two planeswalkers is the stable state: two damage to each opponent and two life per turn, plus a card from The Theorist on each opponent's draw step. From there, add one planeswalker per turn and hold up Fatehold Charm or Countersculpt.
+
+The board is not the point; the loyalty count is. Way of the Mind Sculptor adds five on entry, Jace's plus-one adds one per Island (up to four here), and a token empowered twice is already at five or six. Twenty-five arrives faster than opponents expect.
+
+## The combo turn
+
+Jace, Reality Sculptor at high loyalty and one open blue source ends the game: activate the plus-one to empower for the Island count, then the zero ability if the total among Jaces is twenty-five or more. Every opponent keeps only the bottom card of their library. That is one activation, not a mill grind.
+
+If Jace is answered, the alternative is Overwrite the Multiverse on five or more creatures. It exiles everything, including your own Lurker and tokens, and leaves a fresh Jace with that many counters — usually one Island activation from the mill, and always enough to survive a turn of attacks.
+
+## Win condition 2
+
+The ping army is the fair win. With Lurker and three planeswalkers, each activates "[+2]: deals 1 damage to each opponent and you gain 1 life" every turn, so opponents take three each per cycle while you gain three. Ajani grows from every one of those life gains, which makes it the largest permanent on the board by turn six.
+
+Both plans share cards: the empower spells that build the ping army also build the loyalty for the mill. There is no line where the deck has to choose.
+
+## Mulligan guide
+
+Keep hands with three or four lands including a blue and a white source, plus either Sanctum Lurker or a way to draw into one. Interaction-heavy hands are fine if the lands are there, because the answers are cheaper than the threats.
+
+Mulligan hands with fewer than two lands, hands with no two-drop and no Lurker, and hands that cannot cast their black spells. The deck cannot function on two mana.
+
+## Key interactions and edge cases
+
+- A planeswalker at zero loyalty is not put into a graveyard while Sanctum Lurker is out, but it still cannot use a minus ability. It can use the granted plus-two, which is how a zeroed planeswalker comes back.
+- The granted ability is on your planeswalkers, not on the Lurker. If the Lurker leaves, every zero-loyalty planeswalker dies on the next state check.
+- Empower creates a Jace token only if you control no planeswalker at all. With one out, the counters go there, so the deck can grow a single Jace toward twenty-five instead of spreading.
+- Jace, Reality Sculptor's zero ability counts loyalty among Jaces you control, not just itself. Two Jaces plus Way of the Mind Sculptor is the fastest route to twenty-five.
+- Countersculpt's additional cost is behold a Jace or pay {1}. Revealing a Jace card from hand satisfies it, so it is a functional {1}{U}{U} counterspell on an empty board.
+- Overwrite the Multiverse exiles your own creatures too, including Sanctum Lurker. Cast it when the wipe matters more than the engine.
+- Tomik's restriction applies to each planeswalker individually, so a go-wide deck must spread one attacker per planeswalker per combat.
+
+## Matchups
+
+| Opponent | Plan |
+|----------|------|
+| Fast aggro | Campus Crier and Tomik block early, Tomik limits attacks on planeswalkers, Extended Absence exiles the biggest threat. Win by reaching turn five at ten or more life, then the ping army takes over. |
+| Midrange | The Theorist out-draws them; Garruk's edict and minus-three discard strip their answers. Save Countersculpt for the sweeper, not for a creature. |
+| Control | Resolve Lurker and a planeswalker in the same turn cycle where possible; the Lurker is what makes the army unkillable. Countersculpt on their sweeper is usually the whole game. |
+| Combo | Three counterspells plus Fatehold Charm's bounce. The clock is slow, so hold up Countersculpt from turn two and win with the ping army while their combo sits in hand. |
+
+# Iterations
+
+| Round | Change | Synergy | Sim win rate | Goldfish T4 | P(4 lands T4) |
+|-------|--------|---------|--------------|-------------|----------------|
+| v1 | Initial list: 2 Your Fate Ends Here in the removal slot | 72.6 | 55.0 | 0.634 | 0.648 |
+| v2 | -2 Your Fate Ends Here, +2 Extended Absence (free exile answers any creature or planeswalker and the one-point drain grows Ajani) | 72.7 | 55.3 | 0.641 | 0.624 |
+
+All gates passed on v1; v2 was taken because it drops a locked card from the overlap count and adds a life-gain trigger the deck uses.
+
+# Deck list (Arena import)
+
+```
+Spark Squatters
+Deck
+4 Campus Crier
+4 Sanctum Lurker
+2 Tomik, Orzhov Lawmage
+2 Teyo, Diamondblade Mage
+4 The Theorist, Jace Beleren
+2 Jace, Reality Sculptor
+2 Ajani Resolute
+2 Garruk, Veiled Butcher
+4 Fatehold Charm
+3 Countersculpt
+3 Way of the Mind Sculptor
+2 Overwrite the Multiverse
+2 Extended Absence
+4 Deserted Beach
+4 Shipwreck Marsh
+4 Fatehold Annex
+3 Theorix Annex
+2 Meticulous Commons
+3 Theorist's Sanctum
+2 Plains
+1 Island
+1 Swamp
+```
