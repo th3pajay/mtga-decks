@@ -5,3 +5,4 @@ title: "Today's Decks"
 Deck guides published **2026-12-13**:
 
 - **[Grave Verdict](decks/2026-12-13-grave-verdict.html)** — Dimir (Blue-Black) — Solved x Fathomless descent  `combo` `solved` `fathomless-descent`
+- **[Fivefold Riddle](decks/2026-12-13-fivefold-riddle.html)** — Grixis (blue-black-red) — Sphinx's Approach chain into free fliers  `reality-fracture` `sphinx`

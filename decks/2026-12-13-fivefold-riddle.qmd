@@ -1,0 +1,134 @@
+---
+title: "Fivefold Riddle"
+subtitle: "Grixis (blue-black-red) — Sphinx's Approach chain into free fliers"
+date: "2026-12-13"
+categories: ["reality-fracture", "sphinx"]
+---
+
+
+## At a glance
+
+| | |
+|---|---|
+| Format | Standard (Reality Fracture, set code fra) |
+| Colors | Blue, black, red |
+| Archetype | Combo, spell-chain into free Sphinx bodies |
+| Size | 60 cards, 24 lands |
+| Primary win | Five copies of Sphinx's Approach put an Elder Sphinx onto the battlefield for free; the fliers finish |
+| Secondary win | Saheeli and Lyra turn every spell into a Thopter or Angel token, and Ingris makes each attacker burn |
+| Land as win condition | Hall of Echoes copies the biggest flier on the board for {5}, and the legend rule is switched off for the turn |
+
+## Overview
+
+Sphinx's Approach is the card the deck is built around. For {1}{U}{U} it draws two cards, and it carries the line: a deck can have any number of cards named Sphinx's Approach. The second sentence is the engine. When the spell resolves you may exile it together with four cards named Sphinx's Approach from your graveyard, and if you do, you search your library for a Sphinx creature card and put it onto the battlefield.
+
+That makes the card a five-card combo that plays itself. The first four copies are pure card advantage, two cards each for three mana at instant speed, and they stock the graveyard. The fifth copy is a free creature: four copies are already in the graveyard, the resolving spell exiles itself, and a Sphinx arrives without being cast, so the opponent has to counter the Approach itself to stop it.
+
+The Sphinxes are chosen for what they do after they land. Uldaros Theorix is a 5/5 flier that, when cast, exiles one card of each card type from the graveyard, copies them and lets you cast six mana value of those copies for free: usually an Approach for two cards plus a creature as a token body. Sphinx of False Conclusions is a four-mana 4/2 with flash that draws and discards on attack and leaves a token copy behind when it dies. Ingris Stingerquill makes every attacker deal a point to each opponent.
+
+## Approach
+
+### Game plan
+
+1. Turns one and two: Cryotheory Adept and Grim Repriser. Both are prowess bodies that get bigger off every Approach, every Charm and every removal spell, and Grim Repriser comes back from the graveyard once an opponent has taken noncombat damage.
+2. Turns three and four: cast Approach whenever you have the mana and nothing better to do with it. Each copy is two cards deeper and one step closer to the free Sphinx. Saheeli and Lyra are the alternative three-drops when the hand has no Approach.
+3. Turn five and later: the fifth Approach is the turn the deck turns the corner. Tutor Uldaros Theorix when the graveyard has a spread of card types; tutor Ingris Stingerquill when the board is already wide and the ping is lethal.
+4. Close with fliers. Ingris adds a point of damage per attacker before blocks, Sphinx of False Conclusions and Uldaros outclass most blockers in the air, and Hall of Echoes adds a second copy of the best one.
+
+### Card roles
+
+| Card | Cost | Role |
+|---|---|---|
+| Sphinx's Approach | 1 U U | Draw engine and win condition; five copies tutor a Sphinx onto the battlefield |
+| Cryotheory Adept | 1 U | Two-mana prowess body; exiles itself from the graveyard to tap and stun a blocker |
+| Grim Repriser | B R | Two-mana prowess body that returns from the graveyard for {B}{R} once an opponent has taken noncombat damage |
+| Stingerquill Charm | B R | Three damage, a first-strike deathtouch trick, or a hasty 2/2 Cadet; pumps both prowess bodies |
+| Theorix Charm | U B | Counters a noncreature spell, shrinks a blocker, or mills three and draws |
+| Last Gasp | 1 B | Kills a two-drop or a token before blocks |
+| Wrath of the Bloodmane | 2 R | Four damage to a creature or planeswalker; costs one less with Ingris or Uldaros on the board |
+| Ingris Stingerquill | B R R | 1/4 flier; every attacker deals one damage to each opponent; {4} makes a hasty Cadet |
+| Saheeli, Jewel of Avishkar | 2 U R | Every noncreature spell makes a 1/1 flying Thopter; Thopters have haste |
+| Lyra, Tolarian Archangel | 1 U U | 3/3 flier; each end step where you drew three or more cards, make a 3/3 flying Angel |
+| Sphinx of False Conclusions | 2 U U | Flash 4/2 flier; loots on attack and leaves a token copy when it dies |
+| Uldaros Theorix | 3 U B B | 5/5 flier that free-casts up to six mana value of copied graveyard cards |
+| Hall of Echoes | Land | {5} turns the land into a copy of your best creature; the legend rule does not apply |
+
+### Lands as engines
+
+| Land | Count | What it does here |
+|---|---|---|
+| Shipwreck Marsh | 4 | Blue-black dual that enters untapped from turn three |
+| Haunted Ridge | 4 | Black-red dual that enters untapped from turn three |
+| Hall of Echoes | 2 | Colourless source that becomes a copy of Ingris, Uldaros or Lyra for {5} |
+| Island | 7 | Primary blue source; Approach needs two blue by turn three |
+| Swamp | 4 | Black for the Charms, Last Gasp and the Ingris cost |
+| Mountain | 3 | Red for Ingris, the Charms and Wrath of the Bloodmane |
+
+### Curve and mana
+
+Fourteen cards cost two, seventeen cost three, three cost four and two cost five. The deck wants three mana on turn three and does not need more than five, so 24 lands is deliberate: eleven blue sources, twelve black sources and seven red sources. Shipwreck Marsh and Haunted Ridge come in untapped from turn three, Hall of Echoes is a plain colourless land, and there are no other tapped lands. Blue is the colour that matters; hold Island-heavy hands and treat Mountain as a splash that only matters once Ingris or a Charm is in hand.
+
+## Gameplay strategy
+
+### Early game
+
+Lead with the cheapest prowess body. Cryotheory Adept on turn two is the default because it blocks a 2/2 and turns every later spell into damage. Grim Repriser is the better turn-two play against removal, since it comes back for {B}{R} once Ingris has pinged or a Charm has burned. Hold Approach for the opponent's end step when you have three mana and nothing to attack with; the two cards are worth more than the tempo.
+
+### Mid game
+
+The deck's mid game is a card-advantage race. Approach draws two and Saheeli turns each one into a Thopter, so the board grows while the hand refills. Lyra's trigger asks for three cards in a turn: two Approaches in one turn is four cards, and Approach plus Theorix Charm is three. Once Lyra is down, every end step is a 3/3 flier.
+
+### The combo turn
+
+The chain resolves in one turn and needs no prior setup beyond the graveyard. Cast Approach, resolve, draw two, then hold priority for the next one if you can pay, or wait for the opponent's end step. The fifth copy is the one that matters: four Approaches in the graveyard plus the resolving spell is five, so the tutor fires and a Sphinx arrives. Uldaros Theorix is the pick when the graveyard has an instant, a creature and a sorcery; the free copies are one card of each type, and six mana value usually covers an Approach plus a two-drop, which is two cards and a body. Note that the copies cease to exist when they leave the stack, so only the real cards stock the graveyard for the next chain.
+
+### Win condition 2
+
+The token plan does not need the chain. Saheeli makes a flying Thopter off every noncreature spell, Lyra makes a 3/3 Angel every end step where you drew three, and Ingris makes each attacker deal a point to each opponent on top of its combat damage. Hall of Echoes copies Ingris for {5}, so both ping triggers apply to every attacker that turn.
+
+### Mulligan guide
+
+Keep hands with two or three lands, one two-drop and at least one Approach. Keep a hand with no Approach only if it has Saheeli or Lyra plus two cheap spells, because the prowess bodies need fuel. Ship one-land hands and hands with both Uldaros and no blue source. Mountain is close to a blank in an opening hand that has no red spell.
+
+### Key interactions and edge cases
+
+- The chain counts the resolving spell: four copies in the graveyard is enough, so the fifth is the payoff. Exiling is optional, and sometimes you decline to keep cards in the graveyard for Uldaros Theorix.
+- Uldaros Theorix's trigger is "if you cast him". A copy made by Hall of Echoes or a token copy does not trigger it.
+- Hall of Echoes turns the land into a creature that can attack, and the legend rule is switched off for the turn, so a second Ingris or Uldaros stays. It goes back to being a land at end of turn.
+- Grim Repriser's return needs an opponent to have taken noncombat damage this turn; Ingris's attack trigger and the Charms provide it, combat damage does not count.
+- Saheeli triggers on every noncreature spell you cast, whatever the spell does, so a Charm that makes a Cadet is still a Thopter plus a Cadet.
+- Wrath of the Bloodmane costs {1} less when you control a legendary creature, which is Ingris, Uldaros, Saheeli or Lyra. It is a one-mana removal spell in the mid game.
+
+### Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Trade the prowess bodies for their one-drops, use Last Gasp and Stingerquill Charm before blocks, and race only with Lyra plus two Approaches |
+| Control | Deploy one threat at a time, hold Approach for their end step so counterspells are spent on the chain rather than the creatures, and win with Hall of Echoes copies that dodge sorcery-speed sweepers |
+| Midrange | The fliers matter more than the ground; Sphinx of False Conclusions trades and leaves a copy behind, Uldaros outclasses anything at five mana |
+| Other combo | Wrath of the Bloodmane and Theorix Charm are the interaction; the deck's clock is turn five or six, so disrupt first |
+
+## Deck list (Arena import)
+
+```
+Fivefold Riddle
+Deck
+8 Sphinx's Approach
+4 Cryotheory Adept
+4 Grim Repriser
+3 Ingris Stingerquill
+3 Sphinx of False Conclusions
+2 Uldaros Theorix
+2 Saheeli, Jewel of Avishkar
+2 Lyra, Tolarian Archangel
+2 Stingerquill Charm
+2 Theorix Charm
+2 Wrath of the Bloodmane
+2 Last Gasp
+4 Shipwreck Marsh
+4 Haunted Ridge
+2 Hall of Echoes
+7 Island
+4 Swamp
+3 Mountain
+```
