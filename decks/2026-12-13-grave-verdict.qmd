@@ -1,0 +1,156 @@
+---
+title: "Grave Verdict"
+subtitle: "Dimir (Blue-Black) — Solved x Fathomless descent"
+date: "2026-12-13"
+categories: ["combo", "solved", "fathomless-descent"]
+---
+
+
+# At a glance
+
+| | |
+|---|---|
+| Format | Standard (60 cards) |
+| Colors | Blue and Black (Dimir) |
+| Archetype | Graveyard aggro-tempo |
+| Engine | Cases that solve into the graveyard feeding Fathomless descent |
+| Primary win | Souls of the Lost, often 8/9 or larger, made unblockable by Rogue's Passage |
+| Secondary win | Solved Case of the Filched Falcon flier, 4/4 Gorgon from Case of the Gorgon's Kiss, and Wicked Visitor drain |
+| Lands as win cons | Rogue's Passage, Restless Reef |
+| Average mana value | 1.92 (23 lands) |
+
+# Overview
+
+Every card in this deck is aimed at one number: the count of permanent cards in your graveyard. That number is what Fathomless descent reads. Souls of the Lost is a two-mana creature whose power equals it. Chupacabra Echo and Terror Tide shrink or wipe the opposing board by it. Song of Stupefaction turns a blocker into a shrivelled 0-power body by it.
+
+The trick is how the graveyard gets filled. "Solved" is the second half of the engine. A Case is an enchantment, so it is a permanent, and each Case here either sacrifices itself or becomes a creature:
+
+- Case of the Gorgon's Kiss turns into a 4/4 Gorgon with deathtouch and lifelink once three creature cards hit graveyards in a turn. When it later dies, it is another permanent in the yard for every descent card.
+- Case of the Stashed Skeleton makes a 2/1 suspected Skeleton, then lets you tutor any card once that token is gone.
+- Case of the Filched Falcon makes a Clue, then converts any noncreature artifact into a 4/4 flying Bird.
+
+So the cases are not a side theme. They are permanent cards that pay you twice: once for solving them, and again when they land in the graveyard and inflate every descent payoffs. Mill creatures (Dark Matter Manipulator, Deathcap Marionette, Screaming Phantom) and Song of Stupefaction do the loading, and Souls of the Lost asks for a discard or a sacrifice as an additional cost, which is another permanent in the yard.
+
+# Approach
+
+## Game plan by phase
+
+**Turns 1-2, load the yard.** Play a one-mana miller first: Dark Matter Manipulator mills three, Faerie Dreamthief surveils one and flies, Case of the Gorgon's Kiss holds the ground as a one-mana removal spell that upgrades later. Song of Stupefaction on an opposing attacker both mills two and neuters that creature.
+
+**Turns 3-4, build the board and solve.** Case of the Stashed Skeleton demands an attacker every turn (the Skeleton is suspected, so it must attack), which conveniently puts a body in the yard when it dies. Screaming Phantom attacks for two in the air and mills one per swing. Nashi connects, mills, and returns Cases from the bin to your hand.
+
+**Turns 5 and later, convert.** Souls of the Lost is usually a 7/8 or 9/10 by now. Clear the last blocker with Chupacabra Echo or Terror Tide, then activate Rogue's Passage and attack for the game.
+
+## Card roles
+
+| Role | Cards | Count |
+|---|---|---|
+| One-mana mill engines | Dark Matter Manipulator (4), Faerie Dreamthief (3) | 7 |
+| Two-mana yard fillers | Deathcap Marionette (2), Song of Stupefaction (3) | 5 |
+| Air force | Screaming Phantom (4) | 4 |
+| Cases (engine and payoffs) | Case of the Gorgon's Kiss (4), Case of the Stashed Skeleton (3), Case of the Filched Falcon (3) | 10 |
+| Descent payoffs | Souls of the Lost (4), Chupacabra Echo (1), Terror Tide (1) | 6 |
+| Drain and reach | Wicked Visitor (2) | 2 |
+| Card selection | Nashi, Searcher in the Dark (2), Deduce (1) | 3 |
+
+## Lands as engines
+
+| Land | What it does here |
+|---|---|
+| Rogue's Passage | Turns the huge Souls of the Lost into an unblockable lethal attacker; also clears the way for a solved Gorgon |
+| Restless Reef | A 4/4 deathtouch attacker for {2}{U}{B} that mills four on every attack, which is the largest single yard-fill in the deck |
+| Undercity Sewers | Enters tapped, surveils one, fixes both colors |
+| Watery Grave | Untapped blue and black for two life |
+| Swamp (7), Island (5) | Basics; blue is only needed for Song, Deduce, Falcon and the Reef activation |
+
+## Curve and mana
+
+| Mana value | Count | Cards |
+|---|---|---|
+| 1 | 11 | Dark Matter Manipulator, Faerie Dreamthief, Case of the Gorgon's Kiss |
+| 2 | 20 | Souls of the Lost, Deathcap Marionette, Nashi, Song of Stupefaction, Case of the Stashed Skeleton, Case of the Filched Falcon, Wicked Visitor, Deduce |
+| 3 | 4 | Screaming Phantom |
+| 4 | 2 | Chupacabra Echo, Terror Tide |
+
+Twenty-three lands with eight dual lands. The deck wants four lands by turn four to cast two spells a turn, and the low curve means surplus lands are rarely dead because Restless Reef and Rogue's Passage both use mana.
+
+# Gameplay strategy
+
+## Early game
+
+Lead on a miller, not on a Case, unless the Case is Case of the Gorgon's Kiss against a turn-one threat. Dark Matter Manipulator at one mana mills three and is a 1/2, so it blocks a 1/1 and grows by +2/+0 every seven cards in the yard. By turn five it is usually a 3/2 for one mana.
+
+Do not crack Clue tokens casually. Case of the Filched Falcon only solves with three artifacts in play, so hold Clues, and the Clue Equipment if you have one, until the Case is on the board.
+
+## Mid game and the combo turn
+
+The turn you want is: a Case solves at your end step (they solve at the beginning of your end step if still unsolved), the solved trigger cashes in, and every sacrificed Case pushes the descent count up. That means the sequence pay attention to is:
+
+1. Three creature cards hit graveyards in one turn. That solves Case of the Gorgon's Kiss, which becomes a 4/4 with deathtouch and lifelink.
+2. Casting Souls of the Lost discards or sacrifices a permanent. Do it after the Case is in the yard, not before.
+3. Terror Tide or Chupacabra Echo then kills on arrival, because the descent count grew mid-turn.
+
+## Win condition two
+
+Case of the Filched Falcon is the second clock. Investigate with Deduce, hold the Clue, get to three artifacts, let the Case solve, then pay {2}{U} and sacrifice it to put four +1/+1 counters on a Clue. That Clue becomes a 0/0 Bird with flying and four counters: a 4/4 flier for two Clues plus two mana. Wicked Visitor drains one per Case that leaves the battlefield, which closes games where the ground is stalled.
+
+## Mulligan guide
+
+Keep two or three lands, one one-mana miller, and one Case. Ship hands with zero permanents that can reach the graveyard by turn three, and ship hands holding only four-drops. Song of Stupefaction without a target is not a keepable two-drop on its own.
+
+## Key interactions and edge cases
+
+- Case of the Stashed Skeleton's token is suspected, so it cannot block and must attack. That is fine: when it dies you control no suspected Skeletons, the Case solves, and the Case then tutors any card for {1}{B}.
+- Nashi, Searcher in the Dark returns enchantment cards from the milled pile to your hand. Every Case is an enchantment, so a Nashi hit often rebuys a solved Case's value rather than a land.
+- Terror Tide is symmetrical. Cast it only when the descent count is higher than your own board's toughness, which is easy because your creatures are either large (Souls), evasive (Phantom, Faerie) or expendable.
+- Song of Stupefaction gives -X/-0, not -X/-X, so it removes power rather than creatures. Use it to blank a blocker for a lethal swing, not as removal.
+- Restless Reef enters tapped. If you need to hold up Rogue's Passage mana, plan the Reef a turn ahead.
+
+## Matchups
+
+**Against aggro.** Case of the Gorgon's Kiss, Deathcap Marionette's deathtouch, and Terror Tide are the whole plan. Trading early is good, because every trade is a permanent in the yard and Souls of the Lost gets bigger for it.
+
+**Against control.** Wicked Visitor plus a steady stream of Cases that sacrifice themselves drains through counterspells. Hold Souls of the Lost until you can protect it, then finish with Rogue's Passage, which a counterspell cannot answer.
+
+**Against ramp and landfall.** Your clock is the air: Screaming Phantom and Faerie Dreamthief attack over ground stalls, and Nashi refills. Chupacabra Echo answers their biggest blocker on arrival.
+
+# Iterations
+
+Each row is a variant that was run through the viability battery; the change column lists the difference from v1.
+
+| Variant | Change from v1 | T4 consistency | Synergy | Sim win rate |
+|---|---|---|---|---|
+| v1 | four two-mana Case payoffs, two Terror Tide, two Deduce, Candlestick, Mephitic Draught, Resentful Revelation | 0.661 | 70.2 | 50.3 (fail) |
+| v2 | -2 Terror Tide, -1 Resentful Revelation, -1 Mephitic Draught, +2 Curious Cadaver, +2 Theorix Charm | 0.648 | 69.7 | 48.7 (fail) |
+| v3 | -2 Chupacabra Echo, -2 Terror Tide, -1 Candlestick, -1 Mephitic Draught, +4 Screaming Phantom, +2 Leering Onlooker | 0.633 | 69.4 | 55.0 (synergy fail) |
+| v4 | -1 Chupacabra Echo, -1 Terror Tide, -1 Deduce, -1 Candlestick, -1 Mephitic Draught, -1 Resentful Revelation, +3 Screaming Phantom, +1 Venomized Cat, +1 Case of the Stashed Skeleton, +1 Song of Stupefaction | 0.639 | 70.5 | 48.0 (fail) |
+| v5 | -1 Chupacabra Echo, -1 Terror Tide, -1 Deduce, -1 Candlestick, -1 Mephitic Draught, -1 Resentful Revelation, +4 Screaming Phantom, +1 Case of the Stashed Skeleton, +1 Song of Stupefaction | 0.640 | 70.2 | 52.3 (pass) |
+
+The lesson from the sweep: Leering Onlooker and Venomized Cat bought speed but thinned the theme, and the synergy gate rejected them. Screaming Phantom did the same job (evasion plus mill) while staying inside the mechanic, and the third Case of the Stashed Skeleton and third Song of Stupefaction carried the synergy score back over the line without giving up the faster clock.
+
+# Deck list (Arena import)
+
+```
+Grave Verdict
+Deck
+4 Dark Matter Manipulator
+3 Faerie Dreamthief
+4 Souls of the Lost
+2 Deathcap Marionette
+2 Nashi, Searcher in the Dark
+4 Screaming Phantom
+4 Case of the Gorgon's Kiss
+3 Case of the Stashed Skeleton
+3 Case of the Filched Falcon
+3 Song of Stupefaction
+2 Wicked Visitor
+1 Deduce
+1 Chupacabra Echo
+1 Terror Tide
+4 Watery Grave
+4 Undercity Sewers
+2 Restless Reef
+1 Rogue's Passage
+7 Swamp
+5 Island
+```
