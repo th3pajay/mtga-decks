@@ -1,0 +1,161 @@
+---
+title: "Redline Requiem"
+subtitle: "Black, red, white, green — Start your engines! into graveyard recursion"
+date: "2026-12-14"
+categories: ["combo", "Start your engines!", "Graveyard"]
+---
+
+
+## At a glance
+
+| | |
+|---|---|
+| Format | Standard |
+| Colors | Black, Red, White, Green (four colors) |
+| Archetype | Speed aggro-midrange with a graveyard recursion engine |
+| Size | 60 cards, 24 lands |
+| Primary win | Combat damage: recursive attackers that come back every turn, amplified by Far Fortune, End Boss and Burnout Bashtronaut's max-speed double strike |
+| Secondary win | Drain: Embalmed Ascendant plus Cauldron of Essence turn every creature death into opponent life loss |
+| Land as win condition | Restless Cottage attacks as a 4/4 and exiles a graveyard card on the swing; Restless Fortress drains 2 on every attack; Rogue's Passage makes the lethal attacker unblockable |
+
+## Overview
+
+Start your engines! gives you speed 1 the first time a permanent with the ability is on the battlefield under your control. Speed goes up by one on each of your turns in which an opponent loses life, and it caps at 4. Every card in this deck with the ability has a "Max speed —" rider that only turns on at 4, so the whole deck is built around landing one speed permanent early and then making the opponent lose life every single turn until the riders switch on.
+
+The graveyard half of the deck exists to make that life loss free and repeatable. Bloodghast returns from the graveyard on every land drop. Reassembling Skeleton returns for {1}{B}. Zahur, Glory's Past turns those bodies into surveil, and Cauldron of Essence turns them into reanimation or into a one-point drain for each death. Because the drain from Embalmed Ascendant and Cauldron of Essence is opponent life loss, it also increments speed on your turn: the engine accelerates itself.
+
+Self-mill pays for the recursion. Diresight surveils two and draws two for {2}{B}, Cache Grab mills four for {1}{G}, and Squirming Emergence puts the best nonland permanent in the graveyard back onto the battlefield for {1}{B}{G} once four or more permanent cards are there. The three Surveyors (Mutant, Goblin, Loxodon) are the payoff for milling them: at max speed, {3} plus exiling the card from the graveyard draws a card.
+
+## Approach
+
+### Game plan
+
+1. Turns one and two: land a speed permanent. Burnout Bashtronaut on one, Gastal Thrillseeker or Bloodghast on two. Gastal Thrillseeker's enters trigger is one damage to an opponent, which is one speed increment without attacking.
+2. Turns three and four: attack every turn and add a second body. Embalmed Ascendant brings a 2/2 Zombie with it, so the board is never short of attackers or sacrifice fodder, and Zahur converts extra bodies into surveil.
+3. Turns four and five: speed hits 4 and the riders turn on. Far Fortune, End Boss amplifies every point of damage by one, Hazoret, Godseeker can finally attack as a 5/3 indestructible, and the Surveyors start drawing cards out of the graveyard.
+4. Late: grind with Cauldron of Essence and Squirming Emergence. The deck does not need to win fast once the drain engine is online; each of your turns costs the opponent life whether or not you attack.
+
+### Card roles
+
+| Card | Cost | Role |
+|---|---|---|
+| Burnout Bashtronaut | R | One-mana speed starter; menace; at max speed it has double strike, which Far Fortune turns into four damage |
+| Bloodghast | B B | Free recurring attacker on every land drop; the primary sacrifice fodder |
+| Reassembling Skeleton | 1 B | Returns from the graveyard for {1}{B} tapped, so the death triggers keep firing |
+| Gastal Thrillseeker | B R | Two-mana 2/3 that pings an opponent on entry; at max speed it has deathtouch and haste |
+| Embalmed Ascendant | 1 W B | Two bodies on entry; at max speed every creature death drains each opponent for 1 |
+| Zahur, Glory's Past | W B | Sacrifice outlet that surveils, filling the graveyard; at max speed nontoken deaths make 2/2 Zombies |
+| Hazoret, Godseeker | 1 R | Indestructible 5/3 that needs max speed to attack; also grants unblockable to power 2 or less creatures |
+| Far Fortune, End Boss | 2 B R | Attacks for 1 to each opponent regardless of blocks; at max speed all your damage is amplified by one |
+| Mutant Surveyor | 2 B | 2/3 body that becomes a card draw engine from the graveyard at max speed |
+| Goblin Surveyor | 2 R | 3/2 trample; the red copy of the graveyard draw rider |
+| Loxodon Surveyor | 2 G | 3/3; the green copy of the graveyard draw rider and the deck's only green body |
+| Diresight | 2 B | Surveil two, draw two, lose two life: the main graveyard filler |
+| Cache Grab | 1 G | Mills four and returns a permanent card from among them to hand |
+| Cauldron of Essence | 1 B G | Drain on every death plus a reanimation activation that sacrifices a body |
+| Squirming Emergence | 1 B G | Reanimation for any nonland permanent with mana value at or below the permanent count in the graveyard |
+| Outpace Oblivion | 2 R | Speed starter and five-damage removal in one card |
+
+### Lands as engines
+
+| Land | Count | What it does here |
+|---|---|---|
+| Blood Crypt | 4 | Black-red dual, untapped for 2 life; pays for Bloodghast and Far Fortune |
+| Godless Shrine | 4 | White-black dual; the Embalmed Ascendant and Zahur mana |
+| Overgrown Tomb | 3 | Black-green dual; Cauldron of Essence and Squirming Emergence |
+| Stomping Ground | 2 | Red-green dual for the R G and B R G costs |
+| Sacred Foundry | 1 | Red-white dual for sideboard-style white-red draws |
+| Temple Garden | 1 | Green-white dual, mostly to cast Embalmed Ascendant off a green opener |
+| Restless Cottage | 2 | Attacks as a 4/4 for {2}{B}{G} and creates a Food plus exiles a graveyard card on attack |
+| Restless Fortress | 1 | Attacks as a 1/4 for {2}{W}{B}; defending player loses 2 life, which is also a speed increment |
+| Rogue's Passage | 1 | {4}, {T}: target creature can't be blocked. The last four damage of the game |
+| Swamp, Forest, Plains | 5 | Basic sources for the four-color split |
+
+### Curve and mana
+
+| Mana value | Cards | Count |
+|---|---|---|
+| 1 | Burnout Bashtronaut, Reassembling Skeleton, Cauldron of Essence, Cache Grab | 11 |
+| 2 | Bloodghast, Embalmed Ascendant, Zahur, Gastal Thrillseeker, Hazoret, Far Fortune, Diresight, Squirming Emergence, Outpace Oblivion | 22 |
+| 3 | Mutant Surveyor, Goblin Surveyor, Loxodon Surveyor | 3 |
+| 4 | (none) | 0 |
+
+Twenty-four lands, fifteen of them duals. Black is the primary color and the only one the deck needs in double, white and green are single-splash costs, and the dual suite is built so that any two-color opener can cast the two-mana plays. Nothing in the deck costs more than three mana, which is what keeps the speed clock on schedule.
+
+## Gameplay strategy
+
+### Early game
+
+The opening is about the first speed permanent, not about curving out. Burnout Bashtronaut is the best one-drop because menace makes it awkward to block and its max-speed double strike is the deck's biggest single damage source once Far Fortune is out. Bloodghast on two is better than Reassembling Skeleton when you have a land to play, because the landfall return is free. Hold Diresight until you have something worth milling: it is a two-for-one on cards, but its real job is loading the graveyard for Squirming Emergence and the Surveyors.
+
+### Mid game
+
+Once speed is at 3, every attack matters for the last increment. Far Fortune, End Boss is the cleanest way to get it: attacking deals one damage to each opponent whether or not anything connects, so the turn it attacks speed reaches 4 even through a wall of blockers. Embalmed Ascendant does the same job on defense, since its drain trigger is opponent life loss on your turn. From that point the max-speed riders are on: Zahur makes a tapped 2/2 Zombie on each nontoken death, the Surveyors trade themselves for cards, and Burnout Bashtronaut hits for two per swing before any amplification.
+
+### The combo turn
+
+The sequence that closes games: attack with everything, let Far Fortune's attack trigger resolve for one to each opponent (speed becomes 4 if it was 3), then move to the second main phase and activate Cauldron of Essence, sacrificing a Reassembling Skeleton or a Bloodghast. Embalmed Ascendant drains each opponent for 1, Cauldron of Essence drains each opponent for 1, and the sacrificed creature comes back for {1}{B} or on the next land drop. Every one of those triggers is opponent life loss, and with Far Fortune at max speed each point becomes two.
+
+### Win condition 2
+
+Without combat, the deck drains. Embalmed Ascendant plus Cauldron of Essence is two separate "creature died" triggers, so a single sacrifice costs the opponent 2 life and gains you 2. Restless Fortress adds 2 more on every attack and gains you 2. Zahur and Embalmed Ascendant both generate their own bodies, so the sacrifice fodder never runs out, and Squirming Emergence returns whichever piece was killed. Against a stalled board this is a two- or three-turn clock that does not care about blockers.
+
+### Mulligan guide
+
+Keep any hand with one speed permanent, three lands and a two-mana play. Keep hands with Burnout Bashtronaut plus Bloodghast even on two lands if one of them is a black dual. Ship hands with no Start your engines! card at all: without a speed permanent the max-speed riders are dead cards and the recursive bodies are just small attackers. One-land hands are only acceptable with a one-drop and a Diresight to find the second land.
+
+### Key interactions and edge cases
+
+- Speed never stacks. Two Start your engines! permanents do not give speed 2; the first one sets speed to 1 and only opponent life loss raises it, once per turn.
+- Embalmed Ascendant's max-speed trigger requires max speed when the creature dies, not when the trigger resolves, so the drain is lost if speed is not yet 4.
+- Hazoret, Godseeker cannot attack or block until speed is 4. Do not count it as a blocker on turn three.
+- Zahur's sacrifice ability is once each turn and costs no mana, which makes it the cheapest way to fire a death trigger on your own turn.
+- Cauldron of Essence's reanimation taps the artifact and can only be activated as a sorcery, so it is a main-phase play.
+- Squirming Emergence counts permanent cards, not just creatures: lands, the Cauldron and the enchantments all count toward the mana value limit.
+- Restless Cottage's attack trigger can exile a card from either graveyard. Do not exile a creature card the opponent can reanimate, and do not exile your own Squirming Emergence target.
+- Cache Grab can return the card you need from among the four milled cards, so mill into it when the graveyard is thin.
+- Rogue's Passage costs four mana to activate; hold it for the turn you have Far Fortune plus a double-striking Bashtronaut rather than spending it early.
+
+### Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Trade early with Burnout Bashtronaut and Gastal Thrillseeker, then stabilize on Embalmed Ascendant Zombies and Cauldron drain. Restless Fortress attacking is often the race-winner |
+| Control | Do not overextend into sweepers. Zahur converts one body into surveil each turn and Bloodghast comes back for free after a wipe; hold Squirming Emergence to rebuild in one card |
+| Midrange | Go under them with speed. Far Fortune's amplification plus Bashtronaut double strike races anything that costs four or more |
+| Other combo | Outpace Oblivion's five damage and Hazoret's unblockable grant are the interaction. The deck's clock is turn five, so race rather than answer |
+
+## Deck list (Arena import)
+
+```
+Redline Requiem
+Deck
+4 Burnout Bashtronaut
+4 Bloodghast
+3 Reassembling Skeleton
+4 Embalmed Ascendant
+2 Zahur, Glory's Past
+2 Gastal Thrillseeker
+2 Hazoret, Godseeker
+2 Far Fortune, End Boss
+1 Mutant Surveyor
+1 Goblin Surveyor
+1 Loxodon Surveyor
+3 Diresight
+2 Cache Grab
+2 Cauldron of Essence
+2 Squirming Emergence
+1 Outpace Oblivion
+4 Blood Crypt
+4 Godless Shrine
+3 Overgrown Tomb
+2 Stomping Ground
+1 Sacred Foundry
+1 Temple Garden
+2 Restless Cottage
+1 Restless Fortress
+1 Rogue's Passage
+3 Swamp
+1 Forest
+1 Plains
+```

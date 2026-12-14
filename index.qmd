@@ -2,7 +2,6 @@
 title: "Today's Decks"
 ---
 
-Deck guides published **2026-12-13**:
+Deck guides published **2026-12-14**:
 
-- **[Grave Verdict](decks/2026-12-13-grave-verdict.html)** — Dimir (Blue-Black) — Solved x Fathomless descent  `combo` `solved` `fathomless-descent`
-- **[Fivefold Riddle](decks/2026-12-13-fivefold-riddle.html)** — Grixis (blue-black-red) — Sphinx's Approach chain into free fliers  `reality-fracture` `sphinx`
+- **[Redline Requiem](decks/2026-12-14-redline-requiem.html)** — Black, red, white, green — Start your engines! into graveyard recursion  `combo` `Start your engines!` `Graveyard`
