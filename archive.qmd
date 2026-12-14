@@ -2,13 +2,14 @@
 title: "Archive"
 ---
 
-**Card pool consumption** — cycle started 2026-12-12 · **57** cards locked · **Reality Fracture 269/285** remaining
+**Card pool consumption** — cycle started 2026-12-12 · **73** cards locked · **Reality Fracture 253/285** remaining
 
-**234 deck guides** — newest first. Every daily deck keeps its own permanent page.
+**235 deck guides** — newest first. Every daily deck keeps its own permanent page.
 
 ## 2026-12-14
 
 - **[Redline Requiem](decks/2026-12-14-redline-requiem.html)** — Black, red, white, green — Start your engines! into graveyard recursion  `combo` `Start your engines!` `Graveyard`
+- **[Dragonroot](decks/2026-12-14-dragonroot.html)** — Red, green, blue — Heartwood tokens into a Dragon swarm  `reality-fracture` `heartwood`
 
 ## 2026-12-13
 

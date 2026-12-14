@@ -1,0 +1,150 @@
+---
+title: "Dragonroot"
+subtitle: "Red, green, blue — Heartwood tokens into a Dragon swarm"
+date: "2026-12-14"
+categories: ["reality-fracture", "heartwood"]
+---
+
+
+## At a glance
+
+| | |
+|---|---|
+| Format | Standard (Reality Fracture, set code fra) |
+| Colors | Red, green, blue |
+| Archetype | Combo, token conversion into Dragons |
+| Size | 60 cards, 24 lands |
+| Primary win | Draconic Visitor turns every Heartwood token into a 5/5 red Dragon with flying |
+| Secondary win | Aerid Konstrari and Craterclaw Colossus pump the team by artifact count and attack with trample |
+| Land as win condition | Hexhaven Dueling Arena re-prepares a Soul Tether creature, so the same body makes a second Heartwood in one turn |
+
+## Overview
+
+Reality Fracture's prepared mechanic gives green-red a token engine that never stops: four creatures carry the Soul Tether back face, and while prepared each of them can cast a copy of that spell for two mana, which creates a Heartwood. A Heartwood is a red and green artifact with "{T}: Add {R} or {G}." On its own that is a slow mana rock. The deck exists because of one card in the same set.
+
+Draconic Visitor is a five-mana 5/5 Dragon with flying and one replacement clause: if one or more artifact tokens would be created under your control, that many 5/5 red Dragon creature tokens with flying are created instead. Heartwoods are artifact tokens. Thopters from Pia, Determined Rebuilder and Saheeli, Jewel of Avishkar are artifact tokens. Once the Visitor is on the battlefield, every Soul Tether cast is a Dragon, Hexhaven Dueling Arena is a Dragon per turn, and Tenured Tethermage entering is two Dragons at once.
+
+The rest of the deck is built to make that conversion happen on schedule and to keep working when the Visitor does not show up. Heartwood Crafter costs one mana, enters prepared and taps for {C} that can pay for a Soul Tether copy. Konstrari Improviser enters prepared for two. Woodwork Prodigy re-prepares itself every upkeep, which is a free Heartwood every turn once the mana is available. Codie, Ravenous Codex copies each prepared spell you cast, so one Soul Tether becomes two Heartwoods.
+
+Without the Visitor the deck is still a mana engine. Heartwoods ramp, Hungering Puppetbeast and Craterclaw Colossus are artifact creatures that count toward their own payoffs, and Aerid Konstrari is a four-mana 5/4 flier that makes a Heartwood when it enters and again when it dies.
+
+## Approach
+
+### Game plan
+
+1. Turns one and two: Heartwood Crafter and Marwyn, the Clearcutter. Crafter is the cheapest prepared body and it can start casting Soul Tether copies on turn two. Marwyn trades spare artifacts or lands for cards, which is the deck's only cheap way to dig.
+2. Turns three and four: Konstrari Improviser, Woodwork Prodigy, Tenured Tethermage, Pia. Each one turns into a Heartwood, and each one keeps attacking later for Hexhaven. Aerid Konstrari at four is the best curve-topper on an empty board.
+3. Turn five and later: Draconic Visitor. Cast it only after the turns where you needed the Heartwoods as mana. From that point, every artifact token the deck creates arrives as a 5/5 flier.
+4. Close with fliers plus trample. Craterclaw Colossus gives the whole team trample and +X/+0 where X is your artifact count; the same count pumps Aerid's own ability. Two or three Dragons plus a Craterclaw is twenty-plus attacking power.
+
+### Card roles
+
+| Card | Cost | Role |
+|---|---|---|
+| Heartwood Crafter | G | One-mana 1/1 that enters prepared; taps for {C} that can only pay for spells not cast from hand, which is exactly a Soul Tether copy |
+| Konstrari Improviser | 1 R/G | Two-mana 2/2 that enters prepared; the hybrid pip keeps it castable on either color |
+| Woodwork Prodigy | 2 R/G | 3/3 that re-prepares in every upkeep; the most reliable Heartwood per turn |
+| Tenured Tethermage | 1 R G | 1/1 that sacrifices a land for two tapped Heartwoods, or two Dragons with the Visitor out; taps two artifacts for two +1/+1 counters |
+| Codie, Ravenous Codex | 3 | 1/4 artifact body; copies every prepared spell you cast, so each Soul Tether makes two Heartwoods |
+| Draconic Visitor | 3 R R | 5/5 flier; converts every artifact token into a 5/5 red Dragon token with flying |
+| Aerid Konstrari | 1 R G G | 5/4 flier; Heartwood on enter and on death; six mana makes another Heartwood and pumps itself by artifact count |
+| Craterclaw Colossus | 4 R R R | 5/5 haste artifact creature; entering gives the team trample and +X/+0 by artifact count |
+| Pia, Determined Rebuilder | 2 R | 2/2 that makes a Thopter on entry, a Dragon with the Visitor; five mana and one red pumps a creature by artifact count |
+| Saheeli, Jewel of Avishkar | 2 U R | 2/4 that makes a Thopter on every noncreature spell; each Soul Tether copy triggers it, so two Dragons per cast with the Visitor |
+| Marwyn, the Clearcutter | R | 2/1; two mana, tap and sacrifice an artifact or land to draw a card |
+| The Echoverse Fulcrum | 2 | Legendary artifact; enters to loot one, then exiles itself for five to destroy all creatures |
+| Konstrari Charm | R G | Six damage to a flier, two +1/+1 counters with trample, or {C}{C}{C} to pay for a Soul Tether copy |
+| Wrath of the Bloodmane | 2 R | Four damage to a creature or planeswalker; one mana cheaper with Aerid or Codie out |
+
+### Lands as engines
+
+| Land | Count | What it does here |
+|---|---|---|
+| Hexhaven Dueling Arena | 2 | Two mana and a tap: a creature that attacked this turn becomes prepared. That is a second Soul Tether from a body that already fired, and the four-mana mode re-prepares without attacking |
+| Rockfall Vale | 4 | Red-green dual that enters untapped from turn three; the deck's only color fixing that costs nothing |
+| Room of Refuge | 1 | Enters tapped, names blue for Saheeli, and later trades itself for two +1/+1 counters on a flier |
+| Island | 3 | Blue for Saheeli; nothing else in the deck needs it |
+| Mountain | 8 | Primary color: Draconic Visitor, Craterclaw, Pia, Wrath, Marwyn |
+| Forest | 6 | Green for Heartwood Crafter, Hungering Puppetbeast and Aerid's double green |
+
+### Curve and mana
+
+Thirty-six nonland cards at an average mana value of 3.08. The curve is six one-drops, seven two-drops, twelve three-drops, four four-drops, five five-drops and two seven-drops. Twenty-four lands: twelve red sources (eight Mountain, four Rockfall Vale), ten green sources (six Forest, four Rockfall Vale), four blue sources (three Island, Room of Refuge). Blue is a splash for two Saheeli and nothing else, so the manabase never has to fight for it.
+
+The important number is three. Soul Tether costs {2}{R/G} and Heartwood Crafter pays one of it by itself, which is why the deck can start converting on turn three with two lands and a Crafter on board.
+
+## Gameplay strategy
+
+### Early game
+
+Lead with Heartwood Crafter over Marwyn when both are in hand: the Crafter is a prepared body that pays for its own spell. Turn two is Konstrari Improviser, and if the mana allows, a Soul Tether copy off the Crafter. Tenured Tethermage on turn three is a land sacrifice, and it should only be made when the two Heartwoods pay for something this turn or next; the deck wants four lands by turn four.
+
+Do not trade the small bodies early. A 1/1 Crafter that survives is a Heartwood every turn with Hexhaven, and its {C} ability is the cheapest way to pay for Soul Tether.
+
+### Mid game
+
+Turns four to six are about sequencing. Cast Draconic Visitor before the token makers that turn on that same turn, and after you have spent the Heartwoods you needed as mana. Pia, Saheeli and Tenured Tethermage all want to be cast after the Visitor, not before, because their tokens arrive as Dragons only once it is on the battlefield.
+
+Codie changes the math. With Codie out, one Soul Tether copy is copied and creates two Heartwoods, which is two Dragons with the Visitor. Codie is also an artifact creature, so it counts for Craterclaw and Aerid.
+
+### The combo turn
+
+The full turn: Draconic Visitor on the battlefield, Codie on the battlefield, two or three prepared creatures, and five to seven mana. Cast Soul Tether from one creature, the copy is duplicated by Codie, and the board adds four 5/5 fliers. Add Hexhaven Dueling Arena and one attacker to re-prepare a spent creature for another two Heartwoods. Konstrari Charm's {C}{C}{C} mode is a real ramp spell here: three colorless mana that pays for a Soul Tether copy the turn you tap out.
+
+### Win condition 2
+
+Craterclaw Colossus is the trample win. It enters as a 5/5 hasty artifact creature, gives the team trample and +X/+0 where X is your artifact count, and every Dragon, Heartwood and Thopter on board adds to that count. Aerid Konstrari's six-mana ability does the same thing to itself and leaves another artifact behind. Pia's five-mana pump is the cheap version of the same effect when the board is wide but small.
+
+This route matters in games where the Visitor is answered. Heartwoods, Codie, Puppetbeast and Craterclaw are all artifacts, so the artifact count grows even without the Dragon engine.
+
+### Mulligan guide
+
+Keep hands with one or two lands, a Soul Tether creature and a way to use the mana. Heartwood Crafter plus two lands is a keep. A hand of only five-drops and seven-drops is a mulligan even with four lands, because the deck cannot interact before turn three.
+
+Mulligan away hands with no green source when they contain Heartwood Crafter or Hungering Puppetbeast. Keep any hand that has Draconic Visitor plus two cheap prepared bodies, since the payoff turn is worth the slow start.
+
+### Key interactions and edge cases
+
+- Draconic Visitor's replacement is not optional. Once it is on the battlefield, Heartwoods stop producing mana and arrive as Dragons, Thopters arrive as Dragons, and Tenured Tethermage's two tapped Heartwoods arrive as two tapped Dragons. Sequence your mana first.
+- Heartwood Crafter's {C} can only pay for spells not cast from your hand, which is exactly a Soul Tether copy. It cannot pay for the creature spells in your hand.
+- Hexhaven Dueling Arena can only prepare a creature that has a prepare spell, and the two-mana mode requires that it attacked this turn. Attack with the 1/1, then activate in your second main phase.
+- Codie copies the prepared spell, not the creature. Two Soul Tethers means two separate Heartwood triggers, and Saheeli triggers once per Soul Tether cast, so a Codie turn with Saheeli and the Visitor adds three Dragons from one 2-mana spell.
+- Marwyn should be used before the Visitor lands, not after. Sacrificing a Dragon to draw a card is a bad trade; sacrificing a Heartwood before conversion is fine.
+- The Echoverse Fulcrum is the reset button. Five mana, tap and exile it to destroy all creatures, which clears the board except your own artifacts if the Dragons are the problem. It is also an artifact for Craterclaw's count while it sits there.
+- Hungering Puppetbeast's sacrifice ability wants spare artifacts, and with the Visitor out the only spare artifacts are the ones you are willing to give up. Use it before the Visitor.
+
+### Matchups
+
+Against aggro the deck is slower than it wants to be, so Konstrari Charm and Wrath of the Bloodmane are for the first two threats, not for saving. The Echoverse Fulcrum is the comeback card; five mana is a lot, but a board wipe on an artifact is exactly what this deck needs when it falls behind.
+
+Against midrange the Dragon engine wins the air. Draconic Visitor outclasses most four and five mana creatures, and Craterclaw's trample breaks stalled boards.
+
+Against control the deck wants Codie and Saheeli, because they turn one resolved spell into three bodies. Do not over-commit prepared creatures into a sweeper; hold one Soul Tether back and rebuild from Hexhaven.
+
+## Deck list (Arena import)
+
+```
+Dragonroot
+Deck
+4 Heartwood Crafter
+4 Konstrari Improviser
+4 Woodwork Prodigy
+2 Tenured Tethermage
+2 Hungering Puppetbeast
+2 Codie, Ravenous Codex
+3 Draconic Visitor
+2 Aerid Konstrari
+2 Craterclaw Colossus
+2 Pia, Determined Rebuilder
+2 Saheeli, Jewel of Avishkar
+2 Marwyn, the Clearcutter
+1 The Echoverse Fulcrum
+2 Konstrari Charm
+2 Wrath of the Bloodmane
+4 Rockfall Vale
+2 Hexhaven Dueling Arena
+1 Room of Refuge
+3 Island
+8 Mountain
+6 Forest
+```
