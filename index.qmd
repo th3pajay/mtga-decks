@@ -2,7 +2,6 @@
 title: "Today's Decks"
 ---
 
-Deck guides published **2026-12-14**:
+Deck guides published **2026-12-15**:
 
-- **[Redline Requiem](decks/2026-12-14-redline-requiem.html)** — Black, red, white, green — Start your engines! into graveyard recursion  `combo` `Start your engines!` `Graveyard`
-- **[Dragonroot](decks/2026-12-14-dragonroot.html)** — Red, green, blue — Heartwood tokens into a Dragon swarm  `reality-fracture` `heartwood`
+- **[Everything at Once](decks/2026-12-15-everything-at-once.html)** — White, blue, black — Spree modal spells into a doubled life-halving kill  `combo` `Spree`

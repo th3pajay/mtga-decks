@@ -1,0 +1,167 @@
+---
+title: "Everything at Once"
+subtitle: "White, blue, black — Spree modal spells into a doubled life-halving kill"
+date: "2026-12-15"
+categories: ["combo", "Spree"]
+---
+
+
+## At a glance
+
+| | |
+|---|---|
+| Format | Standard |
+| Colors | White, blue, black (WUB) |
+| Archetype | Combo, Spree modal spells with a life-loss finisher |
+| Size | 60 cards, 24 lands |
+| Primary win | Bloodletter of Aclazotz doubles life loss; Rush of Dread's third Spree mode makes the opponent lose half their life, rounded up, which Bloodletter turns into lethal from any life total |
+| Secondary win | Evasive fliers (Floodpits Drowner, Kaito, Enduring Curiosity, Restless Anchorage) plus Insatiable Avarice drains, doubled by Bloodletter |
+| Land as win condition | Restless Anchorage becomes a 2/3 flying Bird and makes a Map token every time it attacks |
+
+## Overview
+
+Spree is a cost-adder mechanic: every Spree spell has a base effect and one or more modes you can buy with extra mana. The deck runs seven different Spree spells, eighteen copies in total, and treats the extra mana as the engine rather than as a tax. Cheap interactions (Three Steps Ahead, Phantom Interference, Getaway Glamer, Final Showdown) keep the board stable while the deck assembles the pair that ends the game.
+
+The kill is Bloodletter of Aclazotz plus Rush of Dread. Bloodletter is a four-mana 2/4 flier with a replacement clause: if an opponent would lose life during your turn, they lose twice that much life instead. Rush of Dread is a three-mana black Spree sorcery whose third mode, at plus two mana, makes target opponent lose half their life, rounded up. Half a life total, rounded up, doubled, is always at least the whole life total, so a single resolved Rush of Dread with Bloodletter on the battlefield is lethal against any life total.
+
+Lively Dirge is the second Spree engine in the deck and the reason the combo comes together on schedule. Its first paid mode ({1}) searches the library for any card and puts it into the graveyard; its second paid mode ({2}) returns up to two creature cards with total mana value four or less from the graveyard to the battlefield. Both modes on one Lively Dirge cost six mana total and put Bloodletter directly from the library onto the battlefield. The same spell can instead return Kitsa plus Floodpits Drowner, or reload a dead Bloodletter.
+
+Kitsa, Otterball Elite turns a single Spree spell into two. For two mana and a tap, she copies a target instant or sorcery you control, and the copy keeps every mode that was paid for. Copying Rush of Dread's life-halving mode resolves twice; copying Three Steps Ahead's token mode makes a second copy. Kitsa has prowess, so her own power climbs past three as the turn's spells accumulate.
+
+## Approach
+
+### Game plan
+
+1. Turns one and two: land, then cheap Spree interaction or a flash creature. Floodpits Drowner at the end of an opponent's turn taps their best attacker and leaves a stun counter. Three Steps Ahead and Phantom Interference trade one or two mana for a counter. Kitsa comes down on two when there is a spell worth copying later.
+2. Turns three and four: Kaito, Bane of Nightmares, or Bloodletter of Aclazotz. Kaito enters through ninjutsu on an unblocked Floodpits Drowner or Restless Anchorage; his zero ability surveils two and draws for each opponent who lost life this turn, which is every turn Bloodletter is out. Lively Dirge with both paid modes is the six-mana turn that puts Bloodletter onto the battlefield from the library.
+3. Turn five and later: Rush of Dread with the plus-two life-halving mode. With Bloodletter on the battlefield the game ends on resolution. Without Bloodletter, the life-halving mode plus the discard or sacrifice mode is still a large swing; Kitsa copying it takes fifteen life in one turn.
+4. When the combo is answered, close with fliers and the manland. Restless Anchorage, Enduring Curiosity and Kaito all attack through the air, and Insatiable Avarice burns for three life at a time, six with Bloodletter.
+
+### Card roles
+
+| Card | Cost | Role |
+|---|---|---|
+| Bloodletter of Aclazotz | 1 B B B | Two-power four-toughness flier; doubles all life loss opponents take on your turn, including Rush of Dread and Insatiable Avarice |
+| Kitsa, Otterball Elite | 1 U | One-three with vigilance and prowess; taps to loot, or copies a Spree spell for two mana once her power is three or greater |
+| Floodpits Drowner | 1 U | Two-one with flash and vigilance; taps a creature and adds a stun counter, and can shuffle itself plus that creature into libraries |
+| Kaito, Bane of Nightmares | 2 U B | Four-mana planeswalker that ninjutsus for 1UB; hexproof creature on your turn, zero ability draws per opponent who lost life, minus two stuns a creature |
+| Enduring Curiosity | 2 U U | Four-three flasher; draws a card whenever a creature connects, and returns as an enchantment when it dies |
+| Tolarian Terror | 6 U | Five-five with ward two; costs one less for each instant or sorcery in the graveyard, which the Spree spells fill quickly |
+| Rush of Dread | 1 B B | Spree finisher: plus one sacrifices half their creatures, plus two discards half their hand, plus two halves their life |
+| Lively Dirge | 1 B | Spree engine: plus one searches a card into the graveyard, plus two reanimates creatures with total mana value four or less |
+| Three Steps Ahead | U | Spree interaction: plus one-U counters a spell, plus three copies your own artifact or creature, plus two loots two |
+| Insatiable Avarice | B | Spree card advantage: plus two tutors a card to the top, plus B B drains three and draws three |
+| Final Showdown | W | Spree answer: plus one strips all creature abilities, plus one grants indestructible, plus three-W-W destroys all creatures |
+| Phantom Interference | U | Spree interaction: plus one counters unless they pay two, plus three makes a two-two flying Spirit |
+| Getaway Glamer | W | Spree removal: plus one blinks a nontoken creature, plus two destroys the largest creature on the board |
+
+### Lands as engines
+
+| Land | Count | What it does here |
+|---|---|---|
+| Restless Anchorage | 4 | Enters tapped for white or blue; for 1WU becomes a 2/3 white and blue Bird with flying, and creates a Map token whenever it attacks. The Map explores a creature, which digs past a land or grows a flier |
+| Hallowed Fountain | 4 | White-blue shock dual; pays for the white Spree modes and Kaito |
+| Watery Grave | 4 | Blue-black shock dual; the deck's cleanest source for Lively Dirge and Bloodletter |
+| Gloomlake Verge | 4 | Blue, or black once you control an Island or Swamp; both halves are live by turn two |
+| Shadowy Backstreet | 2 | White-black tapped dual that surveils one; feeds Tolarian Terror and Lively Dirge targets |
+| Meticulous Archive | 2 | White-blue tapped dual that surveils one; same graveyard work |
+| Island | 2 | Blue, and turns on Gloomlake Verge's black half |
+| Swamp | 2 | Black, and turns on Gloomlake Verge's black half |
+
+### Curve and mana
+
+Thirty-six nonland cards at an average mana value of 2.61: ten one-drops, eleven two-drops, four three-drops, nine four-drops and two seven-drops (Tolarian Terror, usually cast for three or four). The Spree spells are cheap at base cost and scale with however much mana is left over.
+
+Twenty-four lands. Blue has twenty sources (four Watery Grave, four Gloomlake Verge, four Hallowed Fountain, four Restless Anchorage, two Meticulous Archive, two Island). Black has twelve sources (four Watery Grave, four Gloomlake Verge, two Shadowy Backstreet, two Swamp). White has twelve sources (four Hallowed Fountain, four Restless Anchorage, two Shadowy Backstreet, two Meticulous Archive). Blue is the primary color for Kitsa, Floodpits Drowner, Kaito and the blue Spree spells; white is a splash for Final Showdown and Getaway Glamer; black carries Bloodletter, Lively Dirge, Rush of Dread and Insatiable Avarice.
+
+## Gameplay strategy
+
+### Early game
+
+Lead on a blue land or a shock land, not a tapped dual, when the hand has a one-mana spell. Floodpits Drowner is best held for the end of the opponent's turn: it blocks, taps down their best attacker and leaves a stun counter that also feeds its shuffle ability. Phantom Interference at two mana and Three Steps Ahead at three mana are the turn-two and turn-three counters; do not spend them on a spell that does not change the board.
+
+Kitsa on two is a keep against removal-light decks. She is a one-three that blocks, loots every turn, and becomes a spell copier the moment the turn has two spells in it.
+
+### Mid game
+
+Turns three to six decide the game. Kaito is the best card on an empty board: ninjutsu on an unblocked attacker for 1UB, then the zero ability surveils two and draws a card for each opponent who lost life this turn. With Bloodletter in play that is at least one card every turn, and Rush of Dread's life-halving mode is already lethal if Bloodletter is on the battlefield.
+
+Lively Dirge is the setup spell. Cast it with only the plus-one mode when you need to bin Bloodletter or a Spree spell and have no reanimation target; cast it with both paid modes when you can afford six mana and Bloodletter is still in the library or the graveyard. Remember the modes resolve in the order printed: the search happens first, so the card you bin is a legal reanimation target for the same Dirge.
+
+### The combo turn
+
+The clean line is five mana: Bloodletter already on the battlefield, then Rush of Dread with the plus-two life-halving mode. The opponent loses half their life, rounded up, and Bloodletter doubles it. From twenty life that is twenty; from twenty-four it is twenty-four. The other two Rush modes are not needed for the kill and should only be added when they set up the next turn.
+
+The setup line is six mana: Lively Dirge with both paid modes to put Bloodletter from the library onto the battlefield, then Rush of Dread the following turn. Kitsa shortens the clock: with her power at three or more, two mana copies the Rush of Dread on the stack, so the life-halving mode resolves twice. Without Bloodletter that is fifteen life from twenty; with Bloodletter the first copy already ends the game.
+
+Three Steps Ahead's plus-three mode copies Bloodletter, which doubles life loss twice over: a single Rush of Dread then deals four times half the opponent's life. Copying Kitsa instead gives two copy activations.
+
+### Win condition 2
+
+Fliers and the manland. Bloodletter is a 2/4 flier, Floodpits Drowner a 2/1 with flash, Enduring Curiosity a 4/3 that draws on every connect and comes back as an enchantment when killed, Kaito a 3/4 hexproof attacker on your turn, and Restless Anchorage a 2/3 flier for 1WU that leaves a Map token behind every attack. Insatiable Avarice's B B mode is a three-mana shock that draws three cards, doubled to six by Bloodletter, and its plus-two mode tutors for whatever the board needs.
+
+This route matters in games where Bloodletter is exiled or answered. Kaito's zero ability and Enduring Curiosity's attack trigger keep the hand full, and Tolarian Terror arrives as a five-five with ward two for three or four mana.
+
+### Mulligan guide
+
+Keep two or three lands with at least one blue source, one piece of cheap interaction and either Bloodletter, Kaito or Lively Dirge. A hand with Bloodletter, Lively Dirge and three lands is a keep; the Dirge finds or returns the Bloodletter by turn four. Mulligan hands with no blue source, and mulligan hands that are all four-drops with no early play.
+
+### Key interactions and edge cases
+
+- Bloodletter's replacement applies to all life loss on your turn, not just combat damage. Rush of Dread, Insatiable Avarice and even a Kaito draw turn all get doubled when they cause life loss.
+- Rush of Dread's life-halving mode is rounded up, so half of an odd life total is still enough: the doubled loss is always at least the full life total.
+- Lively Dirge's reanimation mode allows two creatures with total mana value four or less. Bloodletter alone is four; Kitsa plus Floodpits Drowner is four; Bloodletter plus anything else is over the limit.
+- Kitsa's copy ability requires power three or greater. She starts at one power, so one prowess trigger leaves her at two power; she needs a second instant or sorcery earlier in the turn before the copy can be activated.
+- Final Showdown's first mode removes all abilities from all creatures until end of turn, including Bloodletter's doubling and Kitsa's prowess. Use it as a fog or a silence, not as a combo piece.
+- Getaway Glamer's blink mode returns the creature at the beginning of the next end step. Blinking Bloodletter saves it from removal and keeps the doubling effect; blinking Floodpits Drowner repeats the tap and stun trigger.
+- Floodpits Drowner's shuffle ability needs a creature with a stun counter, and it shuffles the Drowner itself too. Activate it on your turn after the stun has done its job on defense.
+
+### Matchups
+
+Against aggro, Final Showdown's destroy-all mode and Getaway Glamer's destroy mode are the reset buttons, and Floodpits Drowner's flash block buys the turn needed to cast them. The sacrifice mode of Rush of Dread costs one extra mana and clears half the opponent's creatures once the base cost is paid.
+
+Against midrange, Kaito and Enduring Curiosity outdraw the opponent, and Restless Anchorage attacks over stalled boards. Bloodletter plus Rush of Dread ends a race that the fliers would otherwise lose.
+
+Against control, cast Spree spells with extra modes when the opponent is low on mana, and hold Kitsa for a turn with two spells. Kaito's hexproof makes him the hardest card for control to answer; Lively Dirge reloads Bloodletter after a sweeper.
+
+## Iterations
+
+| Round | Result | Metrics |
+|---|---|---|
+| v1 | Initial 60: 4 Bloodletter, 4 Kitsa, 2 Deep-Cavern Bat, 2 Tolarian Terror, 1 Abhorrent Oculus, 23 Spree spells, 24 lands | sim 51.3, synergy 74.0, T4 0.63, P(4 lands) 0.645: fail sim |
+
+| Round | Change | Metrics |
+|---|---|---|
+| v1 to v2 | -1 Jailbreak Scheme, -1 Metamorphic Blast, -1 Abhorrent Oculus, +3 Enduring Curiosity | sim 51.3 to 49.3, synergy 74.0 to 74.0, T4 0.63 to 0.614, P(4 lands) 0.645 to 0.613: fail sim |
+
+| Round | Change | Metrics |
+|---|---|---|
+| v2 to v3 | -2 Deep-Cavern Bat, -2 Unfortunate Accident, -2 Plains, -1 Kitsa, -1 Enduring Curiosity, -1 Insatiable Avarice; +4 Floodpits Drowner, +3 Kaito, Bane of Nightmares, +1 Gloomlake Verge, +1 Restless Anchorage | sim 49.3 to 59.0, synergy 74.0 to 73.1, T4 0.614 to 0.649, P(4 lands) 0.613 to 0.646: pass |
+
+## Deck list (Arena import)
+
+```
+Everything at Once
+Deck
+4 Bloodletter of Aclazotz
+3 Kitsa, Otterball Elite
+4 Floodpits Drowner
+3 Kaito, Bane of Nightmares
+2 Enduring Curiosity
+2 Tolarian Terror
+4 Rush of Dread
+4 Lively Dirge
+3 Three Steps Ahead
+2 Insatiable Avarice
+2 Final Showdown
+2 Phantom Interference
+1 Getaway Glamer
+4 Watery Grave
+4 Gloomlake Verge
+4 Hallowed Fountain
+4 Restless Anchorage
+2 Shadowy Backstreet
+2 Meticulous Archive
+2 Island
+2 Swamp
+```

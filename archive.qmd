@@ -2,9 +2,13 @@
 title: "Archive"
 ---
 
-**Card pool consumption** — cycle started 2026-12-12 · **73** cards locked · **Reality Fracture 253/285** remaining
+**Card pool consumption** — cycle started 2026-12-12 · **91** cards locked · **Reality Fracture 253/285** remaining
 
-**235 deck guides** — newest first. Every daily deck keeps its own permanent page.
+**236 deck guides** — newest first. Every daily deck keeps its own permanent page.
+
+## 2026-12-15
+
+- **[Everything at Once](decks/2026-12-15-everything-at-once.html)** — White, blue, black — Spree modal spells into a doubled life-halving kill  `combo` `Spree`
 
 ## 2026-12-14
 
