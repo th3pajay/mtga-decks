@@ -1,0 +1,217 @@
+---
+title: "Prepared Remarks"
+subtitle: "Esper prepared-surveil tokens — Reality Fracture"
+date: "2026-12-15"
+categories: ["reality-fracture", "prepared"]
+---
+
+
+# At a glance
+
+| Field | Detail |
+|---|---|
+| Format | Standard (Reality Fracture, set code `fra`, plus Standard mana support) |
+| Colors | White, blue, black (Esper) |
+| Archetype | Prepared-surveil tokens; every prepared creature is a recurring spell that feeds a surveil payoff team |
+| Size | 60 cards, 25 lands, 35 spells |
+| Primary win | Peer Review token swarm: Prudent Fateseer, Fatehold Chronologist, Diviner of Victory and Semester Foreseer each enter prepared and cast a free copy of Peer Review (2/2 Cadet plus surveil 1), while Denzilore Fatehold turns every surveil into a +1/+1 counter on each creature you control |
+| Secondary win | Vicious Verse drain: Stingerquill Voxmancer re-prepares every upkeep for a free 1 damage, doubled by Codie, Ravenous Codex, and turns on Whiplash Wordsmith's flying and haste |
+| Land as engine | Restless Anchorage becomes a 2/3 flying Bird for `{1}{W}{U}`, and Hexhaven Dueling Arena re-prepares an attacker for `{2}` for a second free spell in the same turn |
+
+# Overview
+
+Prepared is Reality Fracture's flagship mechanic: a creature enters prepared or is re-armed by a trigger, and while it is
+prepared you may cast a copy of the spell on its back face. Casting that copy unprepares the creature. The blue-white
+half of the set is built around a single back face, **Peer Review** (`{2}{W/U}` sorcery: create a 2/2 colorless Wizard
+Soldier token named Cadet, then surveil 1), shared by four different creatures.
+
+That shared back face is the deck. **Fatehold Chronologist** (`{1}{W/U}`, 1/2 flier), **Prudent Fateseer** (`{1}{W/U}{W/U}`,
+1/4), **Semester Foreseer** (`{3}{U}`, 3/4) and **Diviner of Victory** (`{U}`, 1/1) all enter prepared, so each is a body
+plus one free Peer Review. The free copy makes a Cadet and surveils, which triggers the payoff team:
+
+- **Denzilore Fatehold** (`{1}{W}{U}{U}`, 3/4 flier): whenever you scry or surveil, put a +1/+1 counter on each creature you control.
+- **Prudent Fateseer**: whenever you scry or surveil, creatures you control get +1/+0 until end of turn (once each turn).
+- **Diviner of Victory**: whenever you scry or surveil, it gets +1/+1 until end of turn.
+- **Proctor of Potential** (`{W}{U}`, 3/1): surveils every time a creature enters, so each Cadet token is another surveil trigger.
+
+The black splash is the second clock. **Stingerquill Voxmancer** (`{B/R}`, 1/2) becomes prepared at the beginning of your
+upkeep, producing a free **Vicious Verse** (`{B/R}`: deal 1 damage to target opponent) every turn, and **Codie, Ravenous
+Codex** copies every prepared spell you cast, so that becomes 2 damage per turn. **Whiplash Wordsmith** (`{3}{B/R}`, 3/3)
+enters prepared for its own Vicious Verse and has flying and haste whenever an opponent has taken noncombat damage this
+turn, which the Voxmancer turns on for free.
+
+Reality Fracture is Standard-legal and Arena-enabled; the import list is playable on Arena now.
+
+# Approach
+
+## Game plan phases
+
+| Phase | Turns | What you are doing |
+|---|---|---|
+| Setup | 1–2 | Lead on a prepared body: Diviner of Victory on one, then Fatehold Chronologist or Proctor of Potential. Cast the free Peer Review or Unwind History copy as soon as the body lands |
+| Build | 3–4 | Prudent Fateseer or Semester Foreseer plus a surveil payoff: Denzilore Fatehold or a second Proctor. Each Peer Review now makes a Cadet and pumps the whole team |
+| Conversion | 5–6 | Codie, Ravenous Codex turns each remaining prepared creature into two spells; Denzilore's counters make every 1/1 into a threat |
+| Close | 6+ | Attack with the Cadet swarm, re-arm an attacker with Hexhaven Dueling Arena for a second Peer Review in the second main phase, and finish with Vicious Verse copies |
+
+## Card roles
+
+| Role | Cards | Count | Notes |
+|---|---|---|---|
+| Prepared token engines | Fatehold Chronologist, Prudent Fateseer, Semester Foreseer, Diviner of Victory | 15 | Enter prepared for a free Peer Review (Cadet plus surveil 1) or Unwind History; the cheapest four copies are also bodies that survive a single removal spell poorly but replace themselves |
+| Repeatable prepared engine | Stingerquill Voxmancer | 4 | Re-prepares in every upkeep, so it is a free Vicious Verse every turn from the turn it lands |
+| Surveil payoffs | Denzilore Fatehold, Prudent Fateseer, Diviner of Victory | 10 | Denzilore puts a +1/+1 counter on each creature for every surveil; Fateseer pumps the team and Diviner grows itself |
+| Surveil enablers | Proctor of Potential, Semester Foreseer, Your Fate Ends Here, Fatehold Charm, Countersculpt | 11 | Proctor surveils on every creature entry and revives itself once per turn if you surveilled |
+| Force multiplier | Codie, Ravenous Codex | 2 | Copies every prepared spell you cast; `{W}{U}{B}{R}{G}, {T}` makes each creature prepared at once |
+| Interaction | Your Fate Ends Here, Vraska's Final Mercy, Fatehold Charm, Countersculpt | 7 | Removal that also surveils, a modal bounce/pump, and a hard counter |
+| Multiplier body | Whiplash Wordsmith | 1 | 3/3 that enters prepared for a Vicious Verse and gains flying and haste once noncombat damage is dealt |
+| Mana lands | Deserted Beach, Concealed Courtyard, Multiversal Passage, Fatehold Annex, Starting Town, basics | 23 | Three-colour fixing, mostly untapped by turn three |
+| Win-condition lands | Restless Anchorage, Hexhaven Dueling Arena | 2 | A land that attacks as a 2/3 flier, and a land that re-arms an attacker |
+
+## Lands as engines
+
+| Land | Count | What it does for the deck |
+|---|---|---|
+| Restless Anchorage | 1 | Enters tapped, taps for `{W}` or `{U}`, and for `{1}{W}{U}` becomes a 2/3 white and blue Bird creature with flying until end of turn; whenever it attacks it creates a Map token. It is a land, so it survives sweepers and counts as an attacker for Hexhaven |
+| Hexhaven Dueling Arena | 1 | `{2}, {T}`: target creature that attacked this turn becomes prepared (sorcery speed). Attack with Prudent Fateseer, then re-arm it in your second main phase for a second Peer Review and a second round of surveil triggers |
+| Multiversal Passage | 4 | Enters untapped for 2 life as the basic land type of your choice; fixes any colour in a three-colour deck |
+| Deserted Beach | 4 | Enters untapped once you control two or more other lands; the primary white-blue dual |
+| Concealed Courtyard | 4 | Untapped early (two or fewer other lands); white-black fixing for the Voxmancer and Vraska's Final Mercy |
+| Fatehold Annex | 2 | White-blue dual that enters tapped unless you control a planeswalker; the Jace tokens from Fatehold Charm, Countersculpt and Vraska's Final Mercy turn it on |
+| Starting Town | 1 | Untapped for the first three turns; taps for `{C}`, or `{T}` and 1 life for any colour |
+| Island, Plains, Swamp | 8 | Four Island, two Plains, two Swamp; basics for Multiversal Passage and the early untapped curve |
+
+Hexhaven Dueling Arena taps for `{C}`, so it never casts a coloured spell. Treat it as a spell you cast on turn five or
+later, not as a mana source.
+
+## Curve and mana
+
+| Mana value | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Cards | 8 | 13 | 8 | 6 |
+
+Twenty-five lands, eight one-drops and thirteen two-drops give the deck a prepared body on turn one in most games, which
+holds goldfish turn-four consistency at 0.653 and P(four lands by turn four) at 0.659. The hybrid costs (`{W/U}` on three
+of the four Peer Review creatures, `{B/R}` on the two Vicious Verse creatures) let the manabase stretch across three
+colours with only eight basic lands.
+
+# Gameplay strategy
+
+## Early game
+
+Lead with a prepared creature, not with a payoff. Diviner of Victory on one is the cleanest start: it enters prepared,
+so turn one is a 1/1 plus a free Unwind History if the opponent has a cheap creature, or a free Peer Review later if you
+hold it. Fatehold Chronologist on two is the better clock: a 1/2 flier plus a 2/2 Cadet and a surveil on turn three.
+
+Proctor of Potential on two does nothing on its own except surveil, but it turns every later creature — including every
+Cadet token — into a surveil trigger, which is exactly what Denzilore Fatehold and Prudent Fateseer are counting.
+Against red removal, hold the prepared creatures that have already used their back face; they are bodies, not engines,
+while a fresh one is a two-for-one.
+
+## The combo turn
+
+The engine turn is a repeating sequence rather than a single explosive loop.
+
+1. Have two or more prepared creatures, plus Codie, Ravenous Codex or Hexhaven Dueling Arena.
+2. Cast each free Peer Review copy. Each casting is copied by Codie: two Cadet tokens and two surveil triggers per
+   creature, and each trigger gives every creature +1/+1 from Denzilore, +1/+0 from Prudent Fateseer (once per turn) and
+   +1/+1 on Diviner of Victory.
+3. Attack. Cadet tokens are 2/2, and with two surveil triggers a turn the team is several counters larger than printed.
+4. In your second main phase, pay `{2}` and tap Hexhaven Dueling Arena to make the best attacker prepared again, then
+   cast its back face for one more Peer Review, Cadet and surveil trigger.
+5. Stingerquill Voxmancer re-armed itself in the upkeep, so the same turn already produced a free Vicious Verse, which
+   also turns on Whiplash Wordsmith's flying and haste.
+
+The damage adds up from three directions: Cadet tokens, the pumped prepared creatures, and Vicious Verse copies (2 each
+with Codie).
+
+## Win condition 2 — Vicious Verse drain
+
+Stingerquill Voxmancer is a one-mana 1/2 that becomes prepared in every upkeep. Cast the Vicious Verse copy every turn:
+1 damage, unprepare, repeat next upkeep. With Codie, Ravenous Codex on the board each Vicious Verse is copied, so the
+upkeep produces 2 damage. Whiplash Wordsmith enters prepared for its own Vicious Verse and, because an opponent has
+been dealt noncombat damage that turn, attacks as a 3/3 with flying and haste.
+
+Against a stalled board, the same drain is the clock: two Voxmancers plus Codie is 4 damage per upkeep for zero mana.
+Vraska's Final Mercy can also be used as Empower Jace 6 to make a six-loyalty Jace token when there is no creature worth
+killing; that token surveils with its `{−1}` ability every turn, which is another Denzilore trigger, and turns on
+Fatehold Annex.
+
+## Mulligan guide
+
+| Hand | Keep? | Reason |
+|---|---|---|
+| Two lands, Diviner of Victory, Fatehold Chronologist | Yes | Both halves of the Peer Review engine on curve, with a free spell on turn one |
+| Three lands, Prudent Fateseer, Denzilore Fatehold | Yes | The surveil payoff plus the engine that feeds it |
+| Two lands, Proctor of Potential, Stingerquill Voxmancer | Yes | Proctor starts the surveil chain and Voxmancer is the independent drain clock |
+| Five lands, Codie, no prepared creature | No | Codie copies nothing without prepared spells to cast |
+| One land, three three-drops | No | Eight one-drops and thirteen two-drops mean the curve is easy to hit; this hand is not |
+
+## Key interactions and edge cases
+
+- **Prepared is one-shot per preparation.** Casting the back-face copy unprepares the creature. Only Stingerquill
+  Voxmancer re-arms itself, and only in your upkeep, so removal pointed at it costs you every future free Vicious Verse.
+- **Codie copies, it does not cast.** The copy is not cast, so it does not trigger prowess-style cast payoffs; its value
+  is the duplicated token and the duplicated surveil trigger. The surveil triggers still happen, so Denzilore and
+  Prudent Fateseer see the copy.
+- **Denzilore triggers per surveil event, not per card.** Peer Review surveils once, Proctor of Potential surveils once
+  per entering creature, and Your Fate Ends Here surveils once; each is one trigger for the whole team.
+- **Prudent Fateseer's pump is once each turn.** Multiple surveil triggers do not stack the +1/+0; Denzilore's counters
+  and Diviner's +1/+1 do stack.
+- **Hexhaven Dueling Arena is sorcery speed on its `{2}` mode.** Attack first, then activate it in your second main
+  phase; the `{4}` mode re-arms any creature without an attack, which is how you re-arm a blocker.
+- **Fatehold Annex needs a planeswalker.** Without a Jace token it enters tapped; Fatehold Charm, Countersculpt and
+  Vraska's Final Mercy each create one.
+- **Multiversal Passage and Starting Town cost life.** Paying 2 life for an untapped Passage is usually right on turns
+  two and three, and not necessarily right against a red aggressive start.
+- **Restless Anchorage counts as a land and as an attacker.** It blocks ground creatures as a 2/3 flier only after you
+  animate it, and animating it uses the mana you need for Peer Review copies; animate only when you can attack.
+- **Countersculpt needs a Jace or extra mana.** Without a Jace in play or hand it costs `{U}{U}{1}`; with a Jace token
+  from Fatehold Charm it is a clean two-mana counter that also adds a loyalty counter.
+
+## Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Trade Cadet tokens early, grow them with Denzilore, and bring Proctor of Potential back from the graveyard as a free blocker. Vicious Verse copies and Diviner of Victory handle the last points |
+| Control | Hold two prepared creatures rather than one; a single sweeper clears tokens but not the creatures that make them. Codie turns any surviving creature into a two-for-one and Fatehold Charm protects a creature from a removal spell |
+| Midrange | Out-grind with Proctor of Potential recursion and Denzilore counters. Your creatures get bigger every turn without spending cards |
+| Combo | Countersculpt and Fatehold Charm's bounce mode are the interaction; the clock is the Voxmancer drain plus Cadet tokens, which does not need a combat step |
+
+# Iterations
+
+| Round | Change | Result |
+|---|---|---|
+| v1 → v2 | 58-card draft was short two cards; +2 Stingerquill Voxmancer to reach 60 | T4 0.593 → 0.526, P4 0.596 → 0.530, sim 59.7 → 60.0 (failed T4 consistency and P4 lands) |
+| v2 → v3 | Rewrote the manabase to 25 lands (Multiversal Passage, Starting Town, second Swamp) and cut 1 Semester Foreseer and 1 Countersculpt for room | T4 0.526 → 0.667, P4 0.530 → 0.673, sim 60.0 → 50.7 (failed sim win rate) |
+| v3 → v4 | Cut Void Extrapolator and 1 Vraska's Final Mercy for 1 Semester Foreseer and 1 Whiplash Wordsmith (engine and drain clock) | T4 0.667 → 0.678, P4 0.673 → 0.665, sim 50.7 → 58.7 (all gates pass) |
+| v4 → v5 | Cut 1 Starting Town and 1 Plains for Restless Anchorage and Hexhaven Dueling Arena (land-based win condition) | T4 0.678 → 0.653, P4 0.665 → 0.659, sim 58.7 → 60.7 (all gates pass, final list) |
+
+# Deck list (Arena import)
+
+```text
+Prepared Remarks
+Deck
+4 Diviner of Victory
+4 Fatehold Chronologist
+4 Prudent Fateseer
+3 Semester Foreseer
+2 Denzilore Fatehold
+4 Proctor of Potential
+3 Fatehold Charm
+4 Stingerquill Voxmancer
+1 Vraska's Final Mercy
+2 Codie, Ravenous Codex
+1 Countersculpt
+2 Your Fate Ends Here
+1 Whiplash Wordsmith
+4 Deserted Beach
+4 Concealed Courtyard
+4 Multiversal Passage
+4 Island
+2 Plains
+2 Swamp
+1 Starting Town
+2 Fatehold Annex
+1 Restless Anchorage
+1 Hexhaven Dueling Arena
+```

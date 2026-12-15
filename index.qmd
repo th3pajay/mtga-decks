@@ -4,4 +4,5 @@ title: "Today's Decks"
 
 Deck guides published **2026-12-15**:
 
+- **[Prepared Remarks](decks/2026-12-15-prepared-remarks.html)** — Esper prepared-surveil tokens — Reality Fracture  `reality-fracture` `prepared`
 - **[Everything at Once](decks/2026-12-15-everything-at-once.html)** — White, blue, black — Spree modal spells into a doubled life-halving kill  `combo` `Spree`
