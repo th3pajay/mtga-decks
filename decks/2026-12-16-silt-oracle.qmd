@@ -1,0 +1,207 @@
+---
+title: "Silt Oracle"
+subtitle: "Sultai self-mill threshold — Reality Fracture"
+date: "2026-12-16"
+categories: ["reality-fracture", "surveil"]
+---
+
+
+# At a glance
+
+| Field | Detail |
+|---|---|
+| Format | Standard (Reality Fracture, set code `fra`, plus Standard mana support) |
+| Colors | Blue, black, green (Sultai) |
+| Archetype | Self-mill threshold: every spell is either mill, a payoff that counts cards in the graveyard, or both |
+| Size | 60 cards, 23 lands, 37 spells |
+| Primary win | Grave-scaled assault: Tarmogoyf, Proft, Sinister Mastermind, Dark Matter Manipulator, Theorix Metamage and an animated Restless Reef attack while the graveyard sits above seven |
+| Secondary win | Eye of Jace drain: each Eye surveils every upkeep, then sacrifices at seven or more cards in the graveyard to deal 2 damage to each opponent and gain 2 life |
+| Land as engine | Restless Reef turns into a 4/4 blue and black Shark with deathtouch for `{2}{U}{B}` and mills four cards every time it attacks, feeding Cruel Calculations and the threshold payoffs |
+
+# Overview
+
+Reality Fracture's blue-black half is built around one back face: **Omit Variables** (`{U/B}` sorcery: mill three cards), shared by
+**Paradox Shaper** (`{1}{U/B}` 1/3 Octopus Wizard), **Void Extrapolator** (`{1}{B}` 2/2 Aetherborn Warlock) and **Theorix
+Metamage** (`{2}{U/B}` 2/3 Shade Wizard). All three are prepared creatures that turn into mill 3: Void Extrapolator and Theorix
+Metamage enter prepared for a free mill the turn they land, and Paradox Shaper re-arms itself at every upkeep so it mills three
+cards each of your turns for zero mana. The synergy endpoint confirms the trio belongs together: Paradox Shaper pairs with
+Theorix Metamage at 79 percent affinity and Void Extrapolator at 75.
+
+The rest of the deck is the payoff for a fat graveyard.
+
+- **Threshold (seven or more cards in your graveyard):** Void Extrapolator and Theorix Metamage grow, Theorix gains flying, and
+  Proft, Sinister Mastermind becomes castable as a 5/5 menace for `{2}{B}`.
+- **Cards per seven in the graveyard:** Dark Matter Manipulator is a one-mana 1/2 that mills three on entry and gains +2/+0 for
+  every seven cards in the graveyard; it is a one-drop on turn one and a 3/2 or 5/2 later.
+- **Card types in all graveyards:** Tarmogoyf is a two-mana creature whose power equals the number of card types in
+  graveyards. This deck stocks land, creature, sorcery, artifact, instant, planeswalker and enchantment across both
+  graveyards, so it is usually a 4/5 or larger.
+- **Cards milled this turn:** Cruel Calculations (`{2}{U}`) draws one card for each card put into a graveyard from a library
+  this turn. A single upkeep mill from Paradox Shaper already makes it a three-card draw for three mana, and stacking two
+  mill effects makes it a five- to seven-card refuel.
+
+**Eye of Jace** (`{1}` artifact) is the bridge between the two halves. It surveils one card at each upkeep, which mills for free,
+and once there are seven or more cards in your graveyard it sacrifices itself to deal 2 damage to each opponent and gain 2
+life. Four copies are 8 points of reach that cost one mana each and never stop feeding the graveyard.
+
+**Something Worth Saving** (`{1}{G}` instant) mills four cards and returns a permanent from among them to hand, while
+**Liliana the Repentant** (`{1}{B}` 2/2) mills two every time another creature or planeswalker enters and can exhaust for
+`{5}{B}` to return a creature or planeswalker from the graveyard to the battlefield. **Primal Witchstalker** (`{1}{B}{G}` 2/1
+menace) mills four on entry and puts a land from the graveyard back onto the battlefield tapped, and **Rewrite Regrets**
+(`{3}{B}`) returns any creature or planeswalker with mana value six or less and creates a Jace planeswalker token whose
+`{−1}` surveils.
+
+Reality Fracture is Standard-legal and Arena-enabled; the import list is playable on Arena now.
+
+# Approach
+
+## Game plan phases
+
+| Phase | Turns | What you are doing |
+|---|---|---|
+| Seed | 1–2 | Eye of Jace or Dark Matter Manipulator on one, Void Extrapolator or Tarmogoyf on two; cast Omit Variables immediately when a prepared creature lands |
+| Fill | 3–4 | Paradox Shaper re-arms every upkeep; Primal Witchstalker and Something Worth Saving push the graveyard past seven; cast Proft the turn you cross it |
+| Convert | 5–6 | Tarmogoyf, Proft and Dark Matter Manipulator attack; animate Restless Reef for a 4/4 deathtouch Shark that mills four on attack; cash Eye of Jace for 2 damage each |
+| Close | 6+ | Stack Cruel Calculations on a big mill turn for a fresh hand, reanimate the best creature with Liliana the Repentant or Rewrite Regrets, and finish with Shark plus drain |
+
+## Card roles
+
+| Role | Cards | Count | Notes |
+|---|---|---|---|
+| Mill engines (prepared) | Paradox Shaper, Void Extrapolator, Theorix Metamage | 11 | All share Omit Variables; Paradox Shaper re-prepares every upkeep, the other two enter prepared |
+| Free mill permanents | Eye of Jace, Dark Matter Manipulator, Liliana the Repentant | 10 | Eye surveils each upkeep then cashes for drain; Manipulator and Liliana mill on entry |
+| Burst mill | Something Worth Saving, Primal Witchstalker | 6 | Mill four at instant speed or on a 2/1 menace body; Something Worth Saving also recovers a permanent |
+| Threshold payoffs | Proft, Sinister Mastermind, Void Extrapolator, Theorix Metamage | 15 | 5/5 menace, growing 3/3, and a flying 3/4 at seven or more cards in the graveyard |
+| Type payoffs | Tarmogoyf, Dark Matter Manipulator | 7 | Power scales with card types in graveyards and with every seven cards in yours |
+| Refuel | Cruel Calculations, Something Worth Saving | 5 | Draw X for the cards milled this turn, or recover the best permanent milled |
+| Recursion | Liliana the Repentant, Rewrite Regrets, Primal Witchstalker | 8 | Reanimate a creature or planeswalker or return a land; Rewrite Regrets also makes a Jace token |
+| Lands | Watery Grave, Overgrown Tomb, Breeding Pool, Shipwreck Marsh, Restless Reef, Island, Swamp | 23 | Three-colour fixing; Restless Reef is the land win condition |
+| Drain finish | Eye of Jace | 4 | 2 damage to each opponent and 2 life per copy at seven or more cards in your graveyard |
+
+## Lands as engines
+
+| Land | Count | What it does for the deck |
+|---|---|---|
+| Restless Reef | 4 | Enters tapped, taps for `{U}` or `{B}`, and for `{2}{U}{B}` becomes a 4/4 blue and black Shark creature with deathtouch until end of turn. Whenever it attacks, target player mills four cards: the attack itself feeds Cruel Calculations, threshold and the Eye of Jace condition while it is a creature that survives sorcery-speed removal |
+| Watery Grave | 4 | Blue-black shock land; pay 2 life for an untapped source of either colour |
+| Overgrown Tomb | 4 | Black-green shock land; the green source for Tarmogoyf, Something Worth Saving and Primal Witchstalker |
+| Breeding Pool | 4 | Green-blue shock land; lets the deck cast Void Extrapolator, Tarmogoyf and Theorix Metamage on curve |
+| Shipwreck Marsh | 4 | Blue-black dual that enters untapped once you control two or more other lands, so it is a clean turn-three play |
+| Island, Swamp | 3 | Two Island and one Swamp; basics fetched by nothing else, kept for the turn-one blue and black plays |
+
+Restless Reef is the only land that does not produce green, so sequence green spells off Overgrown Tomb and Breeding Pool before
+committing to it. Animating it costs four mana total (`{2}{U}{B}`) and is worth doing on any turn you can attack, because the
+four-card mill on attack is often what turns on threshold or pays for a Cruel Calculations in the second main phase.
+
+## Curve and mana
+
+| Mana value | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Cards | 7 | 18 | 10 | 2 |
+
+Twenty-three lands with seven one-drops and eighteen two-drops hold goldfish turn-four consistency at 0.589 and P(four lands by
+turn four) at 0.589, both above the 0.55 gate; the deck scored 70.6 cohesion and 70.6 synergy, with a three-run average
+simulated win rate of 52.7 percent. Eight shock lands and four Shipwreck Marsh cover the three colours; the two hybrid costs
+(`{U/B}` on all three Omit Variables creatures) let a single blue-black land cast whichever half you draw.
+
+# Gameplay strategy
+
+## Early game
+
+Lead with a mill permanent rather than a payoff. Eye of Jace on one is the ideal turn-one play: it surveils at every upkeep,
+so even a slow hand fills the graveyard for free and threatens 2 damage each later. Dark Matter Manipulator on one is the
+other one-drop: it mills three on entry and grows immediately once you have seven cards in the graveyard.
+
+On turn two, Void Extrapolator is the cleanest prepared creature because it mills three immediately and is a 3/3 at threshold.
+Tarmogoyf on two is the aggressive option: with Eye of Jace, a land and the Omit Variables you cast on turn three, it is
+already a 3/4 or 4/5. Hold Paradox Shaper until you can cast its upkeep mill or can afford to spend the mana, because it only
+becomes useful the turn after it lands.
+
+## The combo turn
+
+The engine is a loop of mill into payoffs, not a single infinite turn.
+
+1. Start the turn with Paradox Shaper in play and at least one other prepared creature; its upkeep trigger becomes prepared
+   and you cast Omit Variables for `{U/B}`, milling three.
+2. The mill takes the graveyard to seven or more, so Void Extrapolator and Theorix Metamage are at threshold, and Proft,
+   Sinister Mastermind is castable as a 5/5 menace.
+3. Cast Cruel Calculations for `{2}{U}`: it draws at least three cards for the upkeep mill, and if Primal Witchstalker or
+   Something Worth Saving also milled this turn it draws five or more.
+4. Attack with the threshold men, Tarmogoyf, and an animated Restless Reef. The Reef's attack trigger mills four more,
+   which keeps the graveyard above seven for the following turn and can pay off a second Cruel Calculations in the main phase.
+5. Any Eye of Jace with seven or more cards in your graveyard sacrifices for 2 damage to each opponent and 2 life. Multiple
+   Eyes trigger separately, and each one was already a free surveil every upkeep.
+
+## Win condition 2 — Eye of Jace drain and recursion
+
+The drain plan does not need a combat step. Four Eyes of Jace plus the mill engines produce a stream of 2-damage copies;
+Liliana the Repentant can return an Eye from the graveyard (it is an artifact, not a creature, so use Rewrite Regrets or
+simply draw the next copy), and Rewrite Regrets returns any fallen creature while creating a Jace token that surveils once a
+turn with its `{−1}` ability. In board stalls, the Sharks from Restless Reef have deathtouch and beat anything in combat;
+in racing spots, cash every Eye first so the life gain and noncombat damage happen before blockers are relevant.
+
+## Mulligan guide
+
+| Hand | Keep? | Reason |
+|---|---|---|
+| Two lands, Eye of Jace, Paradox Shaper | Yes | Free upkeep mill and a re-arming engine; the graveyard fills without spending cards |
+| Three lands, Void Extrapolator, Tarmogoyf | Yes | Curve play on two and three with immediate mill and a growing threat |
+| Two lands, Dark Matter Manipulator, Cruel Calculations | Yes | Turn-one mill, turn-three refuel; the draw spell converts any mill you find |
+| Five lands, two Rewrite Regrets | No | No mill engine and no threshold payoff; the hand does nothing until turn four |
+| One land, all three-drops | No | Seven one-drops and eighteen two-drops; the curve is there if you keep a real hand |
+
+## Key interactions and edge cases
+
+- **Omit Variables is mill, not surveil.** It fills the graveyard but does not trigger scry or surveil payoffs; only Eye of
+  Jace's upkeep surveil and Rewrite Regrets' Jace token surveil.
+- **Paradox Shaper unprepares after the copy is cast.** It only re-prepares at the next upkeep, so one cast per turn; it
+  cannot be used twice in a turn without another effect making it prepared.
+- **Threshold is a check, not a trigger.** Proft, Sinister Mastermind can only be cast when the graveyard already has seven
+  cards, but once it is on the battlefield it does not shrink if the graveyard drops below seven; Void Extrapolator and
+  Theorix Metamage do lose their bonus if the graveyard is emptied.
+- **Tarmogoyf counts both graveyards and every card type.** Enemy fetch, instant and sorcery spells help it; the deck's own
+  artifact Eye of Jace and planeswalker Jace token from Rewrite Regrets add the types the mill engine cannot provide.
+- **Dark Matter Manipulator counts every seven cards, not each card.** It is +2/+0 at 7-13 cards, +4/+0 at 14-20 and so on.
+- **Cruel Calculations counts cards milled from a library this turn, for either player.** Mill the opponent with Restless
+  Reef's attack trigger and their fetch lands also count; cast it second main phase after combat so the Reef mill is included.
+- **Restless Reef enters tapped.** Do not count it as a turn-one source; animate it only when you can attack and have
+  `{2}{U}{B}` open, and remember it is still a land.
+- **Something Worth Saving only returns a permanent.** It cannot recover Omit Variables, Cruel Calculations or Rewrite Regrets,
+  only creatures, artifacts, lands and planeswalkers.
+- **Liliana the Repentant's exhaust is once.** The ability can be activated only once per game and only as a sorcery; target a
+  creature that closed the game out or an Eye of Jace if you need more drain.
+
+## Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Trade early with Dark Matter Manipulator and Tarmogoyf, keep Eye of Jace drain as the clock, and bring back blockers with Rewrite Regrets or Liliana the Repentant. Restless Reef blocks as a 4/4 deathtouch once animated |
+| Control | Hold Paradox Shaper until you can cast the free mill the same turn or force a removal spell; each recycled Eye and Rewrite Regrets is a two-for-one. Proft's menace and Tarmogoyf's size pressure planeswalkers |
+| Midrange | Out-grind with Cruel Calculations on stacked mill turns and Tarmogoyf growing off both graveyards. Liliana's exhaust returns the largest creature once the board trades |
+| Combo | Race with the threshold team and use Eye of Jace drain to shorten the clock; Primal Witchstalker's menace and Tarmogoyf's size are the fast draws. Hold Cruel Calculations to reload after the opponent's interaction turn |
+
+# Deck list (Arena import)
+
+```text
+Silt Oracle
+Deck
+4 Paradox Shaper
+4 Void Extrapolator
+3 Theorix Metamage
+4 Eye of Jace
+4 Tarmogoyf
+3 Dark Matter Manipulator
+3 Liliana the Repentant
+3 Something Worth Saving
+3 Primal Witchstalker
+2 Proft, Sinister Mastermind
+2 Cruel Calculations
+2 Rewrite Regrets
+4 Watery Grave
+4 Overgrown Tomb
+4 Breeding Pool
+4 Shipwreck Marsh
+4 Restless Reef
+2 Island
+1 Swamp
+```
