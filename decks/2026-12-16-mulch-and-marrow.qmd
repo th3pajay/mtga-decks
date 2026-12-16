@@ -1,0 +1,210 @@
+---
+title: "Mulch and Marrow"
+subtitle: "Sultai-plus-white graveyard value — Graveyard"
+date: "2026-12-16"
+categories: ["combo", "Graveyard"]
+---
+
+
+# At a glance
+
+| Field | Detail |
+|---|---|
+| Format | Standard (Throne of Eldraine through Reality Fracture; all cards verified Standard-legal on MTGADB) |
+| Colors | White, blue, black, green (four colors drawn from the Graveyard support pool) |
+| Archetype | Self-mill graveyard value: mill and surveil fill the yard, then every card pulled back out fires the "leaves your graveyard" team |
+| Size | 60 cards, 24 lands, 36 spells |
+| Primary win | Graveyard-value beatdown: Attuned Hunter grows on every card that leaves the yard, Restless Vinestalk is a 5/5 trample land and Restless Prairie is an anthem land, and Kishla Skimmer and Vash convert each yard exit into a card |
+| Secondary win | The Mycotyrant and the drain: every mill and surveil that bins a permanent is a descend, so the Mycotyrant makes a Fungus army each end step; Soul Enervation drains 1 for each batch of creature cards leaving the yard, and Scrounge for Eternity trades a Fungus for a reanimated threat |
+| Land as win condition | Restless Vinestalk (`{3}{G}{U}`: 5/5 trample Plant, gives another attacker base 3/3 on attack) and Restless Prairie (`{2}{G}{W}`: 3/3 Llama that pumps the rest of the team) |
+| Mana | 24 lands, average spell mana value 2.7; Molt Tender is a five-color fixer when it exiles a yard card |
+
+# Overview
+
+The deck is built on one loop: put cards into the graveyard, then take them out again. Every card that leaves
+your graveyard is a resource being spent, and five different permanents pay you for spending it:
+
+- **Vash, Freelance Archaeologist** (`{1}{B}{G}`, 2/4): surveil 1 every upkeep, and draw a card the first time a card leaves your graveyard each turn.
+- **Kishla Skimmer** (`{G}{U}`, 2/2 flying): draws a card when a card leaves your graveyard during your turn, once each turn. It is a second Vash that attacks.
+- **Attuned Hunter** (`{2}{G}`, 3/3 trample): a +1/+1 counter whenever one or more cards leave your graveyard during your turn. This is the main clock.
+- **Soul Enervation** (`{3}{B}`, enchantment with flash): each opponent loses 1 and you gain 1 whenever one or more creature cards leave your graveyard, and it kills a small creature on the way in with -4/-4.
+- **Dredger's Insight** (`{1}{G}`, enchantment): mills four on entry and gains 1 life whenever artifact or creature cards leave your graveyard.
+
+The fuel comes in two sizes. **Midnight Tilling** (`{1}{G}` instant), **Something Worth Saving** (`{1}{G}` instant) and
+**Dredger's Insight** mill four and keep one card in hand; **Another Chance** (`{2}{B}` instant) mills two and returns
+up to two creature cards. **Overlord of the Balemurk** (`{3}{B}{B}`, 5/5 with impending 5—`{1}{B}`) mills four on entry
+and on every attack, and it can be cast for two mana as a recurring mill-and-return engine before it ever becomes a
+creature. **Molt Tender** (`{G}`, 1/1) mills a card every turn or exiles a yard card for one mana of any color, which
+is how a four-color deck casts its spells on time.
+
+The top end is **Rewrite Regrets** (`{3}{B}` sorcery: reanimate a creature or planeswalker with mana value 6 or less,
+then create a Jace token or add two loyalty to one) and **Scrounge for Eternity** (`{2}{B}` sorcery: sacrifice an
+artifact or creature, reanimate a creature with mana value 5 or less, make a Lander token). **Zoraline, Cosmos Caller**
+(`{1}{W}{B}`, 3/3 flying vigilance) is the repeatable version: on entry and on every attack she can pay `{W}{B}` and 2
+life to return a nonland permanent with mana value 3 or less. The graveyard is the hand; these are the cards that move
+it back.
+
+# Approach
+
+## Game plan phases
+
+| Phase | Turns | What you are doing |
+|---|---|---|
+| Setup | 1–2 | Land a cheap miller: Molt Tender, Wary Thespian or Overlord of the Balemurk for its impending cost. Hold up Midnight Tilling or Something Worth Saving on the opponent's end step |
+| Build | 3–4 | Deploy a payoff before you empty the yard: Vash or Kishla Skimmer for cards, Attuned Hunter for counters. Each Midnight Tilling now draws or grows something |
+| Convert | 4–6 | Chain yard exits: Another Chance on end step, Rewrite Regrets or Zoraline to reanimate, Overlord attacks to mill four and return a card to hand. Every chain step is a Vash draw, a Hunter counter and a Soul Enervation drain |
+| Close | 5+ | Attack with the manlands and Attuned Hunter, or stall the board and let the Mycotyrant make Fungus tokens every end step until the swing is lethal |
+
+## Card roles
+
+| Role | Cards | Count | Notes |
+|---|---|---|---|
+| Yard fillers | Molt Tender, Wary Thespian, Hedge Maze, Underground Mortuary | 12 | Molt Tender mills every turn and fixes mana; Wary Thespian surveils on entry and on death; the two surveil duals surveil 1 on entry |
+| Yard fill and keep | Midnight Tilling, Something Worth Saving, Another Chance, Dredger's Insight, Overlord of the Balemurk | 10 | Mill 2 to 4 cards and return one to hand; Overlord repeats the mill on every attack |
+| Yard-exit payoffs | Vash, Kishla Skimmer, Attuned Hunter, Soul Enervation, Dredger's Insight | 12 | Draw, +1/+1 counters, and life drain every time a card leaves the yard; each triggers only once per turn except Hunter and Soul Enervation |
+| Reanimation | Rewrite Regrets, Scrounge for Eternity, Zoraline, Cosmos Caller | 6 | Return a creature or planeswalker (up to mana value 6), sacrifice a Fungus for a 5-drop, or pay `{W}{B}` and 2 life for a 3-drop on entry and attack |
+| Go-wide payoff | The Mycotyrant | 2 | Grows with every descended turn and makes 1/1 Fungus tokens that feed Scrounge for Eternity |
+| Win conditions | Attuned Hunter, Restless Vinestalk, Restless Prairie, The Mycotyrant, Soul Enervation | — | Three independent clocks: trample growth, manland beats, and token swarm plus drain |
+
+## Lands as engines
+
+| Land | Role | What it does |
+|---|---|---|
+| Restless Vinestalk | Win condition | `{3}{G}{U}`: becomes a 5/5 green and blue Plant creature with trample, still a land; when it attacks, up to one other target creature has base power and toughness 3/3 |
+| Restless Prairie | Win condition, team pump | `{2}{G}{W}`: becomes a 3/3 green and white Llama creature, still a land; when it attacks, other creatures you control get +1/+1 |
+| Hedge Maze | Yard filler, blue and green source | Enters tapped, surveil 1 on entry, taps for `{G}` or `{U}`; it is a Forest Island, so it turns on both Verge abilities |
+| Underground Mortuary | Yard filler, black and green source | Enters tapped, surveil 1 on entry, taps for `{B}` or `{G}`; it is a Swamp Forest |
+| Floodfarm Verge | White source, conditional blue | Taps for `{W}` always, and for `{U}` once you control a Plains or Island (Hedge Maze is an Island) |
+| Hushwood Verge | Green source, conditional white | Taps for `{G}` always, and for `{W}` once you control a Forest or Plains (Hedge Maze and Underground Mortuary are Forests) |
+| Blooming Marsh | Black and green source | Untapped on turns one and two, tapped afterwards |
+
+## Curve and mana
+
+| Mana value | Cards | What lives there |
+|---|---|---|
+| 1 | 4 | Molt Tender |
+| 2 | 12 | Wary Thespian, Kishla Skimmer, Midnight Tilling, Something Worth Saving, Dredger's Insight |
+| 3 | 14 | Vash, Attuned Hunter, Another Chance, Zoraline, The Mycotyrant, Scrounge for Eternity |
+| 4 | 4 | Rewrite Regrets, Soul Enervation |
+| 5 | 2 | Overlord of the Balemurk (cast for `{1}{B}` with impending) |
+
+Average spell mana value is 2.7. The deck runs no basic lands, so the Verge lands are one-color lands until Hedge Maze
+or Underground Mortuary is on the battlefield; Molt Tender's `{T}, Exile a card from your graveyard: Add one mana of any
+color` is the pressure valve when a color is missing. The Lander token from Scrounge for Eternity finds no basic and is
+only artifact or sacrifice fodder.
+
+# Gameplay strategy
+
+## Early game
+
+Turns one and two are about filling the yard without falling behind. Molt Tender and Wary Thespian are the ideal openers;
+a turn-two Hedge Maze or Underground Mortuary surveils on entry, which is a free look and sometimes a free descend.
+Midnight Tilling and Something Worth Saving are best cast at the end of the opponent's turn, so the card you keep is
+chosen with the most information and your own turn is free for a payoff. Do not fire Another Chance into an empty yard:
+it mills two first, so it needs at least one creature already in the graveyard to return.
+
+## Mid game
+
+Land a payoff before spending the yard. Vash, Kishla Skimmer and Attuned Hunter turn every later Midnight Tilling,
+Another Chance, Rewrite Regrets and Overlord trigger into a card, a counter, or both. Two payoffs at once is usually
+enough to run away with a game; Dredger's Insight belongs in the same window because it turns each of those triggers
+into 1 life. Against a deck with sweepers, hold Zoraline or Rewrite Regrets so a dead payoff comes back.
+
+## The combo turn
+
+The full chain needs a filled yard, one or more payoffs, and four to six mana:
+
+1. Cast Midnight Tilling or Something Worth Saving for `{1}{G}`: mill four, keep the best card. That single card leaving
+   the graveyard is one trigger on each payoff.
+2. Cast Another Chance for `{2}{B}`: mill two, return up to two creature cards. Two cards leaving is a second batch, so
+   Soul Enervation drains again and Attuned Hunter gets another counter.
+3. Cast Rewrite Regrets for `{3}{B}` on the biggest creature in the yard. It creates a free Jace planeswalker token if
+   you do not have one, and that Jace's `[-1]` surveils, which is another yard card and another descend.
+4. With a Mycotyrant on the board, attack with a hand of bodies and then sacrifice a Fungus to Scrounge for Eternity to
+   put a 5-drop back onto the battlefield. Overlord of the Balemurk entered this way mills four again and returns a card
+   to hand, restarting the chain.
+
+Soul Enervation has flash, so it can be the last card you cast on the opponent's end step: it kills a 4-toughness
+attacker on entry and then drains for every creature card you move out of the yard on your own turn.
+
+## Win condition 2
+
+The Mycotyrant is the second, independent clock. You descend every time a permanent card is put into your graveyard
+from anywhere, and this deck does that on almost every turn through mill and surveil. Each end step it makes one 1/1
+black Fungus token per descend that turn, which grows the Mycotyrant itself (its power and toughness are the number of
+Fungi and Saprolings you control) and provides sacrifice fuel for Scrounge for Eternity. Against decks that clog the
+ground, the Restless lands attack through: Vinestalk is a 5/5 trampler for `{3}{G}{U}` and Prairie pumps every other
+attacker by 1 for `{2}{G}{W}`.
+
+## Mulligan guide
+
+Keep hands with one cheap miller (Molt Tender, Wary Thespian or an impending Overlord), two lands that produce green
+and one of black or blue, and one yard-exit payoff. Midnight Tilling plus Vash or Kishla Skimmer is a snap keep. Ship
+hands with no green source, hands with only tapped lands and no two-drop, and hands with multiple copy of the same
+legendary (Vash, Zoraline, The Mycotyrant). A hand of only reanimation spells and no mill is a mulligan: Rewrite Regrets
+and Zoraline need a target.
+
+## Key interactions and edge cases
+
+- **Molt Tender's abilities both tap it.** Choose mill or mana each turn; the exile-for-mana mode removes a card from
+  your graveyard, so it also triggers Vash, Kishla Skimmer, Attuned Hunter, Soul Enervation and Dredger's Insight.
+- **Overlord of the Balemurk is not a creature under impending.** It enters with five time counters, mills four and
+  returns a card immediately, and becomes a 5/5 only after the counters come off. That makes it immune to creature
+  removal for five turns and a legal target for Zoraline and Rewrite Regrets in the meantime.
+- **Zoraline's trigger costs `{W}{B}` and 2 life.** She can return any nonland permanent with mana value 3 or less,
+  including Dredger's Insight, Soul Enervation, a Jace token and the Overlord while it is still an enchantment. A
+  returned creature enters with a finality counter, so it is exiled instead of dying later.
+- **Rewrite Regrets returns mana value 6 or less.** The deck tops out at five, so every creature in the list is a legal
+  target, including Overlord of the Balemurk while it is still an enchantment. It creates a Jace token if you do not
+  control one, so the spell is never a blank even on an empty board.
+- **Scrounge for Eternity needs a sacrifice.** A Mycotyrant Fungus token is the cheapest fodder; the Lander token is only
+  an artifact for future sacrifices because the deck has no basic lands to find.
+- **Midnight Tilling and Something Worth Saving mill before they return.** If the top four miss, the cards still hit
+  the yard, which is what the payoffs want.
+- **Restless Vinestalk's attack trigger needs another creature.** It gives that creature base power and toughness 3/3
+  until end of turn, which kills any creature that shrinks and turns a 1/1 token into a real attacker.
+
+## Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Wary Thespian blocks early, Soul Enervation kills a 4-toughness attacker at instant speed and drains once the yard moves, and Attuned Hunter grows faster than ground attackers. Restless Prairie pumping the team wins the race |
+| Control | Do not spend the yard into a single payoff. Hold Rewrite Regrets and Zoraline to reload after a sweeper; Overlord cast for impending survives sorcery-speed creature removal. Vash generates a card every turn without committing |
+| Midrange | Out-grind them: every Midnight Tilling is a two-for-one with a payoff out, and Overlord attacks mill four and return a card every turn. The Mycotyrant out-scales their board |
+| Combo | There is no countermagic; the plan is speed plus Soul Enervation's flash as removal and the drain clock from Zoraline and Overlord recursion. Attuned Hunter with trample and the Restless lands provide the fastest clock |
+
+# Iterations
+
+| Round | Change | Result |
+|---|---|---|
+| v1 → v2 | -1 Another Chance, -1 Scrounge for Eternity, +2 Dredger's Insight (cohesion swap to lift synergy) | T4 0.612 → 0.631, P4 0.607 → 0.628, synergy 69.7 → 70.3, sim 53.3 → 45.0 (failed sim win rate) |
+| v2 → v3 | -2 Wary Thespian, -1 Dredger's Insight, -1 Soul Enervation, +1 Another Chance, +2 Overlord of the Balemurk, +1 Something Worth Saving (restore recursion and add a mill-on-attack engine) | T4 0.631 → 0.621, P4 0.628 → 0.637, synergy 70.3 → 71.1, sim 45.0 → 54.7 (all gates pass) |
+
+# Deck list (Arena import)
+
+```text
+Mulch and Marrow
+Deck
+4 Floodfarm Verge
+4 Hushwood Verge
+4 Blooming Marsh
+4 Hedge Maze
+4 Underground Mortuary
+2 Restless Vinestalk
+2 Restless Prairie
+4 Molt Tender
+2 Wary Thespian
+4 Kishla Skimmer
+3 Vash, Freelance Archaeologist
+3 Attuned Hunter
+2 Zoraline, Cosmos Caller
+2 The Mycotyrant
+2 Overlord of the Balemurk
+3 Another Chance
+4 Midnight Tilling
+3 Rewrite Regrets
+1 Scrounge for Eternity
+1 Soul Enervation
+1 Something Worth Saving
+1 Dredger's Insight
+```
