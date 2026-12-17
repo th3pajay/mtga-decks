@@ -1,0 +1,147 @@
+---
+title: "Villain Matinee"
+subtitle: "White, black, red, green attack-trigger discard into Mayhem — Standard combo"
+date: "2026-12-17"
+categories: ["combo", "attack-matters", "mayhem"]
+---
+
+
+# At a glance
+
+| Field | Detail |
+|---|---|
+| Format | Standard |
+| Colors | White, black, red, green (no blue) |
+| Archetype | Attack-trigger discard engine with a Mayhem graveyard-recast package |
+| Size | 60 cards, 24 lands, 36 spells |
+| Primary win | Attack with a board that keeps coming back: every Mayhem creature that gets discarded is cast again from the graveyard, and the animated Restless lands join the attack |
+| Secondary win | Discard drain: Cool but Rude level 2 (2 damage to each opponent per discard), Shadow of the Goblin (1 damage to each opponent per spell cast from outside your hand) and Monument to Endurance (3 damage to each opponent, once per turn) |
+| Land win con | Restless Vents (`{1}{B}{R}`) becomes a 2/3 menace Insect that discards and draws when it attacks; Restless Bivouac (`{1}{R}{W}`) becomes a 2/2 Ox that puts a +1/+1 counter on a creature when it attacks |
+
+# Overview
+
+Mayhem reads: you may cast this card from your graveyard for its Mayhem cost if you discarded it this turn. That single sentence turns every discard outlet into a source of card advantage, and this deck only plays discard outlets that a fighting deck already wants: attack triggers.
+
+Seven cards in the 60 have attack triggers. Cool but Rude and Inti, Seneschal of the Sun trigger on every attack and let you discard; Bebop & Rocksteady and Restless Vents discard when they attack; Green Goblin, Revenant turns its attack into a fresh hand, and Tersa Lightshatter does the same once the graveyard holds seven or more cards. The rest of the discard package works at other convenient moments: Shadow of the Goblin at the first main phase, Ultimate Green Goblin at upkeep, Tersa Lightshatter and Scarlet Spider, Kaine on entry, Hardened Academic as a repeatable cost. Each discard is a filter first and a reanimation second: the card you throw away is often a Mayhem card you immediately cast for its Mayhem cost.
+
+Fifteen slots carry the Mayhem keyword, in both colours of the mechanic (black and red): Ultimate Green Goblin (`{1}{B/R}{B/R}` 5/4, Mayhem `{2}{B/R}`), Scarlet Spider, Kaine (`{B}{R}` 2/1 menace, Mayhem `{B/R}`), Carnage, Crimson Chaos (`{2}{B}{R}` 4/3 trample, Mayhem `{B}{R}`), Swarm, Being of Bees (`{2}{B}` 2/2 flash flying, Mayhem `{B}`) and Electro's Bolt (`{2}{R}` deal 4 damage to a creature, Mayhem `{1}{R}`). Four copies of Ultimate Green Goblin and Scarlet Spider, three Carnage, two Swarm and two Bolt make that fifteen.
+
+The other half of the hybrid is the attack-matters package. **Cool but Rude** is the glue: level 1 discards and draws on every attack, level 2 deals 2 damage to each opponent whenever you discard a card, level 3 tutors a card and discards at random. **Inti, Seneschal of the Sun** turns the same attack-discard into a +1/+1 counter and trample for an attacker, and exiles the top card of the library every time you discard, which you may play until your next end step. **Shadow of the Goblin** makes you discard and draw at the first main phase of every turn, and pings each opponent for 1 every time you play a land or cast a spell from anywhere other than your hand. Mayhem casts come from the graveyard; Inti's exiled card comes from exile; both trigger the ping.
+
+White and green are a genuine splash rather than a fourth colour of filler: **Hardened Academic** (`{R}{W}` 2/1 flying haste) puts a +1/+1 counter on a creature every time a card leaves your graveyard, which is every Mayhem cast, and **Bebop & Rocksteady** (`{1}{B/G}{B/G}` 7/5) is a three-mana body that asks you to discard a card every time it attacks or blocks. The mana is red-black at the core with white and green reaching the board through the Verge cycle.
+
+# Approach
+
+## Game plan phases
+
+| Phase | Turns | What you are doing |
+|---|---|---|
+| Setup | 1 to 2 | Land, then a two-drop that starts the engine: Shadow of the Goblin, Cool but Rude, Scarlet Spider, Kaine or Hardened Academic. Discard a Mayhem card whenever a trigger lets you, and cast it back if the timing is right |
+| Attack | 3 to 4 | Ultimate Green Goblin and Tersa Lightshatter come down; Cool but Rude reaches level 2; attack with everything and discard the worst card in hand, then recast the Mayhem card you just threw away |
+| Loop | 5 onward | Two attacks per cycle: the attack trigger discards, the graveyard returns the creature at its Mayhem cost, Carnage reanimates what Swarm and Scarlet Spider cannot, and Monument to Endurance and the Shadow of the Goblin pings close the game |
+
+## Card roles
+
+| Card | Copies | Role in the engine |
+|---|---|---|
+| Cool but Rude | 4 | Attack trigger: discard, then draw. Level 2 turns every discard into 2 damage to each opponent; level 3 tutors a card and discards at random |
+| Shadow of the Goblin | 4 | Free discard and draw at the first main phase; 1 damage to each opponent whenever you play a land or cast a spell from outside your hand |
+| Inti, Seneschal of the Sun | 3 | Attack trigger: discard to put a +1/+1 counter on an attacker and give it trample. Every discard exiles the top card, playable until your next end step |
+| Monument to Endurance | 3 | Discard payoff artifact: each turn choose draw a card, create a Treasure, or each opponent loses 3 life |
+| Ultimate Green Goblin | 4 | 5/4 for three; upkeep discard makes a Treasure; Mayhem `{2}{B/R}` |
+| Scarlet Spider, Kaine | 4 | 2/1 menace for `{B}{R}`; entered discard option gives a +1/+1 counter; Mayhem `{B/R}` |
+| Carnage, Crimson Chaos | 3 | 4/3 trample; returns a creature with mana value 3 or less from the graveyard when it enters; Mayhem `{B}{R}` |
+| Swarm, Being of Bees | 2 | 2/2 flash flyer; Mayhem `{B}`, the cheapest recast in the deck |
+| Hardened Academic | 2 | 2/1 flying haste; discards to gain lifelink; puts a +1/+1 counter on a creature whenever cards leave your graveyard |
+| Bebop & Rocksteady | 2 | 7/5 for three; attacks or blocks only if you discard a card or sacrifice a permanent |
+| Tersa Lightshatter | 2 | 3/3 haste; discards up to two and draws that many on entry; attacks to exile and play a card once the graveyard has seven or more cards |
+| Green Goblin, Revenant | 1 | 3/3 flying deathtouch; attacks, discards a card, then draws one for each card you discarded this turn |
+| Electro's Bolt | 2 | Deals 4 damage to a creature; Mayhem `{1}{R}` makes it a second copy from the graveyard |
+
+## Lands as engines
+
+| Land | Copies | What it does for the deck |
+|---|---|---|
+| Restless Vents | 4 | Adds `{B}` or `{R}`; `{1}{B}{R}` makes it a 2/3 menace Insect, and when it attacks you may discard a card and draw. The land is an attacker and a Mayhem enabler at once |
+| Raucous Theater | 4 | Land — Swamp Mountain. Enters tapped and surveils 1; its basic land types switch on every Verge in the deck |
+| Blazemire Verge | 4 | `{T}`: add `{B}`, or `{R}` if you control a Swamp or Mountain (Raucous Theater is both) |
+| Sunbillow Verge | 4 | `{T}`: add `{W}`, or `{R}` if you control a Mountain or Plains (Raucous Theater is a Mountain) |
+| Thornspire Verge | 4 | `{T}`: add `{R}`, or `{G}` if you control a Mountain or Forest (Raucous Theater is a Mountain) |
+| Restless Bivouac | 2 | Adds `{R}` or `{W}`; `{1}{R}{W}` makes it a 2/2 Ox that puts a +1/+1 counter on a creature when it attacks |
+| Deathcap Glade | 2 | Enters untapped from your third land on; adds `{B}` or `{G}` |
+
+## Curve and mana
+
+The deck curves 17 two-drops, 15 three-drops, 3 four-drops and one five-drop; average mana value is 2.67 across the 36 spells with 24 lands. Red is the primary colour (every discard trigger except Hardened Academic's activated ability is red), black is the second (Swarm, the Carnage reanimation and the Mayhem back halves), white reaches Hardened Academic and the Bivouac activation, green reaches the hybrid cost on Bebop & Rocksteady. Because Raucous Theater is a Swamp Mountain, all three Verge lands in the deck produce their second colour as soon as one copy is on the battlefield, and the deck can cast a two-drop on turn two from any pair of lands that includes one red source.
+
+# Gameplay strategy
+
+## Early game
+
+Lead on a two-drop. Shadow of the Goblin and Cool but Rude are the best openings because they start discarding before you have a Mayhem card to throw; with either on the battlefield, discard the most expensive Mayhem card you do not need this turn and cast it back later. Scarlet Spider, Kaine and Hardened Academic are the aggressive openings: Kaine comes back for `{B/R}` after any discard, and Academic grows the team every time a Mayhem spell leaves the graveyard. Do not be afraid to discard a land or an extra two-drop to turn on a Mayhem recast; the deck draws through its discards, and Monument to Endurance converts a dead card into a Treasure, a card or 3 damage.
+
+## Mid game
+
+By turn three the attack triggers matter. Attack with everything, order the triggers so that Cool but Rude discards first, then Inti, Seneschal of the Sun's counter lands on the creature that needs trample, and Bebop & Rocksteady takes its discard. The card you discard on the attack is the card you cast from the graveyard after combat, which is why every attack is a two-for-one: the attacker dealt damage, the discard drew a card, and the discarded creature returned.
+
+Carnage, Crimson Chaos is the reset button. It returns a creature with mana value 3 or less for free on entry, so reanimate a discarded Ultimate Green Goblin (3), Swarm (3) or Scarlet Spider (2), or bring back a creature that died in combat. The reanimated creature attacks each combat if able and sacrifices itself when it deals combat damage to a player, so it is a one-shot attacker that turns back into a card in the graveyard for the next Mayhem cast.
+
+## The combo turn
+
+The loop needs three things: a discard trigger on the attack (Cool but Rude, Inti, Restless Vents, Bebop & Rocksteady, Green Goblin, Revenant), a Mayhem card in hand and a red or black mana source open for the Mayhem cost. Attack, discard the Mayhem card, draw off the trigger, then cast the card from the graveyard once attackers are declared and damage is dealt. With Cool but Rude at level 2, each discard also deals 2 damage to each opponent; with Shadow of the Goblin, each graveyard cast deals 1 damage to each opponent. A single attack that discards one Mayhem card and recasts it therefore reads "attack, draw a card, 3 damage to each opponent" before combat damage.
+
+Two sequencing notes make the loop bigger. First, Ultimate Green Goblin discards in your upkeep, so the Mayhem card it discards is live for the whole turn, including a cast in your first main phase and again after combat. Second, Tersa Lightshatter and Inti both put cards where they can be cast from outside your hand (exile), and Shadow of the Goblin counts those too; play the exiled card after the Shadow trigger resolves and you get both the card and the ping.
+
+## Win condition 2
+
+The drain is not incidental. Cool but Rude level 2 deals 2 damage to each opponent every time you discard a card; four discard events across a turn cycle with two triggers is 4 to 8 points. Monument to Endurance adds 3 damage to each opponent once per turn, and Shadow of the Goblin adds 1 for every Mayhem cast and every Inti-exiled card. Against decks that stabilize the ground, keep attacking with the creatures that must attack and let the pings finish the game; Electro's Bolt is the only removal spell, so the drain plus the reanimated attackers is the reach.
+
+## Mulligan guide
+
+Keep hands with two or three lands and a two-drop engine piece. Shadow of the Goblin, Cool but Rude and Scarlet Spider, Kaine are the keeps; two-drop plus Mayhem creature plus a third land is a snap keep. Ship hands with no two-drop unless they have two Verge lands plus Ultimate Green Goblin and a discard trigger on turn three. Ship one-land hands; the deck has 24 lands and no way to function on one. Keep hands with Raucous Theater when the rest of the hand has Verge lands, since the basic land types switch on both colours.
+
+## Key interactions and edge cases
+
+- **Discarded this turn is literal.** A Mayhem card must have been discarded earlier in the same turn to be cast from the graveyard. A card milled or surveilled is not castable; a card discarded in your upkeep by Ultimate Green Goblin is castable all turn, including at instant speed with Swarm, Being of Bees (flash).
+- **The discard has to come from your hand.** Mayhem does not trigger off sacrificing, milling or exiling. Shadow of the Goblin's "discard a card, if you do draw a card" does nothing with an empty hand.
+- **Restless Vents is the land win condition.** `{1}{B}{R}` animates it as a 2/3 menace Insect that is still a land; when it attacks you may discard a card and draw, which is an attack trigger that feeds Mayhem. It can be animated after blockers and still attack, and it is a creature for Bebop & Rocksteady's attack clause and for Inti's counter.
+- **Raucous Theater is a Swamp Mountain.** That makes Blazemire Verge, Sunbillow Verge and Thornspire Verge produce their second colour the moment one Theater is on the battlefield.
+- **Hardened Academic counts every card that leaves the graveyard.** Each Mayhem cast triggers it; so does Carnage, Crimson Chaos returning a creature and Tersa Lightshatter exiling a card.
+- **Carnage's reanimation is a trigger on entry, not a cast.** The returned creature is not a Mayhem cast, so it does not trigger Shadow of the Goblin, but it does leave the graveyard and does trigger Hardened Academic.
+- **Cool but Rude levels at sorcery speed.** Level it in your first main phase on turn three or four, before attacking, so the level 2 damage is live on the same attack.
+
+## Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Trade with Scarlet Spider, Kaine and Carnage, Crimson Chaos, and count on Hardened Academic's lifelink mode and the Swarm flash block. Attack anyway: the discard triggers are how the deck finds its best blockers |
+| Control | Hold Mayhem cards until you can attack and recast in the same turn, so a counterspell trades for a card you get back. Shadow of the Goblin and Monument to Endurance punish a slow opponent even when the board is empty |
+| Midrange | Grind with Carnage, Crimson Chaos and Ultimate Green Goblin; each attack discards a Mayhem card and each Mayhem cast returns a threat. Cool but Rude level 2 plus Monument to Endurance usually outraces a midrange clock |
+| Combo | Race with the evasive attackers: Swarm, Being of Bees, Hardened Academic and Ultimate Green Goblin. Keep Electro's Bolt for a combo creature and expect the drain to shorten the race |
+
+# Deck list (Arena import)
+
+```text
+Villain Matinee
+Deck
+4 Restless Vents
+4 Raucous Theater
+4 Blazemire Verge
+4 Sunbillow Verge
+4 Thornspire Verge
+2 Restless Bivouac
+2 Deathcap Glade
+4 Cool but Rude
+4 Shadow of the Goblin
+3 Inti, Seneschal of the Sun
+3 Monument to Endurance
+4 Ultimate Green Goblin
+4 Scarlet Spider, Kaine
+3 Carnage, Crimson Chaos
+2 Swarm, Being of Bees
+2 Hardened Academic
+2 Bebop & Rocksteady
+2 Tersa Lightshatter
+1 Green Goblin, Revenant
+2 Electro's Bolt
+```

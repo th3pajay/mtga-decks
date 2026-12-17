@@ -2,7 +2,6 @@
 title: "Today's Decks"
 ---
 
-Deck guides published **2026-12-16**:
+Deck guides published **2026-12-17**:
 
-- **[Silt Oracle](decks/2026-12-16-silt-oracle.html)** — Sultai self-mill threshold — Reality Fracture  `reality-fracture` `surveil`
-- **[Mulch and Marrow](decks/2026-12-16-mulch-and-marrow.html)** — Sultai-plus-white graveyard value — Graveyard  `combo` `Graveyard`
+- **[Villain Matinee](decks/2026-12-17-villain-matinee.html)** — White, black, red, green attack-trigger discard into Mayhem — Standard combo  `combo` `attack-matters` `mayhem`
