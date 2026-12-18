@@ -1,0 +1,238 @@
+---
+title: "Loyalty Loom"
+subtitle: "Esper (white-blue-black) Empower planeswalker loyalty — Reality Fracture"
+date: "2026-12-18"
+categories: ["reality-fracture", "empower"]
+---
+
+
+# At a glance
+
+| Field | Detail |
+|---|---|
+| Format | Standard (Reality Fracture, set code `fra`) |
+| Colors | White, blue, black (Esper) |
+| Archetype | Combo, Empower loyalty engines into planeswalker tokens and repeatable drain |
+| Size | 60 cards, 24 lands, 36 spells |
+| Primary win | Sanctum Lurker keeps every planeswalker alive at zero loyalty and gives all of them `[+2]`: deal 1 damage to each opponent and you gain 1 life; each Jace token and planeswalker drains every turn without ever dying |
+| Secondary win | Token swarm from The Theorist, Way of the Healer and Way of the Deathbringer, backed by Ajani Resolute and Way of the Mentor loyalty growth; Jace's Machinations lets Jace planeswalkers activate on the opponent's turn |
+| Land as engine | Theorist's Sanctum is a blue land that enters untapped after beholding a Jace and pays `{2}{U}, {T}` to empower Jace 2 every turn, fabricating the token army and fuelling Ajani and the Ways |
+
+# Overview
+
+Reality Fracture's Empower mechanic always makes the same thing: a blue Jace planeswalker token with `[−1]: Surveil 1`
+and `[−3]: Draw a card`. Every Empower card puts loyalty counters on a Jace you control, or creates that token first if you
+control none. That makes the Jace token the shared battery for the whole deck: it is a planeswalker that never has to attack
+to win the game.
+
+**Sanctum Lurker** (`{2}{B}` 3/2 Horror) is the keystone. When it enters it empowers Jace 1, planeswalkers you control are
+not put into their owners' graveyards for having 0 loyalty, and planeswalkers you control have `[+2]: This planeswalker
+deals 1 damage to each opponent and you gain 1 life`. A token at zero loyalty would normally die; under a Lurker it stays
+on the battlefield, and because `[+2]` adds loyalty it can keep activating every turn from an empty board state. Two
+Lurkers stack the ability, so the same token deals 2 damage and gains 2 life per activation.
+
+The **Way** cards are legendary enchantments that each enter, empower Jace, and then grant every planeswalker you control
+a new loyalty ability. Six are in the Esper colours:
+
+- **Way of the Mentor** (`{2}{W}`, empower 5): whenever you gain life, put a loyalty counter on each planeswalker you
+  control. Every Lurker activation, every Ajani Resolute activation and every Liliana the Faultless trigger becomes
+  loyalty counters on the entire board.
+- **Way of the Necromancer** (`{1}{B}`, empower 2): whenever a creature you control dies, put a loyalty counter on each
+  planeswalker you control. It turns trades and sacrifice outlets into loyalty.
+- **Way of the Deathbringer** (`{2}{B}`, empower 5): planeswalkers have `[−2]`: you may sacrifice a creature, and if you
+  do create a 4/4 green Beast creature token with trample.
+- **Way of the Healer** (`{3}{W}`, empower 5): planeswalkers have `[−2]`: create a 2/2 colorless Wizard Soldier token
+  named Cadet and surveil 1.
+- **Way of the Cryomancer** (`{2}{U}`, empower 5): planeswalkers have `[−3]`: when you next cast an instant or sorcery
+  spell this turn, copy it. The copy has new targets, so Jace's Machinations can be copied for a second Empower 8.
+- **Way of the Mind Sculptor** (`{4}{U}`, empower 5): whenever you activate a loyalty ability, if you removed two or more
+  loyalty counters to activate it, draw a card. Every `[−2]` and `[−3]` becomes a cantrip.
+
+The deck's planeswalkers are the second half of the engine. **Ajani Resolute** (`{1}{W}`, loyalty 2) gains a loyalty
+counter whenever you gain life and has a zero-cost `0: You gain 1 life`; with a Way of the Mentor out, one Ajani
+activation is two separate life-gain events and therefore two rounds of loyalty counters on every planeswalker you
+control. **The Theorist, Jace Beleren** (`{2}{U}{U}`, loyalty 3) draws an extra card on every opponent's draw step, makes
+a 1/1 blue Illusion token for `[+1]` and bounces creatures and artifacts for `[−2]`. **Chandra, Chill of Compliance**
+(`{1}{U}{U}`, loyalty 3) surveils 1 for `[+1]`, adds `{U}` for noncreature spells, taps a creature with stun counters for
+`[−X]` and emblems into a card per spell. **Jace, Reality Sculptor** (`{3}{U}{U}`, loyalty 5) empowers Jace for each
+Island you control with `[+1]`, fogs an alpha strike with `[−3]`, and has a `0` ability that exiles all but the bottom
+card of each opponent's library once there are twenty-five or more loyalty counters among Jaces you control.
+
+The synergy endpoint ranks Way of the Mentor's partners between 84 and 88 affinity and Sanctum Lurker with Way of the
+Necromancer at 71; the deck plays the six Ways inside its colours and every card feeds the same loyalty engine.
+
+Reality Fracture is Standard-legal and Arena-enabled; the import list is playable on Arena now.
+
+# Approach
+
+## Game plan phases
+
+| Phase | Turns | What you are doing |
+|---|---|---|
+| Seed | 1–2 | Liliana the Faultless on one, or hold up Theorist's Proxy; Ajani Resolute on two; land Theorist's Sanctum whenever a Jace is in hand and the board is clear |
+| Build | 3–4 | Mindseeker Oculus or Sanctum Lurker on three, then the first Way; the token count and loyalty grow each Way's entry trigger |
+| Stack | 5–6 | Resolve Way of the Mentor plus a second Way; Ajani's `0` and Lurker's `[+2]` now add loyalty to every planeswalker each turn |
+| Convert | 6+ | Activate `[+2]` on every planeswalker for drain and life, make Cadets or Beasts with the Way abilities, and finish with The Theorist Illusions or Jace, Reality Sculptor's library-exile lock |
+
+## Card roles
+
+| Role | Cards | Count | Notes |
+|---|---|---|---|
+| Empower creatures | Sanctum Lurker, Theorist's Proxy, Mindseeker Oculus | 10 | Enter, put loyalty on a Jace, and turn on the Annex and Commons dual lands; Lurker is also the win condition |
+| Planeswalker anchors | Ajani Resolute, The Theorist, Chandra, Chill of Compliance, Jace, Reality Sculptor | 8 | Real planeswalkers that survive independently and can use every Way's granted ability |
+| Way engines | Way of the Mentor, Way of the Necromancer, Way of the Deathbringer, Way of the Healer, Way of the Cryomancer, Way of the Mind Sculptor | 12 | Each empowers on entry and adds a loyalty ability to every planeswalker you control |
+| Life-gain glue | Liliana the Faultless, Ajani Resolute, Way of the Mentor | 8 | Every life gained triggers Ajani's counter and Mentor's loyalty; Liliana gains 1 when another creature or planeswalker enters |
+| Loyalty accelerators | Jace's Machinations, Protege's Awakening | 4 | Empower 8 at instant speed, or Empower 6 plus a card; Machinations lets Jaces act on the opponent's turn |
+| Lands | Theorist's Sanctum, Deserted Beach, Shipwreck Marsh, Meticulous Commons, Theorix Annex, Island, Plains, Swamp | 24 | Sanctum is the repeatable Empower engine and a Jace-behold enabler |
+
+## Lands as engines
+
+| Land | Count | What it does for the deck |
+|---|---|---|
+| Theorist's Sanctum | 4 | Land — Island. As it enters you may behold a Jace (choose a Jace you control or reveal a Jace card from your hand); if you do not, it enters tapped. Taps for `{U}`, and `{2}{U}, {T}` empowers Jace 2: every turn it can add loyalty counters or create the token if you have none. Because it is an Island, it also counts for Jace, Reality Sculptor's `[+1]` |
+| Deserted Beach | 4 | White-blue dual that enters untapped unless you control fewer than two other lands; the cleanest turn-two white source after a turn-one play |
+| Shipwreck Marsh | 4 | Blue-black dual with the same two-other-lands condition; casts Liliana, Lurker and every Way on curve |
+| Meticulous Commons | 3 | White-black dual that enters untapped if you control a planeswalker; the Jace token turns it on from turn one |
+| Theorix Annex | 3 | Blue-black dual with the same planeswalker condition; also untapped the turn an Empower spell resolves |
+| Island, Plains, Swamp | 6 | Two of each basic; the fetchless back-up sources for the three colours |
+
+Every nonbasic land in the deck can enter untapped under its condition, and all four copies of Theorist's Sanctum are
+live as soon as a Jace is revealed or controlled. Jace, Reality Sculptor counts the four Sanctums and two Islands as six Islands, so its `[+1]`
+adds six loyalty counters per activation.
+
+## Curve and mana
+
+| Mana value | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Cards | 2 | 7 | 20 | 5 | 2 |
+
+Twenty-four lands with only two one-drops and a dense three-mana slot keep the deck above both consistency gates:
+the battery measured goldfish turn-four consistency at 0.645 and P(four lands by turn four) at 0.646. The scored list
+reached 74.9 cohesion and 74.9 synergy, with a three-run simulated win rate of 52.7 percent. Blue is the primary
+colour (23 blue pips), with white (10) and black (8) supplied by the Beach, Marsh, Commons and Annex duals.
+
+# Gameplay strategy
+
+## Early game
+
+Liliana the Faultless on turn one is the ideal opener: she gains 1 life whenever another creature or planeswalker you
+control enters, which turns every later Empower into a loyalty trigger for Ajani Resolute and Way of the Mentor. Ajani
+Resolute on turn two is the other engine piece; its `0: You gain 1 life` is free, can be activated the turn it lands,
+and grows Ajani by its own trigger even before a Mentor arrives.
+
+Theorist's Proxy at instant speed is the deck's best trick on turns two through four. End-step empower 3 creates or grows
+the Jace token, and the token can immediately use a `[−1]` surveil or, with a Lurker out, the `[+2]` drain on your next
+turn. Do not hold the Proxy to protect a spell unless a counterspell is actually showing; the three loyalty counters are
+worth more in play.
+
+Mindseeker Oculus and Sanctum Lurker both cost three and both empower. Against aggressive decks, lead Lurker so the
+token cannot be killed by a removal spell; against control, lead Oculus to force the issue earlier and keep Lurker for
+the turn you can protect it.
+
+## The combo turn
+
+The combo is an accumulation loop, not an infinite combo.
+
+1. Start with at least one Way and one planeswalker, then cast a second Way. Its entry trigger empowers Jace 5 (or 2 for
+   the Necromancer), putting counters on the token or an existing planeswalker.
+2. Activate Ajani Resolute `0` to gain 1 life. Ajani's own trigger puts a loyalty counter on Ajani; Way of the Mentor
+   puts a loyalty counter on each planeswalker you control. Every extra Mentor copy triggers separately.
+3. Activate Sanctum Lurker's granted `[+2]` on each planeswalker you control, one at a time: each activation deals 1
+   damage to each opponent and gains 1 life, which in turn adds another loyalty counter to every planeswalker through
+   the Mentor and to Ajani. Planeswalkers with zero loyalty stay alive under the Lurker, so none of them is sacrificed.
+4. Spend surplus loyalty on utility: Way of the Healer `[−2]` makes a 2/2 Cadet and surveils 1; Way of the Deathbringer
+   `[−2]` trades a token for a 4/4 trample Beast; Way of the Mind Sculptor turns each `[−2]` or `[−3]` into a card.
+5. With Jace's Machinations in hand, cast it before the opponent's turn: every Jace planeswalker (including Jace tokens)
+   may activate a loyalty ability at instant speed during the opponent's turn, so the drain and token-making happen twice
+   per round.
+
+Damage adds up quickly because each Lurker copies the triggered ability onto every planeswalker. Two Lurkers and three
+Jace tokens are 6 damage to each opponent every turn cycle, before any Way activations.
+
+## Win condition 2 — token swarm and library exile
+
+The token plan attacks from a different angle. The Theorist creates a 1/1 Illusion per `[+1]` while drawing you an extra
+card every opponent's draw step. Way of the Healer makes 2/2 Cadets with a free surveil each time a planeswalker has
+loyalty to spend; Way of the Deathbringer converts those Cadets (or Illusions) into 4/4 trample Beasts; Ajani Resolute's
+`[−4]` makes an Ajani's Pridemate that grows on every later life-gain event; and Way of the Mentor keeps the board alive
+with loyalty while the tokens attack.
+
+Jace, Reality Sculptor is the lock finish. Its `[+1]` adds loyalty equal to your Islands (Theorist's Sanctum counts),
+and once there are twenty-five or more loyalty counters among Jaces you control, its `0` ability exiles all but the
+bottom card of each opponent's library. The opponent is left with one card in library and loses on the next draw step
+unless they can remove Jace. With Sanctum Lurker on the board Jace is also not put into the graveyard for having 0
+loyalty, so the lock is hard to break with damage.
+
+## Mulligan guide
+
+| Hand | Keep? | Reason |
+|---|---|---|
+| Two lands, Liliana the Faultless, Ajani Resolute, Way of the Mentor | Yes | Turn-one life engine, turn-two Ajani, turn-three Mentor; the plan is fully online |
+| Three lands, Sanctum Lurker, Mindseeker Oculus, a Way | Yes | Curves into empowered Jace and then a Way with a live Lurker |
+| Two lands, Theorist's Proxy, Jace's Machinations, one Way | Yes | Instant-speed Loyals and a second empower; the deck only needs three lands by turn four |
+| One land, no one-drop or two-drop | No | The deck has 24 lands and needs its third land on turn three; mulligan into any two-land hand |
+| Five lands, two Ways and no creature or planeswalker | No | The Ways need a Jace to empower; without a cheap enabler the hand stalls |
+
+## Key interactions and edge cases
+
+- **Empower creates the token only if you control no Jace planeswalker.** If you control any Jace (a token, The Theorist
+  or Jace, Reality Sculptor), the counters go onto one Jace you control; you do not get a second token. Choose the Jace
+  with the most loyalty, or the one you want to activate this turn.
+- **Sanctum Lurker protects planeswalkers from the zero-loyalty rule only.** It does not stop combat damage, damage from
+  spells, or removal. A planeswalker at zero loyalty stays alive, but one at zero loyalty that takes 1 damage still dies.
+- **Loyalty abilities still cost loyalty.** A zero-loyalty planeswalker can activate the Lurker-granted `[+2]` (adding
+  counters costs nothing) but not `[−2]` or `[−3]` until it has counters to pay; the `[+2]` refills it for later turns.
+- **Way triggers once per life-gain event, not per point of life.** Ajani's `0` and a Lurker `[+2]` are separate events,
+  so each triggers Mentor and Ajani separately even if you gained several life at once from another source.
+- **Way of the Necromancer triggers only on creatures, not planeswalkers.** Sacrifice a Cadet or Illusion to Way of the
+  Deathbringer to get both the Beast and a loyalty counter on every planeswalker; sacrificing a planeswalker triggers
+  nothing.
+- **Way of the Cryomancer copies only the next instant or sorcery.** Copy Jace's Machinations only when you can use the
+  extra loyalty; copying Protege's Awakening gives a second card and a second batch of loyalty.
+- **Jace's Machinations relaxes timing, not the once-per-turn loyalty limit.** Each Jace still activates only once per
+  turn; the spell adds an opponent's-turn activation window, effectively doubling activations per round.
+- **Theorist's Sanctum's empower is an activated ability, not a loyalty ability.** It costs `{2}{U}, {T}` and can be
+  activated any time you have priority, in addition to every loyalty ability you use that turn. The land is an Island
+  for Jace, Reality Sculptor's `[+1]` and enters untapped if you reveal a Jace card or control one.
+- **Meticulous Commons and Theorix Annex check for a planeswalker as they enter.** Play a Jace token first (any Empower)
+  or another land before them to get them untapped; a hand with two Annex lands and no enabler plays them tapped.
+
+## Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Lead Sanctum Lurker and block; Chandra's `[−X]` taps the biggest threat with stun counters; Ajani `0` and the Lurker `[+2]` gain life and drain. Jace, Reality Sculptor's `[−3]` blanks a combat, and Way of the Mentor turns every point of life into loyalty for the counterattack |
+| Control | Hold Theorist's Proxy until their shields are down; Way of the Cryomancer copies a removal or draw spell, and Jace's Machinations activates on their turn when they tap out. Way of the Necromancer rebuilds loyalty off removed creatures, and the token army resists one-for-one removal |
+| Midrange | Out-grind with The Theorist's extra card every draw step and Way of the Mind Sculptor cantripping every `[−2]`; Way of the Deathbringer turns spare tokens into 4/4 tramplers, and Jace, Reality Sculptor's library exile wins the stall |
+| Combo | Race with the Lurker drain while holding Chandra's stun and Jace's fog; Way of the Healer or The Theorist supplies chump blockers, and Jace's Machinations drains on the opponent's turn before their sorcery-speed combo comes online |
+
+# Deck list (Arena import)
+
+```text
+Loyalty Loom
+Deck
+4 Sanctum Lurker
+2 Theorist's Proxy
+4 Mindseeker Oculus
+2 Liliana the Faultless
+3 Ajani Resolute
+2 The Theorist, Jace Beleren
+2 Chandra, Chill of Compliance
+1 Jace, Reality Sculptor
+3 Way of the Mentor
+2 Way of the Necromancer
+2 Way of the Deathbringer
+2 Way of the Healer
+2 Way of the Cryomancer
+1 Way of the Mind Sculptor
+3 Jace's Machinations
+1 Protege's Awakening
+4 Theorist's Sanctum
+4 Deserted Beach
+4 Shipwreck Marsh
+3 Meticulous Commons
+3 Theorix Annex
+2 Island
+2 Plains
+2 Swamp
+```

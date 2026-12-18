@@ -4,4 +4,5 @@ title: "Today's Decks"
 
 Deck guides published **2026-12-18**:
 
+- **[Loyalty Loom](decks/2026-12-18-loyalty-loom.html)** — Esper (white-blue-black) Empower planeswalker loyalty — Reality Fracture  `reality-fracture` `empower`
 - **[Dragonfire Curriculum](decks/2026-12-18-dragonfire-curriculum.html)** — Five-color Behold, Firebending and Prepared spell-copy combo — Standard  `combo` `Behold` `Firebending` `Prepared`
