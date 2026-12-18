@@ -1,0 +1,156 @@
+---
+title: "Dragonfire Curriculum"
+subtitle: "Five-color Behold, Firebending and Prepared spell-copy combo — Standard"
+date: "2026-12-18"
+categories: ["combo", "Behold", "Firebending", "Prepared"]
+---
+
+
+# At a glance
+
+| Field | Detail |
+|---|---|
+| Format | Standard |
+| Colors | Five-color: white, blue, black, red, green (red base) |
+| Archetype | Combo-midrange: attack-trigger mana into prepared spell copies |
+| Size | 60 cards, 25 lands, 35 nonland cards |
+| Primary win | Attack with firebending creatures, spend the red during combat on prepared-spell copies and Exhales, and copy every spell with Fire Lord Azula and Codie |
+| Secondary win | Flying Dragons: Ran and Shaw backed by Sarkhan counters, plus Lightning Bolt and Molten Exhale burn |
+| Land win con | Fire Nation Palace grants a creature firebending 4 for `{1}{R}`; Hexhaven Dueling Arena re-prepares an attacker for `{2}` so it can cast its spell again |
+
+# Overview
+
+Three mechanics share one turn shape. **Prepared** creatures are spells on bodies: Blazing Firesinger, Emeritus of Conflict, Emeritus of Truce and Emeritus of Woe carry an instant or sorcery on the back half that you may cast a copy of while prepared. **Firebending** pays for those spells: an attacking firebender adds red mana until end of combat, exactly when the prepared back-face instants (Seething Song, Lightning Bolt, Swords to Plowshares) and the Exhales can be cast. **Behold** upgrades the cheap spells: with a Dragon chosen on the battlefield or revealed from hand, Caustic Exhale costs no extra, Molten Exhale gains flash and can be cast during combat, and Piercing Exhale adds surveil 2. Sarkhan, Dragon Ascendant beholds a Dragon on entry for a Treasure and becomes a Dragon once a Dragon you control enters.
+
+Twelve cards carry Behold text (four Soulbright Seeker, two Sarkhan, two Caustic Exhale, three Molten Exhale, one Piercing Exhale), with three Ran and Shaw as the Dragons that make it free. Nine carry firebending (four Firebending Student, two Fire Lord Azula, three Ran and Shaw); Fire Nation Palace grants firebending 4. Twelve are prepared creatures, supported by Codie and Hexhaven Dueling Arena.
+
+Soulbright Seeker ties Behold and firebending together. Its `{R}` ability gives a creature trample and, on the third resolution in a turn, adds `{R}{R}{R}{R}`; three activations cost `{R}{R}{R}` and return four, so with three red and any creature it makes unlimited red. The same ability gives Firebending Student trample, turning its prowess-grown power into a firebending trigger and unblocked damage.
+
+# Approach
+
+## Game plan phases
+
+| Phase | Turns | What you are doing |
+|---|---|---|
+| Setup | 1 to 2 | Land, then Soulbright Seeker, Firebending Student or Sarkhan. Keep a Dragon in hand or on the battlefield so Behold clauses are free |
+| Engine | 3 to 4 | Blazing Firesinger turns four mana into five with Seething Song. Emeritus of Conflict is prepared on the third spell of the turn. Codie doubles prepared spells; Fire Nation Palace starts the mana engine |
+| Combo | 5 onward | Attack with Firebending Student and Fire Lord Azula or Ran and Shaw, float red, and cast prepared instants and Exhales during combat |
+
+## Card roles
+
+| Card | Cost | Copies | Role |
+|---|---|---|---|
+| Soulbright Seeker | `{R}` | 4 | 2/1 Behold card, trample giver, unlimited-red engine |
+| Firebending Student | `{1}{R}` | 4 | Prowess 1/2; firebending X equals its power |
+| Fire Lord Azula | `{1}{U}{B}{R}` | 2 | 4/4, firebending 2; copies spells cast while attacking |
+| Blazing Firesinger | `{2}{R}` | 4 | Prepared 2/3 with Seething Song (`{2}{R}`: add five red) |
+| Emeritus of Conflict | `{1}{R}` | 4 | First strike 2/2; Bolt (`{R}`) after the third spell |
+| Ran and Shaw | `{3}{R}{R}` | 3 | 4/4 flying Dragon, firebending 2; Behold enabler |
+| Sarkhan, Dragon Ascendant | `{1}{R}` | 2 | Behold Dragon for a Treasure; grows into a Dragon |
+| Caustic Exhale | `{B}` | 2 | -3/-3; free with a Dragon beheld, else `{1}` more |
+| Molten Exhale | `{1}{R}` | 3 | 4 damage to a creature or planeswalker; flash with Dragon |
+| Piercing Exhale | `{1}{G}` | 1 | Power-based damage; surveil 2 with a Dragon beheld |
+| Emeritus of Truce | `{1}{W}{W}` | 2 | 3/3 with flying Inkling; Swords to Plowshares when prepared |
+| Emeritus of Woe | `{3}{B}` | 2 | 5/4 prepared with Demonic Tutor; re-prepares after deaths |
+| Codie, Ravenous Codex | `{3}` | 2 | 1/4 that copies every prepared spell |
+
+## Lands as engines
+
+| Land | Copies | What it does for the deck |
+|---|---|---|
+| Fire Nation Palace | 2 | Untapped with a basic; `{1}{R}`, `{T}` gives a creature firebending 4 |
+| Hexhaven Dueling Arena | 2 | Colorless; `{2}`, `{T}` re-prepares a creature that attacked (sorcery), `{4}`, `{T}` prepares any creature |
+| Steam Vents | 4 | Island Mountain; blue-red source, untapped for 2 life |
+| Spirebluff Canal, Botanical Sanctum | 3 each | Blue-red and green-blue; untapped with two or fewer other lands |
+| Shattered Sanctum, Overgrown Farmland | 3 and 2 | White-black and green-white; untapped with two or more other lands |
+| Razortrap Gorge | 2 | Black-red; untapped when a player has 13 or less life |
+| Plains, Swamp, Mountain, Forest | 1 each | Basic lands; the Mountain and Forest let Fire Nation Palace enter untapped |
+
+## Curve and mana
+
+The 35 nonland cards curve six one-drops, fourteen two-drops, eight three-drops, four four-drops and three five-drops, averaging 2.54 mana value. The 25 lands give white 6 sources, blue 10, black 6, red 12 and green 6, plus two colorless-only Hexhaven Dueling Arena. Red is the base color; blue and black carry Azula and Woe, white carries Truce, green is a one-card splash for Piercing Exhale. Mulligan hands with no red source and no way to make one.
+
+# Gameplay strategy
+
+## Early game
+
+Open on Soulbright Seeker, Firebending Student or Sarkhan. Sarkhan is the strongest turn-two play because the Treasure from beholding a Dragon pays for a three-drop on turn three. Keep a second Soulbright Seeker in hand when you can: it is an Elemental to behold for the first Seeker's cost, so the second costs `{R}` instead of `{R}` plus `{2}`. Cast spells after Firebending Student is down, since the prowess bonus lasts only until end of turn.
+
+## Mid game
+
+Turn three is Blazing Firesinger or a removal spell plus a one-drop. Firesinger enters prepared: the Seething Song copy adds `{R}{R}{R}{R}{R}` for `{2}{R}`, letting you deploy two more cheap spells. Emeritus of Conflict wants cheap spells to reach the third spell of the turn; Exhales, Soulbright Seeker activations and prepared copies all count. Codie copies every prepared spell from then on and blocks early attackers. Emeritus of Woe is the reset: a 5/4 entering prepared with Demonic Tutor for Ran and Shaw, Azula, Fire Nation Palace or removal; the Tutor is a sorcery, so cast it in a main phase, and Woe re-prepares at end step if two or more creatures died.
+
+## The combo turn
+
+The turn wants a firebender, prepared creatures with instant back faces, and a Dragon to behold. Attack with Firebending Student and Fire Lord Azula. Every attacking firebender adds red, and the Student adds red equal to its power, so a Student grown with prowess pays for the turn by itself; Azula adds `{R}{R}` and copies every spell cast while she is attacking.
+
+Spend the combat mana on instant-speed spells. From prepared creatures cast Seething Song (`{2}{R}`, five red), Lightning Bolt (`{R}`, 3 damage any target) and Swords to Plowshares (`{W}`, exile a blocker). From hand cast Caustic Exhale (`{B}`, -3/-3), Piercing Exhale (`{1}{G}`, a creature deals damage equal to its power) and Molten Exhale (`{1}{R}`, 4 damage to a creature or planeswalker, flash with a Dragon beheld). Every spell pumps Firebending Student through prowess, is copied by Azula, and if prepared is copied again by Codie. With Soulbright Seeker and three red open, activate its `{R}` ability three times for a net `{R}` and repeat for unlimited red.
+
+Damage comes from the Student, attacking as a large trampling firebender, and from copied burn: one Lightning Bolt is three points from Bolt, three from the Azula copy and three more with Codie out. Fire Nation Palace adds firebending 4 to the Student or Soulbright Seeker for `{1}{R}` before combat.
+
+## Win condition 2
+
+The Dragon plan does not need the spell chain. Ran and Shaw is a 4/4 flier with firebending 2 that makes every Bolt and Exhale free while it is on the battlefield. Sarkhan gets a +1/+1 counter and becomes a flying Dragon whenever a Dragon enters, so one Ran and Shaw turns both Sarkhans into fliers; Ran and Shaw's `{3}{R}` ability pumps Dragons by +2/+0. Emeritus of Woe closes on the ground and Truce leaves a 1/1 flying Inkling behind.
+
+## Mulligan guide
+
+Keep two or three lands with red, plus Firebending Student, Emeritus of Conflict or Sarkhan. Steam Vents plus any other land casts every red two-drop and Sarkhan. Keep Ran and Shaw with Sarkhan or Soulbright Seeker, since the Dragon makes every Exhale free. Ship one-land hands, hands with no red source or red dual, and hands with only five-drops. You do not need all five colors in an opening hand: blue and black matter only when Azula or Woe is in hand, white for Truce, green only for Piercing Exhale.
+
+## Key interactions and edge cases
+
+- **Prepared spells are copies.** Casting the back half creates a copy; the creature becomes unprepared and the copy stops existing when it leaves the stack, so it never fills the graveyard. Codie's trigger and Fire Lord Azula's attack trigger both copy these casts.
+- **Firebending mana ends at end of combat.** Instant-speed prepared back faces (Seething Song, Lightning Bolt, Swords to Plowshares) and the Exhales are the outlets; Demonic Tutor from Emeritus of Woe is a sorcery and waits for a main phase, so an attacking Azula does not copy it.
+- **Molten Exhale's flash needs a Dragon.** Without one it is a main-phase removal spell; Ran and Shaw on the battlefield or in hand, or Sarkhan after he becomes a Dragon, switches it on. Caustic Exhale's cost is mandatory: behold a Dragon or pay `{1}`.
+- **Emeritus of Conflict does not enter prepared.** It becomes prepared only on your third spell in a turn. Soulbright Seeker activations are not spells; Exhales, prepared copies, Bolts and Swords are.
+- **Soulbright Seeker needs an Elemental or two mana.** Only other Soulbright Seekers are Elementals in the deck. Revealing a second Seeker from hand satisfies the cost; otherwise plan on paying `{2}` on top of `{R}`. The third resolution counts every activation that turn, and the ability can target the Seeker itself.
+- **Hexhaven Dueling Arena has two timings.** The `{2}` ability targets a creature that attacked this turn and is sorcery-only; the `{4}` ability can prepare any creature at any time. It only works on creatures with prepare spells.
+
+## Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Trade with Caustic and Piercing Exhale, then stabilize behind Firebending Student, Woe and Codie. Razortrap Gorge is untapped at 13 or less life |
+| Control | One engine at a time; hold prepared creatures until you attack with Azula. Codie and Azula make one spell into three; Woe tutors through counterspells; Dragons attack from the air |
+| Midrange | Grind with Woe (5/4 plus tutor), Truce (3/3 plus flier) and Ran and Shaw; Bolt and Exhales answer the opponent's engines |
+| Combo | No counterspells in the 60, so interaction is removal. Keep Bolt, Molten Exhale and Piercing Exhale for the combo creature and race with Student plus trample |
+
+# Iterations
+
+| Round | Change | Metric deltas |
+|-------|--------|---------------|
+| v1 to v2 | Removed 1 Spirebluff Canal, added 1 Island | sim 55.3 to 50.3 percent (fail), synergy 75.3 to 75.8, turn-4 consistency 0.690 to 0.685, four-land probability 0.699 to 0.676 |
+| v2 to v3 | Removed 2 Dispelling Exhale, 2 Osseous Exhale, 1 Caustic Exhale and 1 Piercing Exhale; added 2 Emeritus of Truce, 2 Emeritus of Woe and 2 Codie, Ravenous Codex; reverted Island to Spirebluff Canal | sim 50.3 to 55.0 percent, synergy 75.8 to 73.2, turn-4 consistency 0.685 to 0.653, four-land probability 0.676 to 0.655 |
+
+The final v3 list is the one below. Its battery run passed every gate: sim 55.0 percent over three 500-game runs, synergy 73.2, turn-4 consistency 0.653, four-land probability 0.655, zero rotating cards.
+
+# Deck list (Arena import)
+
+```text
+Dragonfire Curriculum
+Deck
+4 Soulbright Seeker
+4 Firebending Student
+2 Fire Lord Azula
+4 Blazing Firesinger
+4 Emeritus of Conflict
+3 Ran and Shaw
+2 Sarkhan, Dragon Ascendant
+2 Caustic Exhale
+3 Molten Exhale
+1 Piercing Exhale
+2 Emeritus of Truce
+2 Emeritus of Woe
+2 Codie, Ravenous Codex
+4 Steam Vents
+3 Spirebluff Canal
+3 Botanical Sanctum
+3 Shattered Sanctum
+2 Razortrap Gorge
+2 Overgrown Farmland
+2 Fire Nation Palace
+2 Hexhaven Dueling Arena
+1 Plains
+1 Swamp
+1 Mountain
+1 Forest
+```

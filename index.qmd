@@ -2,6 +2,6 @@
 title: "Today's Decks"
 ---
 
-Deck guides published **2026-12-17**:
+Deck guides published **2026-12-18**:
 
-- **[Villain Matinee](decks/2026-12-17-villain-matinee.html)** — White, black, red, green attack-trigger discard into Mayhem — Standard combo  `combo` `attack-matters` `mayhem`
+- **[Dragonfire Curriculum](decks/2026-12-18-dragonfire-curriculum.html)** — Five-color Behold, Firebending and Prepared spell-copy combo — Standard  `combo` `Behold` `Firebending` `Prepared`
