@@ -5,3 +5,4 @@ title: "Today's Decks"
 Deck guides published **2026-12-19**:
 
 - **[Suspect Studies](decks/2026-12-19-suspect-studies.html)** — Rakdos (black-red) Lesson × Suspect combo  `combo` `Suspect` `Lesson`
+- **[Sparkfall](decks/2026-12-19-sparkfall.html)** — Bant (green-blue-white) Empower and landfall — Reality Fracture  `reality-fracture` `empower`

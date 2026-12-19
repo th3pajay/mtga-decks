@@ -1,0 +1,223 @@
+---
+title: "Sparkfall"
+subtitle: "Bant (green-blue-white) Empower and landfall — Reality Fracture"
+date: "2026-12-19"
+categories: ["reality-fracture", "empower"]
+---
+
+
+# At a glance
+
+| Field | Detail |
+|---|---|
+| Format | Standard (Reality Fracture, set code `fra`) |
+| Colors | Green, white, blue (Bant) |
+| Archetype | Combo, Empower loyalty engine with a landfall loop |
+| Size | 60 cards, 24 lands, 36 spells |
+| Primary win | Way of the Wildspeaker grants every planeswalker `[−4]`: create a 4/4 green Beast creature token with trample; the deck makes Jace tokens with 5 to 7 loyalty every turn and turns the loyalty into a Beast army |
+| Secondary win | Counters beatdown: Inspired Tethermage grows on every loyalty counter placed, Repurposed Enforcer empowers off the attack, and The Theorist makes 1/1 Illusions and finishes with `[−6]` +1/+1 counters |
+| Land as engine | Theorist's Sanctum is a blue land that enters untapped after beholding a Jace and pays `{2}{U}, {T}` to empower Jace 2 every turn, fabricating the token and the loyalty that the Ways spend |
+
+# Overview
+
+Reality Fracture's Empower mechanic puts loyalty counters on a Jace planeswalker you control, or first creates a blue
+Jace planeswalker token with `[−1]: Surveil 1` and `[−3]: Draw a card` if you control none. Every card in this deck that
+says empower therefore does two jobs at once: it makes a planeswalker, and it grows one. The Ways add a third job: each
+is a legendary enchantment that empowers on entry and then grants every planeswalker you control a new loyalty ability.
+
+**Way of the Paradox** (`{2}{G}`) is the loop starter. It empowers Jace 5 on entry, and whenever you activate a loyalty
+ability you gain 1 life and may play an additional land this turn. **Way of the Mentor** (`{2}{W}`) converts that life
+gain into loyalty: whenever you gain life, put a loyalty counter on each planeswalker you control. Together they read:
+activate any loyalty ability, gain 1 life, add a loyalty counter to every planeswalker, and get an extra land drop. The
+extra land triggers **Avatar of Burgeoning Echoes** (`{G}{U}` 2/3) and **Koth of the Homestead** (`{2}{W}` 2/3),
+which is two more empower triggers and more life, which is more Mentor counters. Every land you play during the loop
+pays for itself in loyalty and keeps the next land coming.
+
+**Avatar of Burgeoning Echoes** is the landfall engine: whenever a land you control enters, empower Jace 2, and your
+planeswalkers have `[−10]`: put a +1/+1 counter on target creature for each land you control. **Koth of the Homestead**
+gains 1 life on every landfall, which is a Way of the Mentor trigger every time a land enters, and puts a +1/+1 counter
+on a target creature whenever a Plains enters.
+
+**Inspired Tethermage** (`{2}{G}` 3/2) is the counter payoff: whenever you put one or more loyalty counters on a
+planeswalker, put a +1/+1 counter on this creature. Every empower in the deck is a Tethermage trigger, so a single
+Tethermage becomes a large threat while the loyalty engine runs; it also has `{6}: Empower Jace 2` for the late game.
+
+**Way of the Wildspeaker** (`{4}{G}`) is the primary finisher. It empowers Jace 7 on entry, which creates a Jace token
+with 7 loyalty that can immediately use `[−4]` for a 4/4 trample Beast, and it gives that ability to every planeswalker
+you control from then on. With two planeswalkers and a Way of the Paradox, one activation per turn is enough to keep
+making Beasts while Mentor refills the counters.
+
+The deck's real planeswalker is **The Theorist, Jace Beleren** (`{2}{U}{U}`): an extra card on each opponent's draw
+step, a 1/1 blue Illusion for `[+1]`, a bounce for `[−2]` and a `[−6]` that draws three and puts +1/+1 counters on every
+creature equal to the cards in your hand. It is also the Jace card that turns Theorist's Sanctum on from hand.
+
+The synergy endpoint ranks the core pairings in the deck: Way of the Paradox pairs with Way of the Mentor at 88 affinity
+and with Way of the Wildspeaker at 81; Avatar of Burgeoning Echoes pairs with Repurposed Enforcer and Academic Ascent at
+74 and Inspired Tethermage at 72; Repurposed Enforcer pairs with Inspired Tethermage at 77 and Tam's Resistance at 76.
+
+Reality Fracture is Standard-legal and Arena-enabled; the import list is playable on Arena now.
+
+# Approach
+
+## Game plan phases
+
+| Phase | Turns | What you are doing |
+|---|---|---|
+| Seed | 1–2 | Arcane Amphisbaena or any two-drop on two; the enter trigger creates the first Jace token with 2 loyalty; Annex and Commons lands enter untapped once that token is on the board |
+| Build | 3–4 | Way of the Paradox or Way of the Mentor on three; the entry empower makes or grows the token; Koth of the Homestead starts adding life on every land |
+| Loop | 4–6 | Paradox plus Mentor online: each loyalty activation gains 1 life, adds a loyalty counter to every planeswalker, and gives an extra land drop that triggers Avatar and Koth |
+| Convert | 5+ | Way of the Wildspeaker turns loyalty into 4/4 trample Beasts; The Theorist adds Illusions, bounce and the `[−6]` counter finish; Tethermage and Tam's Resistance carry the ground |
+
+## Card roles
+
+| Role | Cards | Count | Notes |
+|---|---|---|---|
+| Empower creatures | Arcane Amphisbaena, Repurposed Enforcer, Inspired Tethermage | 12 | Amphisbaena makes a token on two, Enforcer empowers for the creature count on every attack, Tethermage grows off every loyalty counter placed |
+| Ways | Way of the Paradox, Way of the Mentor, Way of the Wildspeaker | 9 | Empower 5, 5 and 7 on entry; grant the life-plus-land trigger, the life-to-loyalty trigger and the Beast ability |
+| Landfall engines | Avatar of Burgeoning Echoes, Koth of the Homestead | 7 | Avatar empowers on every land and grants the `[−10]` counter ability; Koth gains 1 life and counters Plains landfall |
+| Empower spells | Tam's Resistance, Academic Ascent | 6 | Two-mana empower 4 and empower 2 with a counter or a flying trick |
+| Planeswalker anchor | The Theorist, Jace Beleren | 2 | Card advantage, Illusions, bounce and the `[−6]` counter finish |
+| Lands | Theorist's Sanctum, Vigorbloom Annex, Transformative Commons, Fatehold Annex, Forest, Plains, Island | 24 | Sanctum is the repeatable Empower engine; the seven Annex and Commons lands enter untapped once you control a planeswalker |
+
+## Lands as engines
+
+| Land | Count | What it does for the deck |
+|---|---|---|
+| Theorist's Sanctum | 3 | Land — Island. As it enters you may behold a Jace (choose a Jace you control or reveal a Jace card from your hand); if you do not, it enters tapped. Taps for `{U}`, and `{2}{U}, {T}` empowers Jace 2, so it adds loyalty or creates the token every turn and is a win-condition land |
+| Vigorbloom Annex | 4 | Green-white dual that enters untapped if you control a planeswalker; the first Amphisbaena token turns it on |
+| Transformative Commons | 4 | Green-blue dual with the same planeswalker condition; casts Avatar, Tam's Resistance and The Theorist |
+| Fatehold Annex | 4 | White-blue dual with the same condition; the clean white source for Enforcer, Academic Ascent, Mentor and Koth |
+| Forest, Plains, Island | 9 | Three of each basic; the fetchless back-up sources for the three colours |
+
+All seven nonbasic duals check for a planeswalker as they enter, so a hand with two of them and no turn-two empower
+plays the second one tapped. Theorist's Sanctum is an Island, so it is a blue source as well as the deck's repeatable
+empower.
+
+## Curve and mana
+
+| Mana value | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Cards | 0 | 18 | 14 | 2 | 2 |
+
+Twenty-four lands and a curve that starts at two keep the deck above both consistency gates: the battery measured
+goldfish turn-four consistency at 0.637 and P(four lands by turn four) at 0.658. The scored list reached 73.7 cohesion
+and 73.7 synergy, with a three-run simulated win rate of 53.7 percent (54, 52, 55). Green is the primary colour
+(22 green symbols, including the four hybrid Tam's Resistance), with white (12) and blue (12) supplied by the
+Annex, Commons and Sanctum lands.
+
+# Gameplay strategy
+
+## Early game
+
+The ideal opener is two lands and a two-drop that empowers: **Arcane Amphisbaena** (`{1}{G}` 1/1 deathtouch) is the
+best because it creates the Jace token on entry, turns on every Annex and Commons land in hand, and trades with
+anything. **Repurposed Enforcer** (`{1}{W}` 3/2) and **Academic Ascent** (`{1}{W}`) also empower 2 on turn two, but
+neither makes the turn-two token itself until you attack or cast; Tam's Resistance (`{1}{G/U}`) is the biggest
+two-mana empower at 4 loyalty.
+
+On turn three the order is usually Way of the Paradox first if you have lands to play and a token to activate, and Way
+of the Mentor first if you have a life-gain source already (Koth of the Homestead, Way of the Paradox or a second
+Way). Both enter and empower 5 immediately, which is enough loyalty to activate the token's `[−3]` draw if you are
+behind on cards or to keep it alive through a `[−1]` surveil every turn.
+
+Do not attack with Repurposed Enforcer into open mana if the token is at low loyalty; the Enforcer's empower triggers
+on attack, so it does its job the moment it is declared as an attacker, before blockers.
+
+## The combo turn
+
+The engine is an accumulation loop, not an infinite combo.
+
+1. Have a Jace token (any empower creates one) plus Way of the Paradox and Way of the Mentor on the battlefield.
+2. Activate a loyalty ability on any planeswalker: the token's `[−1]` surveil, its `[−3]` draw, The Theorist's
+   `[+1]` or a Way-granted ability. Way of the Paradox triggers: gain 1 life and you may play an additional land.
+3. The life gained triggers Way of the Mentor: put a loyalty counter on each planeswalker you control. Koth of the
+   Homestead's landfall life gain is a second Mentor trigger on the same land drop.
+4. Play the extra land. Avatar of Burgeoning Echoes empowers Jace 2 on every land, and Koth gains 1 life and puts a
+   +1/+1 counter on a creature if the land is a Plains. Each empower puts a +1/+1 counter on every Inspired Tethermage.
+5. Repeat each turn. With one Paradox, one Mentor and one Avatar, every land in hand is worth 2 loyalty, 1 life, 1
+   Mentor loyalty on each planeswalker and a Tethermage counter.
+
+The order inside a turn matters: play the extra land before you activate the last loyalty ability if the land is a
+Plains and Koth can put the counter on a creature that needs it, and keep at least one activation for after combat so
+Paradox's extra land is not wasted on a turn where you already made your land drop.
+
+## Win condition 2 — Beasts, Illusions and counters
+
+**Way of the Wildspeaker** enters with empower 7, so the Jace token it makes starts at 7 loyalty and can immediately
+spend 4 for a 4/4 trample Beast. From then on every planeswalker you control has that ability, including The Theorist
+and any second token; a Way of the Paradox activation refills 1 loyalty per Mentor on the same turn. Two Beasts plus a
+Tethermage is usually lethal through a blocker, and the trample damage is the deck's fastest clock.
+
+**The Theorist, Jace Beleren** is the grind plan. It draws you an extra card on each opponent's draw step, makes a 1/1
+Illusion for `[+1]`, bounces the biggest creature or artifact for `[−2]`, and its `[−6]` draws three cards and puts
++1/+1 counters on each creature equal to your hand size. Tethermage and Repurposed Enforcer carry the damage when the
+Beast plan is answered, and Avatar's `[−10]` turns a wide board and a full land count into a lethal counter on one
+creature.
+
+## Mulligan guide
+
+| Hand | Keep? | Reason |
+|---|---|---|
+| Two lands, Arcane Amphisbaena, Way of the Paradox, Way of the Mentor | Yes | Turn-two token, turn-three both Ways; the loop is fully online |
+| Three lands, Repurposed Enforcer, Inspired Tethermage, Koth of the Homestead | Yes | Curves into a token, a growing Tethermage and landfall life |
+| Two lands, Tam's Resistance, The Theorist, one Way | Yes | Four-mana walker plus two-mana empower 4; the deck needs only three lands by turn four |
+| One land, no two-drop | No | Every spell costs two or more and 24 of the 60 cards are lands; mulligan into any two-land hand |
+| Five lands, Way of the Wildspeaker, The Theorist, no two-drop | No | The five-drop and the walker need a token and a board; without a cheap empower the hand stalls |
+
+## Key interactions and edge cases
+
+- **Empower creates the token only if you control no Jace planeswalker.** If you control any Jace (a token or The
+  Theorist), the counters go onto one Jace you control; you do not get a second token. Put the counters on the
+  planeswalker whose ability you want to activate this turn.
+- **The Jace token can activate the turn it is made.** Loyalty abilities do not tap, so a token created by a turn-two
+  Amphisbaena can surveil immediately, and a token created by Way of the Wildspeaker can spend `[−4]` on the same turn.
+- **Way of the Paradox grants one extra land per loyalty activation, not one per turn.** Each loyalty ability you
+  activate gives the extra land drop, but you still need lands in hand; do not crack the loop with an empty hand.
+- **Way of the Mentor triggers once per life-gain event.** Koth's landfall gain, Paradox's activation gain and any
+  other separate gain are separate events, so each adds a loyalty counter to every planeswalker.
+- **Think about which ability to activate before spending loyalty.** `[−1]` surveil and `[−3]` draw cost loyalty;
+  with Mentor and Paradox running, a `[−1]` is free in practice because the activation itself gains 1 life.
+- **Way of the Wildspeaker's Beast ability is granted, not printed.** The token's own `[−1]` and `[−3]` remain; the
+  `[−4]` is available only while a Way of the Wildspeaker is on the battlefield.
+- **Inspired Tethermage triggers on counters from any source.** Empower, Tam's Resistance, Koth's Plains landfall and
+  Avatar's `[−10]` all add counters; the Tethermage grows from all of them, and its `{6}: Empower Jace 2` can be
+  activated any time you have priority.
+- **Theorist's Sanctum enters tapped without a Jace.** Reveal The Theorist from hand or control any Jace token to
+  enter untapped; its empower is an activated ability, not a loyalty ability, so it does not trigger Way of the
+  Paradox or Way of the Mentor.
+- **Annex and Commons lands check for a planeswalker as they enter.** Play an empower spell first or another land
+  before them; a hand with two planeswalker lands and no two-drop plays the second one tapped.
+
+## Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Lead Arcane Amphisbaena as a deathtouch blocker; Koth of the Homestead and Way of the Mentor gain life on every land; Tethermage grows into a blocker, and Way of the Wildspeaker's Beasts trade up once the loop starts |
+| Control | Hold The Theorist until you can protect it or they tap out; the Ways are enchantments that dodge creature removal, and each one that resolves leaves a token behind. The Theorist's extra card and `[+1]` Illusions out-card a one-for-one removal plan |
+| Midrange | Out-grind with The Theorist's extra draw, Tam's Resistance counters and the Paradox land loop; Repurposed Enforcer attacks through stalls and Way of the Wildspeaker's trample goes over the top |
+| Combo | Race with the Beast clock; Academic Ascent's flying trick and Tam's Resistance's vigilance push damage, and The Theorist's `[−2]` bounces a key artifact or creature to buy a turn |
+
+# Deck list (Arena import)
+
+```text
+Sparkfall
+Deck
+4 Avatar of Burgeoning Echoes
+4 Repurposed Enforcer
+4 Arcane Amphisbaena
+4 Tam's Resistance
+2 Academic Ascent
+4 Inspired Tethermage
+4 Way of the Paradox
+3 Way of the Mentor
+3 Koth of the Homestead
+2 Way of the Wildspeaker
+2 The Theorist, Jace Beleren
+4 Vigorbloom Annex
+4 Transformative Commons
+4 Fatehold Annex
+3 Theorist's Sanctum
+3 Forest
+3 Plains
+3 Island
+```
