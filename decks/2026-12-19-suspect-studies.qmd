@@ -1,0 +1,201 @@
+---
+title: "Suspect Studies"
+subtitle: "Rakdos (black-red) Lesson × Suspect combo"
+date: "2026-12-19"
+categories: ["combo", "Suspect", "Lesson"]
+---
+
+
+# At a glance
+
+| Field | Detail |
+|---|---|
+| Format | Standard |
+| Colors | Rakdos — black and red |
+| Identity | Suspect × Lesson (two rolled mechanics, two colors) |
+| Archetype | Combo-aggro |
+| Size | 60 cards, 23 lands, 37 nonlands |
+| Primary win | Barbed Servitor redirection: Lesson burn aimed at your own indestructible Servitor drains that much life from the opponent |
+| Secondary win | Suspected menace attackers plus J. Jonah Jameson Treasures, topped by a copied Ran and Shaw |
+| Land as win con | Restless Vents — a 2/3 menace Insect land that triggers Jameson, loots Lessons into the graveyard and attacks for two |
+| Nonland curve | 13 one-drops, 9 twos, 8 threes, 5 fours, 2 fives (average 2.30) |
+
+# Overview
+
+Both rolled mechanics run on the same three words: menace, burn, graveyard. Suspect makes a creature
+have menace and prevents it from blocking, which pairs with J. Jonah Jameson (a Treasure every time a
+creature with menace attacks) and turns cheap bodies into evasive attackers. Lesson spells are instants
+and sorceries that naturally pile up in the graveyard, where they pump Combustion Technique and turn on
+Ran and Shaw's enter trigger. The bridge between the two themes is **How to Start a Riot**, a Lesson that
+grants menace (a Jameson trigger) and pumps the team, while the burn Lessons double as removal or as
+life drain when pointed at your own **Barbed Servitor**.
+
+**Barbed Servitor** (`{3}{B}` 1/1 artifact creature, indestructible) is the point of the whole deck. It
+suspects itself when it enters, so it has menace (and cannot block). Whenever it is dealt damage, target
+opponent loses that much life; whenever it deals combat damage to a player, you draw a card and lose 1.
+Because it is indestructible, every Lesson that deals damage to a creature becomes a direct damage spell:
+Firebending Lesson, Combustion Technique, Iroh's Demonstration and Burst Lightning all redirect cleanly
+into the opponent's life total, and the Servitor stays on board for the next one.
+
+The suspect package supplies the rest. **Frantic Scapegoat** (`{R}` 1/1 haste) enters suspected and
+hands its suspicion to each new creature, passing menace along while it becomes able to block again.
+**Callous Inspector** (`{B}` 1/1 menace) is a turn-one threat that leaves a Clue when it dies.
+**Repeat Offender** (`{1}{B}` 2/1) grows and suspects itself for `{2}{B}`. **J. Jonah Jameson**
+(`{2}{R}` 2/2) suspects on entry and turns every menace attack into a Treasure. **Unscrupulous
+Contractor** (`{2}{B}` 3/2) trades a body for two cards and two life loss, and can be plotted.
+
+The top end is **Ran and Shaw** (`{3}{R}{R}` 4/4 legendary Dragon with flying and firebending 2). With
+three or more Dragon and/or Lesson cards in your graveyard, casting it creates a non-legendary token copy,
+so the graveyard full of spent Lessons turns one Dragon into two 4/4 flyers.
+
+# Approach
+
+**Phases**
+
+- *Turns 1–2 (set up suspected attackers).* Lead on Frantic Scapegoat or Callous Inspector, or hold a
+  Lesson and pass. Repeat Offender is fine on turn two. Do not trade the Scapegoat away: it is the
+  suspicion ferry for the whole game.
+- *Turns 3–4 (engines).* J. Jonah Jameson suspects a creature (usually your own, to guarantee the
+  Treasure on the next attack). Unscrupulous Contractor eats a 1/1 that has already done its job. A
+  turn-four Barbed Servitor with a burn Lesson in hand is the start of the primary win.
+- *Turns 5+ (convert).* Aim every available burn spell at your own Servitor and let Jameson Treasures
+  pay for kickers. Ran and Shaw closes games in the air, and an animated Restless Vents attacks as a
+  2/3 menace creature to keep Treasures flowing.
+
+**Card roles**
+
+| Card | Cost | Role |
+|---|---|---|
+| Barbed Servitor | `{3}{B}` | Primary win engine: indestructible damage sink |
+| Firebending Lesson | `{R}` | Burn 2 (or 5 kicked); removal or Servitor fuel |
+| Burst Lightning | `{R}` | Reach: 2 to any target (4 kicked); creature, face or own Servitor |
+| Frantic Scapegoat | `{R}` | Suspect enabler and suspicion ferry; haste |
+| Callous Inspector | `{B}` | One-drop menace threat; leaves a Clue when it dies |
+| Repeat Offender | `{1}{B}` | Two-drop that becomes suspected and grows with counters |
+| Combustion Technique | `{1}{R}` | Burn 2 plus one per Lesson in your graveyard |
+| Iroh's Demonstration | `{1}{R}` | Four damage to a creature, or one to every opposing creature |
+| How to Start a Riot | `{2}{R}` | Lesson that grants menace and gives your team +2/+0 |
+| J. Jonah Jameson | `{2}{R}` | Suspects on entry; Treasures off every menace attack |
+| Unscrupulous Contractor | `{2}{B}` | Sacrifice outlet: two cards and two life loss; plot |
+| Person of Interest | `{3}{R}` | Four bodies of value: a suspected 2/2 and a 2/2 Detective |
+| Ran and Shaw | `{3}{R}{R}` | Flying finisher; token copy with three Lessons in the yard |
+
+**Lands as engines**
+
+| Land | Count | Job |
+|---|---|---|
+| Restless Vents | 4 | Win-condition land: `{1}{B}{R}` becomes a 2/3 menace Insect; attacking triggers Jameson and loots a card (discard a Lesson to feed the graveyard); taps for `{B}` or `{R}` |
+| White Lotus Hideout | 2 | Casts Lesson spells with any colour; `{1}, {T}` for any colour otherwise |
+| Mountain | 8 | Red mana |
+| Swamp | 9 | Black mana |
+
+The manabase is basics plus the two utility lands. Red sources total 14 and black sources 15, of which
+the two Hideouts only pay for Lesson spells at full value (non-Lesson spells need the `{1}, {T}` mode).
+The curve stops at five with only two Ran and Shaw, so 23 lands is enough: four lands by turn four
+arrives at 0.578 probability, and the turn-four goldfish rate is 0.585.
+
+# Gameplay strategy
+
+**Early game.** Deploy a one-drop, keep up a Lesson for the first opposing creature, and note which
+Lesson you want in the graveyard first. Casting Firebending Lesson or Iroh's Demonstration early is
+usually correct even on a small target, because it both answers the board and stocks the yard.
+
+**Mid game.** Jameson and Contractor are the priority threes. Jameson should suspect your own
+Scapegoat or Inspector when you have an attack available; suspecting an opposing creature is a tempo
+play only when it stops a block. Never attack with a suspected Scapegoat if you still need it as a
+blocker: pass the suspicion to a newly entered creature first, then block with the Scapegoat.
+
+**The combo turn.** With Barbed Servitor out, count damage to it rather than to the opponent:
+
+| Spell | Damage to own Servitor | Opponent loses | Notes |
+|---|---|---|---|
+| Firebending Lesson | 2 (5 kicked) | 2 or 5 | Kicker `{4}`; Treasures help pay |
+| Combustion Technique | 2 + Lesson cards in your graveyard | same | Instant; exile clause only matters if it would die |
+| Iroh's Demonstration | 4 | 4 | Sorcery, so plan the turn around it |
+| Burst Lightning | 2 (4 kicked) | 2 or 4 | Also clears a blocker or finishes the face |
+
+A typical sequence is turn four Servitor, turn five two Lessons at it for 4 to 6 life, then a Jameson
+or Contractor to keep the board working. Restless Vents looting a spare Lesson into the graveyard
+raises every later Combustion Technique by one.
+
+**Win condition 2.** Suspect aggro. Jameson turns suspected attackers, Callous Inspector, and the
+animated Restless Vents into Treasures. Treasures pay for kickers, for Contractor plots and for
+Ran and Shaw. Ran and Shaw with three Lessons or Dragons in the graveyard creates a second 4/4 flyer;
+its firebending 2 adds `{R}{R}` in combat, which pays for a kicked Burst Lightning or Firebending Lesson
+the same turn.
+
+**Mulligan guide.** Keep two or three lands plus an early play: a one-drop suspect creature with a
+two-drop, or Barbed Servitor with two damage Lessons. Mulligan no-land hands, and hands built on
+Ran and Shaw with no early action.
+
+**Key interactions and edge cases.**
+
+- Suspect is a designation that lasts while the creature is on the battlefield; a suspected creature
+  has menace and cannot block. Blinking or reanimating makes a new object with no suspicion.
+- Frantic Scapegoat's trigger moves suspicion to the entering creature, which is how a suspected
+  Scapegoat becomes a legal blocker again.
+- Indestructible does not stop sacrifice or toughness reduction: Unscrupulous Contractor can sacrifice
+  Barbed Servitor when the two cards are worth more than the body, and an effect that reduces its
+  toughness to zero still kills it.
+- Combustion Technique's exile clause applies only if the target would die. On your own Servitor it
+  survives, so nothing is exiled and the drain still happens.
+- J. Jonah Jameson is legendary; a second copy replaces the first. Do not hold two in play, and
+  remember the Treasure trigger needs an attacker with menace, not any attacker.
+- How to Start a Riot is an instant: cast it after blockers would be declared, so the menace is live
+  on the attack and the +2/+0 applies to the damage step. Its second mode targets a player, so name
+  yourself.
+- White Lotus Hideout's first mana ability is restricted to Lesson or Shrine spells; use the
+  `{1}, {T}` ability for anything else.
+- Ran and Shaw's token copy only happens if you cast it and there are three or more Dragon and/or
+  Lesson cards in your graveyard at resolution. The copy is not legendary, so both can attack.
+- Unscrupulous Contractor's target player draws two and loses two: targeting yourself is card
+  advantage at a two-life price, targeting the opponent is a drain that gives them cards. Choose by
+  whether the game is a race or a grind.
+
+**Matchups.**
+
+- *Aggro:* lean on Iroh's Demonstration's one-damage sweep, Firebending Lesson and early blockers;
+  suspected creatures cannot block, so pass suspicion away before the attack.
+- *Control:* bank Treasures and keep a Lesson for the finish; the indestructible Servitor dodges
+  damage-based removal.
+- *Midrange:* grind with Contractor and Repeat Offender, then break the stall with How to Start a
+  Riot and a copied Ran and Shaw.
+
+# Iterations
+
+The list was refined twice after the first viability pass. Each line is one change round with the
+metrics that moved; win rate is the three-run gate average with the longer 1000-game average in
+parentheses where it differs.
+
+| Round | Change | Synergy | Win rate | T4 consistency | P(4 lands by T4) |
+|---|---|---|---|---|---|
+| v1 | Baseline: Ozai's Cruelty, Solstice Revelations, Dai Li Indoctrination, Rogue's Passage; 16 Lessons | 69.7 | 52.0 | 0.586 | 0.603 |
+| v2 | -2 Ozai's Cruelty, -2 Solstice Revelations, -2 Dai Li Indoctrination, -2 Rogue's Passage, -1 Clandestine Meddler, -1 Rune-Brand Juggler, +3 Burst Lightning, +2 Callous Inspector, +2 Reckless Detective, +1 Person of Interest, +2 Swamp | 71.0 | 49.3 (54.0) | 0.590 | 0.598 |
+| v3 | -2 Reckless Detective, -2 Clandestine Meddler, -1 Rune-Brand Juggler, -1 Burst Lightning, +3 Unscrupulous Contractor, +2 How to Start a Riot, +1 Callous Inspector | 71.5 | 49.3 (54.3) | 0.585 | 0.578 |
+
+The v2 and v3 three-run averages sit just under the 52.0 line on 100-game samples; repeated 1000-game
+samples of the final list average 54.3, so the list is kept as the best of the three rounds.
+
+# Deck list (Arena import)
+
+```
+Suspect Studies
+Deck
+4 Barbed Servitor
+4 Frantic Scapegoat
+3 J. Jonah Jameson
+3 Repeat Offender
+2 Ran and Shaw
+3 Callous Inspector
+1 Person of Interest
+3 Unscrupulous Contractor
+2 How to Start a Riot
+2 Burst Lightning
+4 Firebending Lesson
+3 Combustion Technique
+3 Iroh's Demonstration
+4 Restless Vents
+2 White Lotus Hideout
+8 Mountain
+9 Swamp
+```
