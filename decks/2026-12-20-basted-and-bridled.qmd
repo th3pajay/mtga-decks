@@ -1,0 +1,233 @@
+---
+title: "Basted and Bridled"
+subtitle: "Sans-blue four-colour Food, +1/+1 counters and Saddle combo"
+date: "2026-12-20"
+categories: ["combo", "Food", "Counters", "Saddle"]
+---
+
+
+# At a glance
+
+| Field | Detail |
+|---|---|
+| Format | Standard |
+| Colors | White, black, red, green (four colours, no blue) |
+| Archetype | Combo. Food tokens feed +1/+1 counters, and counters make the Saddle attacks lethal |
+| Size | 60 cards, 24 lands, 36 spells |
+| Primary win | Saddled Ornery Tumblewagg doubles the +1/+1 counters on a target creature every attack; Greta, Heroic Feast and the Food tokens feed it counters faster than the doubling decays |
+| Secondary win | Ragost, Deft Gastronaut turns every Food sacrifice into 3 damage to each opponent; Crawling Barrens and Restless Ridgeline attack as creatures |
+| Land as engine | Restless Ridgeline and Crawling Barrens are win-condition lands, Abandoned Air Temple adds a counter to every creature, and Wild Roads trades itself for a Pilot that saddles for 3 power |
+
+# Overview
+
+Standard's Saddle keyword turns creatures into power that has been paid in advance: tap any number of other creatures with total
+power equal to the saddle number and the Mount is saddled until end of turn, and only as a sorcery. Every Mount in this deck pays
+that cost with a reward: District Mascot and Bulwark Ox add a +1/+1 counter, Lagorin adds counters to two Mounts, Gilded Ghoda
+adds a Treasure, and Ornery Tumblewagg doubles every counter on a creature.
+
+The second engine is Food. Food tokens are artifacts that pay `{2}, {T}, Sacrifice this artifact: You gain 3 life`. That one
+sentence is worth four different things here: Greta converts a Food into a +1/+1 counter for `{G}`; Experimental Confectioner
+turns each Food sacrificed into a 1/1 Rat, which is saddle power; Heroic Feast turns the 3 life gained into a counter on up to
+three creatures; and Neelix grows on the same life gain. The two engines are the same resource: Food makes creatures, creatures
+saddle Mounts, Mounts make counters, counters win.
+
+**Ornery Tumblewagg** (`{2}{G}` 2/2 Brushwagg Mount, Saddle 2) is the funnel. At the beginning of combat it puts a +1/+1
+counter on any creature, and whenever it attacks while saddled it doubles the counters on a target creature. Saddle it with two
+power of tokens, put this turn's counter on an evasive or trampling attacker, then double. Left alone for two attacks, a 1/1
+becomes a 4/4 and then an 8/8.
+
+**Heroic Feast** (`{2}{G}` enchantment) is the enabler that makes the doubling matter. It enters with a Food token, and whenever
+you gain life you choose up to that many target creatures and put a +1/+1 counter on each. One Food activation is three counters
+split across your board. **Greta, Sweettooth Scourge** (`{1}{B}{G}`) enters with a Food and turns each Food into a targeted
+counter for `{G}` at sorcery speed, or into a card for `{1}{B}`. **Experimental Confectioner** (`{2}{B}`) and **Welcome to
+Sweettooth** (`{1}{G}` saga) supply tokens: the Confectioner makes a Rat per Food sacrificed, and the Saga's third chapter puts
+`X` counters on a creature where `X` is one plus your Food count.
+
+The saddle payoffs are Mounts that grow on every attack. **District Mascot** (`{G}` 0/0, Saddle 1) enters with a counter and
+adds another when it attacks saddled. **Bulwark Ox** (`{1}{W}` 2/2, Saddle 1) adds a counter to any creature when it attacks
+saddled, and can sacrifice itself to give every creature with a counter hexproof and indestructible. **Lagorin, Soul of Alacria**
+(`{G}{W}` 1/1 flying, Saddle 1) adds a counter to up to two Mounts. **Miriam, Herd Whisperer** (`{G}{W}` 3/2) is not a Mount
+itself but gives your Mounts hexproof during your turn and a counter whenever they attack, saddled or not, which is the glue
+that makes the whole board grow on its own.
+
+**Ragost, Deft Gastronaut** (`{R}{W}` 2/2) is the second win condition and the reason red is in the deck. Artifacts you control
+are Foods in addition to their types, and `{1}, {T}, Sacrifice a Food: Ragost deals 3 damage to each opponent`. He untaps at
+the beginning of each end step if you gained life that turn, and every Food activation gains 3 life, so he can fire every turn.
+**Gilded Ghoda** (`{1}{R}` 2/2, Saddle 1) makes a Treasure every time it attacks saddled, and under Ragost that Treasure is also
+a Food.
+
+**Throw from the Saddle** (`{1}{G}` sorcery) is the removal spell: a creature gets +1/+1, or a counter instead if it is a
+Mount, then deals damage equal to its power to a creature you do not control.
+
+The synergy endpoint ranks Bulwark Ox with Ornery Tumblewagg at 79.7 affinity, Abandoned Air Temple with Inspiring Vantage at
+78.3 and Heroic Feast with Neelix, Moral Support at 76.3.
+
+# Approach
+
+## Game plan phases
+
+| Phase | Turns | What you are doing |
+|---|---|---|
+| Seed | 1–2 | District Mascot or Krovod Haunch on one, Bulwark Ox, Lagorin, Miriam, Neelix or Bagel and Schmear on two. Land a Mount and a Food source |
+| Feed | 3–4 | Ornery Tumblewagg, Greta or Heroic Feast. Sacrifice Food to Greta or the Food's own ability so Heroic Feast and Neelix add counters and the Confectioner or Welcome to Sweettooth makes saddle power |
+| Saddle | 4–6 | Tap tokens and spare bodies to saddle a Mount each combat; every saddled attack adds counters, and Ornery Tumblewagg doubles them |
+| Convert | 5+ | Attack with counters, Drain with Ragost, or activate Restless Ridgeline and Crawling Barrens as extra attackers |
+
+## Card roles
+
+| Role | Cards | Count | Notes |
+|---|---|---|---|
+| Saddle Mounts | District Mascot, Bulwark Ox, Lagorin, Ornery Tumblewagg, Gilded Ghoda | 14 | Every one of them rewards a saddled attack with counters, Treasures or the doubling trigger |
+| Food producers | Greta, Experimental Confectioner, Neelix, Heroic Feast, Welcome to Sweettooth, Bagel and Schmear, Krovod Haunch, Gilded Ghoda | 18 | Twelve create or enter with a Food; Bagel and Schmear and Krovod Haunch are Foods themselves, and Gilded Ghoda makes Treasures that Ragost treats as Food |
+| Counter payoffs | Ornery Tumblewagg, Miriam, Heroic Feast, Greta, Lagorin, Bulwark Ox, District Mascot, Welcome to Sweettooth, Throw from the Saddle | 24 | Doubling, team growth and a removal spell that scales with the creature's power |
+| Drain and reach | Ragost, Deft Gastronaut | 2 | 3 damage to each opponent per Food sacrificed; untaps on life gain |
+| Saddle fodder | Experimental Confectioner, Welcome to Sweettooth, Krovod Haunch, Wild Roads | 7 | Rat, Human, Dog and Pilot tokens pay Saddle costs without tapping attackers |
+
+## Lands as engines
+
+| Land | Count | What it does for the deck |
+|---|---|---|
+| Crawling Barrens | 1 | `{T}` for `{C}`; `{4}` puts two +1/+1 counters on the land and it may become a 0/0 Elemental creature. It is a counters sink that turns into a threat the turn it is activated, and Ornery Tumblewagg can double its counters |
+| Restless Ridgeline | 1 | Red-green dual that enters tapped; `{2}{R}{G}` makes it a 3/4 Dinosaur creature, and when it attacks another target attacking creature gets +2/+0 and untaps |
+| Abandoned Air Temple | 1 | White land that enters untapped if you control a basic land; `{3}{W}, {T}` puts a +1/+1 counter on each creature you control, a late-game team pump for the token board |
+| Wild Roads | 1 | Green land that enters untapped if you control a Mount or Vehicle; `{1}{G}, {T}, Sacrifice this land` creates a 1/1 Pilot that saddles Mounts as though its power were 2 greater, so it pays a Saddle 3 on its own |
+| Wastewood Verge, Bleachbone Verge | 8 | Fast green-black and black-white duals: the black sources Greta, Experimental Confectioner and the Food activations need |
+| Inspiring Vantage, Sundown Pass | 6 | Red-white duals that cover Ragost, Gilded Ghoda and both white Mounts; Vantage is untapped on the first two turns, Sundown Pass from the third land on |
+| Forest, Swamp, Plains | 6 | Basic back-up: three Forest, two Swamp, one Plains, and they turn on Abandoned Air Temple and the Verge lands |
+
+Green is the primary colour with 23 green symbols, followed by white (11), black (4) and red (4). The Verge lands always tap for
+their primary colour and only need a basic or a matching dual for the second, so the deck's green is never gated.
+
+## Curve and mana
+
+| Mana value | 1 | 2 | 3 | 4+ |
+|---|---|---|---|---|
+| Cards | 8 | 17 | 11 | 0 |
+
+Twenty-four lands and a curve that stops at three keep the mana healthy: the battery measured goldfish turn-four consistency at
+0.662 and P(four lands by turn four) at 0.658. Average mana value is 2.08 with 67 percent of the deck creatures, and the scored
+list reached 90.46 overall with a perfect colour and curve sub-score. Crawling Barrens and Restless Ridgeline always enter
+tapped; the Verge and Vantage lands enter untapped on the early turns.
+
+# Gameplay strategy
+
+## Early game
+
+Lead on a one-drop that is also a Mount: **District Mascot** enters with a counter and is a 1/1 that saddles Ornery Tumblewagg
+by itself. **Krovod Haunch** is the other one-drop: `{1}` Food Equipment that gives the equipped creature +2/+0, which lets a 1/1
+saddle a Saddle 3, or turns District Mascot into a 3/1. On turn two the order is **Bulwark Ox** or **Lagorin** if you have a
+second creature, **Miriam, Herd Whisperer** if you have two Mounts, or **Neelix** if you are short on power.
+
+Turn three is **Ornery Tumblewagg** or **Heroic Feast** or **Greta**. Tumblewagg on three attacks saddled on four with its own
+combat trigger counter already on the board; Heroic Feast plants a Food that turns into three counters; Greta converts a Food
+into a counter immediately and draws later.
+
+## The combo turn
+
+1. Start with a Food source and a Mount. Food comes from Heroic Feast, Greta, Experimental Confectioner, Neelix, Bagel and
+   Schmear, Welcome to Sweettooth or Krovod Haunch.
+2. Activate the Food's own ability for `{2}`: sacrifice it, gain 3 life. Greta can instead convert it to a counter for `{G}`
+   at sorcery speed.
+3. Heroic Feast sees 3 life gained and puts a +1/+1 counter on up to three creatures. Neelix gets a counter. Ragost untaps at
+   end of turn.
+4. Experimental Confectioner made a 1/1 Rat when the Food was sacrificed; if Ragost is on the battlefield the same Food could
+   instead be sacrificed to him for 3 damage to each opponent, which also gains no life. Choose per Food whether you need the
+   counter or the damage.
+5. Use the token and any spare body to saddle the Mount. The Mount attacks saddled, its trigger adds counters, and Ornery
+   Tumblewagg doubles the counters on the best attacker.
+6. Every subsequent turn repeats with the next Food, and each Food is one more saddle payment because the Confectioner and
+   Welcome to Sweettooth keep replacing the board.
+
+## Win condition 2 — Ragost drain and manlands
+
+**Ragost, Deft Gastronaut** is the second, non-combat clock. With Ragost on the battlefield, every artifact you control is also a
+Food: Treasure tokens from Gilded Ghoda, Krovod Haunch before it is equipped, Bagel and Schmear, and every Food token.
+`{1}, {T}, Sacrifice a Food` deals 3 damage to each opponent. Two or three Food in a turn is lethal in a long game, and because
+each Food activation gains 3 life, Ragost untaps at end of turn and does it again.
+
+The manlands finish games that stall on the ground. **Crawling Barrens** puts two +1/+1 counters on itself for `{4}` and can
+become a 0/0 Elemental, so two activations make a 4/4; with Ornery Tumblewagg on the board those counters double.
+**Restless Ridgeline** is a 3/4 for `{2}{R}{G}` that also gives another attacker +2/+0 and untaps it, and **Abandoned Air
+Temple** adds a counter to a wide token board each turn.
+
+## Mulligan guide
+
+| Hand | Keep? | Reason |
+|---|---|---|
+| Two lands, District Mascot, Ornery Tumblewagg, Heroic Feast | Yes | Turn-one Mount, turn-three Tumblewagg and a Feast to feed counters |
+| Two lands, Bulwark Ox, Lagorin, Bagel and Schmear, Greta | Yes | Two Mounts, a Food and a Greta; the deck starts growing on turn three |
+| Three lands, Krovod Haunch, Miriam, Ragost, Gilded Ghoda | Yes | Haunch makes the Ghoda a 4/2 saddler and Ragost turns the Treasures into damage |
+| One land, no one-drop | No | The deck needs three lands by turn four for Tumblewagg and Greta; 24 lands means a mulligan almost always finds two |
+| Five lands, Heroic Feast, Ornery Tumblewagg, no Mount | No | Doubling needs a saddler and a board; without low drops the hand cannot pay Saddle costs |
+
+## Key interactions and edge cases
+
+- **Saddle only as a sorcery and it taps the saddlers.** Tap the Rat, Human or Pilot token in your main phase, not the creature
+  you want to attack with. Ornery Tumblewagg's combat trigger still happens after the saddle, so order the saddle first.
+- **Saddle needs other creatures' power, not the Mount's.** The Mount cannot saddle itself. Experimental Confectioner and
+  Welcome to Sweettooth supply tokens that pay Saddle 1 and 2 without costing a card.
+- **District Mascot is a 0/0 that enters with a counter.** Its `{1}{G}, Remove two +1/+1 counters` ability can kill it if the
+  counters on it are the only ones keeping it alive; only use it when the artifact is worth more than the body.
+- **Food's own ability costs `{2}` and taps.** A Food made this turn cannot be activated until your next turn, so Greta's
+  `{G}` sacrifice is the only same-turn conversion for a fresh Food.
+- **Heroic Feast counts life gained per event.** A Food activation is one event for 3 life, so Heroic Feast puts a counter on up
+  to three creatures; two separate Food activations are two triggers of three counters each.
+- **Ragost's food-sacrifice ability does not gain life.** The `{2}, {T}, Sacrifice this artifact: You gain 3 life` ability printed
+  on every Food and every artifact under Ragost is what gains the life; Ragost's own `{1}, {T}, Sacrifice a Food` is damage only.
+- **Ornery Tumblewagg doubles counters already on the creature, including +1/+1 counters from earlier turns.** Pair it with
+  Lagorin on a flying body or with a Krovod Haunch-equipped attacker, and the second attack is usually the lethal one.
+- **Miriam only protects during your turn.** Instant removal on their turn still hits Mounts, which is why Bulwark Ox's
+  sacrifice ability exists.
+- **Krovod Haunch dies into two Dogs.** Paying `{1}{W}` when the Equipment goes to the graveyard creates two 1/1 white Dogs, which
+  is two more power of saddle payment or two more bodies for Heroic Feast and Abandoned Air Temple.
+
+## Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Trade early with Throw from the Saddle on a Mount and chump with Rats; Neelix and Heroic Feast turn the Food life gain into blockers, and Bulwark Ox's sacrifice gives the whole counter board indestructible for one combat |
+| Control | Play out one Food engine at a time; Greta and Heroic Feast are card-advantage engines that survive sweepers, and Ragost's drain ignores blockers. Hold Bulwark Ox for the wipe and keep a Food in hand to rebuy counters |
+| Midrange | Go over the top with Ornery Tumblewagg; a doubled flying Lagorin or a trampling creature outclasses ground blockers, and Restless Ridgeline pumps the other attacker through stalls |
+| Combo | Race with counters and turn on Ragost's 3-per-Food drain; Throw from the Saddle answers a key creature, and Bulwark Ox's indestructible saves the board from a damage-based finish |
+
+# Iterations
+
+| Round | Change | Size | Synergy | Sim 3-run avg | T4 consistency | P(4 lands T4) |
+|---|---|---|---|---|---|---|
+| v1 | Initial list (58 cards, two copies short) | 58 FAIL | 71.5 | 55.7 (51, 53, 63) | 0.720 | 0.715 |
+| v2 | +2 Krovod Haunch, a one-mana Food Equipment that adds saddle power and two Dog tokens; restores the count to 60 | 60 PASS | 71.4 | 55.3 (56, 53, 57) | 0.662 | 0.658 |
+
+All seven gates passed on v2.
+
+# Deck list (Arena import)
+
+```text
+Basted and Bridled
+Deck
+4 District Mascot
+3 Bulwark Ox
+2 Lagorin, Soul of Alacria
+3 Ornery Tumblewagg
+2 Miriam, Herd Whisperer
+2 Greta, Sweettooth Scourge
+2 Experimental Confectioner
+2 Ragost, Deft Gastronaut
+2 Gilded Ghoda
+2 Neelix, Moral Support
+4 Heroic Feast
+2 Bagel and Schmear
+2 Throw from the Saddle
+2 Welcome to Sweettooth
+2 Krovod Haunch
+4 Wastewood Verge
+4 Bleachbone Verge
+4 Inspiring Vantage
+2 Sundown Pass
+1 Restless Ridgeline
+1 Crawling Barrens
+1 Abandoned Air Temple
+1 Wild Roads
+3 Forest
+2 Swamp
+1 Plains
+```

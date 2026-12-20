@@ -2,7 +2,6 @@
 title: "Today's Decks"
 ---
 
-Deck guides published **2026-12-19**:
+Deck guides published **2026-12-20**:
 
-- **[Suspect Studies](decks/2026-12-19-suspect-studies.html)** — Rakdos (black-red) Lesson × Suspect combo  `combo` `Suspect` `Lesson`
-- **[Sparkfall](decks/2026-12-19-sparkfall.html)** — Bant (green-blue-white) Empower and landfall — Reality Fracture  `reality-fracture` `empower`
+- **[Basted and Bridled](decks/2026-12-20-basted-and-bridled.html)** — Sans-blue four-colour Food, +1/+1 counters and Saddle combo  `combo` `Food` `Counters` `Saddle`
