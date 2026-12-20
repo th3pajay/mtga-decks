@@ -1,0 +1,221 @@
+---
+title: "Hushwing Tithe"
+subtitle: "Abzan (green-white-black) Sphinx lifegain and prepared seeds — Reality Fracture"
+date: "2026-12-20"
+categories: ["reality-fracture", "sphinx"]
+---
+
+
+# At a glance
+
+| Field | Detail |
+|---|---|
+| Format | Standard (Reality Fracture, set code `fra`) |
+| Colors | White, green, black (Abzan) |
+| Archetype | Combo, Sphinx lifegain engine with a prepared-creature loop |
+| Size | 60 cards, 24 lands, 36 spells |
+| Primary win | Kwia Vigorbloom turns every life gain into a Lotus that adds three mana, and Germinate Recruits turns the same life total into a strike of 2/2 Cadet tokens |
+| Secondary win | Counter-fed beatdown: Unflinching Hortimancer and Bloombrute carry the ground, Screeching Soulbreaker drains on every attack, Archive Arbiter destroys a permanent or gains 4 |
+| Land as engine | Hall of Echoes pays `{5}` to become a copy of a creature you control, most often a second Kwia Vigorbloom that survives the legend rule for the turn |
+
+# Overview
+
+Reality Fracture's prepared creatures carry a spell on their back. **Emergency Phytomedic** (`{G/W}` 1/1) and
+**Vigorbloom Vanguard** (`{1}{G/W}` 2/2) both enter prepared; while prepared you may cast a copy of **Seed Suture**
+(`{G/W}`, put a +1/+1 counter on target creature, you gain 1 life) and doing so unprepares the creature. That spell is
+the smallest card in the deck and the one the whole engine is built around: every turn it is a free counter and a free
+life-gain event, and every life-gain event is a payoff trigger.
+
+**Unflinching Hortimancer** (`{1}{W}` 2/1) puts a +1/+1 counter on itself whenever you gain life, with no once-per-turn
+limit, so a Seed Suture, a lifelink attack and a Screeching Soulbreaker trigger all grow it in the same turn.
+**Bloombrute** (`{2}{G}{W}` 4/4) draws a card off the first life gain each turn. **Kwia Vigorbloom** (`{3}{G}{W}{W}`
+6/6, the green-white Elder Sphinx of the set) creates a Lotus token with "`{T}`, Sacrifice this token: Add three mana of
+any one color" off the first life gain each turn. **Vigorbloom Vanguard** gives every creature with a +1/+1 counter
+vigilance, which lets the grown Hortimancer attack and still hold the ground.
+
+The mana side is the combo's second half. A Lotus is three mana of one color every turn, and **Hall of Echoes** is a
+land that turns `{5}` into a copy of a creature you control; the Lotus pays three of it. Copy Kwia Vigorbloom and you
+have two 6/6 flying vigilance lifelink Sphinxes for the turn, each with its own Lotus trigger, and the legend rule
+explicitly does not apply that turn. Copy Bloombrute and you draw twice; copy a large Hortimancer and the attack is
+lethal.
+
+Life gain is easy to find in the deck because almost every card produces it: Seed Suture from two prepared creatures,
+Greenhouse Propagator on every other creature that enters, Kwia's lifelink on any attack, Screeching Soulbreaker on
+every attack, Vigorbloom Charm's draw mode (gain 3), Surgical Precision's modes (gain 1 or 2), Solarium Sentry (2 life
+whenever an opponent casts a spell with mana value 2 or less) and Archive Arbiter's enter choice (gain 4). That life
+is not there to win a race; it is the fuel. **Germinate Recruits** (`{2}{W}` instant) creates X 2/2 colorless Wizard
+Soldier tokens named Cadet, where X is the amount of life you gained this turn, so a turn with a Seed Suture, a
+Propagator trigger and a Soulbreaker attack makes four Cadets at instant speed.
+
+The synergy check ranks the core pairings: Kwia Vigorbloom's nearest neighbours are the other Elder Sphinxes at 71
+affinity; Bloombrute pairs with the green lifegain bodies in the 73 range; Germinate Recruits pairs with the token
+makers in the 70–72 range.
+
+Reality Fracture is Standard-legal and Arena-enabled; the import list is playable on Arena now.
+
+# Approach
+
+## Game plan phases
+
+| Phase | Turns | What you are doing |
+|---|---|---|
+| Seed | 1–2 | Emergency Phytomedic or Vigorbloom Vanguard on one, then cast the Seed Suture off its back for a counter and 1 life; Greenhouse Propagator on three turns every later creature into a life gain |
+| Grow | 3–4 | Bloombrute or Screeching Soulbreaker on three, Solarium Sentry or Vigorbloom Charm as interaction; every life-gain event stacks counters on Hortimancer and draws a card off Bloombrute |
+| Payoff | 5–6 | Kwia Vigorbloom lands, the next life gain makes a Lotus, and the Lotus pays for Hall of Echoes, Bloombrute's activation or Archive Arbiter |
+| Convert | 6+ | Germinate Recruits for a Cadet strike, Hall of Echoes copying Kwia for a second Sphinx, or the grown Hortimancer attacking with vigilance |
+
+## Card roles
+
+| Role | Cards | Count | Notes |
+|---|---|---|---|
+| Prepared engines | Emergency Phytomedic, Vigorbloom Vanguard | 8 | One and two mana; both enter prepared and give a free Seed Suture (counter plus 1 life) every turn |
+| Lifegain triggers | Unflinching Hortimancer, Bloombrute | 8 | Hortimancer puts a +1/+1 counter on itself on every gain; Bloombrute draws a card on the first gain each turn |
+| Lotus Sphinx | Kwia Vigorbloom | 3 | 6/6 flying vigilance lifelink ward `{2}`; first life gain each turn makes a Lotus worth three mana |
+| Token payoff | Germinate Recruits | 3 | Instant; X 2/2 Cadets where X is the life gained this turn |
+| Life sources | Greenhouse Propagator, Screeching Soulbreaker, Solarium Sentry | 9 | Propagator gains 1 on every other creature that enters and taps for `{G}`; Soulbreaker drains 1 on every attack; Sentry gains 2 off the opponent's cheap spells |
+| Interaction | Vigorbloom Charm, Surgical Precision | 4 | Charm protects a permanent or makes a counter and fights; Precision kills a large creature or draws a card with life |
+| Top end | Archive Arbiter | 1 | 4/4 flying Sphinx; enters to destroy a noncreature, nonland permanent or gain 4 life |
+| Lands | Hall of Echoes, Formidable Commons, Dedicated Commons, Plains, Forest, Swamp | 24 | Hall is the win-condition land; the Commons duals fix black and the splash; basics carry white and green |
+
+## Lands as engines
+
+| Land | Count | What it does for the deck |
+|---|---|---|
+| Hall of Echoes | 2 | Taps for `{C}`. For `{5}` it becomes a copy of target creature you control until end of turn and the legend rule does not apply to permanents you control that turn. On a Kwia board it is a second 6/6 flying vigilance lifelink Sphinx with its own Lotus trigger; on a Bloombrute board it is a second card a turn |
+| Formidable Commons | 2 | Black-green dual; enters tapped unless you control a planeswalker, so in this deck it is a tapped dual for the three black cards |
+| Dedicated Commons | 2 | Red-white dual; the white half is a real white source, the red half is unused. Also enters tapped without a planeswalker |
+| Plains, Forest, Swamp | 18 | Eight Plains, eight Forest, two Swamp. White is the primary colour and green is a close second |
+
+The copy from Hall of Echoes is a creature until end of turn, so it attacks, triggers Bloombrute, produces a Lotus from
+Kwia's ability and counts as a creature for Greenhouse Propagator if more creatures enter after it. It is still the same
+land for land drops and it does not add mana on the turn you activate it.
+
+## Curve and mana
+
+| Mana value | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+| Cards | 4 | 15 | 9 | 4 | 0 | 4 |
+
+Twenty-four lands and a curve that peaks at two keep the deck above both consistency gates: the goldfish simulation
+measured turn-four consistency at 0.638 and P(four lands by turn four) at 0.635. The scored list reached 73.9 cohesion
+and 73.9 synergy, with a three-run simulated win rate of 56.0 percent (52, 62, 54). White is the primary colour (24
+white symbols plus the eight hybrid Seed Suture costs), green supplies 15 symbols plus the hybrids, and black is a
+three-symbol splash on Screeching Soulbreaker.
+
+# Gameplay strategy
+
+## Early game
+
+The ideal opener is two lands and a one-drop. **Emergency Phytomedic** is the best turn-one play: it enters prepared,
+so on turn two it casts a Seed Suture before you even spend a land drop, putting a counter on itself or on the
+Vanguard and gaining 1 life. Do not trade the Phytomedic away early if you still need the Seed Suture next turn; it is
+a 1/1 that is worth more as a repeating spell than as a blocker.
+
+Turn two is **Vigorbloom Vanguard** or **Unflinching Hortimancer**, or both on four mana. The Vanguard's second line
+is easy to miss: each creature you control with a +1/+1 counter has vigilance, so once it is on the board the grown
+Hortimancer attacks every turn without ever tapping.
+
+Turn three is **Greenhouse Propagator** if you are planning to go wide, **Screeching Soulbreaker** if the opponent is
+on a slow start (1/4 flying that drains 1 and gains 1 on every attack), or **Bloombrute** on four as the card engine.
+**Solarium Sentry** is a 3/3 for two that gains 2 life whenever an opponent casts a spell with mana value 2 or less,
+which is the common case in a cheap Standard format.
+
+## The combo turn
+
+The engine is an accumulation loop rather than an infinite combo.
+
+1. Have a prepared creature (Emergency Phytomedic or Vigorbloom Vanguard) and a payoff on the board: Kwia Vigorbloom,
+   Bloombrute or Unflinching Hortimancer.
+2. Cast the Seed Suture off the prepared creature for `{G/W}`: put a +1/+1 counter on a creature and gain 1 life. The
+   creature unprepares; the Vanguard or Phytomedic stays as a body.
+3. The life gain triggers the payoffs: Kwia makes a Lotus, Bloombrute draws a card, Hortimancer grows. A second
+   prepared creature gives a second Seed Suture and a second trigger in the same turn.
+4. Spend the Lotus: three mana of one colour pays for Bloombrute's `{4}{G}{W}` activation, most of Archive Arbiter,
+   or three of the five mana for Hall of Echoes. Two Kwia triggers across two turns pay for the copy and a spell.
+5. Germinate Recruits on the same turn makes a Cadet for every point of life gained, so the Seed Suture, the
+   Propagator trigger and the lifelink attack all become 2/2s at instant speed.
+
+The order inside a turn matters: cast the Seed Suture before attacking so that Hortimancer and the Vanguard have
+their counters and vigilance when combat starts, and hold Germinate Recruits until after combat when Soulbreaker and
+Kwia have added their life gain to the turn's total.
+
+## Win condition 2 — the Sphinxes and the counters
+
+**Kwia Vigorbloom** is a 6/6 with flying, vigilance, lifelink and ward `{2}`; unanswered it wins in three attacks and
+makes a Lotus every turn. **Hall of Echoes** copies it for `{5}` while the legend rule is waived, so the board becomes
+two 6/6 lifelink flyers and two Lotus triggers. **Archive Arbiter** is the second Sphinx: four mana of the six can
+come from a Lotus, and its enter trigger destroys an opposing noncreature, nonland permanent or gains 4 life.
+
+The ground plan runs on counters. **Unflinching Hortimancer** grows on every life-gain event and **Vigorbloom Charm**
+can add a counter and make it fight; **Vigorbloom Vanguard** gives every counter-carrying creature vigilance. When the
+Cadet plan or the Sphinx plan is answered, a 5/5 or 6/6 Hortimancer with vigilance and ward `{1}` is the backup.
+
+## Mulligan guide
+
+| Hand | Keep? | Reason |
+|---|---|---|
+| Two lands, Emergency Phytomedic, Vigorbloom Vanguard, Unflinching Hortimancer | Yes | Turn-one prepared creature, turn-two Vanguard, Seed Suture triggers start stacking counters immediately |
+| Three lands, Greenhouse Propagator, Bloombrute, Kwia Vigorbloom | Yes | Curve into a life-gain trigger on three and the Lotus Sphinx on five |
+| Two lands, Screeching Soulbreaker, Germinate Recruits, Vigorbloom Charm | Yes | Interaction plus a drain clock; the deck needs only three lands by turn four |
+| One land, no one-drop | No | Twenty-four lands and a curve that starts at one; mulligan into a two-land hand with a one- or two-drop |
+| Five lands, Archive Arbiter, Kwia Vigorbloom, no cheap creature | No | The six-drops need a prepared creature and a payoff already running; without one the hand does nothing until turn five |
+
+## Key interactions and edge cases
+
+- **Prepared is a one-shot per creature unless something re-prepares it.** Emergency Phytomedic and Vigorbloom Vanguard
+  enter prepared; casting the Seed Suture copy unprepares them and nothing in the deck re-prepares them, so each
+  creature gives exactly one Seed Suture.
+- **Seed Suture is a sorcery-speed spell copy, so it is cast at the normal timing.** Casting the copy is a spell cast;
+  an opponent can respond with instant-speed removal, and the counter and the life gain happen on resolution.
+- **Kwia's Lotus trigger is once per turn, per Kwia.** Two separate lifegain events in one turn still make only one
+  Lotus from one Kwia; a second Kwia (or the Hall of Echoes copy) has its own trigger.
+- **The Lotus adds three mana of one chosen colour.** It is one activation, not three mana of any mix; pick the colour
+  you need before you sacrifice it.
+- **Bloombrute draws once per turn.** The first life gain of the turn draws a card; the rest of the turn's life gain
+  still triggers Kwia and Hortimancer.
+- **Hall of Echoes copies printed values, not counters.** Copying a 6/6 Hortimancer with three counters gives a 6/6
+  copy with no counters. Copy Kwia or Bloombrute, not a grown creature, unless the extra 6 power is the point.
+- **The legend rule is waived only for the turn.** Hall of Echoes' copy of Kwia survives that turn; on the next turn
+  the copy is a land again with its own `{5}` ability ready to copy again.
+- **Hall of Echoes taps for `{C}` and nothing else.** It pays the generic part of the copy cost but cannot cast
+  anything; use it for the activation, not for fixing.
+- **Solarium Sentry watches the opponent's spells, not yours.** It triggers on any opponent's spell with mana value 2
+  or less, including their one-drops, so it is worth a slot against cheap decks and is a 3/3 body regardless.
+- **Screeching Soulbreaker's trigger is on attack, not on damage.** It drains 1 and gains 1 even if it is blocked; the
+  life gain is what matters, which is why it feeds Kwia and Hortimancer.
+- **Surgical Precision's first mode only works on toughness 4 or greater.** Against small creatures take the draw mode
+  (you draw a card and gain 2 life), which is still an engine trigger.
+
+## Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Lead Emergency Phytomedic as a blocker, then Greenhouse Propagator; Vigorbloom Charm fights their best attacker; every life-gain event grows Hortimancer and makes a Lotus, and Germinate Recruits trades token for token |
+| Control | Hold Kwia until they tap out or you have ward backup; Bloombrute and Germinate Recruits are threats that leave value behind. The engine is cheap enough to rebuild after a sweeper, and Hall of Echoes copies whatever threat survives |
+| Midrange | Out-grow them: Seed Suture and Screeching Soulbreaker stack counters on Hortimancer while Bloombrute draws extra cards; a second Kwia from Hall of Echoes beats a fair board |
+| Combo | Race with Soulbreaker and the Sphinxes; Surgical Precision removes a key creature with toughness 4 or greater, and Vigorbloom Charm's hexproof plus indestructible mode fizzles a removal spell aimed at a prepared creature |
+
+# Deck list (Arena import)
+
+```text
+Hushwing Tithe
+Deck
+4 Emergency Phytomedic
+4 Unflinching Hortimancer
+4 Vigorbloom Vanguard
+4 Bloombrute
+3 Solarium Sentry
+3 Screeching Soulbreaker
+3 Greenhouse Propagator
+3 Kwia Vigorbloom
+1 Archive Arbiter
+2 Vigorbloom Charm
+2 Surgical Precision
+3 Germinate Recruits
+8 Plains
+8 Forest
+2 Swamp
+2 Formidable Commons
+2 Dedicated Commons
+2 Hall of Echoes
+```

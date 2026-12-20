@@ -4,4 +4,5 @@ title: "Today's Decks"
 
 Deck guides published **2026-12-20**:
 
+- **[Hushwing Tithe](decks/2026-12-20-hushwing-tithe.html)** — Abzan (green-white-black) Sphinx lifegain and prepared seeds — Reality Fracture  `reality-fracture` `sphinx`
 - **[Basted and Bridled](decks/2026-12-20-basted-and-bridled.html)** — Sans-blue four-colour Food, +1/+1 counters and Saddle combo  `combo` `Food` `Counters` `Saddle`
