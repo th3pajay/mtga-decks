@@ -1,0 +1,143 @@
+---
+title: "Dual-Fuel Detonation"
+subtitle: "Gruul Converge and Exhaust combo — two colors of mana, one giant turn"
+date: "2026-12-21"
+categories: ["combo", "converge", "exhaust"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|---|---|
+| Format | Standard |
+| Colors | Gruul — red / green |
+| Archetype | Aggro-combo (Exhaust value + Converge payoffs) |
+| Size | 60 cards, 24 lands |
+| Primary win | Exhaust token swarm into a trample alpha strike |
+| Secondary win | Bitter Work earthbend: a basic land becomes a hasty 4/4 attacker |
+| Rolled mechanic | Converge and Exhaust (2 colors) |
+| Nonland curve | 4 one-drops, 14 twos, 15 threes, 0 fours, 1 five, 3 sixes |
+
+# Overview
+
+Dual-Fuel Detonation fuses two mechanics that both care about spending: **Exhaust** abilities are one-shot activations that are cheap for their effect, and **Converge** pays out when a spell is cast with both red and green mana. The deck runs both on purpose. Every Converge spell is cast with red and green so X is always 2, and the Exhaust creatures provide the bodies, tokens and counters that turn that reliable X=2 into damage.
+
+The engine is a value loop:
+
+- **Exhaust creatures generate extra resources every turn** — 3/3 Elephants from Stampeding Scurryfoot, 4/4 flyers from Draconautics Engineer, counters from Prowcatcher Specialist and Elvish Refueler, and free rebuys of a 4/2 from Afterburner Expert. Boom Scholar taxes every exhaust ability down by {2}.
+- **Converge turns those resources into a threat** — Magmablood Archaic grows the whole team whenever you cast an instant or sorcery with two colors, Snarl Song adds two Fractal tokens and 2 life, Wildgrowth Archaic trades a 4-mana cast for a 2/2 reach trampler that buffs future two-color creature spells, and Archaic's Agony is removal with card flow.
+- **Boom Scholar's trample exhaust and Magmablood's pump finish it** — a board of Exhaust bodies that suddenly gains trample and +2/+0 per spell is a lethal alpha strike.
+
+Bitter Work is the glue: it draws on every attack with a power-4-or-greater creature and its Exhaust turns a Forest or Mountain into a hasty 4/4 that is still a land.
+
+# Approach
+
+## Game plan in three phases
+
+1. **Turns 1–3: deploy the Exhaust board.** Stampeding Scurryfoot, Prowcatcher Specialist and Draconautics Engineer come down early and start using their cheap exhaust abilities. Boom Scholar and Elvish Refueler are the priority two- and three-drops because they multiply every activation you make afterwards.
+2. **Turns 3–5: build the Converge turn.** Cast Magmablood Archaic and Wildgrowth Archaic with both red and green mana. Hold Bitter Work so it starts paying you cards once a 4-power attacker is on the board. Bank Exhaust activations for the turn you plan to attack.
+3. **The payoff turn:** activate the best Exhaust abilities, cast an instant or sorcery for the Magmablood trigger, drop Boom Scholar's trample exhaust, and attack for a lethal trample swing. If the opponent is stabilized behind blockers, Bitter Work earthbends a basic land and attacks with a hasty 4/4 land instead.
+
+## Card roles
+
+| Card | Copies | Role |
+|---|---|---|
+| Stampeding Scurryfoot | 4 | Engine — 1-drop that turns 4 mana into a +1/+1 counter and a 3/3 Elephant every turn |
+| Elvish Refueler | 4 | Accelerator — first exhaust activation of your turn can reuse an already-used ability; also a counter target |
+| Prowcatcher Specialist | 4 | Pressure — hasty 2/1 that threatens two +1/+1 counters as an exhaust sink |
+| Draconautics Engineer | 4 | Token engine — {R} exhaust gives team haste and a counter; {3}{R} exhaust makes a 4/4 flyer |
+| Boom Scholar | 4 | Cost reducer — other exhaust abilities cost {2} less; its own exhaust grants trample and two counters |
+| Bitter Work | 4 | Draw engine and land win con — draws on power-4 attacks, exhaust earthbends 4 |
+| Wildgrowth Archaic | 3 | Converge body — 2/2 reach trample when cast with red and green; buffs two-color creature casts |
+| Magmablood Archaic | 3 | Converge payoff — 4/4 reach trample at X=2; team pump on every instant or sorcery |
+| Snarl Song | 3 | Converge payoff — two 2/2 Fractal tokens and 2 life at X=2; triggers Magmablood |
+| Afterburner Expert | 2 | Recursive body — returns from the graveyard whenever you activate any exhaust ability |
+| Archaic's Agony | 1 | Removal — 2 damage to a creature at X=2, exiles excess damage from the top to play later |
+
+## Lands as engines
+
+| Land | What it does for the combo |
+|---|---|
+| Forest | Green source; the preferred earthbend target (Bitter Work) — becomes a hasty 4/4 that returns tapped if it dies |
+| Mountain | Red source; the second earthbend target — turns excess lands into attackers once the board is set |
+
+Basics are never dead here. Once Bitter Work is out, every Forest and Mountain is a potential hasty 4/4 land creature, and if it dies or is exiled it comes back tapped, ready to be animated again next turn.
+
+## Curve and mana
+
+24 lands: 12 Forest, 12 Mountain. The manabase is deliberately pure basics: the deck only needs red and green sources by turn 2, and both colors appear in equal measure (green for Stampeding Scurryfoot, Elvish Refueler, Afterburner Expert and Snarl Song; red for Prowcatcher Specialist, Draconautics Engineer, Magmablood Archaic and Archaic's Agony). Casting the two-color spells is easy because the deck's two-drops already demand red for Draconautics Engineer and green for Elvish Refueler.
+
+The nonland curve is 4 one-drops, 14 twos, 15 threes, 1 five and 3 sixes. Nothing costs four, so mana is fully spent from turn 2 onward until you cash in a Snarl Song or Archaic's Agony late.
+
+# Gameplay strategy
+
+## Early game (turns 1–3)
+
+- **Turn 1:** Stampeding Scurryfoot is the best play; it holds the board and becomes a 3/3 Elephant factory at 4 mana.
+- **Turn 2:** Prowcatcher Specialist attacks immediately thanks to haste, or Draconautics Engineer sets up the team-haste exhaust. Cast Boom Scholar on turn 3 if you can.
+- **Turn 3:** Elvish Refueler or Boom Scholar. With Boom Scholar out, Stampeding Scurryfoot's exhaust drops from {3}{G} to {1}{G}, and Draconautics Engineer's token exhaust drops from {3}{R} to {1}{R}.
+- Do not fire exhaust abilities early just because you can. Each exhaust ability is a one-shot resource; hold the big ones (Elephant, Dragon token, Bitter Work earthbend) for the turn they matter.
+
+## Mid game (turns 4–6)
+
+- **Cast Converge spells with both colors.** Snarl Song ({5}{G}) is paid with at least one red and one green mana for X=2: two 2/2 Fractal tokens and 2 life. Archaic's Agony ({4}{R}) paid with red and green deals 2 to a creature and exiles the excess.
+- **Protect your engines.** Boom Scholar and Elvish Refueler are the cards the opponent must kill; a second copy is rarely wasted.
+- **Elvish Refueler sequencing:** the static ability lets you activate an exhaust ability *as though it hadn't been activated* while you haven't activated an exhaust ability this turn. So the first exhaust activation of your turn is the one to spend on a repeat — a second Elephant, a second 4/4 flier, or a second earthbend — then use the rest of your untouched exhaust abilities normally. Every activation after the first switches the permission off.
+- **Afterburner Expert** is a 4/2 that comes back for free the moment you activate any exhaust ability while it is in the graveyard. Trade it off early, then cash in an unused exhaust activation to rebuy it.
+
+## The combo turn
+
+1. **Set the board:** at least two Exhaust creatures plus Boom Scholar, and ideally Magmablood Archaic.
+2. **Activate the team-haste exhaust on Draconautics Engineer** ({R}) so every creature can attack, even the ones that came down this turn.
+3. **Fire the token exhausts:** Stampeding Scurryfoot for a 3/3 Elephant and Draconautics Engineer for a 4/4 flying Dinosaur Dragon. With Elvish Refueler you can repeat the best one.
+4. **Cast Snarl Song or Archaic's Agony with red and green:** Magmablood Archaic triggers and your team gets +2/+0 until end of turn; Snarl Song adds two 2/2 Fractals and 2 life. The Magmablood trigger resolves before the spell itself, so the pump applies even if the spell is countered.
+5. **Spend Boom Scholar's exhaust** ({4}{R}{G}; a second Boom Scholar's discount applies, since the discount hits other permanents) for trample on your whole team and two counters on Boom Scholar.
+6. **Attack for lethal** with trample on everything and a 4/4 flyer on top. Bitter Work draws you a card for each attack with a creature of power 4 or greater, refilling your hand for the next turn.
+
+## Win condition 2: the earthbend land
+
+Bitter Work's Exhaust — {4} (only during your turn) earthbends 4: target land you control becomes a 0/0 creature with haste that is still a land, with four +1/+1 counters on it, so it attacks as a 4/4 the turn you activate it. If it dies or is exiled, it returns to the battlefield tapped, still a land, ready for the next activation. This is a real second angle: against decks that trade off your creatures or sweep the board, every spare Forest and Mountain is a hasty 4/4. It also feeds Bitter Work's own draw trigger (power 4 or greater) and combos with Boom Scholar's trample exhaust. When you earthbend, remember the land is still a land — it counts toward nothing that needs a nonland, but it can be animated again after it dies.
+
+## Mulligan guide
+
+- **Keep:** 2–3 lands with at least one green and one red source, an early Exhaust creature (Stampeding Scurryfoot, Prowcatcher Specialist, Draconautics Engineer), and a Boom Scholar or Elvish Refueler.
+- **Trim:** hands with only one color and no two-drop; hands of only three-drops and Snarl Song with no early play; 5+ land hands unless you already have Bitter Work.
+- **Six-card keeps** are fine with 2 lands, a one-drop and a Boom Scholar; the deck's engines are all cheap.
+
+## Key interactions and edge cases
+
+- **Converge X is capped at 2 in this deck.** Both colors must actually be spent; a Snarl Song paid with only green mana makes 1/1 Fractals and gains 1 life, and Archaic's Agony deals only 1. Always pay at least one symbol of each color, including the generic part of Snarl Song.
+- **Hybrid costs allow both colors:** Wildgrowth Archaic ({2/G} three times) and Magmablood Archaic ({2/R} three times) can each be paid partly with generic mana from the other color to reach two colors. Both enter with two +1/+1 counters at X=2, making Magmablood a 4/4 reach trampler and Wildgrowth a 2/2 reach trampler.
+- **Wildgrowth Archaic's trigger** counts the colors spent to cast the new creature spell; only a red-and-green creature (Boom Scholar) gets the extra counters.
+- **Elvish Refueler gives one repeat per turn**, not unlimited repeats: it must be the first exhaust activation of the turn.
+- **Boom Scholar's discount is for other permanents** — it cuts Stampeding Scurryfoot, Draconautics Engineer, Prowcatcher Specialist, Afterburner Expert, Elvish Refueler and Bitter Work exhausts by {2}, not its own.
+- **Afterburner Expert** needs a graveyard and an unused exhaust activation to rebuy; exiled, it stays gone.
+- **Magmablood Archaic's pump counts the colors spent on the triggering spell**, so Snarl Song cast with red and green gives +2/+0, a one-color spell only +1/+0.
+
+## Matchups
+
+- **Aggro:** you are faster with turn-2 haste and turn-3 3/3s; Archaic's Agony and 4/4 flying tokens stabilize. Trade small creatures and rebuy Afterburner Expert.
+- **Control:** hold Boom Scholar and Elvish Refueler; tokens and the 4/4 flyer survive sweepers, and earthbent lands dodge sorcery-speed removal.
+- **Midrange:** trample over the top with Boom Scholar's exhaust plus Magmablood pump; earthbending a spare land adds an extra attacker.
+- **Ramp / big mana:** go under them with the token swarm and team-haste exhaust; Archaic's Agony picks off early accelerants.
+
+# Deck list (Arena import)
+
+```
+Dual-Fuel Detonation
+Deck
+4 Stampeding Scurryfoot
+4 Elvish Refueler
+4 Prowcatcher Specialist
+4 Draconautics Engineer
+4 Boom Scholar
+4 Bitter Work
+3 Wildgrowth Archaic
+3 Magmablood Archaic
+3 Snarl Song
+2 Afterburner Expert
+1 Archaic's Agony
+12 Forest
+12 Mountain
+```

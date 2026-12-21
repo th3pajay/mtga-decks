@@ -2,9 +2,13 @@
 title: "Archive"
 ---
 
-**Card pool consumption** — cycle started 2026-12-12 · **259** cards locked · **Reality Fracture 183/285** remaining
+**Card pool consumption** — cycle started 2026-12-12 · **270** cards locked · **Reality Fracture 183/285** remaining
 
-**246 deck guides** — newest first. Every daily deck keeps its own permanent page.
+**247 deck guides** — newest first. Every daily deck keeps its own permanent page.
+
+## 2026-12-21
+
+- **[Dual-Fuel Detonation](decks/2026-12-21-dual-fuel-detonation.html)** — Gruul Converge and Exhaust combo — two colors of mana, one giant turn  `combo` `converge` `exhaust`
 
 ## 2026-12-20
 
