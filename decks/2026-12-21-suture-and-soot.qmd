@@ -1,0 +1,205 @@
+---
+title: "Suture and Soot"
+subtitle: "Jund Heartwood tokens into Dragons and burn — Reality Fracture"
+date: "2026-12-21"
+categories: ["reality-fracture", "heartwood"]
+---
+
+
+# At a glance
+
+| Field | Detail |
+|---|---|
+| Format | Standard (Reality Fracture, set code `fra`, plus Standard mana support) |
+| Colors | Black, red, green (Jund) |
+| Archetype | Heartwood tokens — Soul Tether prepared creatures build an artifact mana base that converts into Dragons, counters and burn |
+| Size | 60 cards, 25 lands, 35 spells |
+| Primary win | Heartwood swarm plus Draconic Visitor: every Soul Tether token becomes a 5/5 red Dragon with flying, and Codie, Ravenous Codex copies the Soul Tether so one prepared creature makes two Dragons |
+| Secondary win | Ajani's Anguish burn: Heartwood tokens and red lands produce a large red mana pool, and `{X}{R}` converts it into X damage to the opponent with trample on the whole team |
+| Land as engine | Hexhaven Dueling Arena: an attacker becomes prepared again for `{2}`, turning one attack into a second Soul Tether and a second Heartwood (or Dragon) in the same turn |
+
+# Overview
+
+Heartwood is Reality Fracture's red-green artifact economy. The set's Soul Tether cycle is a row of prepared creatures whose back face is the
+same spell: **Soul Tether** (`{2}{R/G}` sorcery: create a Heartwood token, a red and green artifact with "`{T}`: Add `{R}` or `{G}`").
+**Heartwood Crafter** (`{G}`, 1/1), **Konstrari Improviser** (`{1}{R/G}`, 2/2) and **Woodwork Prodigy** (`{2}{R/G}`, 3/3) all enter
+prepared or re-arm themselves, so each is a body plus a free token that fixes red or green mana for the rest of the game.
+
+The deck turns that mana base into two clocks. **Draconic Visitor** (`{3}{R}{R}`, 5/5 flier) replaces every artifact token you would create
+with a 5/5 red Dragon token with flying. A single Soul Tether under Draconic Visitor is a 5/5 flyer; with **Codie, Ravenous Codex**
+(`{3}`, 1/4) on the board the prepared spell is copied, so the same Soul Tether makes two 5/5 fliers. **Craterclaw Colossus**
+(`{4}{R}{R}{R}`, 5/5 haste) is the ground version of the same payoff: its enters trigger gives the team trample and +X/+0, where X is the
+number of artifacts you control, which is every Heartwood, every Lich's Relic and the Colossus itself.
+
+The second clock is **Ajani's Anguish** (`{X}{R}`). The enchantment deals X damage to any target when it enters and gives creatures you
+control trample; because Heartwood tokens add red mana and the deck plays five Mountains, a turn with four permanents that make red
+mana and four lands produces X=6 to X=8. It is the deck's out to a stalled board and the reason to keep lands coming.
+
+The black splash is small and functional. **Bloodline Recollector** (`{1}{B}`, 2/2) becomes prepared at the end of any turn in which three
+or more creatures died, which turns it into an **Ancestral Craving** (`{B}`: target player draws three cards and loses 3 life) later in the
+game. **Lich's Relic** (`{B}`) is an Equipment that is also an artifact and a removal spell for `{2}`: destroy up to one target creature or
+planeswalker that player controls, and the equipped creature gets +2/+1.
+
+Reality Fracture is Standard-legal and Arena-enabled; the import list is playable on Arena now.
+
+# Approach
+
+## Game plan phases
+
+| Phase | Turns | What you are doing |
+|---|---|---|
+| Setup | 1–2 | Land a prepared body on curve: Heartwood Crafter on one, Konstrari Improviser or Puppet Crafting on two. Cast the free Soul Tether copy as soon as the body is in play, and keep the Heartwood |
+| Build | 3–4 | Woodwork Prodigy or Tenured Tethermage adds two more Heartwoods; Codie, Ravenous Codex doubles each later Soul Tether. Hold two artifacts for Aerid Konstrari and Craterclaw Colossus |
+| Conversion | 5–6 | Draconic Visitor turns the next Soul Tether into 5/5 Dragons; Craterclaw Colossus gives the team trample and +X/+0; Ajani's Anguish converts spare red mana into X damage |
+| Close | 6+ | Attack with Dragons and the Heartwood-fed team, re-arm the best attacker with Hexhaven Dueling Arena for one more Soul Tether, and finish with Ajani's Anguish or Konstrari Charm's `{C}{C}{C}` mode into a larger Anguish |
+
+## Card roles
+
+| Role | Cards | Count | Notes |
+|---|---|---|---|
+| Prepared token engines | Heartwood Crafter, Konstrari Improviser, Woodwork Prodigy | 12 | Soul Tether (`{2}{R/G}`) makes a Heartwood token; Woodwork Prodigy re-prepares every upkeep, so it is a token every turn |
+| Heartwood multipliers | Tenured Tethermage, Aerid Konstrari, Hungering Puppetbeast | 6 | Tethermage trades a land for two tapped Heartwoods; Aerid makes one on entry and on death; Puppetbeast makes one and eats extra artifacts for +1/+1 counters |
+| Copy engine | Codie, Ravenous Codex | 2 | Copies every prepared spell you cast; each Soul Tether becomes two Heartwoods (or two Dragons under Draconic Visitor) |
+| Token payoff | Draconic Visitor, Craterclaw Colossus | 4 | Visitor replaces artifact tokens with 5/5 flying Dragons; Colossus gives trample and +X/+0 where X is your artifact count |
+| Artifact promotion | Puppet Crafting | 3 | `{1}{G}` aura makes a Heartwood a 5/5 Construct and recurs itself from the graveyard for `{4}{G}`; also fine on Lich's Relic or Codie |
+| Burn finish | Ajani's Anguish | 3 | `{X}{R}`: X damage to any target, plus trample for the team; the Heartwood mana base is what pays for X |
+| Interaction | Lich's Relic, Konstrari Charm | 4 | Relic destroys a creature or planeswalker for `{2}` and is an artifact; Charm answers fliers (6 damage) or adds two +1/+1 counters with trample |
+| Black splash | Bloodline Recollector, Lich's Relic | 3 | A 2/2 for two that turns into draw three when the board trades, and an artifact removal spell |
+| Mana lands | Rockfall Vale, Haunted Ridge, Formidable Commons, Stingerquill Annex, Konstrari Annex, basics | 24 | Red-green and black-red duals, four basics of red-green, two Swamps |
+| Win-condition land | Hexhaven Dueling Arena | 1 | `{2}, {T}` re-prepares an attacker; `{4}, {T}` prepares any creature |
+
+## Lands as engines
+
+| Land | Count | What it does for the deck |
+|---|---|---|
+| Hexhaven Dueling Arena | 1 | `{2}, {T}`: target creature that attacked this turn becomes prepared, sorcery speed. Attack with Woodwork Prodigy or Konstrari Improviser, then re-arm it in your second main phase for a second Soul Tether and a second Heartwood or Dragon |
+| Rockfall Vale | 4 | Enters tapped unless you control two or more other lands; red-green fixing for the Soul Tether half of the deck |
+| Haunted Ridge | 2 | Same condition; black-red fixing for Lich's Relic and Bloodline Recollector |
+| Konstrari Annex | 2 | Red-green dual that enters tapped unless you control a planeswalker; the deck plays no planeswalkers, so treat it as a tapped dual |
+| Stingerquill Annex | 2 | Black-red tapped dual for the splash |
+| Formidable Commons | 2 | Black-green tapped dual for the splash |
+| Mountain, Forest, Swamp | 12 | Five Mountain, five Forest, two Swamp; the Mountains are what Ajani's Anguish is counting |
+
+Hexhaven Dueling Arena taps for `{C}` and never casts a coloured spell. Treat it as a spell you cast on turn five or later, not as a mana
+source; its `{4}, {T}` mode is the fallback when the creature you want to re-arm did not attack.
+
+## Curve and mana
+
+| Mana value | 1 | 2 | 3 | 4 | 5 | 7 |
+|---|---|---|---|---|---|---|
+| Cards | 6 | 13 | 8 | 2 | 4 | 2 |
+
+Twenty-five lands with six red-green duals and five Mountains hold goldfish turn-four consistency at 0.677 and P(four lands by turn four)
+at 0.675. The deck's own ramp is the Heartwood: each token adds one mana of either colour from turn two, so five-mana Dragons and
+seven-mana Colossi arrive a turn or two early. Six of the twenty-five lands enter tapped in this deck because the Annex and Commons
+cycle checks for a planeswalker and this list plays none.
+
+# Gameplay strategy
+
+## Early game
+
+Lead with a prepared creature, not with a payoff. Heartwood Crafter on one is a 1/1 that also taps for `{C}` (spendable only on spells not
+cast from your hand, so it pays for Soul Tether copies rather than for Dragons) and a free Soul Tether on the same turn. Konstrari Improviser
+on two is the better clock: a 2/2 that attacks and a Heartwood that fixes your third colour.
+
+Puppet Crafting on two is the strongest non-creature play: it turns a Heartwood into a 5/5 Construct, which attacks from turn three and
+still taps for red or green mana. Against red removal, hold prepared creatures that have not used their back face; they are a two-for-one
+when a removal spell is pointed at them.
+
+## Mid game and the combo turn
+
+The engine turn is a sequence built from three pieces: a prepared creature, an artifact token payoff, and a way to make the token bigger.
+
+1. Have two or more prepared creatures, plus Draconic Visitor, Craterclaw Colossus or Codie, Ravenous Codex.
+2. Cast each free Soul Tether copy. With Draconic Visitor in play, each Soul Tether creates a 5/5 red Dragon with flying instead of a
+   Heartwood token; with Codie, each Soul Tether is copied, so one prepared creature makes two Dragons and unprepares only once.
+3. If you have a Heartwood left over, animate it with Puppet Crafting as a 5/5 Construct, or cast Craterclaw Colossus to give the
+   whole team trample and +X/+0 where X counts every Heartwood, every Relic and the Colossus.
+4. Attack. In your second main phase, pay `{2}` and tap Hexhaven Dueling Arena to make the best attacker prepared again, then cast its
+   back face for one more Soul Tether — another Dragon, or a Heartwood for next turn's Ajani's Anguish.
+5. Tenured Tethermage is the land tap: sacrifice a spare land (never below four) for two tapped Heartwoods, which is two extra mana
+   and two more artifacts for Aerid Konstrari and Craterclaw Colossus. Tap those Heartwoods at your own risk; they do not untap again
+   the turn they arrive.
+
+The damage adds up from three directions: Dragons, the trample team from Craterclaw Colossus, and Ajani's Anguish.
+
+## Win condition 2 — Ajani's Anguish burn
+
+Ajani's Anguish is an enchantment for `{X}{R}` that deals X damage to any target when it enters, and creatures you control have trample.
+The deck is built to pay X: five Mountains, four Rockfall Vales, and one or more Heartwood tokens that each add `{R}`. On a turn where you
+can tap four permanents for red mana and hold seven lands, Anguish is X=7 for the opponent's face or for a blocker that is stalling the
+Dragon clock. Konstrari Charm's `{C}{C}{C}` mode adds three more mana for a single `{R}{G}`, which is the trick that turns a dead turn
+into a lethal Anguish.
+
+Bloodline Recollector is the secondary engine behind this plan: after a turn in which three or more creatures died, it becomes prepared at
+the end step, and Ancestral Craving draws three cards for `{B}` and costs 3 life. With Codie on the board that is six cards and 6 life; the
+draw is how the burn plan finds the last Anguish or the last Dragon.
+
+## Mulligan guide
+
+| Hand | Keep? | Reason |
+|---|---|---|
+| Two lands, Heartwood Crafter, Konstrari Improviser | Yes | Prepared bodies on turns one and two, two free Soul Tethers, and a Heartwood to fix colours |
+| Three lands, Woodwork Prodigy, Draconic Visitor | Yes | The repeatable token engine plus the payoff that turns tokens into Dragons |
+| Two lands, Puppet Crafting, Ajani's Anguish | Yes | Puppet Crafting makes a 5/5 on turn three; Anguish is a removal spell or a finisher for X=2 |
+| Three lands, Codie, no prepared creature | No | Codie copies nothing without a prepared spell to cast |
+| One land, two five-drops and a Colossus | No | There are thirteen two-drops; this hand is a mulligan |
+
+## Key interactions and edge cases
+
+- **Prepared is one-shot per preparation.** Casting the back-face copy unprepares the creature. Only Woodwork Prodigy re-arms itself,
+  and only in your upkeep for Soul Tether, so removal pointed at it costs you every future free token.
+- **Draconic Visitor replaces tokens, it does not add to them.** With Visitor in play, Soul Tether makes one 5/5 Dragon instead of one
+  Heartwood. That is a huge upgrade in power, but it also shrinks your artifact count for Craterclaw Colossus and Aerid Konstrari, so
+  order your payoffs deliberately.
+- **Puppet Crafting keeps the mana ability.** The enchanted Heartwood is still an artifact named Heartwood with "`{T}`: Add `{R}` or `{G}`",
+  now as a 5/5 Construct — it taps for mana and attacks. Enchanting an Artifact Equipment like Lich's Relic does the same to the Relic.
+- **Puppet Crafting recurs.** `{4}{G}` returns it from your graveyard to your hand, so removal on the 5/5 is a tempo exchange, not a
+  permanent two-for-one.
+- **Codie copies, it does not cast.** The copy is not cast, so it does not trigger "whenever you cast" payoffs; its value is the
+  duplicated token. The copy still resolves, so a copied Soul Tether with Draconic Visitor in play makes two Dragons.
+- **Tenured Tethermage's tokens enter tapped.** The land sacrifice is best on turn four or later, when you have a land to spare and
+  two Heartwoods give you the extra mana for a Dragon or an Anguish in the same turn.
+- **Lich's Relic costs `{2}` to trigger.** It is a one-mana artifact that does nothing until you pay the two; on turn three it kills the
+  creature that is blocking your Dragons. Its `+2/+1` and equip `{2}` matter on a Dragon or a Puppet Crafting 5/5.
+- **Hexhaven Dueling Arena is sorcery speed on its `{2}` mode.** Attack first, then activate it in your second main phase; the `{4}`
+  mode prepares any creature, which is how you re-arm a blocker.
+
+## Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Trade with Lich's Relic and Konstrari Charm, then stabilise behind a Puppet Crafting 5/5 and Hungering Puppetbeast. Ajani's Anguish for X=3 or 4 clears a blocker and gives the team trample for the counterattack |
+| Control | Hold two prepared creatures rather than one; a sweeper kills tokens and Dragons but not the creatures that make them. Codie turns any surviving creature into a two-for-one, and Puppet Crafting recurs on its own |
+| Midrange | Out-grind with Woodwork Prodigy's upkeep tokens and Bloodline Recollector's card draw. Aerid Konstrari gives a Heartwood on entry and on death, so it is a two-token threat |
+| Combo | The clock is Dragons plus Craterclaw Colossus trample, fast enough to race most combo; keep Lich's Relic and Konstrari Charm for their key creature or flier, and Anguish their face |
+
+# Deck list (Arena import)
+
+```text
+Suture and Soot
+Deck
+4 Heartwood Crafter
+4 Konstrari Improviser
+4 Woodwork Prodigy
+2 Tenured Tethermage
+2 Aerid Konstrari
+2 Hungering Puppetbeast
+2 Codie, Ravenous Codex
+2 Draconic Visitor
+2 Craterclaw Colossus
+1 Bloodline Recollector
+3 Ajani's Anguish
+3 Puppet Crafting
+2 Lich's Relic
+2 Konstrari Charm
+4 Rockfall Vale
+2 Haunted Ridge
+2 Formidable Commons
+2 Stingerquill Annex
+2 Konstrari Annex
+1 Hexhaven Dueling Arena
+5 Mountain
+5 Forest
+2 Swamp
+```

@@ -4,4 +4,5 @@ title: "Today's Decks"
 
 Deck guides published **2026-12-21**:
 
+- **[Suture and Soot](decks/2026-12-21-suture-and-soot.html)** — Jund Heartwood tokens into Dragons and burn — Reality Fracture  `reality-fracture` `heartwood`
 - **[Dual-Fuel Detonation](decks/2026-12-21-dual-fuel-detonation.html)** — Gruul Converge and Exhaust combo — two colors of mana, one giant turn  `combo` `converge` `exhaust`
