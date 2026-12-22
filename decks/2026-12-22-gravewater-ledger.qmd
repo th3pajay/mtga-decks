@@ -1,0 +1,239 @@
+---
+title: "Gravewater Ledger"
+subtitle: "Esper (white-blue-black) Surveil engine and graveyard reanimation — Reality Fracture"
+date: "2026-12-22"
+categories: ["reality-fracture", "surveil"]
+---
+
+
+# At a glance
+
+| Field | Detail |
+|---|---|
+| Format | Standard (Reality Fracture, set code `fra`) |
+| Colors | White, blue, black (Esper) |
+| Archetype | Combo, surveil engine with a graveyard reanimation loop |
+| Size | 60 cards, 24 lands, 36 spells |
+| Primary win | Evasive counter beatdown: Denzilore Fatehold puts a +1/+1 counter on each creature you control on every surveil, Desperate Futurescribe turns its combat trigger into a counter when you have surveilled, and Surveillance Phantasm attacks once you have surveilled that turn |
+| Secondary win | Reanimation: Generous Revival and Rewrite Regrets return the surveil engines (Rewrite Regrets also creates a Jace token), and Return to the Light Realms brings every nonland permanent card in the graveyard back at once |
+| Land as engine | Theorist's Sanctum is an Island that enters untapped once you behold a Jace and pays `{2}{U}, {T}` to empower Jace 2 every turn, which keeps a Jace token's `[−1]` surveil activations free |
+
+# Overview
+
+Surveil is the set's graveyard mechanic: look at the top card of your library and put it into your graveyard or keep it on
+top. This deck turns the act of surveilling into three things at once: a board pump, a card draw, and a stocked graveyard
+to reanimate from.
+
+**Proctor of Potential** (`{W}{U}` 3/1) is the engine that starts the chain: whenever it or another creature you control
+enters, surveil 1. With twenty-seven creatures in the deck, every creature you cast surveils, and once you have surveilled
+that turn the Proctor can return itself from the graveyard for `{W}{U}` with a finality counter. **Enlightened Confidant**
+(`{1}{W}` 2/1 lifelink) surveils at the end of your turn whenever you gained life, and can put the surveilled card into
+your hand instead of the graveyard if its mana value is at most the life you gained. **Yuriko, Hope from the Shadows**
+(`{U}` 1/1 flash) surveils 2 on entry or shrinks a blocker by the number of cards in your graveyard. **Surveillance
+Phantasm** (`{1}{U}` 2/3 defender, flying, vigilance) attacks the turn you surveil, and can surveil 1 again for `{3}{U}`.
+**Seasoned Cryomancer** (`{1}{U}{U}` 2/2) draws two and discards two on entry, which fills the graveyard and taps and
+stuns up to that many creatures when the discarded cards are nonland.
+
+The payoffs are the surveil triggers themselves. **Denzilore Fatehold** (`{1}{W}{U}{U}` 3/4 flash, flying) puts a +1/+1
+counter on each creature you control every time you scry or surveil. **Desperate Futurescribe** (`{2}{W}{U}` 3/4 flying)
+gives another creature +1/+1 at the start of combat, or a +1/+1 counter instead if you have scried or surveilled this
+turn. **Proft, Consulting Detective** (`{1}{U}` 2/2) pays `{2}` on each surveil for a +1/+1 counter on himself and a
+card.
+
+**Rewrite Regrets** (`{3}{B}`) closes the loop between the graveyard and the surveil engine. It returns any creature or
+planeswalker card with mana value 6 or less to the battlefield, then empowers Jace 2: it puts two loyalty counters on a
+Jace you control, or first creates a blue Jace planeswalker token with `[−1]: Surveil 1` and `[−3]: Draw a card`. That
+token is a permanent surveil outlet, and each activation triggers Denzilore, Proft, Desperate Futurescribe and the
+Phantasm's attack permission. **Generous Revival** (`{2}{W}`) is the cheaper reanimation with flashback `{4}{W}`; it
+returns a creature with mana value 3 or less with an additional +1/+1 counter, so it rebuys Proctor, Confidant, Phantasm,
+Proft, Yuriko or the Cryomancer and gets a second use out of the graveyard. **Theorist's Sanctum** is the land that
+feeds the token: `{2}{U}, {T}` empowers Jace 2, which adds loyalty to the token so it can spend `[−1]` without running
+out.
+
+The synergy endpoint scores the core pairs accordingly: Rewrite Regrets with Generous Revival at 74 affinity and Proft,
+Consulting Detective with Proctor of Potential at 70. The strongest pairs in the deck are the fixing lands themselves:
+Deserted Beach with Shipwreck Marsh at 85, and Meticulous Commons with Fatehold Annex at 80.
+
+Reality Fracture is Standard-legal and Arena-enabled; the import list is playable on Arena now.
+
+# Approach
+
+## Game plan phases
+
+| Phase | Turns | What you are doing |
+|---|---|---|
+| Seed | 1–2 | Yuriko on one for surveil 2, or a two-drop (Proctor of Potential, Enlightened Confidant, Surveillance Phantasm, Proft) to start the surveil chain; every creature after the Proctor surveils |
+| Build | 3–4 | Seasoned Cryomancer to draw two and stock the graveyard, or Denzilore Fatehold and Desperate Futurescribe for evasive bodies; rewards start arriving on every surveil |
+| Convert | 4–6 | Rewrite Regrets returns a creature and makes a Jace token; Theorist's Sanctum empowers the token every turn for free surveils; Generous Revival rebuys the cheap engines |
+| Close | 6+ | Counters plus flying damage from Denzilore, Futurescribe and the Phantasm; Return to the Light Realms as the top-end reset |
+
+## Card roles
+
+| Role | Cards | Count | Notes |
+|---|---|---|---|
+| Surveil enablers | Proctor of Potential, Enlightened Confidant, Yuriko Hope from the Shadows, Seasoned Cryomancer | 14 | Proctor surveils on every creature entry, Confidant surveils at end of turn on life gained, Yuriko surveils 2 on entry, Cryomancer fills the graveyard by discarding |
+| Surveil payoffs | Denzilore Fatehold, Desperate Futurescribe, Proft Consulting Detective, Surveillance Phantasm | 11 | Denzilore adds a counter to every creature per surveil, Futurescribe adds one counter in combat, Proft trades two mana for a counter and a card, Phantasm attacks once you surveilled |
+| Reanimation | Generous Revival, Rewrite Regrets, Return to the Light Realms | 9 | Revival (flashback) and Rewrite Regrets rebuy the engines, Rewrite Regrets also makes the Jace token, Return to the Light Realms is the mass reset |
+| Mana and token engine | Fatehold Annex, Deserted Beach, Shipwreck Marsh, Theorist's Sanctum, Meticulous Commons, basic lands | 24 | Sanctum empowers the Jace token every turn; the duals fix three colours |
+
+## Lands as engines
+
+| Land | Count | What it does for the deck |
+|---|---|---|
+| Theorist's Sanctum | 3 | Land — Island. As it enters you may behold a Jace (choose a Jace you control or reveal a Jace card from your hand); otherwise it enters tapped. Taps for `{U}`, and `{2}{U}, {T}` empowers Jace 2, so it keeps a Jace token alive and fuels one free surveil per loyalty every turn |
+| Fatehold Annex | 4 | White-blue dual that enters untapped when you control a planeswalker; the Jace token from Rewrite Regrets turns it on |
+| Deserted Beach | 4 | White-blue dual that enters untapped if you control two or more other lands |
+| Shipwreck Marsh | 4 | Blue-black dual with the same two-other-lands condition; the black source for Rewrite Regrets |
+| Meticulous Commons | 2 | White-black dual with the planeswalker condition; a second black source for Rewrite Regrets |
+| Plains, Island, Swamp | 7 | Two Plains, three Islands and two Swamps as fetchless back-up sources |
+
+The black requirement is only four symbols (four copies of Rewrite Regrets) and eight black sources cover it: four
+Shipwreck Marsh, two Meticulous Commons and two Swamp. Theorist's Sanctum is an Island, so it counts as a blue source
+as well as the deck's repeatable empower.
+
+## Curve and mana
+
+| Mana value | 1 | 2 | 3 | 4 | 7+ |
+|---|---|---|---|---|---|
+| Cards | 2 | 15 | 8 | 10 | 1 |
+
+The deck runs 24 lands and a low curve (average mana value 2.92): the battery measured goldfish turn-four consistency at
+0.635 and P(four lands by turn four) at 0.64. The scored list reached 72.3 cohesion and 72.3 synergy, with a three-run
+simulated win rate of 63 percent (69, 62, 58). Colour symbols in mana costs: blue 23, white 19, black 4.
+
+# Gameplay strategy
+
+## Early game
+
+The ideal opener plays a one-drop or two-drop and starts surveilling immediately. **Yuriko, Hope from the Shadows** on
+turn one surveils 2 (or gives a blocker -X/-0 where X is your graveyard size), and the two surveilled cards make the
+first Generous Revival live later. **Proctor of Potential** on two is the best long-term play: every creature after it
+surveils, and its own `{W}{U}` recursion is available as soon as you have surveilled that turn. **Enlightened Confidant**
+needs a life gain to fire, so it pairs with itself (lifelink) or with any other lifelink attacker; without one it is a
+2/1 that starts surveilling the turn it attacks. **Surveillance Phantasm** does nothing on an empty turn, but the turn
+you surveil with Yuriko, the Proctor trigger or a Cryomancer discard it attacks as a 2/3 flyer.
+
+Turn three is **Seasoned Cryomancer** when you are short on cards, because drawing two and discarding two stocks the
+graveyard for both reanimation spells and taps down a blocker when you discard nonland cards. Do not attack a Proctor
+into open mana before you have surveilled: its recursion needs the surveil on the same turn, and the Proctor is worth
+more as a recurring surveil engine than as a 3/1.
+
+## The combo turn
+
+The engine is an accumulation loop, not an infinite combo.
+
+1. Surveil once in the turn: Yuriko enters, a creature enters with Proctor of Potential on the board, you attack with
+   Enlightened Confidant for lifelink, you discard to Seasoned Cryomancer, or you activate a Jace token's `[−1]`.
+2. The surveil triggers every payoff at once: Denzilore Fatehold puts a +1/+1 counter on each creature you control,
+   Desperate Futurescribe's combat trigger gives a +1/+1 counter instead of a temporary +1/+1, Proft can pay `{2}` for a
+   counter and a card, and Surveillance Phantasm is allowed to attack.
+3. Rewrite Regrets returns a creature card with mana value 6 or less and empowers Jace 2. If you control no Jace it
+   first creates a blue Jace planeswalker token at 2 loyalty, so the Rewrite is both a reanimation spell and a permanent
+   surveil outlet.
+4. Theorist's Sanctum pays `{2}{U}, {T}` to empower Jace 2, putting the token back to 2 loyalty so its `[−1]` surveil can
+   be used again next turn without spending your own mana on a surveil.
+5. Generous Revival (`{2}{W}`, flashback `{4}{W}`) returns a Proctor, Confidant, Phantasm, Proft, Yuriko or Cryomancer
+   with an extra +1/+1 counter. Every reanimated creature entering with Proctor on the board is another surveil.
+
+Order inside the turn: play the creature first if Proctor is on the board, so the entry surveil has already happened
+before you decide to attack with the Phantasm or spend Proft's `{2}`; keep a Jace token's loyalty for after combat so
+Denzilore's counters are on the board when damage is dealt.
+
+## Win condition 2 — reanimation and the mass reset
+
+**Return to the Light Realms** (`{7}{W}{W}`) returns all nonland permanent cards from your graveyard to the battlefield.
+Every surveil, Cryomancer discard and flashback feeds it, and in the late game it returns the Proctor, both legendary
+Sphinxes, the Futurescribes and the token-making engines at once. It is the answer to a sweeper: the graveyard is usually
+ten or more cards by the time you have nine mana.
+
+Before that, **Generous Revival** with flashback is a two-for-one on the surveil engines: the first cast returns a
+Cryomancer or Phantasm, the flashback returns a second body after blocks, and both entries trigger Proctor of Potential
+plus Denzilore's counter. **Rewrite Regrets** does the same at mana value 6 or less while adding the Jace token, so the
+graveyard keeps turning into board presence while the deck keeps surveilling.
+
+## Mulligan guide
+
+| Hand | Keep? | Reason |
+|---|---|---|
+| Two lands, Yuriko, Proctor of Potential, Denzilore Fatehold | Yes | Turn-one surveil 2 into a turn-two Proctor and a turn-four flash Sphinx that grows the team on every surveil |
+| Two lands, Surveillance Phantasm, Seasoned Cryomancer, Generous Revival | Yes | Phantasm attacks the turn Cryomancer surveils or discards, and Revival rebuys the Phantasm |
+| Three lands, two Rewrite Regrets, Theorist's Sanctum, Proft | Yes | The reanimation pair makes tokens and the Sanctum keeps them surveilling; Proft draws with the extra mana |
+| One land, no one-drop | No | No one-drop and one land means the first surveil does not happen until turn three at the earliest; mulligan into two lands |
+| Five lands, Return to the Light Realms, Rewrite Regrets, no two-drop | No | The nine-mana sorcery and the reanimation need a stocked graveyard; without early surveil the hand does nothing until turn four |
+
+## Key interactions and edge cases
+
+- **Empower creates the token only if you control no Jace planeswalker.** Rewrite Regrets puts two loyalty counters on a
+  Jace you control if you have one; if you have none, it first creates the token and the counters go on it. Two Rewrite
+  Regrets with a token already on the board do not make a second token.
+- **The Jace token can activate the turn it is made.** Loyalty abilities do not tap, so the token created by Rewrite
+  Regrets can surveil immediately, which is a surveil trigger for Denzilore, Proft, Desperate Futurescribe and the
+  Phantasm on the same turn.
+- **Denzilore Fatehold counts every surveil, from any source.** The Phantasm's `{3}{U}` ability, Yuriko's entry, the
+  Proctor's entry trigger, the Jace token's `[−1]`, Enlightened Confidant's end-step trigger and even the surveil on a
+  reanimated Proctor all put a +1/+1 counter on each creature.
+- **Surveillance Phantasm's attack permission is checked at declaration.** Surveil first in the turn (Yuriko, a creature
+  entering with Proctor, a Cryomancer discard, a Jace activation), then declare the Phantasm as an attacker; a surveil
+  after attackers are declared does not let it attack.
+- **Desperate Futurescribe checks the surveil at the beginning of combat.** Its trigger targets another creature; with a
+  surveil already in the turn the target gets a permanent +1/+1 counter instead of a temporary +1/+1. Put the counter on
+  the Phantasm or on Proft rather than on the Futurescribe itself.
+- **Proctor of Potential's recursion needs a surveil on the same turn.** It returns with a finality counter, so it is
+  exiled when it dies; use the recursion on the copy you do not need to keep, and remember the entry triggers its own
+  surveil.
+- **Generous Revival only returns mana value 3 or less.** Proctor, Confidant, Phantasm, Proft, Yuriko and Cryomancer are
+  legal targets; Denzilore Fatehold and Desperate Futurescribe at four are not. Rewrite Regrets covers the four-drops,
+  and its six-or-less limit never binds in this deck.
+- **Theorist's Sanctum needs a Jace to enter untapped.** Reveal or control a Jace token from Rewrite Regrets, or accept
+  the land tapped; its `{2}{U}, {T}` empower is an activated ability, so it does not trigger Denzilore.
+- **Seasoned Cryomancer's discard is what matters for stun counters.** If the two discarded cards are nonland, tap up to
+  two target creatures and put a stun counter on each; that is the deck's only defensive interaction, so hold Cryomancer
+  against attacking decks.
+- **Fatehold Annex and Meticulous Commons check for a planeswalker as they enter.** Play Rewrite Regrets first or another
+  land before them; a hand with two planeswalker lands and no token plays the second one tapped. Deserted Beach and
+  Shipwreck Marsh only need two other lands.
+- **Yuriko's -X/-0 is based on your graveyard count at resolution.** After two surveils and a discarded pair it is
+  usually -4/-0 or more, enough to turn off a blocker for the turn where the Phantasm attacks.
+
+## Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Lead Yuriko as a chump blocker or shrinks their best attacker with -X/-0; Seasoned Cryomancer taps and stuns up to two creatures; Enlightened Confidant's lifelink buys turns and triggers its end-step surveil; trade the Phantasm for nothing until you have surveilled, then block with it |
+| Control | Hold Rewrite Regrets until you have a graveyard and they are tapped low; every Rewrite that resolves leaves a Jace token behind, which is a threat that dodges creature removal. Cast Generous Revival from flashback after a sweeper, and keep Return to the Light Realms for their last clear |
+| Midrange | Out-grow them: Denzilore Fatehold puts a counter on each creature on every surveil, so two surveils a turn outclasses a single large blocker; the Phantasm flies over the ground and Futurescribe adds counters in combat |
+| Combo | Race with flying damage; Yuriko's -X/-0 taps down their key creature for the turn, Seasoned Cryomancer's stun counters delay their engine, and the token-driven counter pump makes Denzilore lethal faster than a combo that spends turns on setup |
+
+# Iterations
+
+| Round | Change | Metric deltas |
+|-------|--------|---------------|
+| v1 → v2 | −4 Your Fate Ends Here, +2 Proft Consulting Detective, +2 Yuriko Hope from the Shadows (lower the curve, add a one-drop surveil and the draw engine to lift the simulated win rate) | synergy 71.8 → 72.3; sim 50.3 → 63.0%; T4 0.629 → 0.635; P(≥4 lands) 0.62 → 0.64 |
+
+The final list is the v2 iteration; every gate passed on it.
+
+# Deck list (Arena import)
+
+```text
+Gravewater Ledger
+Deck
+4 Proctor of Potential
+4 Enlightened Confidant
+4 Surveillance Phantasm
+4 Seasoned Cryomancer
+4 Desperate Futurescribe
+3 Proft, Consulting Detective
+2 Denzilore Fatehold
+2 Yuriko, Hope from the Shadows
+4 Generous Revival
+4 Rewrite Regrets
+1 Return to the Light Realms
+4 Fatehold Annex
+4 Deserted Beach
+4 Shipwreck Marsh
+3 Theorist's Sanctum
+2 Meticulous Commons
+2 Plains
+3 Island
+2 Swamp
+```
