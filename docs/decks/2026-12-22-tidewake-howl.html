@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2026-12-22">
+
+<title>Tidewake Howl – MTG Decks — Daily Standard Guides</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-a8dd2cfac03084eab458e3b1c626e1f0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">MTG Decks — Daily Standard Guides</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Today</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../archive.html"> 
+<span class="menu-text">Archive</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#at-a-glance" id="toc-at-a-glance" class="nav-link active" data-scroll-target="#at-a-glance">At a glance</a></li>
+  <li><a href="#overview" id="toc-overview" class="nav-link" data-scroll-target="#overview">Overview</a></li>
+  <li><a href="#approach" id="toc-approach" class="nav-link" data-scroll-target="#approach">Approach</a>
+  <ul class="collapse">
+  <li><a href="#game-plan-in-three-phases" id="toc-game-plan-in-three-phases" class="nav-link" data-scroll-target="#game-plan-in-three-phases">Game plan in three phases</a></li>
+  <li><a href="#card-roles" id="toc-card-roles" class="nav-link" data-scroll-target="#card-roles">Card roles</a></li>
+  <li><a href="#lands-as-engines" id="toc-lands-as-engines" class="nav-link" data-scroll-target="#lands-as-engines">Lands as engines</a></li>
+  <li><a href="#curve-and-mana" id="toc-curve-and-mana" class="nav-link" data-scroll-target="#curve-and-mana">Curve and mana</a></li>
+  </ul></li>
+  <li><a href="#gameplay-strategy" id="toc-gameplay-strategy" class="nav-link" data-scroll-target="#gameplay-strategy">Gameplay strategy</a>
+  <ul class="collapse">
+  <li><a href="#early-game-turns-13" id="toc-early-game-turns-13" class="nav-link" data-scroll-target="#early-game-turns-13">Early game (turns 1–3)</a></li>
+  <li><a href="#mid-game-turns-46" id="toc-mid-game-turns-46" class="nav-link" data-scroll-target="#mid-game-turns-46">Mid game (turns 4–6)</a></li>
+  <li><a href="#the-combo-turn" id="toc-the-combo-turn" class="nav-link" data-scroll-target="#the-combo-turn">The combo turn</a></li>
+  <li><a href="#win-condition-2-fathomless-descent-and-the-land" id="toc-win-condition-2-fathomless-descent-and-the-land" class="nav-link" data-scroll-target="#win-condition-2-fathomless-descent-and-the-land">Win condition 2: Fathomless descent and the land</a></li>
+  <li><a href="#mulligan-guide" id="toc-mulligan-guide" class="nav-link" data-scroll-target="#mulligan-guide">Mulligan guide</a></li>
+  <li><a href="#key-interactions-and-edge-cases" id="toc-key-interactions-and-edge-cases" class="nav-link" data-scroll-target="#key-interactions-and-edge-cases">Key interactions and edge cases</a></li>
+  <li><a href="#matchups" id="toc-matchups" class="nav-link" data-scroll-target="#matchups">Matchups</a></li>
+  </ul></li>
+  <li><a href="#deck-list-arena-import" id="toc-deck-list-arena-import" class="nav-link" data-scroll-target="#deck-list-arena-import">Deck list (Arena import)</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Tidewake Howl</h1>
+<p class="subtitle lead">Sultai Waterbending, Ferocious and Fathomless descent — tap the pack, fill the grave, switch the power on</p>
+  <div class="quarto-categories">
+    <div class="quarto-category">combo</div>
+    <div class="quarto-category">waterbending</div>
+    <div class="quarto-category">ferocious</div>
+    <div class="quarto-category">fathomless-descent</div>
+  </div>
+  </div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 22, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="at-a-glance" class="level1">
+<h1>At a glance</h1>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Format</td>
+<td>Standard</td>
+</tr>
+<tr class="even">
+<td>Colors</td>
+<td>Blue, black, green (Sultai)</td>
+</tr>
+<tr class="odd">
+<td>Archetype</td>
+<td>Synergy midrange — Ferocious wolves powered by a Fathomless descent graveyard, paid for with Waterbending</td>
+</tr>
+<tr class="even">
+<td>Size</td>
+<td>60 cards, 24 lands, 36 spells</td>
+</tr>
+<tr class="odd">
+<td>Primary win</td>
+<td>Ferocious warg pack: with a power-4 creature in play, the wolves attack as a trample and menace team that grows counters and draws cards</td>
+</tr>
+<tr class="even">
+<td>Secondary win</td>
+<td>Fathomless descent: the graveyard sizes up Souls of the Lost, Chupacabra Echo and Terror Tide, and Squirming Emergence rebuys the best permanent</td>
+</tr>
+<tr class="odd">
+<td>Rolled mechanics</td>
+<td>Waterbending, Ferocious, Fathomless descent (3 colors)</td>
+</tr>
+<tr class="even">
+<td>Land as win con</td>
+<td>Restless Reef animates as a 4/4 deathtouch attacker that mills four on every attack; Mirkwood sacrifices for two +1/+1 counters on a Wolf, turning a 2/2 into a Ferocious enabler</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="overview" class="level1">
+<h1>Overview</h1>
+<p>Tidewake Howl fuses three mechanics into one engine: <strong>Waterbending</strong> pays the bills, <strong>Ferocious</strong> attacks, <strong>Fathomless descent</strong> refills the bill payer.</p>
+<p>Waterbend lets you tap artifacts and creatures to help pay a waterbend cost, one mana per body. This deck has no artifacts, so every waterbend bill is paid in creatures: the wolves that attack on turn two are the mana on turn four. Katara, Bending Prodigy turns that into a clock, since she takes a +1/+1 counter at end of turn whenever she is tapped. Waterbender Ascension converts the same taps into an unblockable attacker that draws once it has four quest counters. Benevolent River Spirit is the big one: <code>{U}{U}</code> plus waterbend {5} buys a 4/5 flyer with ward {2} that switches Ferocious on the turn it lands.</p>
+<p>Ferocious is the damage. Nasty Little Rabbit, Nighthowl Pursuer, Ravening Warg, Wargling, The Chief Warg and Wilderland Scrounger all read “while you control a creature with power 4 or greater”: counters, +2/+2, trample, team counters, cards and life. Nothing attacks above curve until that switch is on, so the deck is built to switch it on and keep it on. Outcaster Trailblazer is a 4/2 for <code>{2}{G}</code> that ramps and draws, Benevolent River Spirit is a 4/5, and Ooze Patrol and Souls of the Lost grow past four power off the graveyard.</p>
+<p>Fathomless descent is the other half of the pack. The graveyard that sizes Souls of the Lost (<code>*/*+1</code>, power equal to permanent cards in your graveyard) also sizes Chupacabra Echo’s removal, Terror Tide’s sweep and Squirming Emergence’s reanimation. Ooze Patrol mills two and then takes a +1/+1 counter for each artifact and creature card in the yard. Restless Reef mills four on every attack. When the board stalls, Terror Tide wipes it and Squirming Emergence brings the best permanent back.</p>
+</section>
+<section id="approach" class="level1">
+<h1>Approach</h1>
+<section id="game-plan-in-three-phases" class="level2">
+<h2 class="anchored" data-anchor-id="game-plan-in-three-phases">Game plan in three phases</h2>
+<ol type="1">
+<li><strong>Turns 1–2 — bodies down.</strong> Nasty Little Rabbit, Nighthowl Pursuer, Ravening Warg, Wargling. Waterbender Ascension on two is a fine investment. Do not trade the pack away for nothing: those creatures are next turn’s waterbend mana.</li>
+<li><strong>Turns 3–5 — switch Ferocious on, stock the yard.</strong> Outcaster Trailblazer on three is the cleanest play in the deck: a 4/2 that turns every Ferocious trigger on, adds a mana, and draws on later power-4 enters. Katara and Squirming Emergence share the window; Ooze Patrol on four mills two and usually lands at 4/4 or larger.</li>
+<li><strong>Turns 5+ — convert.</strong> Wargling grants trample, The Chief Warg draws on every attack, Wilderland Scrounger adds a counter to each creature, the graveyard makes Terror Tide one-sided, and Restless Reef finishes stalled games as a 4/4 deathtouch attacker that also mills.</li>
+</ol>
+</section>
+<section id="card-roles" class="level2">
+<h2 class="anchored" data-anchor-id="card-roles">Card roles</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Card</th>
+<th>Copies</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Nasty Little Rabbit</td>
+<td>4</td>
+<td>One-drop Ferocious engine — +1/+1 counter at beginning of combat</td>
+</tr>
+<tr class="even">
+<td>Nighthowl Pursuer</td>
+<td>1</td>
+<td>Menace one-drop; a 3/3 on attack with Ferocious on</td>
+</tr>
+<tr class="odd">
+<td>Ravening Warg</td>
+<td>3</td>
+<td>Deathtouch blocker and Ferocious attacker; gains 2 life per attack</td>
+</tr>
+<tr class="even">
+<td>Wargling</td>
+<td>2</td>
+<td>Team trample and +1/+0 for <code>{1}{G}</code></td>
+</tr>
+<tr class="odd">
+<td>Souls of the Lost</td>
+<td>4</td>
+<td>Fathomless descent beater — power equals permanent cards in your graveyard</td>
+</tr>
+<tr class="even">
+<td>Outcaster Trailblazer</td>
+<td>4</td>
+<td>4/2 Ferocious enabler, ramp, power-4 draw trigger, Plot <code>{2}{G}</code></td>
+</tr>
+<tr class="odd">
+<td>Ooze Patrol</td>
+<td>3</td>
+<td>Mill two, then a +1/+1 counter per artifact and creature card in the yard</td>
+</tr>
+<tr class="even">
+<td>Katara, Bending Prodigy</td>
+<td>2</td>
+<td>Tapped at end of turn means a +1/+1 counter; waterbend <code>{6}</code> draws</td>
+</tr>
+<tr class="odd">
+<td>Waterbender Ascension</td>
+<td>2</td>
+<td>Quest counters, then cards; waterbend <code>{4}</code> makes a creature unblockable</td>
+</tr>
+<tr class="even">
+<td>Squirming Emergence</td>
+<td>2</td>
+<td>Fathomless descent reanimation, mana value capped by the graveyard count</td>
+</tr>
+<tr class="odd">
+<td>Chupacabra Echo</td>
+<td>3</td>
+<td>Fathomless descent removal on a 3/2 body</td>
+</tr>
+<tr class="even">
+<td>The Chief Warg</td>
+<td>1</td>
+<td>Menace Ferocious attacker that draws on every attack</td>
+</tr>
+<tr class="odd">
+<td>Wilderland Scrounger</td>
+<td>1</td>
+<td>Ferocious top end — a counter on each creature per attack</td>
+</tr>
+<tr class="even">
+<td>Terror Tide</td>
+<td>2</td>
+<td>Fathomless descent sweep; clears the way for a reanimation</td>
+</tr>
+<tr class="odd">
+<td>Benevolent River Spirit</td>
+<td>2</td>
+<td>4/5 flying ward <code>{2}</code> for <code>{U}{U}</code> plus waterbend {5}, scry 2</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="lands-as-engines" class="level2">
+<h2 class="anchored" data-anchor-id="lands-as-engines">Lands as engines</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Land</th>
+<th>What it does for the combo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Restless Reef</td>
+<td>Win-condition land: <code>{2}{U}{B}</code> makes it a 4/4 blue and black Shark with deathtouch, and every attack mills target player four cards</td>
+</tr>
+<tr class="even">
+<td>Mirkwood</td>
+<td>Sacrifices for <code>{2}{B}{G}</code> at sorcery speed for two +1/+1 counters on target Wolf; the cheapest way into Ferocious range</td>
+</tr>
+<tr class="odd">
+<td>Dreamroot Cascade</td>
+<td>Green and blue source, untapped once you control two or more other lands</td>
+</tr>
+<tr class="even">
+<td>Hidden Lair</td>
+<td>Blue and black source; colored mana needs a basic land or a land that just entered</td>
+</tr>
+<tr class="odd">
+<td>Temple of Deceit</td>
+<td>Black and blue source with scry 1, which aims the mill</td>
+</tr>
+<tr class="even">
+<td>Opulent Palace</td>
+<td>Three-color fixer for <code>{1}{B}{G}</code> and <code>{2}{B}{G}</code></td>
+</tr>
+<tr class="odd">
+<td>Forest / Swamp / Island</td>
+<td>5 Forest, 2 Swamp, 2 Island; basics also switch Hidden Lair’s colored mana on</td>
+</tr>
+</tbody>
+</table>
+<p>Two lands win games. Restless Reef is a threat that is only a land on the opponent’s turn, and its attack trigger is four cards of graveyard. Mirkwood trades a land for two counters on Nighthowl Pursuer, Ravening Warg, Wargling, The Chief Warg or Wilderland Scrounger, which is often the difference between a board of 2/2s and a Ferocious trigger.</p>
+</section>
+<section id="curve-and-mana" class="level2">
+<h2 class="anchored" data-anchor-id="curve-and-mana">Curve and mana</h2>
+<p>24 lands, 36 spells. The nonland curve is 5 one-drops, 13 two-drops, 8 three-drops, 9 four-drops and 1 five-drop; average nonland mana value 2.67. Sources: green 13, black 13, blue 14. Blue is a small splash in card count (eight blue pips across six cards) but it is a real turn-two color for Waterbender Ascension and Katara, so Dreamroot Cascade and Hidden Lair are the primary duals and the two Islands cast Benevolent River Spirit on curve.</p>
+</section>
+</section>
+<section id="gameplay-strategy" class="level1">
+<h1>Gameplay strategy</h1>
+<section id="early-game-turns-13" class="level2">
+<h2 class="anchored" data-anchor-id="early-game-turns-13">Early game (turns 1–3)</h2>
+<ul>
+<li><strong>Turn 1:</strong> Nasty Little Rabbit, or Nighthowl Pursuer if you want menace. Attack with them once Ferocious is close.</li>
+<li><strong>Turn 2:</strong> Ravening Warg, Wargling, or Waterbender Ascension behind two creatures. Ascension into turn-three Outcaster Trailblazer is the deck’s best draw.</li>
+<li><strong>Turn 3:</strong> Outcaster Trailblazer first, Katara second, Squirming Emergence only with a stocked yard. Outcaster adds a mana on entry, fixing the next turn’s <code>{1}{B}{G}</code> or <code>{2}{B}{B}</code>.</li>
+<li><strong>Do not tap the pack for waterbend in your first main phase</strong> unless the spell wins or clears the board. Tapped creatures cannot attack, and attacking is how Ferocious pays.</li>
+</ul>
+</section>
+<section id="mid-game-turns-46" class="level2">
+<h2 class="anchored" data-anchor-id="mid-game-turns-46">Mid game (turns 4–6)</h2>
+<ul>
+<li><strong>Stock the yard before you need it.</strong> Ooze Patrol mills two; Restless Reef mills four per attack; Souls of the Lost discards or sacrifices a permanent as an additional cost. Three or four permanent cards in the graveyard is where the removal and reanimation come online.</li>
+<li><strong>Attack with everything that profits.</strong> Wargling makes the team tramplers, The Chief Warg replaces attackers with cards, Wilderland Scrounger grows the board, Ravening Warg trades with anything.</li>
+<li><strong>Waterbend in the second main phase.</strong> After combat your creatures are tapped anyway, so Katara’s <code>{6}</code> draw and Waterbender Ascension’s <code>{4}</code> unblockable cost no attackers.</li>
+<li><strong>Mirkwood when you are one point short.</strong> Two counters on a Wolf makes it power 4 and switches Ferocious on for the whole team.</li>
+</ul>
+</section>
+<section id="the-combo-turn" class="level2">
+<h2 class="anchored" data-anchor-id="the-combo-turn">The combo turn</h2>
+<ol type="1">
+<li><strong>Build a graveyard of six or more permanent cards</strong> with Ooze Patrol, Restless Reef attacks or a discarded land.</li>
+<li><strong>Cast Terror Tide for <code>{2}{B}{B}</code>.</strong> Every creature gets -X/-X, X being the permanent cards in your graveyard. Do not animate Restless Reef this turn.</li>
+<li><strong>Cast Squirming Emergence for <code>{1}{B}{G}</code>.</strong> Return the best nonland permanent with mana value at or below the now larger graveyard count. Chupacabra Echo is the usual pick: it kills the biggest survivor and stands as a 3/2. Ooze Patrol is the alternative, milling two more and entering with a pile of counters.</li>
+<li><strong>Rebuy the board.</strong> If you have the mana, cast Benevolent River Spirit or animate Restless Reef for the next turn. The opponent’s blockers died to a wipe that your graveyard undoes.</li>
+<li><strong>Close with the pack.</strong> One big Fathomless descent creature plus two or three wolves, with Wargling’s trample and Scrounger’s counters, is a two-turn kill.</li>
+</ol>
+</section>
+<section id="win-condition-2-fathomless-descent-and-the-land" class="level2">
+<h2 class="anchored" data-anchor-id="win-condition-2-fathomless-descent-and-the-land">Win condition 2: Fathomless descent and the land</h2>
+<p>The graveyard is a resource, not a cost. Souls of the Lost is a two-mana creature whose power is the number of permanent cards in your graveyard and whose toughness is that plus one; at six permanents it is a 6/7 that turns Ferocious on by itself. Chupacabra Echo and Terror Tide scale off the same count, and Squirming Emergence turns the count into a reanimation spell. Every trade is a permanent card for the next Tide, the next Echo and the next Souls of the Lost.</p>
+<p>Restless Reef is the second angle. From turn three it is a <code>{2}{U}{B}</code> activation away from a 4/4 deathtouch attacker, and every attack mills target player four cards. Against a stalled board it is a land that attacks, trades with anything and fills the yard for the next Echo. Mirkwood does not attack, but two counters on a Wolf is how a board of small wolves becomes a Ferocious board without drawing Outcaster Trailblazer.</p>
+</section>
+<section id="mulligan-guide" class="level2">
+<h2 class="anchored" data-anchor-id="mulligan-guide">Mulligan guide</h2>
+<ul>
+<li><strong>Keep:</strong> 2–3 lands with a green and a black or blue source, a one- or two-drop from the pack, and one of Outcaster Trailblazer, Ooze Patrol or Katara. A mill card plus Squirming Emergence is a keep on six.</li>
+<li><strong>Trim:</strong> five or more lands, no play before turn three, or no way to get a power-4 creature. All payoffs and no enabler is the classic trap.</li>
+<li><strong>On six:</strong> two lands, a two-drop and any power-4 enabler is fine; the curve is low enough to recover.</li>
+</ul>
+</section>
+<section id="key-interactions-and-edge-cases" class="level2">
+<h2 class="anchored" data-anchor-id="key-interactions-and-edge-cases">Key interactions and edge cases</h2>
+<ul>
+<li><strong>Waterbend is paid with artifacts and creatures only, never lands.</strong> Creatures that already attacked cannot help in the second main phase; creatures tapped in the first main phase cannot attack.</li>
+<li><strong>Ferocious checks power as the ability triggers.</strong> Souls of the Lost with three permanents in the yard is a 3/4 and does not turn Ferocious on; a fourth permanent or Mirkwood’s counters does.</li>
+<li><strong>Ooze Patrol mills before it counts</strong>, so the two milled cards count toward its own counters if they are artifacts or creatures. It counts only artifacts and creatures, not lands or enchantments.</li>
+<li><strong>Outcaster Trailblazer does not trigger on itself</strong> (“another creature”), and its mana arrives on entry.</li>
+<li><strong>Squirming Emergence counts permanent cards, not all cards</strong>, and Terror Tide is a sorcery so it never counts toward the graveyard size it helps build.</li>
+<li><strong>Souls of the Lost’s additional cost is real.</strong> Discard a spare card, or sacrifice a spent Mirkwood or a spare land; either way the yard grows before power is set.</li>
+<li><strong>Terror Tide hits your own creatures.</strong> Cast it with reanimation in hand, or when you are behind and your yard is deeper than theirs.</li>
+<li><strong>Chupacabra Echo’s X locks in at resolution.</strong> Mill or attack with Restless Reef first if the target is one toughness too large.</li>
+<li><strong>Benevolent River Spirit’s waterbend {5} is an additional cost.</strong> With four lands and two spare mana it needs three untapped creatures; with five lands, four. Cast it when the team cannot attack profitably.</li>
+<li><strong>Katara is legendary</strong>, and <strong>Hidden Lair’s colored mana needs a basic land</strong> (or the Lair itself to have just entered). Cast the basic early.</li>
+<li><strong>Waterbender Ascension draws on every trigger</strong> once the fourth quest counter is on it, so its own unblockable mode is a card a turn.</li>
+</ul>
+</section>
+<section id="matchups" class="level2">
+<h2 class="anchored" data-anchor-id="matchups">Matchups</h2>
+<ul>
+<li><strong>Aggro:</strong> Ravening Warg’s deathtouch trades up, Wargling’s trample races, and Chupacabra Echo plus Terror Tide clear once the yard has four permanents. Benevolent River Spirit’s 4/5 flying body blanks the ground.</li>
+<li><strong>Control:</strong> do not overextend into a sweeper. Souls of the Lost and Squirming Emergence are the resilient half, Waterbender Ascension turns any survivor into an unblockable clock, and The Chief Warg plus Outcaster Trailblazer keep the hand full.</li>
+<li><strong>Midrange:</strong> the deck’s best matchup. A Ferocious pack plus a growing graveyard makes Terror Tide one-sided, and Chupacabra Echo kills their biggest creature.</li>
+<li><strong>Ramp:</strong> go under it. Wargling’s trample and Scrounger’s counters push damage before their payoffs land; keep Chupacabra Echo for the first big creature.</li>
+</ul>
+</section>
+</section>
+<section id="deck-list-arena-import" class="level1">
+<h1>Deck list (Arena import)</h1>
+<pre><code>Tidewake Howl
+Deck
+4 Nasty Little Rabbit
+1 Nighthowl Pursuer
+3 Ravening Warg
+2 Wargling
+4 Souls of the Lost
+4 Outcaster Trailblazer
+3 Ooze Patrol
+2 Katara, Bending Prodigy
+2 Waterbender Ascension
+2 Squirming Emergence
+3 Chupacabra Echo
+1 The Chief Warg
+1 Wilderland Scrounger
+2 Terror Tide
+2 Benevolent River Spirit
+4 Dreamroot Cascade
+4 Hidden Lair
+3 Mirkwood
+2 Restless Reef
+1 Temple of Deceit
+1 Opulent Palace
+5 Forest
+2 Swamp
+2 Island</code></pre>
+
+
+</section>
+
+</main> <!-- /main -->
+<script data-goatcounter="https://th3pajay.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>From th3pajay — a new Standard deck guide every morning</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p><a href="https://github.com/th3pajay/mtga-decks">Source on GitHub</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

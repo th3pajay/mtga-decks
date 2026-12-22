@@ -1,0 +1,164 @@
+---
+title: "Tidewake Howl"
+subtitle: "Sultai Waterbending, Ferocious and Fathomless descent — tap the pack, fill the grave, switch the power on"
+date: "2026-12-22"
+categories: ["combo", "waterbending", "ferocious", "fathomless-descent"]
+---
+
+
+# At a glance
+
+| Field | Detail |
+|---|---|
+| Format | Standard |
+| Colors | Blue, black, green (Sultai) |
+| Archetype | Synergy midrange — Ferocious wolves powered by a Fathomless descent graveyard, paid for with Waterbending |
+| Size | 60 cards, 24 lands, 36 spells |
+| Primary win | Ferocious warg pack: with a power-4 creature in play, the wolves attack as a trample and menace team that grows counters and draws cards |
+| Secondary win | Fathomless descent: the graveyard sizes up Souls of the Lost, Chupacabra Echo and Terror Tide, and Squirming Emergence rebuys the best permanent |
+| Rolled mechanics | Waterbending, Ferocious, Fathomless descent (3 colors) |
+| Land as win con | Restless Reef animates as a 4/4 deathtouch attacker that mills four on every attack; Mirkwood sacrifices for two +1/+1 counters on a Wolf, turning a 2/2 into a Ferocious enabler |
+
+# Overview
+
+Tidewake Howl fuses three mechanics into one engine: **Waterbending** pays the bills, **Ferocious** attacks, **Fathomless descent** refills the bill payer.
+
+Waterbend lets you tap artifacts and creatures to help pay a waterbend cost, one mana per body. This deck has no artifacts, so every waterbend bill is paid in creatures: the wolves that attack on turn two are the mana on turn four. Katara, Bending Prodigy turns that into a clock, since she takes a +1/+1 counter at end of turn whenever she is tapped. Waterbender Ascension converts the same taps into an unblockable attacker that draws once it has four quest counters. Benevolent River Spirit is the big one: `{U}{U}` plus waterbend {5} buys a 4/5 flyer with ward {2} that switches Ferocious on the turn it lands.
+
+Ferocious is the damage. Nasty Little Rabbit, Nighthowl Pursuer, Ravening Warg, Wargling, The Chief Warg and Wilderland Scrounger all read "while you control a creature with power 4 or greater": counters, +2/+2, trample, team counters, cards and life. Nothing attacks above curve until that switch is on, so the deck is built to switch it on and keep it on. Outcaster Trailblazer is a 4/2 for `{2}{G}` that ramps and draws, Benevolent River Spirit is a 4/5, and Ooze Patrol and Souls of the Lost grow past four power off the graveyard.
+
+Fathomless descent is the other half of the pack. The graveyard that sizes Souls of the Lost (`*/*+1`, power equal to permanent cards in your graveyard) also sizes Chupacabra Echo's removal, Terror Tide's sweep and Squirming Emergence's reanimation. Ooze Patrol mills two and then takes a +1/+1 counter for each artifact and creature card in the yard. Restless Reef mills four on every attack. When the board stalls, Terror Tide wipes it and Squirming Emergence brings the best permanent back.
+
+# Approach
+
+## Game plan in three phases
+
+1. **Turns 1–2 — bodies down.** Nasty Little Rabbit, Nighthowl Pursuer, Ravening Warg, Wargling. Waterbender Ascension on two is a fine investment. Do not trade the pack away for nothing: those creatures are next turn's waterbend mana.
+2. **Turns 3–5 — switch Ferocious on, stock the yard.** Outcaster Trailblazer on three is the cleanest play in the deck: a 4/2 that turns every Ferocious trigger on, adds a mana, and draws on later power-4 enters. Katara and Squirming Emergence share the window; Ooze Patrol on four mills two and usually lands at 4/4 or larger.
+3. **Turns 5+ — convert.** Wargling grants trample, The Chief Warg draws on every attack, Wilderland Scrounger adds a counter to each creature, the graveyard makes Terror Tide one-sided, and Restless Reef finishes stalled games as a 4/4 deathtouch attacker that also mills.
+
+## Card roles
+
+| Card | Copies | Role |
+|---|---|---|
+| Nasty Little Rabbit | 4 | One-drop Ferocious engine — +1/+1 counter at beginning of combat |
+| Nighthowl Pursuer | 1 | Menace one-drop; a 3/3 on attack with Ferocious on |
+| Ravening Warg | 3 | Deathtouch blocker and Ferocious attacker; gains 2 life per attack |
+| Wargling | 2 | Team trample and +1/+0 for `{1}{G}` |
+| Souls of the Lost | 4 | Fathomless descent beater — power equals permanent cards in your graveyard |
+| Outcaster Trailblazer | 4 | 4/2 Ferocious enabler, ramp, power-4 draw trigger, Plot `{2}{G}` |
+| Ooze Patrol | 3 | Mill two, then a +1/+1 counter per artifact and creature card in the yard |
+| Katara, Bending Prodigy | 2 | Tapped at end of turn means a +1/+1 counter; waterbend `{6}` draws |
+| Waterbender Ascension | 2 | Quest counters, then cards; waterbend `{4}` makes a creature unblockable |
+| Squirming Emergence | 2 | Fathomless descent reanimation, mana value capped by the graveyard count |
+| Chupacabra Echo | 3 | Fathomless descent removal on a 3/2 body |
+| The Chief Warg | 1 | Menace Ferocious attacker that draws on every attack |
+| Wilderland Scrounger | 1 | Ferocious top end — a counter on each creature per attack |
+| Terror Tide | 2 | Fathomless descent sweep; clears the way for a reanimation |
+| Benevolent River Spirit | 2 | 4/5 flying ward `{2}` for `{U}{U}` plus waterbend {5}, scry 2 |
+
+## Lands as engines
+
+| Land | What it does for the combo |
+|---|---|
+| Restless Reef | Win-condition land: `{2}{U}{B}` makes it a 4/4 blue and black Shark with deathtouch, and every attack mills target player four cards |
+| Mirkwood | Sacrifices for `{2}{B}{G}` at sorcery speed for two +1/+1 counters on target Wolf; the cheapest way into Ferocious range |
+| Dreamroot Cascade | Green and blue source, untapped once you control two or more other lands |
+| Hidden Lair | Blue and black source; colored mana needs a basic land or a land that just entered |
+| Temple of Deceit | Black and blue source with scry 1, which aims the mill |
+| Opulent Palace | Three-color fixer for `{1}{B}{G}` and `{2}{B}{G}` |
+| Forest / Swamp / Island | 5 Forest, 2 Swamp, 2 Island; basics also switch Hidden Lair's colored mana on |
+
+Two lands win games. Restless Reef is a threat that is only a land on the opponent's turn, and its attack trigger is four cards of graveyard. Mirkwood trades a land for two counters on Nighthowl Pursuer, Ravening Warg, Wargling, The Chief Warg or Wilderland Scrounger, which is often the difference between a board of 2/2s and a Ferocious trigger.
+
+## Curve and mana
+
+24 lands, 36 spells. The nonland curve is 5 one-drops, 13 two-drops, 8 three-drops, 9 four-drops and 1 five-drop; average nonland mana value 2.67. Sources: green 13, black 13, blue 14. Blue is a small splash in card count (eight blue pips across six cards) but it is a real turn-two color for Waterbender Ascension and Katara, so Dreamroot Cascade and Hidden Lair are the primary duals and the two Islands cast Benevolent River Spirit on curve.
+
+# Gameplay strategy
+
+## Early game (turns 1–3)
+
+- **Turn 1:** Nasty Little Rabbit, or Nighthowl Pursuer if you want menace. Attack with them once Ferocious is close.
+- **Turn 2:** Ravening Warg, Wargling, or Waterbender Ascension behind two creatures. Ascension into turn-three Outcaster Trailblazer is the deck's best draw.
+- **Turn 3:** Outcaster Trailblazer first, Katara second, Squirming Emergence only with a stocked yard. Outcaster adds a mana on entry, fixing the next turn's `{1}{B}{G}` or `{2}{B}{B}`.
+- **Do not tap the pack for waterbend in your first main phase** unless the spell wins or clears the board. Tapped creatures cannot attack, and attacking is how Ferocious pays.
+
+## Mid game (turns 4–6)
+
+- **Stock the yard before you need it.** Ooze Patrol mills two; Restless Reef mills four per attack; Souls of the Lost discards or sacrifices a permanent as an additional cost. Three or four permanent cards in the graveyard is where the removal and reanimation come online.
+- **Attack with everything that profits.** Wargling makes the team tramplers, The Chief Warg replaces attackers with cards, Wilderland Scrounger grows the board, Ravening Warg trades with anything.
+- **Waterbend in the second main phase.** After combat your creatures are tapped anyway, so Katara's `{6}` draw and Waterbender Ascension's `{4}` unblockable cost no attackers.
+- **Mirkwood when you are one point short.** Two counters on a Wolf makes it power 4 and switches Ferocious on for the whole team.
+
+## The combo turn
+
+1. **Build a graveyard of six or more permanent cards** with Ooze Patrol, Restless Reef attacks or a discarded land.
+2. **Cast Terror Tide for `{2}{B}{B}`.** Every creature gets -X/-X, X being the permanent cards in your graveyard. Do not animate Restless Reef this turn.
+3. **Cast Squirming Emergence for `{1}{B}{G}`.** Return the best nonland permanent with mana value at or below the now larger graveyard count. Chupacabra Echo is the usual pick: it kills the biggest survivor and stands as a 3/2. Ooze Patrol is the alternative, milling two more and entering with a pile of counters.
+4. **Rebuy the board.** If you have the mana, cast Benevolent River Spirit or animate Restless Reef for the next turn. The opponent's blockers died to a wipe that your graveyard undoes.
+5. **Close with the pack.** One big Fathomless descent creature plus two or three wolves, with Wargling's trample and Scrounger's counters, is a two-turn kill.
+
+## Win condition 2: Fathomless descent and the land
+
+The graveyard is a resource, not a cost. Souls of the Lost is a two-mana creature whose power is the number of permanent cards in your graveyard and whose toughness is that plus one; at six permanents it is a 6/7 that turns Ferocious on by itself. Chupacabra Echo and Terror Tide scale off the same count, and Squirming Emergence turns the count into a reanimation spell. Every trade is a permanent card for the next Tide, the next Echo and the next Souls of the Lost.
+
+Restless Reef is the second angle. From turn three it is a `{2}{U}{B}` activation away from a 4/4 deathtouch attacker, and every attack mills target player four cards. Against a stalled board it is a land that attacks, trades with anything and fills the yard for the next Echo. Mirkwood does not attack, but two counters on a Wolf is how a board of small wolves becomes a Ferocious board without drawing Outcaster Trailblazer.
+
+## Mulligan guide
+
+- **Keep:** 2–3 lands with a green and a black or blue source, a one- or two-drop from the pack, and one of Outcaster Trailblazer, Ooze Patrol or Katara. A mill card plus Squirming Emergence is a keep on six.
+- **Trim:** five or more lands, no play before turn three, or no way to get a power-4 creature. All payoffs and no enabler is the classic trap.
+- **On six:** two lands, a two-drop and any power-4 enabler is fine; the curve is low enough to recover.
+
+## Key interactions and edge cases
+
+- **Waterbend is paid with artifacts and creatures only, never lands.** Creatures that already attacked cannot help in the second main phase; creatures tapped in the first main phase cannot attack.
+- **Ferocious checks power as the ability triggers.** Souls of the Lost with three permanents in the yard is a 3/4 and does not turn Ferocious on; a fourth permanent or Mirkwood's counters does.
+- **Ooze Patrol mills before it counts**, so the two milled cards count toward its own counters if they are artifacts or creatures. It counts only artifacts and creatures, not lands or enchantments.
+- **Outcaster Trailblazer does not trigger on itself** ("another creature"), and its mana arrives on entry.
+- **Squirming Emergence counts permanent cards, not all cards**, and Terror Tide is a sorcery so it never counts toward the graveyard size it helps build.
+- **Souls of the Lost's additional cost is real.** Discard a spare card, or sacrifice a spent Mirkwood or a spare land; either way the yard grows before power is set.
+- **Terror Tide hits your own creatures.** Cast it with reanimation in hand, or when you are behind and your yard is deeper than theirs.
+- **Chupacabra Echo's X locks in at resolution.** Mill or attack with Restless Reef first if the target is one toughness too large.
+- **Benevolent River Spirit's waterbend {5} is an additional cost.** With four lands and two spare mana it needs three untapped creatures; with five lands, four. Cast it when the team cannot attack profitably.
+- **Katara is legendary**, and **Hidden Lair's colored mana needs a basic land** (or the Lair itself to have just entered). Cast the basic early.
+- **Waterbender Ascension draws on every trigger** once the fourth quest counter is on it, so its own unblockable mode is a card a turn.
+
+## Matchups
+
+- **Aggro:** Ravening Warg's deathtouch trades up, Wargling's trample races, and Chupacabra Echo plus Terror Tide clear once the yard has four permanents. Benevolent River Spirit's 4/5 flying body blanks the ground.
+- **Control:** do not overextend into a sweeper. Souls of the Lost and Squirming Emergence are the resilient half, Waterbender Ascension turns any survivor into an unblockable clock, and The Chief Warg plus Outcaster Trailblazer keep the hand full.
+- **Midrange:** the deck's best matchup. A Ferocious pack plus a growing graveyard makes Terror Tide one-sided, and Chupacabra Echo kills their biggest creature.
+- **Ramp:** go under it. Wargling's trample and Scrounger's counters push damage before their payoffs land; keep Chupacabra Echo for the first big creature.
+
+# Deck list (Arena import)
+
+```
+Tidewake Howl
+Deck
+4 Nasty Little Rabbit
+1 Nighthowl Pursuer
+3 Ravening Warg
+2 Wargling
+4 Souls of the Lost
+4 Outcaster Trailblazer
+3 Ooze Patrol
+2 Katara, Bending Prodigy
+2 Waterbender Ascension
+2 Squirming Emergence
+3 Chupacabra Echo
+1 The Chief Warg
+1 Wilderland Scrounger
+2 Terror Tide
+2 Benevolent River Spirit
+4 Dreamroot Cascade
+4 Hidden Lair
+3 Mirkwood
+2 Restless Reef
+1 Temple of Deceit
+1 Opulent Palace
+5 Forest
+2 Swamp
+2 Island
+```
