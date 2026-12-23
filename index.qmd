@@ -5,3 +5,4 @@ title: "Today's Decks"
 Deck guides published **2026-12-23**:
 
 - **[Mammoth Encore](decks/2026-12-23-mammoth-encore.html)** — Temur (blue-red-green): harmonize spells recast from the graveyard  `combo` `harmonize`
+- **[Encore Ensemble](decks/2026-12-23-encore-ensemble.html)** — Temur (red-green-blue) Prepared loop into prowess and Dragon payoff — Reality Fracture  `reality-fracture` `prepared`

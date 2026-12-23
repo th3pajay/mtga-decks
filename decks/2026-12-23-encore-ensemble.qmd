@@ -1,0 +1,224 @@
+---
+title: "Encore Ensemble"
+subtitle: "Temur (red-green-blue) Prepared loop into prowess and Dragon payoff — Reality Fracture"
+date: "2026-12-23"
+categories: ["reality-fracture", "prepared"]
+---
+
+
+# At a glance
+
+| Field | Detail |
+|---|---|
+| Format | Standard (Reality Fracture, set code `fra`) |
+| Colors | Red, green, blue (Temur) |
+| Archetype | Combo, prepared-spell loop with a prowess beatdown finish |
+| Size | 60 cards, 23 lands, 37 spells |
+| Primary win | Prowess beatdown: every creature in the deck is a double-faced creature with a prepare spell, so each free copy is a noncreature spell that pumps Pompous Battlemage, Pyre Rhymer and Variable Chaser |
+| Secondary win | Dragon tokens: Draconic Visitor replaces every Heartwood from Soul Tether and every Thopter from Saheeli, Jewel of Avishkar with a 5/5 red Dragon token with flying |
+| Land as engine | Hexhaven Dueling Arena: `{2}, {T}` makes a creature that attacked this turn prepared again, re-arming Soul Tether, Vicious Verse or Molten Tide every turn |
+
+# Overview
+
+Prepared is the set's flagship mechanic. A creature that is prepared lets you cast a copy of its spell; doing so
+unprepares it, and the creature re-arms itself later. This deck is built almost entirely from the creatures of that
+cycle, so the deck's spells are free, repeatable, and each one still counts as a noncreature spell.
+
+**Heartwood Crafter** (`{G}` 1/1) enters prepared and its back half **Soul Tether** (`{2}{R/G}`) creates a Heartwood token,
+a red and green artifact with `{T}: Add {R} or {G}`. **Konstrari Improviser** (`{1}{R/G}` 2/2) enters prepared with the
+same Soul Tether back half, and **Woodwork Prodigy** (`{2}{R/G}` 3/3) re-prepares at the beginning of your upkeep, so
+each of those three makes one Heartwood per turn that costs no cards. **Heartwood Crafter** also taps for `{C}` that can
+only pay for spells that were not cast from your hand, which is exactly how a prepared copy is cast.
+
+**Stingerquill Voxmancer** (`{B/R}` 1/2) also re-prepares at your upkeep, for **Vicious Verse** (`{B/R}`, 1 damage to
+target opponent). **Pompous Battlemage** (`{R}` 1/1 prowess) and **Pyre Rhymer** (`{1}{R}{R}` 3/3 prowess) enter prepared
+for **Improvised Act** (`{R}`, discard a card to draw a card) and **Molten Tide** (`{R}` instant, each Mountain taps for an
+extra `{R}`). **Variable Chaser** (`{2}{U}` 2/3 flying, prowess) enters prepared for **Arc of Fortune** (`{2}{U}`), a
+fresh wheel. **Hallway Heckler** (`{2}{R}` 2/3) enters prepared for Vicious Verse and also taps to loot.
+**Carnivorous Cultivator** (`{1}{G}` 2/3 deathtouch) enters prepared for **Enroot** (`{G}`, search a land card into the
+graveyard) and buys the land back on combat damage.
+
+The payoff layer is two cards deep. **Codie, Ravenous Codex** (`{3}` 1/4) copies every prepared spell you cast, which
+turns one Soul Tether into two Heartwoods, one Improvised Act into two loots and one Molten Tide into double mana.
+**Draconic Visitor** (`{3}{R}{R}` 5/5 flying) replaces any artifact token you would create with that many 5/5 red
+Dragons with flying, so Soul Tether and the Thopters from **Saheeli, Jewel of Avishkar** (`{2}{U}{R}` 2/4, which makes a
+1/1 flying Thopter whenever you cast a noncreature spell) all come down as Dragons. Because prepared copies are cast,
+every one of them also triggers prowess and Saheeli.
+
+The synergy endpoint scores the prepared core as tightly as the deck plays: Heartwood Crafter with Konstrari Improviser
+at 85 affinity and with Woodwork Prodigy at 81, Stingerquill Voxmancer with Hallway Heckler at 80, Pompous Battlemage with
+Stingerquill Voxmancer at 74 and with Pyre Rhymer at 72, Codie with Woodwork Prodigy at 71 and Pompous Battlemage at 70,
+and Hexhaven Dueling Arena with Hallway Heckler at 68 and Codie at 67.
+
+Reality Fracture is Standard-legal and Arena-enabled; the import list is playable on Arena now.
+
+# Approach
+
+## Game plan phases
+
+| Phase | Turns | What you are doing |
+|---|---|---|
+| Seed | 1–2 | One-drop prepared creatures: Heartwood Crafter, Pompous Battlemage or Stingerquill Voxmancer, then Konstrari Improviser or Carnivorous Cultivator on two; the first free copy already triggers prowess |
+| Build | 3–4 | Woodwork Prodigy, Pyre Rhymer, Variable Chaser or Hallway Heckler; each upkeep now delivers a free copy, and Heartwoods start banking mana |
+| Convert | 4–6 | Codie doubles the copies, Saheeli turns every copy into a Thopter, Hexhaven Dueling Arena re-arms an attacker in the second main phase |
+| Close | 5+ | Prowess attackers plus Heartwood mana, or Draconic Visitor converting the token stream into 5/5 flying Dragons |
+
+## Card roles
+
+| Role | Cards | Count | Notes |
+|---|---|---|---|
+| Prepare engine, entering prepared | Heartwood Crafter, Konstrari Improviser, Pompous Battlemage, Pyre Rhymer, Variable Chaser, Carnivorous Cultivator, Hallway Heckler | 23 | Each enters prepared and casts a free copy once; Soul Tether makes Heartwoods, Improvised Act loots, Molten Tide doubles Mountains, Arc of Fortune wheels |
+| Prepare engine, upkeep re-arm | Woodwork Prodigy, Stingerquill Voxmancer | 8 | Both re-prepare at the beginning of your upkeep, so they deliver a copy every single turn |
+| Copy and token doubling | Codie, Ravenous Codex | 2 | Copies any prepared spell; Soul Tether makes two Heartwoods per copy |
+| Prowess payoffs | Pompous Battlemage, Pyre Rhymer, Variable Chaser | 11 | Each free copy is a noncreature spell, so the team grows before damage |
+| Token-to-Dragon payoff | Draconic Visitor | 2 | Heartwood and Thopter tokens enter as 5/5 red Dragons with flying instead |
+| Token maker | Saheeli, Jewel of Avishkar | 2 | A Thopter for every noncreature spell; with Visitor those Thopters are Dragons |
+| Mana | Rockfall Vale, Frontier Bivouac, Simic Guildgate, Hexhaven Dueling Arena, basic lands | 23 | Three-colour fixing, plus a land that re-arms prepared creatures |
+
+## Lands as engines
+
+| Land | Count | What it does for the deck |
+|---|---|---|
+| Hexhaven Dueling Arena | 2 | `{T}` for `{C}`; `{2}, {T}` makes a creature that attacked this turn prepared again, sorcery speed; `{4}, {T}` makes any target creature prepared. All nine creature types with prepare spells are legal targets, so it buys a second Soul Tether, Vicious Verse, Molten Tide or wheel in the same game |
+| Rockfall Vale | 4 | Red-green dual that enters untapped if you control two or more other lands |
+| Frontier Bivouac | 4 | Three-colour land that enters tapped and taps for green, blue or red; the cleanest blue source in the deck |
+| Simic Guildgate | 3 | Green-blue dual, tapped, the second blue source |
+| Forest, Mountain, Island | 10 | Three Forests, five Mountains and two Islands; the Mountains matter because Molten Tide only doubles Mountains |
+
+## Curve and mana
+
+| Mana value | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Cards | 12 | 6 | 15 | 2 | 2 |
+
+The deck runs 23 lands and a low curve (average mana value 2.35 over 37 spells): the battery measured goldfish
+turn-four consistency at 0.583 and P(four lands by turn four) at 0.578. The scored list reached 71.3 cohesion and 71.3
+synergy, with a three-run simulated win rate of 64 percent (65, 66, 62). Colour sources: red 13 (four Rockfall Vale,
+four Frontier Bivouac, five Mountain), green 14 (Rockfall Vale, Frontier Bivouac, three Simic Guildgate, three Forest),
+blue 9 (Frontier Bivouac, Simic Guildgate, two Island). Symbols in mana costs: 20 fixed red plus eight red-green and
+four black-red hybrids, six fixed green, five blue.
+
+# Gameplay strategy
+
+## Early and mid game
+
+The ideal opener is a one-drop that enters prepared. **Heartwood Crafter** on turn one is the best of them: it is a 1/1,
+it casts Soul Tether for free before it can even attack, and it taps for `{C}` that pays for prepared copies later.
+**Pompous Battlemage** and **Stingerquill Voxmancer** are the other one-drops; the Battlemage grows to 2/2 when it casts
+its own Improvised Act, and the Voxmancer starts pinging for 1 every upkeep on turn two onward. Turn two is
+**Konstrari Improviser** (a 2/2 that immediately makes a Heartwood) or **Carnivorous Cultivator** (a 2/3 deathtouch
+wall that Enroots a land).
+
+Turn three is where the deck takes over: **Woodwork Prodigy** is a 3/3 that re-arms every upkeep, **Pyre Rhymer** is a
+3/3 prowess that makes every Mountain tap for two, **Variable Chaser** is a 2/3 flying prowess body with a wheel on the
+back, and **Hallway Heckler** is a 2/3 that pings and loots. Hold **Codie, Ravenous Codex** for a turn when you already
+have a prepared creature on the board, so the copy it doubles arrives in the same turn.
+
+Mid game you are converting Heartwoods into mana and casting two or three spells a turn. Heartwood tokens, Frontier
+Bivouac and Rockfall Vale cover the red-green side; keep the two Islands and a Simic Guildgate or Bivouac open for
+**Variable Chaser** and **Saheeli, Jewel of Avishkar**.
+
+## The combo turn
+
+The engine is an accumulation loop, not an infinite combo.
+
+1. Start of your upkeep, Woodwork Prodigy and Stingerquill Voxmancer become prepared if they are not; any creature
+   that enters prepared (Heartwood Crafter, Konstrari Improviser, Pompous Battlemage, Pyre Rhymer, Variable Chaser,
+   Carnivorous Cultivator, Hallway Heckler) is live the turn it enters.
+2. Cast the free copy. It is a prepared spell, so **Codie, Ravenous Codex** copies it: two Heartwoods from Soul Tether,
+   two loots from Improvised Act, two pings from Vicious Verse, double red from Molten Tide.
+3. Every one of those copies is a noncreature spell, so prowess grows Pompous Battlemage, Pyre Rhymer and Variable
+   Chaser, **Saheeli, Jewel of Avishkar** makes a 1/1 flying Thopter, and **Draconic Visitor** turns that Thopter into a
+   5/5 Dragon instead.
+4. Attack, then in your second main phase activate **Hexhaven Dueling Arena** (`{2}, {T}`) on a creature that attacked
+   this turn. It becomes prepared again, so you cast a second free copy in the same turn.
+5. Heartwood mana from the Soul Tethers pays for the next prepared creature, and the loop repeats every turn.
+
+Order inside the turn: cast the free copy before combat so prowess damage is counted, and keep Hexhaven's activation for
+the second main phase because it is sorcery speed and needs an attacker.
+
+## Win condition 2 — Dragon conversion
+
+**Draconic Visitor** (`{3}{R}{R}` 5/5 flying) is a replacement effect, not a triggered ability: if one or more artifact
+tokens would be created under your control, that many 5/5 red Dragon tokens with flying are created instead. Every Soul
+Tether copy from Heartwood Crafter, Konstrari Improviser or Woodwork Prodigy and every Thopter from Saheeli, Jewel of
+Avishkar arrives as a Dragon. Two Soul Tether copies a turn with a Visitor on the board is ten power of flying Dragons
+per turn; with Codie copying the Soul Tether it is twenty.
+
+The trade is that a Dragon token is a creature, not an artifact, so it does not tap for mana the way a Heartwood does.
+Cast the Soul Tethers you need as mana on the turns before Visitor lands, and let the copies after it become Dragons.
+Flying Dragons also pair well with Pyre Rhymer's Molten Tide, which turns five Mountains into ten red mana for the
+prowess team.
+
+## Mulligan guide
+
+| Hand | Keep? | Reason |
+|---|---|---|
+| Two lands, Heartwood Crafter, Konstrari Improviser, Pyre Rhymer | Yes | Turn-one prepared Crafter, turn-two Improviser and its Heartwood, turn-three 3/3 prowess with Molten Tide available |
+| Two lands, Stingerquill Voxmancer, Pompous Battlemage, Woodwork Prodigy | Yes | Two one-drops and a re-arming three-drop; the Voxmancer pings from turn two and both one-drops trigger prowess on their own copies |
+| Three lands, Codie, Saheeli, Variable Chaser | Yes | Land-heavy but Codie plus Saheeli converts every free copy into a copied spell and a Thopter; the wheel refills the hand |
+| One land, no one-drop | No | No one-drop and one land means the first prepared copy is turn three at the earliest; mulligan into two lands |
+| Five lands, Draconic Visitor, Codie, Codie | No | The Dragons need a token stream and both Codie draw nothing on their own; without a one-drop the hand does nothing until turn five |
+
+## Key interactions and edge cases
+
+- **Casting a copy unprepares the creature.** The prepare spell is cast as a copy; the creature stays on the battlefield
+  as an ordinary creature until an upkeep trigger, an entry, or Hexhaven Dueling Arena prepares it again.
+- **Only creatures with prepare spells can become prepared.** Hexhaven Dueling Arena and Codie's second ability can only
+  target the nine double-faced creatures; Codie itself, Draconic Visitor and Saheeli, Jewel of Avishkar are never legal
+  targets.
+- **Hexhaven Dueling Arena is sorcery speed and needs an attacker.** Activate `{2}, {T}` in your second main phase on a
+  creature that attacked this turn; the `{4}, {T}` mode skips the attack requirement but costs four.
+- **Heartwood Crafter's `{C}` is restricted.** That mana can't be spent to cast spells from your hand, but prepared
+  copies are not cast from your hand, so the Crafter pays for its own Soul Tether copy.
+- **Codie copies the cast spell, not the creature.** When you cast a prepared spell with Codie on the board you get the
+  original and a copy; Codie's five-colour activation needs white and black mana this deck does not have, so Codie is in
+  the deck for the copying ability only.
+- **Draconic Visitor replaces tokens, and its effect is mandatory.** Once the Visitor is on the board you can no longer
+  make Heartwood mana tokens; plan the mana before it lands, and remember that the replacement also applies to any
+  treasure or clue token you would create.
+- **Pompous Battlemage's Improvised Act is a may.** Discard a card only if you want the draw; with an empty hand it
+  still counts as a noncreature spell for prowess and Saheeli.
+- **Arc of Fortune is a may for each player.** Cast it when your hand is nearly empty and the opponent's is full, or
+  with Codie on the board to wheel twice in one turn.
+- **Molten Tide only doubles Mountains.** Rockfall Vale and Frontier Bivouac are not Mountains; the five basic Mountains
+  are the ones that tap for extra red.
+- **Carnivorous Cultivator's Enroot mills a land, not a creature.** It stocks nothing for reanimation; its value is a
+  2/3 deathtouch blocker that buys a land back to the hand when it connects.
+- **Saheeli triggers only on noncreature spells.** Prepared copies, Improvised Act, Molten Tide, Arc of
+  Fortune, Enroot, Vicious Verse, Soul Tether and every copy Codie makes all trigger her; casting a creature does not.
+
+## Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Trade Heartwood Crafter and Konstrari Improviser early and lean on Carnivorous Cultivator's deathtouch to stop the biggest attacker; Pyre Rhymer's prowess blocks well, and Hallway Heckler's ping plus Vicious Verse finish through a stalled board |
+| Control | Keep Codie until you have two prepared creatures; a Codie-doubled Soul Tether is three cards of board presence in one turn. Draconic Visitor dodges sorcery-speed sweepers for the tokens that come after it, and Arc of Fortune refills after a wipe |
+| Midrange | Out-grow them with prowess: every free copy pumps the whole team, and Hexhaven Dueling Arena adds a second copy per turn. Variable Chaser flies over ground blockers and Saheeli's Thopters trade up |
+| Combo | Race with flying; Pyre Rhymer and Pompous Battlemage grow on every free spell, and Codie's double Vicious Verse can close a game on its own when the opponent is not interacting |
+
+# Deck list (Arena import)
+
+```text
+Encore Ensemble
+Deck
+4 Heartwood Crafter
+4 Konstrari Improviser
+4 Woodwork Prodigy
+4 Stingerquill Voxmancer
+4 Pompous Battlemage
+4 Pyre Rhymer
+3 Variable Chaser
+2 Carnivorous Cultivator
+2 Hallway Heckler
+2 Codie, Ravenous Codex
+2 Draconic Visitor
+2 Saheeli, Jewel of Avishkar
+4 Rockfall Vale
+4 Frontier Bivouac
+3 Simic Guildgate
+2 Hexhaven Dueling Arena
+3 Forest
+5 Mountain
+2 Island
+```
