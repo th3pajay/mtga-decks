@@ -1,0 +1,149 @@
+---
+title: "Mammoth Encore"
+subtitle: "Temur (blue-red-green): harmonize spells recast from the graveyard"
+date: "2026-12-23"
+categories: ["combo", "harmonize"]
+---
+
+
+# At a glance
+
+| Field | Detail |
+|---|---|
+| Format | Standard (harmonize cards from Tarkir: Dragonstorm, plus current Standard support) |
+| Colors | Blue, red, green (Temur) |
+| Archetype | Midrange combo: graveyard recasts paid for by tapping big creatures |
+| Size | 60 cards, 24 lands, 36 nonland |
+| Primary win | Combat with Anzrag, the Quake-Mole, Pugnacious Hammerskull and Bristlebud Farmer while those same creatures tap to shrink harmonize costs |
+| Secondary win | Mammoth Bellow tokens and Glacial Dragonhunt burn: two 5/5 Elephants per card and 3 damage per recast |
+| Land as win condition | Restless Vinestalk animates into a 5/5 trample attacker for `{3}{G}{U}`; Restless Ridgeline gives another attacker +2/+0 and untaps it |
+
+# Overview
+
+Harmonize lets you cast a spell from your graveyard for its harmonize cost, and tap a creature you control to reduce that cost by an amount of generic mana equal to its power. The spell is exiled after it resolves. Each harmonize card is therefore worth two casts, and the second cast is close to free when the creature doing the tapping has power 4 or more.
+
+That is why the creature base is built on power rather than on card advantage. Anzrag, the Quake-Mole is an 8/4 for `{2}{R}{G}`, Pugnacious Hammerskull is a 6/6 for `{2}{G}`, Bristlebud Farmer and Hulking Raptor are 5-power four-drops, and the Elephant token from Mammoth Bellow is a 5/5 on the next turn. With a 5-power creature tapped, Mammoth Bellow recasts for `{G}{U}{R}`, Glacial Dragonhunt for `{U}{R}`, Synchronized Charge for `{G}`, Wild Ride for `{R}`, and Nature's Rhythm for `{G}{G}{G}{G}` at X = 4.
+
+Two cards convert those recasts into cards and damage. Kishla Skimmer draws a card whenever a card leaves your graveyard during your turn, so the exile at the end of a harmonize cast is a cantrip once per turn. Balmor, Battlemage Captain gives the whole team +1/+0 and trample whenever you cast an instant or sorcery, and a graveyard cast is still a cast: every recast is a team-wide trample trigger.
+
+The graveyard is filled by the deck's own draw spells. Glacial Dragonhunt discards a card and deals 3 damage to a creature when that discard is not a land. Bristlebud Farmer mills three cards on attack. Nature's Rhythm searches a creature directly onto the battlefield, which is how Anzrag comes back after it has traded.
+
+# Approach
+
+## Game plan
+
+1. Turns one and two: Balmor, Battlemage Captain or Kishla Skimmer. Both cost two and both are blue sources of spell payoffs; holding a Wild Ride for a turn-one play is fine when the hand has no two-drop.
+2. Turns two to four: Pugnacious Hammerskull or Bristlebud Farmer, then Anzrag. These are the bodies that pay harmonize costs later, so they come down before the spells do when both are in hand.
+3. Turn five and later: cast the harmonize spells from hand, let them go to the graveyard, then recast them by tapping the largest creature. Attack in the first main phase and recast in the second main phase.
+
+## Card roles
+
+| Card | Cost | Role |
+|---|---|---|
+| Wild Ride | `{R}` | Haste and +3/+0; recasts for `{R}`, so a fresh Anzrag attacks the turn it lands |
+| Kishla Skimmer | `{G}{U}` | Two-mana 2/2 flier; draws on the harmonize exile |
+| Balmor, Battlemage Captain | `{U}{R}` | Two-mana 1/3 flier; every cast gives the team +1/+0 and trample |
+| Glacial Dragonhunt | `{U}{R}` | Loot spell; a nonland discard deals 3 damage; recasts for `{U}{R}` |
+| Synchronized Charge | `{1}{G}` | Two counters and team trample; recasts for `{G}` |
+| Nature's Rhythm | `{X}{G}{G}` | Puts a creature onto the battlefield; four mana as a recast |
+| Pugnacious Hammerskull | `{2}{G}` | Three-mana 6/6, the cheapest big tapper; attacks cleanly with Hulking Raptor out |
+| Outcaster Trailblazer | `{2}{G}` | Ramp and draw: an Elephant, Anzrag or any 4-power body draws a card |
+| Anzrag, the Quake-Mole | `{2}{R}{G}` | Four-mana 8/4: taps for 8, and the block trigger untaps the team for an extra combat |
+| Bristlebud Farmer | `{2}{G}{G}` | Four-mana 5/5 trample; Food on entry, mills three on attack |
+| Hulking Raptor | `{2}{G}{G}` | Four-mana 5/3 with ward; adds `{G}{G}` each first main phase |
+| Mammoth Bellow | `{2}{G}{U}{R}` | Two 5/5 Elephants per card: one from hand, one for `{G}{U}{R}` |
+
+## Lands as engines
+
+| Land | Count | What it does here |
+|---|---|---|
+| Restless Vinestalk | 2 | Green or blue source that becomes a 5/5 trample attacker for `{3}{G}{U}`; a counter target for Synchronized Charge and a body for the extra combat |
+| Restless Ridgeline | 2 | Red or green source that becomes a 3/4; its attack trigger gives another attacker +2/+0 and untaps it, which reopens the harmonize tap |
+| Forest | 9 | Green is 39 of the deck's 66 colored pips: Hammerskull, Farmer and Raptor are all double green |
+| Island | 6 | Blue for Kishla Skimmer, Balmor, Glacial Dragonhunt and Mammoth Bellow |
+| Mountain | 5 | Red for Anzrag, Balmor, Glacial Dragonhunt, Wild Ride and Mammoth Bellow |
+
+## Curve and mana
+
+| Mana value | Cards | Count |
+|---|---|---|
+| 1 to 2 | Wild Ride, Kishla Skimmer, Balmor, Battlemage Captain, Nature's Rhythm, Glacial Dragonhunt, Synchronized Charge | 16 |
+| 3 | Pugnacious Hammerskull, Outcaster Trailblazer | 6 |
+| 4 to 5 | Anzrag, the Quake-Mole, Bristlebud Farmer, Hulking Raptor, Mammoth Bellow | 14 |
+
+Average nonland mana value is 3.0, on 24 lands. Colored pips run 39 green, 14 red and 13 blue, and the mana sources run 13 green, 8 blue and 7 red once the two Restless lands are counted on both sides. Green is deliberately the deepest color: every creature in the deck except Kishla Skimmer and Balmor needs green, and the two green-heavy four-drops are the deck's best tappers. Hulking Raptor and Outcaster Trailblazer both add mana, which is how the deck reaches five and six mana for a from-hand Mammoth Bellow plus a harmonize spell in the same turn.
+
+# Gameplay strategy
+
+## Early game
+
+Lead on two mana when possible. Kishla Skimmer and Balmor both survive a Shock and both do something the turn they land; a turn-one Wild Ride is only worth it when it makes a two-drop attack for three or forces a trade. Do not throw Pugnacious Hammerskull into a board where it dies for nothing: the 6/6 is the deck's first real tapper.
+
+## Mid game
+
+Turns three through five are about sequencing bodies before spells. Bristlebud Farmer is the best four-drop on an empty board because the two Food tokens and the attack mill find the next harmonize spell and the land to pay for it. Anzrag is the best four-drop when the opponent has a creature that must block: once it is blocked it untaps every creature you control and there is an additional combat. Hulking Raptor is the four-drop that turns on Hammerskull and pays for the colored pips.
+
+## The combo turn
+
+The pattern repeats every turn and the pieces are interchangeable: cast a harmonize spell from hand, attack with the team, then recast that spell from the graveyard by tapping the largest creature and paying only the colored pips. With Anzrag on the board that is one 8-power tap, so Mammoth Bellow, Glacial Dragonhunt and Synchronized Charge all cost between one and three mana. Kishla Skimmer turns the first exile into a card and Balmor turns every recast into a team trample trigger.
+
+The extra-combat line is the blowout. Pay `{3}{R}{R}{G}{G}` for Anzrag's must-be-blocked ability, attack, and when Anzrag is blocked the trigger untaps the whole team and grants another combat. Every creature attacks twice, then the untapped Anzrag pays for harmonize spells in the second main phase.
+
+## Win condition 2
+
+Nothing in the deck requires the Anzrag line. Mammoth Bellow is two 5/5 Elephants for one card, and the tokens tap for harmonize costs and draw cards off Outcaster Trailblazer. Glacial Dragonhunt is three damage per cast, twice per card, aimed at creatures or at the opponent when the board is stalled. Restless Vinestalk finishes games on its own: five mana turns it into a 5/5 trampler, and Synchronized Charge or Balmor makes it lethal through a blocker. Restless Ridgeline untaps an attacker after combat, which reopens the discount in the same turn.
+
+## Mulligan guide
+
+Keep hands with two or three lands and a two-drop: Kishla Skimmer, Balmor or Glacial Dragonhunt. Keep a hand with three lands and Pugnacious Hammerskull even without a two-drop, because a turn-three 6/6 is a turn-four tapper. Ship hands with no creature of power 4 or greater and only harmonize spells, and ship one-land hands without a two-drop. A hand with Anzrag plus Wild Ride is a keep on the play: turn four Anzrag, turn five Wild Ride and attack for 11.
+
+## Key interactions and edge cases
+
+- Harmonize only reduces generic mana. The colored pips are always paid, so Nature's Rhythm's recast is four green, not four mana.
+- Tapping is a cost. A creature that attacked cannot pay for a harmonize spell in the second main phase; Anzrag's block trigger and Restless Ridgeline's attack trigger both untap, which reopens the discount.
+- Harmonize exiles the spell after it resolves, so each harmonize card is two casts and never a loop. Kishla Skimmer triggers on that exile, once per turn.
+- A graveyard cast is a cast: Balmor triggers on it, and so does anything that counts spells cast.
+- Mammoth Bellow's Elephant has power 5, so it triggers Outcaster Trailblazer's draw and can pay for harmonize costs the turn after it enters.
+- Pugnacious Hammerskull puts a stun counter on itself when it attacks without another Dinosaur; Hulking Raptor is the Dinosaur here, and Anzrag is a Mole God, so it does not turn the clause off.
+
+## Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Trade with Pugnacious Hammerskull and Bristlebud Farmer, aim Glacial Dragonhunt at their best attacker, race with Anzrag plus Wild Ride |
+| Control | Cast from hand first so the graveyard copies survive counterspells; hold Wild Ride for a hasty Anzrag after a sweeper |
+| Midrange | Anzrag's extra combat and Balmor's trample go over walls of blockers; Mammoth Bellow widens the board |
+| Other combo | Glacial Dragonhunt's 3 damage is the interaction, and the recast means the same removal spell is available twice |
+
+# Iterations
+
+| Round | Change | Gate metrics |
+|---|---|---|
+| v1 | Initial 60: four Mammoth Bellow, four Mightform Harmonizer, two Songcrafter Mage, two Winternight Stories, two Synchronized Charge | synergy 73.9 (pass), goldfish T4 0.633 (pass), P(4 lands by T4) 0.632 (pass), sim 49.0 (fail) |
+| v2 | -2 Mightform Harmonizer, -2 Songcrafter Mage, -2 Winternight Stories, -1 Outcaster Trailblazer, -1 Mammoth Bellow, +4 Kishla Skimmer, +3 Balmor, Battlemage Captain, +1 Wild Ride, +1 Island, -1 Mountain | synergy 75.2 (pass), goldfish T4 0.639 (pass), P(4 lands by T4) 0.634 (pass), sim 53.7 (pass) |
+
+v1 to v2: T4 0.633 to 0.639, P(4 lands) 0.632 to 0.634, synergy 73.9 to 75.2, sim 49.0 to 53.7 percent. All gates pass on the final list.
+
+# Deck list (Arena import)
+
+```
+Mammoth Encore
+Deck
+4 Anzrag, the Quake-Mole
+4 Pugnacious Hammerskull
+4 Bristlebud Farmer
+3 Hulking Raptor
+2 Outcaster Trailblazer
+4 Kishla Skimmer
+3 Balmor, Battlemage Captain
+3 Mammoth Bellow
+3 Nature's Rhythm
+3 Glacial Dragonhunt
+2 Synchronized Charge
+1 Wild Ride
+9 Forest
+6 Island
+5 Mountain
+2 Restless Vinestalk
+2 Restless Ridgeline
+```

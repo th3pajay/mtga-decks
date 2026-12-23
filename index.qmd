@@ -2,7 +2,6 @@
 title: "Today's Decks"
 ---
 
-Deck guides published **2026-12-22**:
+Deck guides published **2026-12-23**:
 
-- **[Tidewake Howl](decks/2026-12-22-tidewake-howl.html)** — Sultai Waterbending, Ferocious and Fathomless descent — tap the pack, fill the grave, switch the power on  `combo` `waterbending` `ferocious` `fathomless-descent`
-- **[Gravewater Ledger](decks/2026-12-22-gravewater-ledger.html)** — Esper (white-blue-black) Surveil engine and graveyard reanimation — Reality Fracture  `reality-fracture` `surveil`
+- **[Mammoth Encore](decks/2026-12-23-mammoth-encore.html)** — Temur (blue-red-green): harmonize spells recast from the graveyard  `combo` `harmonize`
