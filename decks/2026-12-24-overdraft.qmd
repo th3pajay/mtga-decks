@@ -1,0 +1,218 @@
+---
+title: "Overdraft"
+subtitle: "WUBR (red-blue core, white and black splits) — Card draw x Flashback x Expend"
+date: "2026-12-24"
+categories: ["combo", "card-draw", "flashback", "expend"]
+---
+
+
+# At a glance
+
+| Field | Detail |
+|---|---|
+| Format | Standard (through Reality Fracture, set code `fra`) |
+| Colors | White, blue, black, red (WUBR): red-blue core, white and black splits |
+| Archetype | Combo-midrange: cheap flashback spells feed expend triggers, draws feed Data and the Faerie swarm |
+| Size | 60 cards, 24 lands, 36 spells and creatures |
+| Primary win | Data, New Life: `{1}{U}` 0/1 that puts a +1/+1 counter on itself for every card drawn, so the draw engine turns it into a large threat |
+| Secondary win | Teapot Slinger: `{3}{R}` 3/4 menace that deals 2 damage to each opponent whenever you expend 4, backed by flying Faerie tokens from Mischievous Mystic |
+| Land as engine | Restless Spire becomes a 2/1 first strike attacker and scries on every attack; Rogue's Passage makes the pumped Data or a Slinger unblockable |
+
+# Overview
+
+Expend triggers the moment you spend your fourth total mana on spells in a turn. Flashback gives you a second cast out of
+the graveyard for the same card, which is the cheapest way in Standard to reach four mana spent on spells while seeing
+more cards. The deck is built on that intersection: every spell in it either draws cards, casts again from the graveyard,
+or pays you for spending four.
+
+**Hoarder's Overflow** (`{1}{R}` enchantment) is the engine hub. It arrives with one stash counter and gets another every
+time you expend 4. For `{1}{R}` and the sacrifice you discard your hand and draw cards equal to the stash counters. That
+single ability does three jobs: it refills after you empty your hand, it dumps flashback spells into the graveyard, and
+it is a burst of draws that grows Data, New Life and turns on the second-draw triggers.
+
+**Byway Barterer** (`{2}{R}` 3/3 menace) is the same discard-and-draw effect attached to a body: whenever you expend 4,
+you may discard your hand and draw two. Discarding is not a cost you pay for nothing here; every Think Twice, Plunder
+the Trollshaws, Pursue the Past or Resentful Revelation you throw away is a spell you can cast again from the graveyard.
+Barterer, Overflow and the flashback spells form a loop where the only limit is mana.
+
+The draw payoffs are three different clocks. **Data, New Life** (`{1}{U}` 0/1) grows by one +1/+1 counter for every
+single card drawn, so a two-draw turn is two counters and an Overflow wheel is three or four. **Mischievous Mystic**
+(`{1}{U}` 2/1 flying) makes a 1/1 flying Faerie on your second draw each turn. **Fang, Fearless l'Cie** (`{2}{B}` 2/3)
+draws whenever one or more cards leave your graveyard, once each turn, which every flashback cast does.
+
+**Teapot Slinger** (`{3}{R}` 3/4 menace) is the second win condition: 2 damage to each opponent on every expend 4.
+**Roughshod Duo** (`{2}{R}` 3/2 trample) pumps any creature and gives it trample on the same trigger, which is how a
+grown Data or a Faerie swarm gets through a board stall.
+
+The scored list reached 73.4 synergy at 91.1 overall, with the Flashback pairing of Plunder the Trollshaws and Think
+Twice at 83.0 affinity and the Dark Fortress and Gleaming Bastion fixing pair at 81.1.
+
+# Approach
+
+## Game plan phases
+
+| Phase | Turns | What you are doing |
+|---|---|---|
+| Seed | 1–2 | Land a two-drop: Hoarder's Overflow (stash counter immediately), Data, New Life, Mischievous Mystic or one of the flashback draw spells |
+| Build | 3–4 | Cast a spell and its flashback in the same turn to cross four mana spent; Byway Barterer, Roughshod Duo or Teapot Slinger arrive on three, Fang on three |
+| Convert | 4–6 | Overflow and Barterer discard the hand and draw into fresh flashback spells; Data grows, Mystic makes Faeries, Slinger drains |
+| Close | 5+ | Attack with a large Data through Rogue's Passage or trample, or finish with Slinger drain plus Restless Spire attacks |
+
+## Card roles
+
+| Role | Cards | Count | Notes |
+|---|---|---|---|
+| Expend payoffs | Byway Barterer, Hoarder's Overflow, Teapot Slinger, Roughshod Duo | 15 | Every one triggers on expend 4: two of them draw, one drains, one pumps |
+| Draw payoffs | Data, New Life, Mischievous Mystic, Fang, Fearless l'Cie | 11 | First draw grows Data, second draw makes a Faerie, graveyard exits draw a card through Fang |
+| Flashback spells | Think Twice, Plunder the Trollshaws, Pursue the Past | 10 | Ten cards that cast twice: Think Twice `{1}{U}` then `{2}{U}`, Plunder `{1}{U}` then `{3}{U}` for two cards, Pursue the Past `{R}{W}` then `{2}{R}{W}` |
+| Filter and fixing | Dismal Backwater, Forum of Amity, Dark Fortress, Gleaming Bastion | 12 | Dual lands, two of which enter untapped when you have a basic |
+| Mana sink and reach | Fountainport, Rogue's Passage, Restless Spire | 6 | Token-to-card conversion, unblockable and a manland |
+
+## Lands as engines
+
+| Land | Count | What it does for the deck |
+|---|---|---|
+| Restless Spire | 4 | Blue-red dual that is also a win condition: `{U}{R}` makes it a 2/1 Elemental with first strike during your turn, and it scries 1 whenever it attacks |
+| Rogue's Passage | 1 | `{4}, {T}` makes a creature unblockable, which is the clean way to finish with a pumped Data, New Life or a Teapot Slinger |
+| Fountainport | 1 | `{2}, {T}`, sacrifice a token: draw a card. It converts a spare Faerie or Treasure into the second draw of the turn |
+| Dark Fortress | 4 | `{T}` for `{C}`; `{R}` or `{B}` when it entered this turn or you control a basic land, so it is an untapped red source on turn two |
+| Gleaming Bastion | 3 | Same cycle: `{C}`, or `{W}`/`{U}` on the turn it arrives or with a basic land out |
+| Dismal Backwater, Forum of Amity | 5 | Tapped blue-black and white-black duals; Forum of Amity also surveils for `{2}{W}{B}` |
+| Island, Plains, Swamp, Mountain | 6 | Two Islands, one Plains, one Swamp and two Mountains; the basics also switch on Dark Fortress and Gleaming Bastion |
+
+## Curve and mana
+
+| Mana value | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Cards | 0 | 22 | 10 | 4 |
+
+The deck runs 24 lands over a curve that stops at four: 22 cards at two mana, 10 at three and four Teapot Slingers at
+four, average mana value 2.5. The battery measured goldfish turn-four consistency at 0.625 and P(four lands by turn
+four) at 0.632, with a three-run simulated win rate of 57 percent (53, 58, 60). Colour sources: red 10 (four Restless
+Spire, four Dark Fortress, two Mountain), blue 12 (Restless Spire, three Gleaming Bastion, three Dismal Backwater, two
+Island), black 10 (four Dark Fortress, three Dismal Backwater, two Forum of Amity, one Swamp), white 6 (three Gleaming
+Bastion, two Forum of Amity, one Plains). Pips in mana costs: 15 red, 15 blue, 3 white, 3 black.
+
+# Gameplay strategy
+
+## Early and mid game
+
+Turn one is usually a tapped land or a Dark Fortress. Turn two is the real start: **Hoarder's Overflow** banks a stash
+counter before you have spent anything, **Data, New Life** starts collecting counters, **Mischievous Mystic** is a 2/1
+flier that makes another flier every turn you draw twice, and **Think Twice** or **Plunder the Trollshaws** draws now and
+sets up a second cast later.
+
+Turn three is where the expend triggers begin. Casting a two-drop and flashing back another two-drop spends four mana,
+and so does a two-drop plus a three-cost flashback. **Byway Barterer** on three is the best of them because it converts
+the trigger into a fresh two cards. **Roughshod Duo** does the same trigger into a trample pump, and **Fang, Fearless
+l'Cie** turns every flashback cast into an extra card.
+
+Mid game, keep a flashback spell in the graveyard rather than casting it early. A full graveyard is a hand: each
+flashback spell is worth its resolution twice, and Overflow and Barterer reward you for dumping more into it.
+
+## The combo turn
+
+The engine is a loop, not an infinite combo.
+
+1. Start with Hoarder's Overflow on the battlefield with two or more stash counters, and one flashback spell in the
+   graveyard.
+2. Cast the spell from hand and cast its flashback, or cast two two-drop spells. Either way you spend your fourth mana
+   on spells, so every expend 4 ability triggers: Overflow gets a stash counter, Barterer lets you discard and draw two,
+   Slinger deals 2 to each opponent, Roughshod Duo pumps a creature.
+3. Spend `{1}{R}` and sacrifice Overflow: discard your hand, draw cards equal to the stash counters. The discard puts
+   flashback spells into the graveyard, which is exactly what step 2 needs.
+4. Those draws trigger Data's counter for each card, Mystic's Faerie on the second draw, and Fang if any card left the
+   graveyard this turn.
+5. Repeat next turn with the new graveyard. Each loop leaves you with more counters on Data, more Faeries and more
+   stash counters than the turn before.
+
+Order the turn around the trigger count: cast the cheap flashback spell first so the fourth mana lands before combat,
+and sacrifice Overflow in your second main phase after the discarded hand can no longer be played this turn anyway.
+
+## Win condition 2 — Teapot Slinger drain and the Faerie swarm
+
+**Teapot Slinger** (`{3}{R}` 3/4 menace) deals 2 damage to each opponent on every expend 4, so it is a permanent clock
+that the whole deck turns on: the same loop that grows Data also drains life. Two Slingers on the board turn each
+expend trigger into 4 damage. Menace makes each of them awkward to block once the ground is stalled.
+
+The Faerie side is **Mischievous Mystic** plus the second-draw trigger. A turn that draws four cards gives you a Faerie,
+a larger Data and a stash counter; a turn where a second flashback spell is live gives you the same again. Faeries are
+also the fuel for Fountainport, which trades one for a card and keeps the draw chain running.
+
+## Mulligan guide
+
+| Hand | Keep? | Reason |
+|---|---|---|
+| Two lands, Hoarder's Overflow, Think Twice, Data, New Life | Yes | Turn-two Overflow bank, turn-three double spell for the first expend trigger, Data collects every counter |
+| Two lands, Mischievous Mystic, Byway Barterer, Roughshod Duo | Yes | Two-drop flier, then a three-drop that turns the expend trigger into cards or trample |
+| Three lands, Plunder the Trollshaws, Pursue the Past, Teapot Slinger | Yes | Two flashback spells for a double-spell turn and a Slinger to start draining |
+| One land, no two-drop | No | Nothing happens before turn three and the first expend trigger before turn four; mulligan into two lands and a two-drop |
+| Five lands, Teapot Slinger, Fang, Fang | No | Six spells, no draw and no expend trigger; the deck needs a two-drop more than it needs the fourth land |
+
+## Key interactions and edge cases
+
+- **Expend counts only mana spent to cast spells.** The fourth mana of the turn is the trigger. Mana spent on Rogue's
+  Passage, Fountainport or Restless Spire's animation does not count; neither does the `{2}` from a Clue or a Fountainport
+  activation. Flashback casts are spells, so those costs do count, and spending more than four mana still produces a
+  single expend 4 trigger.
+- **Plunder the Trollshaws wants a graveyard cast.** It draws one card from hand and two from the graveyard; Think Twice
+  is the same cost both halves and always draws one.
+- **Fang, Fearless l'Cie triggers once each turn.** Any card leaving your graveyard draws one card; a flashback cast exiles
+  the spell, which is enough for that turn's trigger. Multiple flashbacks do not stack.
+- **Byway Barterer's discard is a may.** If your hand is already empty, discarding it draws nothing; if your hand is
+  full of flashback spells, discarding it is a straight upgrade.
+- **Hoarder's Overflow discards first, then draws.** You cannot draw and then keep the hand; the discard is part of the
+  same resolution, so cast anything you want to keep before sacrificing it.
+- **Mischievous Mystic counts your second draw, not the second card.** Two separate draws of one card and a draw of two
+  cards both turn it on; a single draw of three makes the same single Faerie.
+- **Data, New Life counts every card, not every draw.** A draw-two spell puts two counters on Data, so an Overflow wheel
+  for three cards adds three counters at once.
+- **Rogue's Passage also taps for `{C}`.** It is a colourless source; it cannot pay for a coloured pip and it does not
+  turn on Dark Fortress or Gleaming Bastion's basic-land clause.
+- **Restless Spire enters tapped.** Plan it as a turn-one play, and remember the Elemental is a 2/1 with first strike only
+  during your turn, so it defends as a 2/1 with no first strike.
+- **Fang, Fearless l'Cie melds with Vanille, Cheerful l'Cie.** She is not in the deck; Fang's once-per-turn graveyard
+  trigger is the whole card here.
+
+## Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Trade with Roughshod Duo and the two-drop bodies, grow Data every turn it attacks, and let Teapot Slinger drain while chumping |
+| Control | Hold the flashback spells for one big turn: Overflow with three counters then two flashbacks outspends a sweeper, and Fang draws through removal |
+| Midrange | Out-value them: every flashback spell is two cards, Overflow turns stash counters into a wheel, Rogue's Passage finishes with a pumped Data |
+| Combo | Race with Teapot Slinger and Faeries; most of the damage is noncombat or flying, so a clogged ground does not stop it |
+
+# Iterations
+
+| Round | Change | Metric delta |
+|---|---|---|
+| v1 → v2 | +1 Dark Fortress, +1 Mountain (v1 held 58 cards at 22 lands and failed the size gate) | T4 0.563 → 0.625, P(4 lands) 0.558 → 0.632, sim 60.3 → 57.0, synergy 73.4 → 73.4 |
+
+# Deck list (Arena import)
+
+```text
+Overdraft
+Deck
+4 Byway Barterer
+4 Teapot Slinger
+3 Roughshod Duo
+4 Data, New Life
+4 Mischievous Mystic
+3 Fang, Fearless l'Cie
+4 Hoarder's Overflow
+4 Think Twice
+3 Plunder the Trollshaws
+3 Pursue the Past
+4 Restless Spire
+4 Dark Fortress
+3 Gleaming Bastion
+3 Dismal Backwater
+2 Forum of Amity
+1 Rogue's Passage
+1 Fountainport
+2 Island
+1 Plains
+1 Swamp
+2 Mountain
+```
