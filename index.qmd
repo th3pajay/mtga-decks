@@ -4,4 +4,5 @@ title: "Today's Decks"
 
 Deck guides published **2026-12-24**:
 
+- **[Wayward Pyre](decks/2026-12-24-wayward-pyre.html)** — Grixis (blue-black-red) Empower planeswalker loyalty into noncombat burn — Reality Fracture  `reality-fracture` `empower`
 - **[Overdraft](decks/2026-12-24-overdraft.html)** — WUBR (red-blue core, white and black splits) — Card draw x Flashback x Expend  `combo` `card-draw` `flashback` `expend`

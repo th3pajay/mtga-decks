@@ -1,0 +1,234 @@
+---
+title: "Wayward Pyre"
+subtitle: "Grixis (blue-black-red) Empower planeswalker loyalty into noncombat burn — Reality Fracture"
+date: "2026-12-24"
+categories: ["reality-fracture", "empower"]
+---
+
+
+# At a glance
+
+| Field | Detail |
+|---|---|
+| Format | Standard (Reality Fracture, set code `fra`) |
+| Colors | Red, blue, black (Grixis) |
+| Archetype | Combo, Empower planeswalker loyalty engine with noncombat-damage payoffs |
+| Size | 60 cards, 24 lands, 36 spells |
+| Primary win | Sanctum Lurker turns every planeswalker into a drain engine (`[+2]`: deal 1 damage to each opponent and you gain 1 life) and keeps it alive at zero loyalty; each Way enters and empowers a Jace to five or more loyalty, and Way of the Warlord adds `[−4]`: 2 damage to a creature or planeswalker and 2 damage to the player |
+| Secondary win | Noncombat-damage beatdown: Tomik, Izzet Sparkmage adds 1 to every ping, Master of Barbs pumps the whole team on each noncombat damage event, Koth, the Geomancer pings on every land drop, and No Admittance plus Violent Echoes close games |
+| Land as engine | Theorist's Sanctum: a blue land that enters untapped after beholding a Jace and pays `{2}{U}, {T}` to empower Jace 2 every turn, feeding the Lurker drain and the Warlord shock |
+
+# Overview
+
+Empower always makes the same thing: a blue Jace planeswalker token with `[−1]: Surveil 1` and `[−3]: Draw a card`,
+or puts loyalty counters on a Jace you already control. **Sanctum Lurker** (`{2}{B}` 3/2 Horror) is the keystone that
+turns that resource into damage: when it enters it empowers Jace 1, planeswalkers you control are not put into their
+owners' graveyards for having 0 loyalty, and planeswalkers you control have `[+2]: This planeswalker deals 1 damage to
+each opponent and you gain 1 life`. A Jace token at zero loyalty would normally die; under a Lurker it stays on the
+battlefield, and `[+2]` adds loyalty, so the token keeps activating every turn from nothing.
+
+The Way cards are legendary enchantments that each empower Jace on entry and then grant every planeswalker you control
+a new loyalty ability. Four are in the Grixis colours:
+
+- **Way of the Pyromancer** (`{1}{R}`, empower 2): planeswalkers have `[+1]: Add {R}`. Every Way becomes a red source
+  the turn it lands.
+- **Way of the Warlord** (`{2}{R}`, empower 5): planeswalkers have `[−4]`: 2 damage to up to one target creature or
+  planeswalker and 2 damage to target player. With Tomik on the board that is 3 to the player and 3 to the blocker.
+- **Way of the Necromancer** (`{1}{B}`, empower 2): whenever a creature you control dies, put a loyalty counter on
+  each planeswalker you control.
+- **Way of the Cryomancer** (`{2}{U}`, empower 5): planeswalkers have `[−3]`: when you next cast an instant or
+  sorcery spell this turn, copy it. No Admittance and Violent Echoes are the copy targets.
+
+The damage layer is two cards deep. **Tomik, Izzet Sparkmage** (`{1}{R}` 1/2 prowess) adds 1 to every noncombat damage
+source you control aimed at an opponent or their permanent, so each Lurker `[+2]`, each Warlord `[−4]`, each Koth
+landfall ping and each burn spell is one larger. **Master of Barbs** (`{1}{R}` 2/1 menace) triggers whenever one or
+more opponents are dealt noncombat damage, giving your team +1/+0 until end of turn for each separate ping event.
+**Koth, the Geomancer** (`{2}{R}` 3/2 reach) pings each opponent for 1 on every land drop and adds `{R}` when that
+land is a Mountain, and **Curse-Marred Demon** (`{2}{R}{R}` 4/4 flying, trample) finds a card and leaves a random
+discard behind.
+
+The Jace planeswalker cards supply bodies for the Way abilities: **Theorist's Proxy** (`{1}{U}` 0/3 flash) empowers
+Jace 3, **The Theorist, Jace Beleren** (`{2}{U}{U}`) draws an extra card on each opponent's draw step and makes 1/1
+Illusions, and **Jace, Reality Sculptor** (`{3}{U}{U}`) plus-ones to empower Jace for each Island you control.
+
+The synergy endpoint scores the Way cycle hardest: Way of the Pyromancer with Way of the Necromancer at 92 affinity and
+with Way of the Warlord at 89, Way of the Cryomancer at 87, Way of the Warlord with Way of the Necromancer at 86 and
+with Way of the Cryomancer at 86. Sanctum Lurker sits at 71 with Way of the Necromancer, 70 with Jace, Reality
+Sculptor and 69 with Way of the Warlord; Theorist's Proxy at 77 with The Theorist and 77 with Way of the Necromancer.
+
+Reality Fracture is Standard-legal and Arena-enabled; the import list is playable on Arena now.
+
+# Approach
+
+## Game plan phases
+
+| Phase | Turns | What you are doing |
+|---|---|---|
+| Seed | 2–3 | Two-drop engine: Way of the Pyromancer, Tomik, Master of Barbs or No Admittance; the first Way makes a two-loyalty Jace token and turns it into a red mana source |
+| Build | 3–4 | Sanctum Lurker, Way of the Warlord or Koth, the Geomancer; each Way enters and empowers the Jace to five or more loyalty |
+| Convert | 4–6 | Activate every Jace each turn: Lurker `[+2]` drains, Warlord `[−4]` shocks, Pyromancer `[+1]` makes red, Cryomancer `[−3]` copies a burn spell; Theorist's Sanctum adds two more loyalty every turn |
+| Close | 5+ | Tomik and Master of Barbs turn the ping stream into damage and a growing team; Curse-Marred Demon and the planeswalker activations finish |
+
+## Card roles
+
+| Role | Cards | Count | Notes |
+|---|---|---|---|
+| Drain engine | Sanctum Lurker | 4 | Keeps planeswalkers alive at zero loyalty and grants the `[+2]` drain to every planeswalker |
+| Way engine | Way of the Pyromancer, Way of the Warlord, Way of the Necromancer, Way of the Cryomancer | 10 | Each empowers Jace on entry and adds a loyalty ability to every planeswalker |
+| Jace planeswalkers | Theorist's Proxy, The Theorist, Jace Beleren, Jace, Reality Sculptor | 5 | Bodies for the Way abilities; Proxy is a flash blocker that empowers 3 |
+| Noncombat damage multipliers | Tomik, Izzet Sparkmage, Master of Barbs | 8 | Tomik adds 1 to each ping; Master of Barbs pumps the team on each ping |
+| Pingers and burn | Koth, the Geomancer, No Admittance, Violent Echoes | 7 | Koth pings on landfall; No Admittance is 3 to any target plus empower 1; Violent Echoes is 6 to a creature or planeswalker with excess loyalty |
+| Body and tutor | Curse-Marred Demon | 2 | 4/4 flying trample that finds a card, then discards at random |
+| Mana | Innovative Commons, Shipwreck Marsh, Haunted Ridge, Theorist's Sanctum, Theorix Annex, basics | 24 | Three-colour fixing with two lands that reward the planeswalker board |
+
+## Lands as engines
+
+| Land | Count | What it does for the deck |
+|---|---|---|
+| Theorist's Sanctum | 3 | Land — Island; enters untapped if you behold a Jace (choose a Jace you control or reveal a Jace card from your hand); `{2}{U}, {T}: Empower Jace 2` every turn and counts as an Island for Jace, Reality Sculptor's `[+1]` |
+| Innovative Commons | 4 | Red-blue dual that enters untapped if you control a planeswalker; the cleanest red source in the deck |
+| Shipwreck Marsh | 4 | Blue-black dual that enters untapped if you control two or more other lands |
+| Haunted Ridge | 4 | Black-red dual with the same two-other-lands condition |
+| Theorix Annex | 2 | Blue-black dual that enters untapped if you control a planeswalker |
+| Island, Swamp, Mountain | 7 | Three Islands, two Swamps and two Mountains; the Mountains matter because Koth adds `{R}` when they trigger landfall |
+
+## Curve and mana
+
+| Mana value | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|
+| Cards | 19 | 11 | 5 | 1 |
+
+The deck runs 24 lands and 36 spells with no one-drop: average mana value 2.67. The battery measured goldfish
+turn-four consistency at 0.621 and P(four lands by turn four) at 0.619 on the final list. The scored list reached
+73.6 cohesion and 73.6 synergy, with a three-run simulated win rate of 55.0 percent (54, 53, 58). Colour sources:
+red 10 (four Innovative Commons, four Haunted Ridge, two Mountain), blue 16 (four Innovative Commons, four Shipwreck
+Marsh, three Theorist's Sanctum, two Theorix Annex, three Island), black 12 (four Shipwreck Marsh, four Haunted
+Ridge, two Theorix Annex, two Swamp). Symbols in mana costs: 26 fixed red, 10 fixed blue, six fixed black. Way of the
+Pyromancer adds a red source on every planeswalker once it is on the battlefield.
+
+# Gameplay strategy
+
+## Early and mid game
+
+There are no one-drops, so the first play is always a two-drop. **Way of the Pyromancer** is the best of them: it
+makes a two-loyalty Jace token that immediately becomes a red mana source with `[+1]: Add {R}`, which fixes the red
+costs of the rest of the hand. **Tomik, Izzet Sparkmage** is the second choice when the hand is burn-heavy, because
+it upgrades every later ping. **No Admittance** clears a blocker and empowers Jace 1, and **Master of Barbs** starts
+the board pressure.
+
+Turn three is **Sanctum Lurker** when you can protect it, otherwise **Way of the Warlord** or **Koth, the Geomancer**.
+Lurker before or alongside the Ways is the order that matters: the Lurker's static ability is what makes the Way
+abilities worth activating every turn. Keep **Theorist's Proxy** for a turn where the flash blocker or the extra two
+loyalty matters, and cast **Curse-Marred Demon** when your hand is nearly empty so the random discard costs you least.
+
+## The combo turn
+
+The engine is an accumulation loop rather than an infinite combo.
+
+1. Cast a Way. It empowers Jace: if you control no Jace, you get a blue Jace token with that many loyalty; if you do,
+   one Jace gains that many loyalty. The Way also grants every planeswalker you control its loyalty ability.
+2. With **Sanctum Lurker** on the board, every planeswalker now has `[+2]`: deal 1 damage to each opponent and gain
+   1 life. Activating it adds loyalty, so the same planeswalker can keep doing it every turn and never dies at zero.
+3. **Way of the Warlord** gives every planeswalker `[−4]`: 2 damage to up to one target creature or planeswalker and
+   2 damage to target player. That is a repeatable shock on the opponent and a removal spell on the board.
+4. **Way of the Pyromancer** gives every planeswalker `[+1]: Add {R}`. Each Way you add is another red source and
+   another activation for the turn.
+5. **Way of the Cryomancer** gives `[−3]` to copy the next instant or sorcery you cast; point it at No Admittance or
+   Violent Echoes before you cast it.
+6. **Theorist's Sanctum** adds `{2}{U}, {T}: Empower Jace 2` every turn, and **Way of the Necromancer** adds a loyalty
+   counter to every planeswalker whenever one of your creatures dies.
+
+Order inside the turn: activate the loyalty abilities before casting the spell you want to copy, keep Way of the
+Warlord's `−4` for a blocker when one exists, and sink extra activations into Way of the Pyromancer for red mana.
+
+## Win condition 2 — noncombat beatdown
+
+Every ping is also a combat trigger. **Tomik, Izzet Sparkmage** makes each Koth landfall trigger deal 2 instead of 1,
+each Lurker `[+2]` deal 2 instead of 1 and each Warlord `[−4]` deal 3 instead of 2. **Master of Barbs** then triggers
+on every one of those separate events and gives the team +1/+0 until end of turn, so a turn with two land drops, a
+Lurker activation and a Warlord activation can be +3/+0 or more on top of Tomik's own prowess. **Koth, the
+Geomancer** turns every land you play into a ping, **No Admittance** and **Violent Echoes** remove blockers or finish
+a low life total, and **Curse-Marred Demon** is a 4/4 flying trample body that closes through stalled boards.
+
+## Mulligan guide
+
+| Hand | Keep? | Reason |
+|---|---|---|
+| Two lands, Way of the Pyromancer, Sanctum Lurker, Tomik, Izzet Sparkmage | Yes | Turn-two Way makes a red source, turn-three Lurker turns it into a drain engine |
+| Two lands, Master of Barbs, No Admittance, Curse-Marred Demon | Yes | Removal and a two-drop with a four-drop to follow; No Admittance empowers Jace 1 |
+| Three lands, Way of the Warlord, Way of the Cryomancer, The Theorist, Jace Beleren | Yes | Two Ways and a Jace card to behold Theorist's Sanctum and start the ping loop |
+| One land, no two-drop | No | The deck has no one-drops, so a one-land hand cannot cast anything relevant until turn three |
+| Two lands, Way of the Pyromancer, Way of the Pyromancer, Way of the Warlord, Way of the Warlord | No | Duplicate legendary Ways are dead draws; mulligan for creatures and a Jace body |
+
+## Key interactions and edge cases
+
+- **The Way enchantments are legendary.** Two copies of the same Way on the battlefield send one to the graveyard, so
+  each Way is a two- or three-of; a second copy is a dead card until the first is removed.
+- **Empower creates the Jace token only when you control no Jace planeswalker.** Otherwise the counters go on a Jace
+  you already control, which is why The Theorist and Jace, Reality Sculptor are in the deck as extra bodies.
+- **Sanctum Lurker's zero-loyalty clause is what makes the loop safe.** Planeswalkers are not put into graveyards for
+  having 0 loyalty, and because `[+2]` adds loyalty, a planeswalker that drains this turn stays alive.
+- **Tomik adds 1 to noncombat damage only.** It upgrades Lurker `[+2]`, Warlord `[−4]`, Koth's landfall ping, No
+  Admittance and Violent Echoes; it does nothing for combat damage.
+- **Master of Barbs triggers per noncombat damage event.** Two land drops with Koth on the board are two triggers,
+  and each Lurker activation is another trigger; the team grows before combat.
+- **Theorist's Sanctum is an Island and its empower is not a loyalty ability.** It enters untapped if you control a
+  Jace or reveal a Jace card from your hand, counts for Jace, Reality Sculptor's `[+1]`, and can be activated in
+  addition to every loyalty ability you use that turn.
+- **Jace, Reality Sculptor's `[−3]` is a fog.** Attacking creatures get -5/-0 until your next turn, which blanks a
+  combat without killing anything.
+- **No Admittance is a sorcery.** It deals 3 damage to any target and empowers Jace 1; it is the only main-phase
+  removal in the deck, so save it for a creature that matters.
+- **Violent Echoes converts excess damage into loyalty.** Six damage to a small creature embeds the extra points into
+  Empower Jace X, which can jump a Jace straight to the loyalty needed for Warlord `[−4]`.
+- **Way of the Cryomancer copies the next instant or sorcery cast that turn.** Cast the Way first, then the spell;
+  copying No Admittance gives you two 3-damage hits, and copying Violent Echoes gives you two 6-damage hits.
+- **Koth, the Geomancer adds `{R}` only on a Mountain.** Innovative Commons, Haunted Ridge and the other duals
+  trigger the ping but not the mana.
+
+## Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Lead Tomik and No Admittance, use Jace, Reality Sculptor's `[−3]` to blank the biggest attack, and let Sanctum Lurker's `[+2]` gain life while the drain answers the race |
+| Control | Hold Sanctum Lurker until you have a Way to land with it; each Way is a fresh planeswalker activation, Way of the Pyromancer rebuilds mana after a wipe, and The Theorist draws on every opponent draw step |
+| Midrange | Out-grind with Way of the Cryomancer copying removal or burn and Way of the Warlord shocking down the biggest blocker each turn; Curse-Marred Demon flies over the top |
+| Combo | Race with the Lurker drain and Tomik-boosted pings; Koth turns every land into damage and Master of Barbs grows the team while the opponent assembles |
+
+# Iterations
+
+| Round | Change | Sim avg | T4 | P(4 lands) | Synergy |
+|---|---|---|---|---|---|
+| v1 | First 60: 3 Way of the Pyromancer, 3 Way of the Warlord, 2 Way of the Necromancer, 2 Way of the Cryomancer, 1 Way of the Deathbringer, 1 Way of the Mind Sculptor, 1 No Admittance, 1 Violent Echoes, 1 Jace's Machinations | 50.0% (51 / 49 / 50) | 0.632 | 0.633 | 74.8 |
+| v2 | -1 Way of the Mind Sculptor, -1 Jace's Machinations, -1 Way of the Deathbringer, +3 No Admittance: cut the five-mana and situational cards, add two-mana removal that still empowers Jace | 55.0% (54 / 53 / 58) | 0.621 | 0.619 | 73.6 |
+
+v1 to v2: sim 50.0 to 55.0 percent, T4 0.632 to 0.621, P(4 lands) 0.633 to 0.619, synergy 74.8 to 73.6.
+
+# Deck list (Arena import)
+
+```text
+Wayward Pyre
+Deck
+4 Tomik, Izzet Sparkmage
+4 Master of Barbs
+4 Sanctum Lurker
+2 Koth, the Geomancer
+2 Curse-Marred Demon
+3 Way of the Pyromancer
+3 Way of the Warlord
+2 Way of the Necromancer
+2 Way of the Cryomancer
+2 Theorist's Proxy
+2 The Theorist, Jace Beleren
+1 Jace, Reality Sculptor
+4 No Admittance
+1 Violent Echoes
+4 Innovative Commons
+4 Shipwreck Marsh
+4 Haunted Ridge
+3 Theorist's Sanctum
+2 Theorix Annex
+3 Island
+2 Swamp
+2 Mountain
+```
