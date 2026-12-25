@@ -1,0 +1,217 @@
+---
+title: "Sculpt and Scorch"
+subtitle: "Jeskai (blue-red-white) noncreature-spell artifact tokens into Dragons and an artifact alpha strike — Reality Fracture"
+date: "2026-12-25"
+categories: ["reality-fracture", "heartwood"]
+---
+
+
+# At a glance
+
+| Field | Detail |
+|---|---|
+| Format | Standard (Reality Fracture, set code `fra`) |
+| Colors | Blue, red, white (Jeskai) |
+| Archetype | Combo, noncreature-spell artifact-token engine with Dragon and artifact-count payoffs |
+| Size | 60 cards, 24 lands, 36 spells |
+| Primary win | Vraska, Soul of Stone and Saheeli, Jewel of Avishkar create a 1/1 artifact token on every noncreature spell; Draconic Visitor replaces each of those artifact tokens with a 5/5 red Dragon token with flying |
+| Secondary win | Craterclaw Colossus: on entering it gives the team trample and +X/+0 where X is the number of artifacts you control, converting a board of Sculpture Treasures and Thopters into lethal |
+| Land as engine | Hall of Echoes: `{5}` turns the land itself into a copy of a Dragon token or Craterclaw Colossus for the turn, and the legend rule is switched off, so a second copy of a legendary attacker is legal |
+
+# Overview
+
+The deck is built on one trigger: **whenever you cast a noncreature spell**. Two creatures turn that trigger into
+artifact tokens. **Vraska, Soul of Stone** (`{U}{R}{W}` 3/3 legendary Gorgon Wizard) creates a 1/1 colorless Sculpture
+Treasure artifact creature token with `{T}, Sacrifice this token: Add one mana of any color` on every noncreature
+spell, and artifact creatures you control have vigilance. **Saheeli, Jewel of Avishkar** (`{2}{U}{R}` 2/4 legendary
+Human Artificer) creates a 1/1 colorless Thopter artifact creature token with flying on the same trigger, and Thopters
+you control have haste. Six token generators for eleven cheap noncreature spells means the board fills while your
+mana is being spent.
+
+**Geist of Saint Thalia** (`{1}{U}` 1/2 flying) makes those spells cost `{1}` less, so Artifist Acumen and Perfected
+Theory become free and Twinned Vision costs a single hybrid mana. **Stingcaster Mage** (`{1}{R}` 2/1 haste) gives any
+instant or sorcery in your graveyard flashback until end of turn at its own mana cost, which buys a second Twinned
+Vision (draw two, because it was not cast from your hand) and a second copy of any cheap spell.
+
+The payoff is **Draconic Visitor** (`{3}{R}{R}` 5/5 Dragon with flying). Its replacement effect reads: if one or more
+artifact tokens would be created under your control, that many 5/5 red Dragon creature tokens with flying are created
+instead. Every Sculpture Treasure and every Thopter you would make becomes a 5/5 flyer while the Visitor is on the
+battlefield, so a single cantrip with Vraska and the Visitor out is a 5/5 flying Dragon plus a card.
+
+The second payoff is **Craterclaw Colossus** (`{4}{R}{R}{R}` 5/5 artifact creature with haste). On entering it gives
+creatures you control trample and +X/+0 until end of turn, where X is the number of artifacts you control, and
+Sculpture Treasures, Thopters, Traxos, Academy Guardian and the Colossus itself all count.
+
+The rest of the deck is the trigger package. **Chandra's Emberling** (`{2}{R}` 2/2 haste) grows a +1/+1 counter on
+every noncreature spell, **Frostbite Pyromental** (`{U}{R}{R}` 4/4 trample, haste) draws two cards on combat damage
+and sacrifices itself at end of turn, and **Traxos, Academy Guardian** (`{3}{U}` 1/5 legendary artifact creature with
+flying, vigilance and prowess) costs `{2}` less if you have already cast a noncreature spell that turn.
+
+The synergy endpoint ranks Draconic Visitor with Traxos, Academy Guardian at 70 and Geist of Saint Thalia with Traxos
+at 68 inside this list; Riverpyre Verge with Stormcarved Coast scores 69 and Cavern of Souls with Hall of Echoes 66.
+Saheeli, Jewel of Avishkar's strongest set neighbour is Saheeli, Consul of Oversight at 81, the other Thopter-maker
+in the set.
+
+Reality Fracture is Standard-legal and Arena-enabled; the import list is playable on Arena now.
+
+# Approach
+
+## Game plan phases
+
+| Phase | Turns | What you are doing |
+|---|---|---|
+| Seed | 1–2 | One-drop cantrip (Artifist Acumen, Perfected Theory) or a two-drop: Geist of Saint Thalia to discount the hand, Stingcaster Mage for damage and flashback, Twinned Vision for cards |
+| Build | 3–4 | Vraska, Soul of Stone or Saheeli, Jewel of Avishkar, then chain noncreature spells to make artifact tokens; Chandra's Emberling and Traxos, Academy Guardian grow on the same triggers |
+| Convert | 5–6 | Draconic Visitor turns every later artifact token into a 5/5 flying Dragon; Saheeli gives the Thopters haste so they attack the turn they arrive |
+| Close | 6+ | Craterclaw Colossus for trample plus +X/+0 on the artifact count, or Hall of Echoes copying a Dragon token for an extra 5/5 flyer out of a land |
+
+## Card roles
+
+| Role | Cards | Count | Notes |
+|---|---|---|---|
+| Artifact-token engines | Vraska, Soul of Stone, Saheeli, Jewel of Avishkar | 6 | One 1/1 artifact token per noncreature spell; Vraska also grants artifact creatures vigilance |
+| Token payoff | Draconic Visitor, Craterclaw Colossus | 3 | Visitor replaces artifact tokens with 5/5 flying Dragons; Colossus converts the artifact count into trample damage |
+| Cost reduction | Geist of Saint Thalia | 4 | Noncreature spells cost `{1}` less; a 1/2 flyer that also carries the first trigger of the turn |
+| Spell recursion | Stingcaster Mage | 4 | Gives an instant or sorcery in the graveyard flashback until end of turn at mana cost |
+| Prowess and growth | Chandra's Emberling, Traxos, Academy Guardian, Frostbite Pyromental | 8 | Emberling grows on every trigger, Traxos is a discounted prowess flyer, Pyromental is a 4/4 trampler that draws two on damage |
+| Cheap noncreature triggers | Artifist Acumen, Twinned Vision, Perfected Theory, Wrath of the Bloodmane | 11 | Eleven spells between one and three mana; Acumen and Twinned Vision replace themselves |
+| Mana | Stormcarved Coast, Riverpyre Verge, Cavern of Souls, Hall of Echoes, basics | 24 | Blue-red fixing plus a Wizard Cavern for the white cost on Vraska |
+
+## Lands as engines
+
+| Land | Count | What it does for the deck |
+|---|---|---|
+| Hall of Echoes | 2 | `{T}: Add {C}`; `{5}`: becomes a copy of target creature you control until end of turn, and the legend rule does not apply to your permanents this turn. Copy a 5/5 Dragon token or Craterclaw Colossus; copying a legendary creature is safe while the clause is live |
+| Cavern of Souls | 2 | Choose Wizard: it pays for Vraska, Soul of Stone (Gorgon Wizard) and Stingcaster Mage (Human Wizard) and makes those creature spells uncounterable; it is one of the six white sources |
+| Stormcarved Coast | 4 | Blue or red; enters untapped if you control two or more other lands |
+| Riverpyre Verge | 4 | Red always, blue once you control an Island or a Mountain |
+| Plains, Island, Mountain | 12 | Four of each; the four Mountains make Riverpyre Verge blue, and the four Islands do the same |
+
+## Curve and mana
+
+| Mana value | 1 | 2 | 3 | 4 | 5 | 7 |
+|---|---|---|---|---|---|---|
+| Cards | 5 | 12 | 12 | 4 | 2 | 1 |
+
+The deck runs 24 lands and 36 spells, average mana value 2.72. The battery measured goldfish turn-four
+consistency at 0.62 and P(four lands by turn four) at 0.639 on the final list. The scored list reached 70.2
+synergy and 70.2 cohesion, with a three-run simulated win rate of 55.7 percent (57, 61, 49) and an overall
+score of 90.1. Colour sources: red 12 (four Stormcarved Coast, four Riverpyre Verge, four Mountain), blue 12
+(four Stormcarved Coast, four Island, four Riverpyre Verge once an Island or Mountain is out), white 6 (four
+Plains, two Cavern of Souls set to Wizard). Symbols in mana costs: 32 red, 16 blue, 4 white and 4 hybrid
+`{U/R}`. Cavern of Souls cannot cast a noncreature spell, so white is only needed for the four Vraska copies.
+
+# Gameplay strategy
+
+## Early and mid game
+
+The ideal first two turns are a one-drop cantrip and Geist of Saint Thalia. Artifist Acumen with the Geist out
+costs nothing: creatures you control gain first strike and you draw a card. Perfected Theory is free as well. Twinned
+Vision is a two-mana draw that later becomes a three-mana draw two from the graveyard.
+
+Turn three is Vraska, Soul of Stone, Saheeli, Jewel of Avishkar or Chandra's Emberling. Vraska and Saheeli are the
+engines; Emberling and Traxos, Academy Guardian are the attackers. Every noncreature spell cast after the engine is
+on the board makes a token, so hold Wrath of the Bloodmane and the cantrips until the turn you land the engine, and
+cast a spell first on later turns to discount Traxos by `{2}`.
+
+Mid game is about Draconic Visitor. On the turn you cast it, everything you cast after it creates Dragons instead of
+1/1s and 1/1 flyers, and Saheeli gives the Thopters haste, so the tokens attack immediately. Keep Stingcaster Mage
+until your graveyard has Twinned Vision or a cantrip to rebuy, because the flashback cast is a second noncreature
+spell and therefore a second token.
+
+## The combo turn
+
+1. Have Vraska, Soul of Stone or Saheeli, Jewel of Avishkar on the battlefield, then cast Draconic Visitor.
+2. Cast a cheap noncreature spell: Artifist Acumen costs `{R}` (nothing under Geist of Saint Thalia), Perfected
+   Theory `{U}` (nothing), Twinned Vision `{1}{U/R}` (one hybrid mana).
+3. The engine's trigger makes an artifact token; Draconic Visitor replaces it with a 5/5 red Dragon token with
+   flying. One spell is now a Dragon plus its own card draw or combat trick.
+4. Stingcaster Mage returns the spell from the graveyard with flashback, which is another cast, another trigger and
+   another Dragon; Twinned Vision from the graveyard draws two cards because it was not cast from your hand.
+5. With both Vraska and Saheeli out, each spell produces two triggers, so two Dragons per spell.
+6. Hall of Echoes for `{5}` becomes a copy of one of those Dragons for the turn if you need one more 5/5 flyer to
+   get through.
+
+## Win condition 2 — artifact alpha strike
+
+**Craterclaw Colossus** is the second finish. When it enters it gives creatures you control trample and +X/+0 until
+end of turn, X being the number of artifacts you control, and it has haste. Count the artifacts before you cast it:
+each Sculpture Treasure, each Thopter, Traxos, Academy Guardian and the Colossus itself is a point of damage on
+every creature in the team, and Draconic Visitor replaces artifact tokens so it does not shrink the count you start
+from. **Chandra's Emberling**, **Frostbite Pyromental** and **Traxos, Academy Guardian** are the honest combat
+plan when the engines are answered: Emberling grows on every spell, Pyromental is a 4/4 trampler with haste that
+draws two, and prowess plus first strike from Artifist Acumen lets a small team attack through blockers.
+
+## Mulligan guide
+
+| Hand | Keep? | Reason |
+|---|---|---|
+| Two lands, Vraska, Soul of Stone, Artifist Acumen, Geist of Saint Thalia, Twinned Vision | Yes | Turn-three engine with two free triggers to follow; Geist fixes the blue and red costs |
+| Two lands, Saheeli, Jewel of Avishkar, Draconic Visitor, Perfected Theory, Wrath of the Bloodmane | Yes | Engine into payoff on curve, plus removal for a blocker |
+| Three lands, Stingcaster Mage, Frostbite Pyromental, Draconic Visitor, Chandra's Emberling | Yes | Nine points of early attacker and a five-drop finisher; Stingcaster rebuys a spell later |
+| One land, no one-drop | No | The deck has five one-drop cantrips but no way to draw out of a one-land hand |
+| Four lands, no engine, no Visitor | No | The deck wins through token triggers; a hand of lands and attackers only is a mulligan |
+| One Plains, Vraska, Soul of Stone, no other white source | No | White comes from four Plains and two Wizard Caverns; a single white land cannot be relied on for turn three |
+
+## Key interactions and edge cases
+
+- **Draconic Visitor only replaces artifact tokens.** Sculpture Treasures and Thopters become Dragons; nothing else
+  changes. Cast the Visitor before the spells that make the tokens, not after.
+- **The Visitor is a replacement effect, not a trigger.** Only one set of tokens is ever created; you do not get both
+  the artifact token and the Dragon.
+- **Saheeli gives Thopters haste, not Dragons.** Without the Visitor her tokens attack the turn they arrive; with it
+  the Dragons do not have haste, so plan the attack for the next turn.
+- **Vraska, Soul of Stone needs white.** She costs `{U}{R}{W}` and the only white sources are four Plains and Cavern of
+  Souls set to Wizard; Cavern cannot pay for the noncreature spells in the same hand, so fetch the Plains early.
+- **Cavern of Souls names Wizard.** That covers Vraska, Soul of Stone and Stingcaster Mage. Traxos, Academy Guardian
+  is a Dragon Construct, Saheeli a Human Artificer, so Cavern cannot cast them.
+- **Geist of Saint Thalia discounts noncreature spells only.** Creature spells, including Saheeli, Draconic Visitor and
+  Craterclaw Colossus, cost full price.
+- **Stingcaster Mage's flashback ends at end of turn.** The card is exiled when cast from the graveyard, so the effect
+  is one extra cast per Stingcaster, not a loop.
+- **Twinned Vision from the graveyard draws two.** The card reads: draw a card, and if it was not cast from your hand
+  draw two instead. Its own flashback does this without any other card.
+- **Traxos, Academy Guardian's discount is not optional sequencing.** Cast a noncreature spell first, then Traxos for
+  `{1}{U}`, and it enters as a 1/5 flyer with prowess.
+- **Frostbite Pyromental is sacrificed at the beginning of the end step.** It is a one-attack card; cast it when you
+  can attack or use it as a four-power blocker that draws two if it connects.
+- **Craterclaw Colossus counts artifacts, not artifact creatures.** Sculpture Treasures, Thopters and Traxos are all
+  artifacts; Dragons created by Draconic Visitor are not.
+- **Hall of Echoes turns the land into a creature for the turn.** It is still a land, and the legend rule clause means
+  copying a legendary creature is safe that turn only.
+
+## Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Trade early with Wrath of the Bloodmane and Perfected Theory, block with vigilant Sculpture Treasures, and race with Draconic Visitor Dragons; Frostbite Pyromental is a four-power haste blocker that draws two when it connects |
+| Control | Cavern of Souls on Wizard makes Vraska uncounterable and Stingcaster Mage uncounterable; hold engines until you can cast two triggers in one turn, and treat Craterclaw Colossus as the post-wipe finish |
+| Midrange | Go over the top with flying Dragons and Hall of Echoes copies; keep Wrath of the Bloodmane for the biggest blocker and let Chandra's Emberling and Traxos, Academy Guardian grow through the ground stall |
+| Combo | Geist of Saint Thalia speeds the chain up; run out Vraska or Saheeli on turn three and convert every cheap spell into a Dragon with the Visitor before the opponent assembles |
+
+# Deck list (Arena import)
+
+```text
+Sculpt and Scorch
+Deck
+4 Vraska, Soul of Stone
+4 Geist of Saint Thalia
+4 Stingcaster Mage
+3 Chandra's Emberling
+3 Frostbite Pyromental
+2 Traxos, Academy Guardian
+2 Saheeli, Jewel of Avishkar
+2 Draconic Visitor
+1 Craterclaw Colossus
+4 Artifist Acumen
+4 Twinned Vision
+2 Wrath of the Bloodmane
+1 Perfected Theory
+4 Stormcarved Coast
+4 Riverpyre Verge
+4 Plains
+4 Island
+4 Mountain
+2 Cavern of Souls
+2 Hall of Echoes
+```
