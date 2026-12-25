@@ -1,0 +1,214 @@
+---
+title: "Grave Misgivings"
+subtitle: "Red-Green — Delirium"
+date: "2026-12-25"
+categories: ["combo", "delirium"]
+---
+
+
+# At a glance
+
+| Field | Detail |
+|---|---|
+| Format | Standard (through Reality Fracture, set code `fra`) |
+| Colors | Red and green (R/G) |
+| Archetype | Combo-aggro: self-mill reaches four card types, Delirium switches on extra combats, double strike and doubled damage |
+| Size | 60 cards, 24 lands, 36 spells and creatures |
+| Primary win | Fear of Missing Out attacks twice over: each copy adds a combat phase and untaps Balustrade Wurm, a 5/5 trample haste body that comes back from the graveyard |
+| Secondary win | The Rollercrusher Ride doubles noncombat damage from Grab the Prize and Beastie Beatdown, while Omnivorous Flytrap doubles +1/+1 counters once six card types are in the graveyard |
+| Land as engine | Crawling Barrens (counters doubled by Flytrap, animates into an Elemental attacker), Fire Nation Palace (firebending 4 pays out on every extra combat), Rogue's Passage (unblockable Wurm) |
+
+# Overview
+
+Delirium asks for four card types in your graveyard. This deck gets there on turn two or three and then stops caring
+about the graveyard and starts attacking. The enablers are all one card doing two jobs: **Patchwork Beastie** and
+**Wildfire Wickerfolk** are artifact creatures, **Dredger's Insight** and **Fear of Missing Out** are enchantments,
+**The Rollercrusher Ride** is an enchantment, and **Evolving Wilds** puts a land in the graveyard the turn it is
+cracked. Creature, artifact, enchantment, instant, sorcery and land are all reachable, which is also the six-type
+threshold that turns Omnivorous Flytrap's counters into doubled counters.
+
+**Fear of Missing Out** (`{1}{R}` 2/3 enchantment creature) is the combo hub. It loots on entry, and with Delirium
+active it triggers on its first attack each turn: untap a target creature, then take an additional combat phase. The
+creature it untaps does not have to be itself, so the pattern is attack with Fear of Missing Out plus a
+**Balustrade Wurm** (`{3}{G}{G}` 5/5 trample, haste, uncounterable), untap the Wurm, swing again in the extra combat.
+Every extra copy of Fear of Missing Out adds another combat phase in the same turn, and **Violent Urge** (`{R}`,
+double strike with Delirium) turns each Wurm attack into 12 damage.
+
+**Balustrade Wurm** is both halves of the plan. It is a haste trampler on turn five, and when it dies it is a Delirium
+activation away from coming back (`{2}{G}{G}`, sorcery speed, enters with a finality counter). The same card fills the
+creature type in the graveyard while it waits to be reanimated, so removing it feeds the mechanic that brings it back.
+
+**The Rollercrusher Ride** (`{X}{2}{R}` legendary enchantment) is the second engine. With Delirium, every source you
+control doubles noncombat damage: **Grab the Prize** deals 4 to each opponent instead of 2, **Beastie Beatdown** deals
+twice the power of the creature you control to an opposing creature. Two copies of the Ride double twice.
+
+**Omnivorous Flytrap** (`{2}{G}` 2/4) is the third payoff. On entry and on every attack with Delirium it distributes
+two +1/+1 counters, then at six card types it doubles them. Pointed at an animated Crawling Barrens, it turns the two
+counters from the land's own activation into eight counters on a land that is attacking.
+
+The scored list reached 72.9 synergy at 91.0 overall with 56 percent simulated win rate, a 0.631 goldfish turn-four
+consistency and 0.608 probability of four lands by turn four.
+
+# Approach
+
+## Game plan phases
+
+| Phase | Turns | What you are doing |
+|---|---|---|
+| Seed | 1–2 | Crack Evolving Wilds for a land in the graveyard, land Patchwork Beastie (upkeep mill) or Fear of Missing Out (loot), play a two-drop |
+| Fill | 2–3 | Dredger's Insight or Town Greeter mills four and returns a card; Beastie keeps milling; a discarded or milled enchantment or instant completes four types |
+| Convert | 3–5 | Wildfire Wickerfolk, Omnivorous Flytrap and Balustrade Wurm arrive as Delirium is live; Flytrap grows the team, FoMO starts chaining combats |
+| Close | 5+ | Wurm plus Violent Urge in a chained extra combat, or double a Beastie Beatdown through The Rollercrusher Ride, with Rogue's Passage for the last unblockable swing |
+
+## Card roles
+
+| Role | Cards | Count | Notes |
+|---|---|---|---|
+| Delirium enablers | Patchwork Beastie, Dredger's Insight, Town Greeter, Fear of Missing Out | 12 | Mill and loot; Evolving Wilds adds the land type when cracked, and Beastie and Wickerfolk supply two types by themselves |
+| Combat combo | Fear of Missing Out, Violent Urge, Balustrade Wurm | 9 | Extra combat phases, double strike and a recursive 5/5 trampler |
+| Damage doubling | The Rollercrusher Ride, Grab the Prize, Beastie Beatdown | 6 | Ride doubles all noncombat damage while Delirium is on; Grab the Prize and Beastie Beatdown convert it into 4 damage or a double-power fight |
+| Counters | Omnivorous Flytrap, Beastie Beatdown, Crawling Barrens | 6 | Two counters on entry or attack, doubled at six card types |
+| Bodies | Wildfire Wickerfolk, Wickerfolk Thresher, Spineseeker Centipede, Tarmogoyf | 10 | Wickerfolk is a 3/2 haste that becomes a 4/3 trampler, Tarmogoyf is a two-drop that is usually 4/5 or larger here |
+| Mana and reach | Spineseeker Centipede, Fire Nation Palace, Rogue's Passage | 4 | Land to hand, firebending mana on extra combats, unblockable |
+
+## Lands as engines
+
+| Land | Count | What it does for the deck |
+|---|---|---|
+| Crawling Barrens | 2 | `{4}` puts two +1/+1 counters on the land and may animate it as a 0/0 Elemental. Counters stay after it stops being a creature, and Omnivorous Flytrap can target the animated Barrens to double them |
+| Fire Nation Palace | 1 | Enters untapped with a basic land out; `{1}{R}, {T}` grants firebending 4, which adds four red mana on every attack, so each extra combat from Fear of Missing Out is also four more mana |
+| Rogue's Passage | 1 | `{4}, {T}` makes one creature unblockable, the last step of the Wurm chain and the way to push a doubled Beastie through a stall |
+| Stomping Ground, Rockfall Vale | 8 | Red-green duals: Stomping Ground can enter untapped for 2 life, Rockfall Vale enters untapped with two other lands |
+| Evolving Wilds | 2 | Fixes a colour and puts a land card in the graveyard when sacrificed, the cheapest fourth type |
+| Forest, Mountain | 10 | Five of each, casting the red and green halves of the list |
+
+## Curve and mana
+
+| Mana value | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Cards | 7 | 19 | 7 | 1 | 2 |
+
+The deck runs 24 lands over a curve that tops out at two Balustrade Wurms, average mana value 2.22. The battery
+measured goldfish turn-four consistency at 0.631 and P(four lands by turn four) at 0.608, with a three-run simulated
+win rate of 56 percent (54, 54, 60). Colour sources: red 14 (four Stomping Ground, four Rockfall Vale, one Fire Nation
+Palace, five Mountain), green 13 (four Stomping Ground, four Rockfall Vale, five Forest), plus two Evolving Wilds that
+fetch either. Pips in mana costs: 27 green, 17 red.
+
+# Gameplay strategy
+
+## Early and mid game
+
+Turn one is Evolving Wilds into a basic, or a Patchwork Beastie that starts milling on the upkeep. Turn two is where
+Delirium is assembled: **Dredger's Insight** mills four and returns an artifact, creature or land to hand, which is
+usually a land to keep hitting land drops; **Town Greeter** does the same with the land return; **Fear of Missing Out**
+loots and sits at 2/3; **Spineseeker Centipede** fixes a basic into hand for turn three.
+
+Count the types before you pick a line. By the end of turn two you normally have creature, land and either enchantment
+or artifact; the fourth is an instant or sorcery, so hold one **Violent Urge**, **Grab the Prize** or **Beastie
+Beatdown** or pitch it to looting rather than spending it for value. Once four types are in, stop milling with spells
+you need and start attacking.
+
+Mid game, the Delirium creatures all scale at once: Wildfire Wickerfolk is a 4/3 trampler with haste, Spineseeker
+Centipede is a 2/3 vigilance with a land already fetched, Tarmogoyf is 4/5 or bigger, and Wickerfolk Thresher's attack
+turns into a land drop or a card. Omnivorous Flytrap should point counters at the
+creature that is attacking through a blocker, not at itself, unless the Flytrap is the only body.
+
+## The combo turn
+
+1. Have Delirium active (four card types in the graveyard) and the creature you want to attack with on the
+   battlefield: Balustrade Wurm, Wildfire Wickerfolk or an animated Crawling Barrens.
+2. Move to combat with **Fear of Missing Out** and the attacker. The FoMO trigger resolves: untap the attacker, then
+   an additional combat phase is added after this one.
+3. In the extra combat, attack with the same creature; if you have a second Fear of Missing Out, its trigger adds
+   another combat phase and untaps again. Each phase is a separate attack, so firebending from **Fire Nation Palace**
+   and Wickerfolk Thresher's attack trigger happen every time.
+4. Cast **Violent Urge** in the combat where the damage matters: Delirium gives +1/+0 and double strike, so a 5/5
+   Balustrade Wurm deals 12 trample damage in one phase. Two combats is 24 damage from the same Wurm, and if it dies it
+   comes back later with `{2}{G}{G}`.
+5. Spend the firebending mana on a second Violent Urge or a Crawling Barrens activation for an extra attacker.
+
+Order matters on the trigger: untapping is part of the trigger, so the creature is untapped before the extra combat
+begins; it can block during the opponent's turn but not attack again.
+
+## Win condition 2 — doubled damage and doubled counters
+
+**The Rollercrusher Ride** is a second, noncombat clock. With Delirium, **Grab the Prize** (`{1}{R}`) discards a
+nonland card and deals 4 to each opponent instead of 2, **Beastie Beatdown** (`{R}{G}`) turns the power of your
+creature into double that much damage to an opposing creature after putting two +1/+1 counters on yours, and a second
+copy of the Ride doubles the doubling to four times. The Ride's own entry trigger kills up to X creatures with X
+points to each, doubled to 2X while Delirium is on.
+
+**Omnivorous Flytrap** is the counters route. Four types gets two counters on entry and on every attack; six types
+doubles the counters on those creatures. The deck naturally holds six types (artifact, creature, enchantment, instant,
+sorcery, land) without a planeswalker or battle. A Flytrap trigger pointed at an animated **Crawling Barrens** with
+two counters from its own `{4}` activation turns those into eight, which is a land that attacks for eight and keeps
+the counters when the turn ends.
+
+## Mulligan guide
+
+| Hand | Keep? | Reason |
+|---|---|---|
+| Two lands including Evolving Wilds, Dredger's Insight, Fear of Missing Out, Violent Urge | Yes | Turn-one land type, turn-two mill four, Delirium active by turn three |
+| Two lands, Patchwork Beastie, Wildfire Wickerfolk, Omnivorous Flytrap | Yes | Artifact creature plus land and creature types, curve of 1 into 2 into 3 |
+| Three lands, Dredger's Insight, Balustrade Wurm, Violent Urge | Yes | Enabler, payoff and the pump spell for the Wurm; land three is needed for Wurm plus Urge |
+| One land, no one-drop | No | Delirium cannot come online before turn four and no creature attacks before then |
+
+## Key interactions and edge cases
+
+- **Delirium counts card types, not cards.** Artifact, battle, creature, enchantment, instant, land, planeswalker and
+  sorcery. A graveyard with four lands and two creatures is two types. The deck's six reachable types are artifact,
+  creature, enchantment, instant, sorcery and land.
+- **Patchwork Beastie mills with or without Delirium.** The upkeep mill is unconditional; only its attack and block
+  are gated. It is a 3/3 blocker only after four types are in.
+- **Fear of Missing Out triggers once per creature per turn.** Two copies attacking produce two extra combats. The
+  untap target is mandatory, so if it is the only creature it untaps itself.
+- **Balustrade Wurm returns only as a sorcery and only with Delirium active.** Returning it removes the creature type
+  from the graveyard, so resolve other graveyard effects first. The returned Wurm has a finality counter and is exiled
+  if it dies again.
+- **Firebending mana lasts until end of combat.** Spend it in the combat it was generated, and remember it triggers on
+  every attack, so chained combats each add four red.
+- **Grab the Prize's damage is conditional on the discarded card.** Discarding a land skips the 2 damage.
+
+## Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Trade with Patchwork Beastie and Wildfire Wickerfolk, use Beastie Beatdown as removal that adds counters, and race with the Wurm plus Violent Urge in one chained combat |
+| Control | Hold Fear of Missing Out until Delirium is live and you can attack the same turn; Balustrade Wurm cannot be countered and returns from the graveyard, so sweepers trade into it twice |
+| Midrange | Go over the top with Omnivorous Flytrap counters and The Rollercrusher Ride doubling Beastie Beatdown on their biggest blocker |
+| Combo | Fire Nation Palace plus chained extra combats produces the fastest clock in the deck; Grab the Prize and the Ride's entry trigger clear small creatures |
+
+# Iterations
+
+| Round | Change | Metric delta |
+|---|---|---|
+| v1 → v2 | -1 Town Greeter, -1 Wickerfolk Thresher, +1 Rockfall Vale, +1 Mountain (v1 had 22 lands and failed both land gates) | T4 0.534 → 0.631, P(4 lands) 0.540 → 0.608, sim 52.0 → 56.0, synergy 72.9 → 72.9 |
+
+# Deck list (Arena import)
+
+```text
+Grave Misgivings
+Deck
+4 Patchwork Beastie
+4 Wildfire Wickerfolk
+3 Dredger's Insight
+4 Fear of Missing Out
+3 Omnivorous Flytrap
+3 Tarmogoyf
+1 Town Greeter
+2 Balustrade Wurm
+1 Wickerfolk Thresher
+3 Violent Urge
+2 Grab the Prize
+2 Beastie Beatdown
+2 The Rollercrusher Ride
+2 Spineseeker Centipede
+4 Stomping Ground
+4 Rockfall Vale
+2 Evolving Wilds
+2 Crawling Barrens
+1 Fire Nation Palace
+1 Rogue's Passage
+5 Forest
+5 Mountain
+```
