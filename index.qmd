@@ -5,3 +5,4 @@ title: "Today's Decks"
 Deck guides published **2026-12-26**:
 
 - **[Plant the Evidence](decks/2026-12-26-plant-the-evidence.html)** — Green-Blue-Black — Collect evidence  `combo` `collect-evidence`
+- **[Nightwatch Bloom](decks/2026-12-26-nightwatch-bloom.html)** — Esper (white-blue-black) surveil and scry trigger engine with Jace tokens and reanimation — Reality Fracture  `reality-fracture` `surveil`

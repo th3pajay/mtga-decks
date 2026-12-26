@@ -1,0 +1,226 @@
+---
+title: "Nightwatch Bloom"
+subtitle: "Esper (white-blue-black) surveil and scry trigger engine with Jace tokens and reanimation — Reality Fracture"
+date: "2026-12-26"
+categories: ["reality-fracture", "surveil"]
+---
+
+
+# At a glance
+
+| Field | Detail |
+|---|---|
+| Format | Standard (Reality Fracture, set code `fra`) |
+| Colors | White, blue, black (Esper) |
+| Archetype | Combo, surveil and scry trigger engine that grows the team, fills the graveyard and reanimates |
+| Size | 60 cards, 24 lands, 36 spells |
+| Primary win | **Denzilore Fatehold** puts a +1/+1 counter on each creature you control on every scry or surveil, so a board of fliers grows once per trigger while the team is otherwise trading |
+| Secondary win | **Return to the Light Realms** returns every nonland permanent card from your graveyard to the battlefield, and **Rewrite Regrets** / **Generous Revival** reanimate the engine pieces in the turns before that |
+| Land as engine | **Hall of Echoes**: `{5}` turns the land itself into a second copy of Denzilore Fatehold for the turn, and the legend rule is switched off, so every surveil triggers the counter ability twice |
+
+# Overview
+
+The deck is built on one event: **you scry or you surveil**. Ten cards in the list produce that event, and every
+payoff is worded off it.
+
+**Proctor of Potential** (`{W}{U}` 3/1) surveils 1 whenever it or another creature you control enters, which makes
+every later creature a cantrip that also triggers Denzilore Fatehold. **Enlightened Confidant** (`{1}{W}` 2/1
+lifelink) surveils 1 at the end step when you gained life that turn; its own lifelink turns it on, and a card with
+mana value at most the life gained goes back to your hand instead of staying in the graveyard. **Surveillance
+Phantasm** (`{1}{U}` 2/3 with defender, flying and vigilance) attacks as though it did not have defender while you
+have scried or surveilled this turn, and `{3}{U}` buys a surveil 1 in a stall. **Yuriko, Hope from the Shadows**
+(`{U}` 1/1 flash) chooses between surveil 2 and `-X/-0`, X being the number of cards in your graveyard.
+
+**Denzilore Fatehold** (`{1}{W}{U}{U}` 3/4 Elder Sphinx with flash and flying) is the payoff: whenever you scry or
+surveil, put a +1/+1 counter on each creature you control. **Proft, Consulting Detective** (`{1}{U}` 2/2) is the
+card-advantage version of the same trigger — pay `{2}` to put a +1/+1 counter on Proft and draw a card.
+**Desperate Futurescribe** (`{2}{W}{U}` 3/4 flying) upgrades its combat trigger to a +1/+1 counter if you have
+scried or surveilled that turn, and **Seasoned Cryomancer** (`{1}{U}{U}` 2/2) draws two and discards two, tapping
+down that many creatures with stun counters when the discards are nonland cards.
+
+The third piece is the graveyard. **Generous Revival** (`{2}{W}`, flashback `{4}{W}`) reanimates a creature card of
+mana value 3 or less with an extra +1/+1 counter; **Rewrite Regrets** (`{3}{B}`) reanimates any creature or
+planeswalker card of mana value 6 or less; **Return to the Light Realms** (`{7}{W}{W}`) returns all of them at once.
+
+Empower ties the two halves together. **Solve for Disappointment** (`{1}{B}`) and **Rewrite Regrets** each empower
+Jace, and **Campus Crier** (`{1}{W}` 3/1) does it from the graveyard for `{1}`. A Jace token has `[-1]: Surveil 1`
+and `[-3]: Draw a card`, so every empower turns into repeated surveil triggers on a body that does not attack, dies
+or clutter the board: Rewrite Regrets makes a token with 2 loyalty, Campus Crier 2, Solve for Disappointment 1.
+Each activation is another Denzilore counter on the whole team, another Proft card, another turn where
+Surveillance Phantasm can attack and Desperate Futurescribe counts.
+
+The synergy endpoint scores Rewrite Regrets against Solve for Disappointment at 79.8 affinity, against Campus Crier
+at 75.4 and against Generous Revival at 74.3; Proft, Consulting Detective against Proctor of Potential scores 69.6
+inside this list. Hall of Echoes copying Denzilore Fatehold doubles the counter trigger per surveil, and copying
+Desperate Futurescribe doubles the combat trigger.
+
+Reality Fracture is Standard-legal and Arena-enabled; the import list is playable on Arena now.
+
+# Approach
+
+## Game plan phases
+
+| Phase | Turns | What you are doing |
+|---|---|---|
+| Seed | 1–2 | Yuriko, Hope from the Shadows or a Temple to start surveilling; Proctor of Potential on turn two surveils on its own entry; hold `{2}` for Proft, Consulting Detective |
+| Fill | 3–4 | Enlightened Confidant, Surveillance Phantasm and Seasoned Cryomancer; Denzilore Fatehold at flash speed once a surveil is live; the graveyard reaches the five to seven card range |
+| Convert | 5–6 | Rewrite Regrets and Generous Revival buy back Denzilore, Desperate Futurescribe or Proctor; Campus Crier and Solve for Disappointment add Jace tokens for a surveil every turn |
+| Close | 7+ | Counters from repeated Denzilore triggers carry the fliers; Hall of Echoes copies Denzilore for a doubled trigger; Return to the Light Realms resets the board in your favour |
+
+## Card roles
+
+| Role | Cards | Count | Notes |
+|---|---|---|---|
+| Surveil engine | Proctor of Potential, Enlightened Confidant, Surveillance Phantasm, Yuriko, Hope from the Shadows | 13 | Surveil on creature entry, on life gain at end step, on demand for `{3}{U}`, and twice on entry |
+| Scry engine | Temple of Enlightenment, Temple of Silence | 6 | Scry 1 on entry; the trigger resolves before the turn's first spell |
+| Jace token engine | Rewrite Regrets, Solve for Disappointment, Campus Crier | 7 | Empower 1 or 2 onto a Jace token whose `[-1]` is Surveil 1 |
+| Counters payoff | Denzilore Fatehold, Desperate Futurescribe, Proft, Consulting Detective | 7 | Denzilore grows every creature on every scry or surveil; Proft trades `{2}` for a counter and a card |
+| Graveyard value | Generous Revival, Rewrite Regrets, Return to the Light Realms | 8 | Reanimate, flashback and mass return; the graveyard is also Yuriko's removal size |
+| Disruption | Refute Destiny, Seasoned Cryomancer, Solve for Disappointment | 6 | Exile a green or blue creature or planeswalker, stun up to two attackers, strip a nonland permanent from hand |
+| Mana | Deserted Beach, Shipwreck Marsh, Temple of Enlightenment, Temple of Silence, Hall of Echoes, basics | 24 | Fourteen white sources, fourteen blue, eight black |
+
+## Lands as engines
+
+| Land | Count | What it does for the deck |
+|---|---|---|
+| Hall of Echoes | 2 | `{5}`: becomes a copy of target creature you control until end of turn, and the legend rule does not apply to your permanents this turn. Copy Denzilore Fatehold for a second counter trigger on every scry or surveil, or copy Desperate Futurescribe for a second combat trigger. Copying a legendary Sphinx is safe while the clause is live |
+| Temple of Enlightenment | 4 | White or blue and a free scry 1 on entry; the scry is the deck's cheapest trigger, turning on Denzilore, Proft, Surveillance Phantasm's attack permission and Desperate Futurescribe's counter |
+| Temple of Silence | 2 | White or black on the same scry 1 body; the black source for Rewrite Regrets and Solve for Disappointment |
+| Deserted Beach, Shipwreck Marsh | 8 | White-blue and blue-black; both enter untapped once you control two or more other lands, which the deck reaches on turn three |
+| Plains, Island, Swamp | 8 | Four Plains, two Island, two Swamp; the Swamps and Plains make the Check lands enter untapped |
+
+## Curve and mana
+
+| Mana value | 1 | 2 | 3 | 4 | 9 |
+|---|---|---|---|---|---|
+| Cards | 1 | 19 | 7 | 8 | 1 |
+
+The deck runs 24 lands and 36 spells, average mana value 2.81. Mana symbols in costs: 24 blue, 22 white and 5 black,
+so the manabase is built for white-blue with a black splash for two spells. Colour sources: white 14 (four Deserted
+Beach, four Temple of Enlightenment, two Temple of Silence, four Plains), blue 14 (four Deserted Beach, four
+Shipwreck Marsh, four Temple of Enlightenment, two Island), black 8 (four Shipwreck Marsh, two Temple of Silence, two
+Swamp). Hall of Echoes adds two colourless lands for its `{5}` ability.
+
+The final list scored 71.9 synergy and 71.9 cohesion, with a three-run simulated win rate of 62.3 percent (59, 60,
+68), goldfish turn-four consistency 0.625, P(four lands by turn four) 0.630 and an overall score of 90.6.
+
+# Gameplay strategy
+
+## Early and mid game
+
+Turn one is Yuriko, Hope from the Shadows for surveil 2, or a Temple if you have a two-drop to follow. Turn two is
+Proctor of Potential, which surveils on its own entry, or Enlightened Confidant, which surveils at the end step as
+long as it connected or blocked for the lifelink. Surveillance Phantasm is the third two-drop and the one that
+punishes a slow opponent: any scry or surveil that turn lets a 2/3 flying vigilance blocker attack.
+
+Mid game is Denzilore Fatehold. It has flash, so hold it until the end of the opponent's turn when your mana is up,
+and cast it after a surveil has already happened that turn if you can; it triggers on the next one. After it is
+down, every Temple entry, every
+creature entry through Proctor, every Proft activation and every Jace `[-1]` puts a counter on the whole team.
+Rewatch the graveyard count: Yuriko's `-X/-0` and the flashback on Generous Revival both get better as it fills.
+
+## The combo turn
+
+1. Land a Denzilore Fatehold with a surveil already used or a Temple in hand.
+2. Cast any creature with Proctor of Potential on the battlefield, or activate Campus Crier from the graveyard for
+   `{1}`: the first surveils 1, the second empowers Jace 2.
+3. The surveil trigger puts a +1/+1 counter on each creature you control. Pay `{2}` to Proft for a counter and a
+   card if you have the mana open.
+4. The Jace token enters with two loyalty. `[-1]: Surveil 1` is the same trigger again next turn, and the turn
+   after if it still has loyalty; Solve for Disappointment's token has one loyalty for one activation.
+5. Rewrite Regrets reanimates a Denzilore or Desperate Futurescribe that died and adds 2 more loyalty to the same
+   Jace token, so the engine keeps running after a removal spell.
+6. Seasoned Cryomancer draws two and discards two, stunning the opponent's best attackers; Surveilled cards that
+   are nonland go into the graveyard and feed Generous Revival and Return to the Light Realms.
+
+## Win condition 2 — reanimation
+
+**Return to the Light Realms** is the reset. After the first exchange the graveyard holds Proctor of Potential,
+Enlightened Confidant, Surveillance Phantasm, Denzilore Fatehold and any Desperate Futurescribe that traded; casting
+it returns all of them at once for `{7}{W}{W}`. **Generous Revival** is the cheaper version and the one to cast
+twice: `{2}{W}` for a creature of mana value 3 or less with an extra +1/+1 counter, and it flashes back for `{4}{W}`
+from the same graveyard. **Rewrite Regrets** reaches Denzilore Fatehold and Desperate Futurescribe at mana value 4,
+which is exactly the range Generous Revival cannot touch, and it adds a Jace token on the way.
+
+When the board is stalled, Hall of Echoes for `{5}` copies Denzilore Fatehold. The copy is legal because the legend
+rule does not apply to your permanents that turn, and from then on each scry or surveil triggers twice, which is
+two counters on each attacking flier per trigger. The copy is a land until end of turn and reverts afterwards, so
+the ability costs one land activation and no cards.
+
+## Mulligan guide
+
+| Hand | Keep? | Reason |
+|---|---|---|
+| Two lands, Proctor of Potential, Enlightened Confidant, Denzilore Fatehold, Generous Revival | Yes | Curve into the payoff with a reanimation spell to buy back the first trade |
+| Two lands including a Temple, Surveillance Phantasm, Yuriko, Hope from the Shadows, Proft, Consulting Detective | Yes | Turn-one surveil, a Phantasm that can attack immediately and Proft to convert the trigger into cards |
+| Three lands, Campus Crier, Rewrite Regrets, Solve for Disappointment, Seasoned Cryomancer | Yes | Two empowers and a reanimation spell; the Jace token keeps surveilling through removal |
+| One land, no Yuriko and no Temple | No | The deck has one one-drop and no way to draw out of a one-land hand without Proctor on turn two |
+| No creature in hand | No | Every win condition is a creature trigger; a hand of sorceries and lands does nothing without a board |
+| Five lands, one spell, no two-drop | No | Twenty-four lands is the count for a normal draw, not for a hand that has already drawn five of them; the two-drops are the engine |
+
+## Key interactions and edge cases
+
+- **Denzilore Fatehold triggers on scry as well as surveil.** The six Temples are not mana-fixing only; their entry
+  scry 1 is a full Denzilore trigger, a Phantasm attack permission and a Futurescribe counter.
+- **Yuriko's `-X/-0` counts the graveyard before the surveil.** Choose the surveil 2 mode when the graveyard is
+  empty and the removal mode only later; the modes are exclusive.
+- **Enlightened Confidant needs life gain that turn.** Its own lifelink is enough when it deals damage; a turn where
+  it does not attack or block is a turn without surveil.
+- **Proctor of Potential's recursion is conditional.** `{W}{U}` returns it only if you have scried or surveilled
+  that turn, and it comes back with a finality counter, so the next time it dies it is exiled and cannot be
+  reanimated again.
+- **Empower creates the Jace token before adding loyalty.** A Jace token with no loyalty is put into the graveyard
+  as a state-based action, so Solve for Disappointment's empower 1 token has exactly one `[-1]` activation and
+  Rewrite Regrets' empower 2 token has two; stack further empowers on the same token rather than making new ones.
+- **The Jace token's `[-3]` draws a card.** Loyalty comes from empower only; three or more empowers on one token
+  turns it into a card draw engine as well as a surveil engine.
+- **Generous Revival is capped at mana value 3.** It returns Proctor, Confidant, Phantasm, Proft, Campus Crier,
+  Yuriko and Cryomancer; Denzilore and Futurescribe need Rewrite Regrets or Return to the Light Realms.
+- **Return to the Light Realms does not return Jace tokens.** Tokens cease to exist when they leave, so the spell
+  returns creatures and any non-token nonland permanent in the graveyard.
+- **Surveillance Phantasm needs the trigger that turn.** Its attack permission is checked as attackers are
+  declared, so a Temple on turn two, Proctor on turn three or a Jace activation all turn it on for that combat.
+- **Desperate Futurescribe picks the target on attack.** Put the counter on Denzilore Fatehold or the biggest flier;
+  without a surveil that turn it is only +1/+1 until end of turn.
+- **Hall of Echoes is colourless.** It pays for no coloured spell, so count it as a spell slot (`{5}`) rather than a
+  land in hands that need double white or double blue.
+- **Refute Destiny is narrow.** It exiles only green or blue creatures and planeswalkers; the surveil 1 is the
+  reason it is in the list and the exile is a bonus.
+
+## Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Trade early with Refute Destiny and the stun counters from Seasoned Cryomancer, block with lifelink on Enlightened Confidant and keep Denzilore until the turn you can get two triggers; a flashed Denzilore blocks as a 3/4 flyer and grows on the next surveil |
+| Control | Hold Denzilore until you can flash it in on their end step, and reanimate it with Rewrite Regrets after the removal spell; the Jace tokens keep surveilling through wraths because they cost no cards |
+| Midrange | Go over the top with flying counters and Hall of Echoes copies; two Denzilores on the same turn double every trigger, and Generous Revival rebuys Proctor and Phantasm after trades |
+| Combo | Proft, Consulting Detective and the Temples find the engine fastest; keep `{2}` open for Proft and use Refute Destiny on green or blue combo creatures, then win with the counter race before they assemble |
+
+# Deck list (Arena import)
+
+```text
+Nightwatch Bloom
+Deck
+1 Yuriko, Hope from the Shadows
+4 Proctor of Potential
+4 Enlightened Confidant
+4 Surveillance Phantasm
+2 Proft, Consulting Detective
+2 Campus Crier
+3 Seasoned Cryomancer
+3 Desperate Futurescribe
+2 Denzilore Fatehold
+1 Refute Destiny
+2 Solve for Disappointment
+4 Generous Revival
+3 Rewrite Regrets
+1 Return to the Light Realms
+4 Deserted Beach
+4 Shipwreck Marsh
+4 Temple of Enlightenment
+2 Temple of Silence
+2 Hall of Echoes
+4 Plains
+2 Island
+2 Swamp
+```
