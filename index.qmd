@@ -2,7 +2,6 @@
 title: "Today's Decks"
 ---
 
-Deck guides published **2026-12-25**:
+Deck guides published **2026-12-26**:
 
-- **[Sculpt and Scorch](decks/2026-12-25-sculpt-and-scorch.html)** — Jeskai (blue-red-white) noncreature-spell artifact tokens into Dragons and an artifact alpha strike — Reality Fracture  `reality-fracture` `heartwood`
-- **[Grave Misgivings](decks/2026-12-25-grave-misgivings.html)** — Red-Green — Delirium  `combo` `delirium`
+- **[Plant the Evidence](decks/2026-12-26-plant-the-evidence.html)** — Green-Blue-Black — Collect evidence  `combo` `collect-evidence`

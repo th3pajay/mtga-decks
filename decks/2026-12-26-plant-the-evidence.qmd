@@ -1,0 +1,240 @@
+---
+title: "Plant the Evidence"
+subtitle: "Green-Blue-Black — Collect evidence"
+date: "2026-12-26"
+categories: ["combo", "collect-evidence"]
+---
+
+
+# At a glance
+
+| Field | Detail |
+|---|---|
+| Format | Standard (through Reality Fracture, set code `fra`) |
+| Colors | Green, blue and black (Sultai) |
+| Archetype | Combo-midrange: collect evidence exiles the graveyard and every card that leaves it pays out as tokens, Clues, Treasures and drain |
+| Size | 60 cards, 24 lands, 36 spells and creatures |
+| Primary win | Evidence Examiner and Surveillance Monitor convert each collect evidence into a Clue and a 1/1 flying Thopter, while Insidious Roots, Chalk Outline, Sela, Kheru Goldkeeper and Blastoneuron pay out every card exiled from the graveyard |
+| Secondary win | Restless Vinestalk and Hedge Whisperer (with Ba Sing Se) turn lands into 5/5 attackers, and Polygraph Orb drains 3 per activation |
+| Land as engine | Restless Vinestalk animates as a 5/5 trampler, Ba Sing Se earthbends a second land, Conduit Pylons surveils on entry, Fabled Passage puts a land in the graveyard |
+
+# Overview
+
+Collect evidence exiles cards with total mana value N from your graveyard. This deck runs the mechanic on both sides:
+seven cards collect evidence, and nine cards read "whenever one or more cards leave your graveyard". Because exiling
+is leaving, a single collect evidence triggers the whole second group once; Sela's attack trigger and Seedship
+Broodtender's reanimation are two more ways to pull a card out of the graveyard outside the mechanic. The result is a
+wide board built out of the graveyard.
+
+**Evidence Examiner** (`{G}{U}` 2/2) is the hub. At the beginning of combat on your turn it may collect evidence 4,
+and it investigates whenever you collect evidence, so it is a free Clue every turn once the graveyard holds four mana
+value. **Surveillance Monitor** (`{3}{U}` 3/3) adds the second half: it collects evidence 4 on entry, and every
+collect evidence creates a 1/1 colorless Thopter artifact creature token with flying. With both on the battlefield,
+one evidence activation is a Clue and a Thopter, and Sample Collector (`{2}{G}` 2/3) adds a +1/+1 counter on attack
+for evidence 3.
+
+The exile-trigger suite is the reason the deck is built this way. **Insidious Roots** (`{B}{G}`) makes a 0/1 Plant
+and puts a +1/+1 counter on each Plant you control whenever creature cards leave your graveyard, and it gives every
+creature token you control `{T}: Add one mana of any color`. **Chalk Outline** (`{3}{G}`) makes a 2/2 white and blue
+Detective token and investigates. **Sela, Tal Shiar Paradox** (`{3}{B}` 3/3) makes a tapped 2/2 black Romulan token,
+and her attack exiles a card from a graveyard to trigger the same clause on demand. **Kheru Goldkeeper**
+(`{1}{B}{G}{U}` 3/3 flying) makes a Treasure, **Blastoneuron** (`{3}{B}` 2/2 flying) drains 1, and **Attuned Hunter**
+(`{2}{G}` 3/3 trample) grows by a counter. **Kishla Skimmer** (`{G}{U}` 2/2 flying) and **Vash, Freelance
+Archaeologist** (`{1}{B}{G}` 2/4) each draw a card the first time a card leaves your graveyard in a turn.
+
+**Hedge Whisperer** (`{G}` 0/3) is the land side of the deck. You may skip its untap, and `{3}{G}`, `{T}`, collect
+evidence 4 turns a land into a 5/5 green Plant Boar creature with haste for as long as Hedge Whisperer stays tapped.
+**Restless Vinestalk** is a 5/5 trampler with `{3}{G}{U}`, and **Ba Sing Se** earthbends a land into a 0/0 hasty
+creature with two +1/+1 counters. **Polygraph Orb** (`{4}{B}`) drains 3 whenever it collects evidence, and
+**Forensic Researcher** (`{2}{U}` 1/3) untaps it for a second activation.
+
+The scored list reached 70.2 synergy at 90.0 overall with 62 percent simulated win rate, a 0.618 goldfish turn-four
+consistency and 0.598 probability of four lands by turn four.
+
+# Approach
+
+## Game plan phases
+
+| Phase | Turns | What you are doing |
+|---|---|---|
+| Stock | 1–2 | Hedge Whisperer, Analyze the Pollen or Seedship Broodtender; mill and surveil into the graveyard |
+| Open | 2–3 | Evidence Examiner and Insidious Roots, then Sample Collector or Kishla Skimmer; the first evidence 4 comes online |
+| Pay | 3–5 | Chalk Outline, Sela, Kheru Goldkeeper and Blastoneuron arrive; every exile adds a token, a Clue, a Treasure or a point of drain |
+| Close | 5+ | Thopters and Plants fly and tap for mana, Restless Vinestalk and Hedge Whisperer attack as 5/5s, Polygraph Orb drains the last points |
+
+## Card roles
+
+| Role | Cards | Count | Notes |
+|---|---|---|---|
+| Evidence sources | Evidence Examiner, Surveillance Monitor, Sample Collector, Hedge Whisperer, Forensic Researcher, Polygraph Orb, Analyze the Pollen | 16 | Exile from the graveyard and turn on every payoff |
+| Leave-the-graveyard payoffs | Insidious Roots, Chalk Outline, Sela, Tal Shiar Paradox, Kheru Goldkeeper, Blastoneuron, Attuned Hunter, Kishla Skimmer, Vash, Freelance Archaeologist, Dredger's Insight | 16 | Each exile event triggers once, however many cards leave |
+| Graveyard fill | Seedship Broodtender, Dredger's Insight, Vash, Freelance Archaeologist, Conduit Pylons, Fabled Passage | 7 | Mill, surveil and sacrifice put the evidence cost in reach |
+| Clues and card flow | Evidence Examiner, Chalk Outline, Forensic Gadgeteer, Knowledge Seeker | 8 | Clues draw for `{2}`, or `{1}` while Forensic Gadgeteer is out |
+| Land attackers | Restless Vinestalk, Hedge Whisperer, Ba Sing Se | 5 | 5/5 hasty land plus a 5/5 trample manland |
+
+## Lands as engines
+
+| Land | Count | What it does for the deck |
+|---|---|---|
+| Restless Vinestalk | 2 | `{T}` adds `{G}` or `{U}`; `{3}{G}{U}` makes it a 5/5 green and blue Plant creature with trample, and when it attacks another target creature has base power and toughness 3/3. Hedge Whisperer can point at it instead, and it is still a land |
+| Ba Sing Se | 1 | Enters untapped if you control a basic land; `{T}` adds `{G}`; `{2}{G}`, `{T}` earthbends 2, making a land a 0/0 hasty creature with two +1/+1 counters that returns tapped if it dies. The counters stay on the land afterward |
+| Conduit Pylons | 1 | Surveils 1 on entry, then adds `{C}` or, for `{1}`, one mana of any color; the surveil is the first card into the graveyard on turn one |
+| Fabled Passage | 1 | Fetches a basic land and untaps it once you control four lands; the Passage itself ends up as a land card in your graveyard for evidence |
+| Thornwood Falls, Jungle Hollow, A.I.M. Labs | 9 | Green-blue, black-green and blue-black duals that enter tapped and gain 1 life |
+| Forest, Island, Swamp | 10 | Four Forest, three Island, three Swamp |
+
+## Curve and mana
+
+| Mana value | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Cards | 3 | 12 | 10 | 10 | 1 |
+
+The deck runs 24 lands over a curve that tops out at one Polygraph Orb, average mana value 2.83. The battery
+measured goldfish turn-four consistency at 0.618 and P(four lands by turn four) at 0.598, with a three-run simulated
+win rate of 62 percent (56, 61, 70). Colour sources: green 13 (three Thornwood Falls, three Jungle Hollow, two
+Restless Vinestalk, one Ba Sing Se, four Forest), blue 11 (three Thornwood Falls, three A.I.M. Labs, two Restless
+Vinestalk, three Island), black 9 (three Jungle Hollow, three A.I.M. Labs, three Swamp), plus one Conduit Pylons and
+one Fabled Passage that make either. Pips in mana costs: 25 green, 13 blue, 12 black.
+
+# Gameplay strategy
+
+## Early and mid game
+
+Turn one is Hedge Whisperer, Analyze the Pollen for a basic land, or a surveil land. Turn two is where the graveyard
+starts: **Seedship Broodtender** mills three, **Dredger's Insight** mills four and returns a card, **Conduit Pylons**
+surveils one, and **Vash, Freelance Archaeologist** surveils every upkeep. **Evidence Examiner** on turn two is
+worth the attack step even with nothing else on board, because each combat it can exile four mana value and make a
+Clue.
+
+Count mana value, not cards. Collect evidence 4 needs four mana value in the graveyard, which is two or three
+artifacts, creatures or lands; collect evidence 8 for Analyze the Pollen needs a full graveyard. Any exile event
+triggers Sela, Kheru Goldkeeper, Blastoneuron, Attuned Hunter, Kishla Skimmer, Vash and Dredger's Insight, while
+Insidious Roots and Chalk Outline need at least one creature card among the exiled cards. When you have a choice,
+exile lands and artifacts first and hold creatures for the last evidence activation of the turn.
+
+Mid game the deck adds one enchantment or one four-drop per turn and every subsequent exile pays out on all of them
+at once: Insidious Roots plants, Chalk Outline Detective plus Clue, Sela Romulan, Kheru Goldkeeper Treasure,
+Blastoneuron drain, Attuned Hunter counter. Once Insidious Roots is out, every creature token is a mana source, so
+the 0/1 Plants and 1/1 Thopters pay for Clue activations and Polygraph Orb activations themselves.
+
+## The combo turn
+
+1. Have Evidence Examiner plus at least one leave-the-graveyard payoff on the battlefield, and four mana value in
+   the graveyard that includes a creature card if Chalk Outline or Insidious Roots is the payoff.
+2. Move to combat. Evidence Examiner's trigger collects evidence 4 and investigates for a Clue. That one exile event
+   also triggers every leave-the-graveyard card once, and Surveillance Monitor makes a Thopter if it is out.
+3. Attack with Sample Collector: its trigger collects evidence 3 and puts a +1/+1 counter on the creature that
+   needs it. Sela's attack exiles a card from a graveyard, which is a second exile event in the same combat, so the
+   whole payoff suite triggers again.
+4. Spend the Clue at `{2}` (or `{1}` with Forensic Gadgeteer) to draw, and use Insidious Roots mana from the new
+   tokens to pay for it. If Forensic Researcher is untapped, it untaps Polygraph Orb so the Orb can activate twice.
+5. Polygraph Orb's activation is a third collect evidence, which fires Evidence Examiner, Surveillance Monitor and
+   the whole exile suite again, and each opponent loses 3 life unless they discard a card or sacrifice a creature.
+
+Order matters in one place: collect evidence exiles cards, so resolve the graveyard-dependent cards you plan to
+return with Seedship Broodtender first. Seedship's `{3}{B}{G}` sacrifice returns a creature card from the graveyard,
+which is also an exile event for the leave-the-graveyard clause as the card leaves.
+
+## Win condition 2 — lands and drain
+
+**Restless Vinestalk** is a 5/5 trample attacker for `{3}{G}{U}` and its attack trigger sets another attacker to base
+3/3, which turns a 0/3 Hedge Whisperer or a 1/3 Forensic Researcher into a real blocker or attacker. **Ba Sing Se**
+needs one basic land on the battlefield to enter untapped and then earthbends for `{2}{G}`: the target land becomes a
+0/0 hasty creature with two +1/+1 counters, and the counters remain when the turn ends. Earthbend the Vinestalk and
+then activate it: the animation sets it to 5/5, the two counters apply on top, so it attacks as a 7/7 trampler.
+Hedge Whisperer does the same job from the other side, making any land a 5/5 green Plant Boar with haste, and the
+counters from earthbend sit on top of that 5/5 as well.
+
+**Polygraph Orb** is the second clock and the deck's only repeatable noncombat damage. `{2}`, `{T}`, collect
+evidence 3 makes each opponent lose 3 life unless they discard a card or sacrifice a creature, so it is a 3-point
+drain or a card and a creature per turn. With Forensic Researcher untapping it, it fires twice a turn, and each
+firing is also a collect evidence trigger for Evidence Examiner (Clue), Surveillance Monitor (Thopter) and the exile
+suite (Blastoneuron drain 1 each). **Blastoneuron**'s own drain, one life per exile event, adds up over a long game.
+
+## Mulligan guide
+
+| Hand | Keep? | Reason |
+|---|---|---|
+| Two lands, Evidence Examiner, Seedship Broodtender, any four-drop payoff | Yes | Turn-two mill, turn-two Examiner, turn-four payoff with evidence online |
+| Two lands, Insidious Roots, Sample Collector, Chalk Outline | Yes | Enchantment and attacker on curve, evidence 3 on the attack, Chalk Outline ready turn four |
+| Three lands, Hedge Whisperer, Vash, Freelance Archaeologist, Restless Vinestalk | Yes | Land plan with an upkeep surveil and a 5/5 attacker by turn five |
+| One land, no one-drop | No | Evidence needs both mana and graveyard; a turn of missed land drops leaves nothing to exile |
+
+## Key interactions and edge cases
+
+- **Collect evidence is one trigger, however many cards it exiles.** "Whenever one or more cards leave your
+  graveyard" fires once for the whole activation. Insidious Roots makes one Plant per event, not per card exiled.
+- **Creature cards are the switch for part of the suite.** Insidious Roots and Chalk Outline only look at creature
+  cards. Sela, Kheru Goldkeeper, Blastoneuron, Attuned Hunter, Kishla Skimmer and Vash count any card; Dredger's
+  Insight counts artifacts and creatures but not lands or spells. Exile lands and artifacts first when both kinds
+  are available.
+- **Evidence Examiner triggers at the beginning of combat, once per copy.** Two Examiners are two separate
+  collect evidence triggers in the same combat, each with its own Clue and its own round of leave-the-graveyard
+  triggers.
+- **Surveillance Monitor triggers on collect evidence, not on exile.** Sample Collector, Hedge Whisperer,
+  Polygraph Orb and Forensic Researcher all collect evidence and set it off; Seedship Broodtender's reanimation and
+  Sela's attack exile a card without collecting evidence, so they trigger the exile suite only.
+- **Hedge Whisperer's animation lasts as long as it stays tapped.** If it untaps, the land stops being a creature at
+  that moment; if the land dies it goes to the graveyard like any other creature. The 5/5 is a base setting, so
+  earthbend counters and Attuned Hunter-style counters stay on top.
+- **Ba Sing Se returns an earthbent land tapped if it dies or is exiled.** The two counters are lost with the card,
+  so earthbend a land you intend to attack with immediately, not a blocker.
+- **Fabled Passage and Conduit Pylons pay evidence in two different ways.** The Passage enters the graveyard when
+  sacrificed; the Pylons surveil one card into the graveyard the moment they enter.
+- **Forensic Gadgeteer discounts artifact abilities, not spells.** Clue activations drop from `{2}` to `{1}` and
+  Polygraph Orb's activation drops from `{2}` to `{1}`; it also investigates whenever you cast an artifact spell,
+  which is one Polygraph Orb.
+- **Knowledge Seeker wants a second draw in the same turn.** A Clue activation or a Kishla Skimmer trigger on top
+  of the turn's draw puts a +1/+1 counter on it, and its death makes another Clue.
+
+## Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Trade with Sample Collector and Seedship Broodtender, and lean on Blastoneuron's drain and the life from the dual lands; Evidence Examiner on turn two blocks and still makes a Clue for the next threat |
+| Control | Hold the exile payoffs until you can fire two evidence events in one turn, so one sweeper has to answer Plants, Detectives, Romulans and Thopters at once; Polygraph Orb and Blastoneuron drain through blockers |
+| Midrange | Go wide with Insidious Roots and Chalk Outline, then attack with Restless Vinestalk and a Hedge Whisperer-animated land that dodges sorcery-speed removal |
+| Combo | Polygraph Orb twice a turn with Forensic Researcher is the fastest clock, and Forensic Researcher's collect evidence 3 taps down a blocker or a combo creature |
+
+# Iterations
+
+| Round | Change | Metric delta |
+|---|---|---|
+| v1 → v2 | -2 Vitu-Ghazi Inspector, -2 Paramecia Coloniex, -1 Resentful Revelation, -1 Analyze the Pollen, -1 Polygraph Orb; +2 Kishla Skimmer, +2 Attuned Hunter, +2 Vash, Freelance Archaeologist, +1 Dredger's Insight (turn the mill package into leave-the-graveyard payoffs) | sim 52.0 → 59.3, synergy 70.28 → 69.91, T4 0.633 → 0.639, P(4 lands) 0.628 → 0.655 |
+| v2 → v3 | -2 Feed the Cycle, -1 Scene of the Crime, -1 Seedship Broodtender; +1 Forensic Researcher, +1 Forensic Gadgeteer, +1 Knowledge Seeker, +1 Fabled Passage (raise cohesion with Detective and Clue enablers) | sim 59.3 → 62.3, synergy 69.91 → 70.16, T4 0.639 → 0.618, P(4 lands) 0.655 → 0.598 |
+
+# Deck list (Arena import)
+
+```text
+Plant the Evidence
+Deck
+2 Hedge Whisperer
+1 Analyze the Pollen
+4 Evidence Examiner
+2 Insidious Roots
+2 Seedship Broodtender
+1 Dredger's Insight
+2 Kishla Skimmer
+1 Forensic Researcher
+1 Forensic Gadgeteer
+1 Knowledge Seeker
+4 Sample Collector
+2 Attuned Hunter
+2 Vash, Freelance Archaeologist
+3 Surveillance Monitor
+2 Chalk Outline
+2 Sela, Tal Shiar Paradox
+1 Kheru Goldkeeper
+2 Blastoneuron
+1 Polygraph Orb
+3 Thornwood Falls
+3 Jungle Hollow
+3 A.I.M. Labs
+2 Restless Vinestalk
+1 Conduit Pylons
+1 Fabled Passage
+1 Ba Sing Se
+4 Forest
+3 Island
+3 Swamp
+```
