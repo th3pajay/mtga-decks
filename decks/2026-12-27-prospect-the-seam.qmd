@@ -1,0 +1,158 @@
+---
+title: "Prospect the Seam"
+subtitle: "Four-color Landfall and Discover combo — every land drop digs, every dig burns"
+date: "2026-12-27"
+categories: ["combo", "landfall", "discover"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|---|---|
+| Format | Standard |
+| Colors | Four-color (no black) — green / red / white / blue |
+| Archetype | Landfall and Discover midrange combo |
+| Size | 60 cards, 24 lands |
+| Core engine | Landfall triggers that exile and cast from the top, plus Discover payoffs that cast from exile |
+| Primary win | `Tifa Lockhart` doubles power on every landfall, forced through with `Rogue's Passage`, while `Tannuk, Memorial Ensign` and `Sabotender` drain on the same triggers |
+| Secondary win | Discover chain: `Geological Appraiser`, `Caparocti Sunborn` and the four Hidden Caves discover into free spells while `Quintorius Kand` drains 2 for each spell cast from exile |
+| Nonland curve | 4 at one mana, 8 at two, 4 at three, 15 at four, 4 at five, 1 at six |
+| Rolls | Mechanic: Landfall x Discover; colors rolled: 4 (W U R G) |
+
+# Overview
+
+Prospect the Seam fuses **Landfall** with **Discover**. Landfall cards do the work that Discover needs: they generate extra land drops, Lander tokens, and — on `Exploratory Mission` — a landfall trigger that exiles the top of the library until a nonland card and lets you play it that turn. Discover cards then convert those free spells into more landfall bodies and more land drops. Because a spell cast from exile is exactly what `Quintorius Kand` wants, the two mechanics produce a single burn clock: land in, spell out of exile, two damage to the opponent, board grows.
+
+The deck has two independent ways to close:
+
+- **Landfall burn and one big trampler.** `Sabotender`, `Tannuk, Memorial Ensign` and `Felidar Retreat` make every land a resource. `Tifa Lockhart` doubles her own power on every landfall, and `Rogue's Passage` turns her into an unblockable attacker. `Icetill Explorer` and `Zell Dincht` add extra land plays per turn; `Zell Dincht` also returns a land to hand each end step so you can replay it for a fresh trigger.
+- **Discover chain.** `Geological Appraiser` discovers 3 on entry, `Caparocti Sunborn` discovers 3 on attack by tapping two untapped artifacts or creatures (Lander tokens count), `Etali's Favor`, `Trumpeting Carnosaur`, `Quintorius Kand` and the Hidden Caves all discover for 3, 4 or 5. `Curator of Sun's Creation` repeats the first discover each turn, so a single trigger digs twice. Everything discovered is cast from exile, which turns on `Quintorius Kand`'s 2 damage per spell.
+
+`Biotech Specialist` is the glue between the two halves: it creates a Lander token on entry, the Lander sacrifices for a basic land (a landfall trigger), and the Specialist deals 2 damage to the opponent whenever you sacrifice an artifact.
+
+# Approach
+
+## Game plan in three phases
+
+1. **Turns 1 to 3, open the seam.** Land a one-drop or two-drop (`Tifa Lockhart`, `Sabotender`, `Biotech Specialist`, `Tannuk, Memorial Ensign`). Crack Lander tokens for basics and let the landfall triggers start. `Etali's Favor` on turn three adds a body boost plus a discover 3.
+2. **Turns 4 to 5, dig in.** Play `Geological Appraiser` to discover 3, then `Icetill Explorer` or `Zell Dincht` to add extra land plays. `Curator of Sun's Creation` doubles the next discover. `Felidar Retreat` turns every land after this into either a 2/2 Cat Beast or a team-wide counter. `Exploratory Mission` starts exiling one card per land drop, so the deck keeps casting from exile.
+3. **Turns 5 and later, cash out.** `Tifa Lockhart` should be a lethal threat after two or three landfall triggers in one turn; `Rogue's Passage` makes her unblockable. If the board is stalled, the discover chain and `Quintorius Kand` finish with direct damage, and `Trumpeting Carnosaur` is a 7/6 trampler that discovers 5 on the way in.
+
+## Card roles
+
+| Card | Copies | Mana | Role |
+|---|---|---|---|
+| Tifa Lockhart | 4 | {1}{G} | Win condition — 1/2 trampler that doubles its own power on each landfall |
+| Sabotender | 3 | {1}{R} | Drain — 2/1 reach, 1 damage to each opponent on each landfall |
+| Biotech Specialist | 2 | {R}{G} | Glue — 1/3 that makes a Lander token on entry and deals 2 when you sacrifice an artifact |
+| Zell Dincht | 2 | {2}{R} | Enabler — extra land play, +1/+0 per land you control, returns a land to hand each end step |
+| Geological Appraiser | 4 | {2}{R}{R} | Engine — 3/2 that discovers 3 when cast |
+| Tannuk, Memorial Ensign | 3 | {1}{R}{G} | Drain and draw — 2/4, 1 damage to each opponent per landfall and a card on the second trigger each turn |
+| Icetill Explorer | 3 | {2}{G}{G} | Enabler — 2/4, extra land play, replays lands from the graveyard |
+| Caparocti Sunborn | 2 | {2}{R}{W} | Engine and attacker — 4/4 that discovers 3 on attack by tapping two untapped artifacts or creatures |
+| Curator of Sun's Creation | 2 | {3}{R} | Payoff multiplier — 3/3, the first discover each turn happens twice |
+| Tatyova, Benthic Druid | 2 | {3}{G}{U} | Draw engine — 3/3, gain 1 and draw a card on each landfall |
+| Felidar Retreat | 2 | {3}{W} | Payoff — landfall makes a 2/2 Cat Beast or spreads +1/+1 counters |
+| Quintorius Kand | 2 | {3}{R}{W} | Win condition — 2 damage to the opponent for every spell cast from exile, and a discover 4 on the minus |
+| Exploratory Mission | 2 | {2}{R}{R} | Fusion piece — landfall exiles until a nonland card and lets you play it, five quest counters add {R}{R} |
+| Trumpeting Carnosaur | 1 | {4}{R}{R} | Haymaker — 7/6 trampler that discovers 5 on entry and can be discarded for 3 damage |
+| Etali's Favor | 2 | {2}{R} | Enabler — aura giving +1/+1 and trample, discovers 3 on entry |
+
+## Lands as engines
+
+| Land | What it does for the combo |
+|---|---|
+| Hidden Nursery | Green source that sacrifices for discover 4 — a land that is part of the win condition |
+| Hidden Volcano | Red source that sacrifices for discover 4; the discover casts from exile and triggers Quintorius Kand |
+| Hidden Courtyard | White source that sacrifices for discover 4 |
+| Hidden Cataract | Blue source that sacrifices for discover 4 |
+| Rogue's Passage | Makes the doubled Tifa Lockhart, or a discovered Carnosaur, unblockable — the attacking win condition |
+| Uncharted Haven | Any-color fixer for the four-color manabase |
+| Forest, Mountain, Plains, Island | 18 basics across the four rolled colors |
+
+## Curve and mana
+
+The deck runs 24 lands and 36 spells with a 3.28 average mana value. The curve is concentrated at four: fifteen cards sit there, so the early turns are about setting landfall engines and a Lander token rather than trading spells. Red is the primary color (27 cards carry red), green is the secondary (14 cards carry green), and white and blue are light splashes carried by `Quintorius Kand`, `Caparocti Sunborn`, `Felidar Retreat`, `Tatyova, Benthic Druid`, `Hidden Courtyard` and `Hidden Cataract`.
+
+| Mana value | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+| Cards | 4 | 8 | 4 | 15 | 4 | 1 |
+
+# Gameplay strategy
+
+## Early game
+
+Keep hands that can make land drops on every one of the first three turns and have a two-drop. `Biotech Specialist` is the best opener: turn two Lander, turn three crack it for a basic to trigger landfall and deal 2. `Tifa Lockhart` on turn two only matters if a land follows it in the same turn; otherwise she is a 1/2 that forces a removal spell. `Exploratory Mission` on turn four is the engine card: from then on every land exiles a card you can play, which feeds `Quintorius Kand` and every cast-from-exile trigger.
+
+## Mid game
+
+Turn four is the decision point. If you hold `Geological Appraiser`, cast it to discover 3 and take the free spell. If instead you hold `Icetill Explorer`, take the extra land play and start replaying lands from the graveyard. `Curator of Sun's Creation` first, then a discover, gives two free spells from one trigger — with `Quintorius Kand` on board that is 4 damage from the two casts alone. `Caparocti Sunborn` attacks, taps two Landers or small creatures, and discovers 3 while connecting for 4.
+
+## The combo turn
+
+The full turn looks like this:
+
+1. `Tifa Lockhart` on the board with `Rogue's Passage` untapped.
+2. Play two lands (one natural, one extra from `Icetill Explorer` or `Zell Dincht`, or a Lander token cracked for a basic). Each landfall doubles Tifa's power: a 1 / 2 becomes 4 / 2, then 8 / 2.
+3. Activate `Rogue's Passage` and attack for the doubled power unblocked. `Tannuk, Memorial Ensign` and `Sabotender` add 2 to 3 damage to the opponent on the same triggers, and `Tannuk` draws a card on the second trigger each turn.
+4. If the opponent has chump blocked or removed Tifa, the same land drops instead feed `Exploratory Mission`, which exiles playable cards; casting one triggers `Quintorius Kand` for 2 damage and `Felidar Retreat` makes a 2/2 per land.
+
+## Win condition two
+
+The Discover chain is the second clock. `Geological Appraiser` (discover 3), `Etali's Favor` (discover 3), `Caparocti Sunborn` (discover 3 on attack), `Quintorius Kand` minus (discover 4), `Trumpeting Carnosaur` (discover 5) and all four Hidden Caves (discover 4) find spells with mana value at or below the discover number, and casting them from exile is free. Every one of those casts deals 2 damage through `Quintorius Kand`. `Curator of Sun's Creation` doubles the first discover each turn, so two discovers in a turn cycle is 6 damage plus a board.
+
+## Mulligan guide
+
+- Keep: two or three lands including a red or green source, plus a two-drop, plus one Discovery engine with mana value three or less, or `Exploratory Mission` with four lands.
+- Keep with all four colors: `Uncharted Haven` or a Hidden Cave that matches your splash.
+- Mulligan: one-land hands, hands with no red and no green source, and hands of only four- and five-drops.
+- Never keep a hand that relies on the blue splash alone; the blue cards (`Tatyova, Benthic Druid`) are the weakest keep and should be the first cut.
+
+## Key interactions and edge cases
+
+- **Lander tokens are artifacts.** `Biotech Specialist` triggers on their sacrifice (2 damage), and `Caparocti Sunborn` can tap them for its discover 3.
+- **Discovers cast for free.** A discovered card enters the battlefield without paying its mana cost, so `Geological Appraiser` discovering into another `Geological Appraiser` (mana value 4 does not fit a discover 3) does not work, but `Etali's Favor` and `Caparocti Sunborn` do find two- and three-drops.
+- **Cast only if you want the trigger.** A discovered card may go to hand instead of being cast; with `Quintorius Kand` on board you cast for the 2 damage, without it you take the card.
+- **`Zell Dincht` returns a land at end step.** Return the land you just played if it was a tapped Hidden Cave, then replay it next turn for another landfall trigger; his own +1/+0 per land scales with the replay.
+- **Hidden Caves are sorcery-speed.** Their sacrifice ability can only be activated on your turn at sorcery timing.
+- **`Exploratory Mission` exiles on every landfall.** Extra land plays from `Icetill Explorer` and `Zell Dincht` mean two cards from exile per turn, and at five quest counters the Mission adds {R}{R}.
+- **`Tifa Lockhart` doubles current power**, so a single land after a combat trick still doubles; pair her with `Rogue's Passage` rather than trying to out-size blockers.
+
+## Matchups
+
+- **Fast aggro:** `Sabotender` and `Felidar Retreat` tokens block, `Felidar Retreat` counters keep creatures alive, and `Tannuk` drains the race.
+- **Midrange:** the discover chain out-values one-for-one removal; `Curator of Sun's Creation` is the card they must answer.
+- **Control:** hold `Exploratory Mission` and `Quintorius Kand` for a turn you can cast from exile twice. `Trumpeting Carnosaur` and `Geological Appraiser` are the must-answer threats, and the Hidden Caves dodge sorcery-speed sweepers by staying lands until you crack them.
+
+# Deck list (Arena import)
+
+```text
+Prospect the Seam
+Deck
+4 Tifa Lockhart
+3 Sabotender
+2 Biotech Specialist
+2 Zell Dincht
+4 Geological Appraiser
+3 Tannuk, Memorial Ensign
+3 Icetill Explorer
+2 Caparocti Sunborn
+2 Curator of Sun's Creation
+2 Tatyova, Benthic Druid
+2 Felidar Retreat
+2 Quintorius Kand
+2 Exploratory Mission
+1 Trumpeting Carnosaur
+2 Etali's Favor
+5 Forest
+7 Mountain
+3 Plains
+3 Island
+1 Hidden Nursery
+1 Hidden Volcano
+1 Hidden Courtyard
+1 Hidden Cataract
+1 Rogue's Passage
+1 Uncharted Haven
+```
