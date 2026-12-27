@@ -1,0 +1,212 @@
+---
+title: "Bloomstitch"
+subtitle: "Naya (green-white-red) prepared Seed Suture loop into +1/+1 counters and Ajani lifegain — Reality Fracture"
+date: "2026-12-27"
+categories: ["reality-fracture", "prepared"]
+---
+
+
+# At a glance
+
+| Field | Detail |
+|---|---|
+| Format | Standard (Reality Fracture, set code `fra`) |
+| Colors | Green, white, red (Naya) |
+| Archetype | Combo, prepared Seed Suture loop into a +1/+1 counter board and a lifegain planeswalker engine |
+| Size | 60 cards, 24 lands, 36 spells |
+| Primary win | **Yoshimaru, Beloved Companion** turns every counter event into one extra counter while **Mabel, Valley Hero**, **Gallia, the Merrymaker**, **Guiding Hydra** and **Graft Surgeon** spread counters; ten prepared creatures each cast a free **Seed Suture** |
+| Secondary win | **Ajani Resolute** gains a life every turn from its `0` ability and from every Seed Suture, growing **Titanbones, Towering Heart** and **Lyra, Archangel of Dawn**, and making an Ajani's Pridemate token at `−4` |
+| Land as engine | **Roiling Canopy**: once you control five other Forests, every further Forest that enters pumps a creature +3/+3; the four copies are the win-condition land |
+
+# Overview
+
+The deck is built on two events that feed each other: **a +1/+1 counter is put somewhere**, and **you gain 1 life**.
+Ten of the 36 spells are prepared creatures whose back face is Seed Suture (`{G/W}` sorcery, "Put a +1/+1 counter
+on target creature. You gain 1 life."): **Vigorbloom Vanguard** (`{1}{G/W}` 2/2), **Blossom-Blessed Angel**
+(`{3}{W}` 2/4 flying vigilance) and **Emergency Phytomedic** (`{G/W}` 1/1). Each enters prepared, so each one
+hands you a free copy of Seed Suture for one target creature.
+
+**Yoshimaru, Beloved Companion** (`{2}{W}` 2/2 legendary) is the multiplier: if one or more +1/+1 counters would
+be put on a creature you control, that many plus one are put on it instead. A Seed Suture copy that says one
+counter delivers two, **Titanbones, Towering Heart**'s "put two" delivers three, and a creature that enters with
+counters gets the extra one too. **Mabel, Valley Hero** (`{1}{R}{W}` 1/2) puts a counter on a creature that entered
+this turn whenever Mabel or another creature enters, **Gallia, the Merrymaker** (`{1}{R}` 2/1 haste) gives every
+counter-carrying creature haste and adds another counter for `{1}{R}`, **Guiding Hydra** (`{X}{W}` 1/0) spreads a
+counter across the team at the start of combat, and **Graft Surgeon** (`{2}{W}` 2/2) passes its counters on when
+it dies.
+
+The lifegain half is **Ajani Resolute** (`{1}{W}`, two loyalty). Its `0` ability gains 1 life, which puts a loyalty
+counter back on Ajani, so it climbs to `−4` and `−10` while it is doing its normal job; every life gain also puts
+two +1/+1 counters on **Titanbones** (three with Yoshimaru) and a counter on each Angel you control, which is the
+four **Blossom-Blessed Angel**s through **Lyra, Archangel of Dawn** (`{2}{W}` 3/3 flying). **Wrath of the
+Bloodmane** (`{2}{R}`, one less with a legendary creature) is the removal, and the deck has legends everywhere.
+
+**Roiling Canopy** is the land that joins the win condition: it enters tapped, adds `{G}`, and whenever a Forest you
+control enters while you control at least five other Forests, a creature gets +3/+3 until end of turn. The eight
+basic Forests and the four copies turn the late game into a pump engine on top of the counters.
+
+The synergy endpoint scores the Seed Suture cycle at 80.9 affinity between Emergency Phytomedic and Blossom-Blessed
+Angel, 76.9 between Vigorbloom Vanguard and Blossom-Blessed Angel and 76.7 between Vigorbloom Vanguard and
+Emergency Phytomedic; the Yoshimaru pair scores 81.0 and Mabel with Yoshimaru, Beloved Companion 71.5.
+
+Reality Fracture is Standard-legal and Arena-enabled; the import list is playable on Arena now.
+
+# Approach
+
+## Game plan phases
+
+| Phase | Turns | What you are doing |
+|---|---|---|
+| Seed | 1–2 | Emergency Phytomedic on turn one for an immediate free Seed Suture, or Gallia, the Merrymaker and Ajani Resolute; hold Vigorbloom Vanguard and Blossom-Blessed Angel as the prepared pair |
+| Build | 3–4 | Mabel, Valley Hero, Yoshimaru, Beloved Companion, Graft Surgeon and the first Angel; cast each creature's Seed Suture copy the turn it lands |
+| Compound | 5–6 | Ajani Resolute at `0` every turn, Titanbones and Lyra turning the life gain into counters, Guiding Hydra spreading counters across the team |
+| Close | 7+ | Hasted counter creatures with vigilance attack, Wrath of the Bloodmane clears a blocker, Roiling Canopy starts pumping once six Forests are in play |
+
+## Card roles
+
+| Role | Cards | Count | Notes |
+|---|---|---|---|
+| Prepared Seed Suture | Vigorbloom Vanguard, Blossom-Blessed Angel, Emergency Phytomedic | 10 | Each enters prepared and gives one free Seed Suture copy; Vigorbloom Vanguard also grants vigilance to every creature with a +1/+1 counter |
+| Counter engine | Mabel, Valley Hero, Gallia, the Merrymaker, Yoshimaru, Beloved Companion, Guiding Hydra, Graft Surgeon | 17 | Mabel and Gallia add counters to creatures that entered this turn, Yoshimaru adds one to every event, the Hydra spreads them, the Surgeon passes them on death |
+| Lifegain payoffs | Ajani Resolute, Titanbones, Towering Heart, Lyra, Archangel of Dawn | 5 | Ajani's `0` gains 1 life a turn and replaces the loyalty it spends; Titanbones gets two counters per gain, Lyra one per Angel |
+| Interaction | Wrath of the Bloodmane, Yoshimaru, Scrappy Stray | 4 | Four damage for `{1}{R}` with a legendary creature out, and a fight on a two-mana 1/1 |
+| Lands as engine | Roiling Canopy, Rockfall Vale, Overgrown Farmland, basic lands | 24 | Roiling Canopy is the win-condition land; the two duals enter untapped from turn three |
+
+## Lands as engines
+
+| Land | Count | What it does for the deck |
+|---|---|---|
+| Roiling Canopy | 4 | Enters tapped, adds `{G}`, and whenever a Forest you control enters with five other Forests already out, target creature gets +3/+3 until end of turn. The eight basic Forests are the trigger; the Canopies are the payoff land |
+| Rockfall Vale | 4 | Adds `{R}` or `{G}`; enters untapped once you control two or more other lands, which the deck has on turn three |
+| Overgrown Farmland | 4 | Adds `{G}` or `{W}` on the same untapped-from-turn-three body |
+| Forest, Plains, Mountain | 12 | Eight Forest are the Roiling Canopy count; three Plains and one Mountain cover the white and red pips |
+
+## Curve and mana
+
+| Mana value | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Cards | 4 | 12 | 14 | 6 |
+
+The deck runs 24 lands and 36 spells with an average mana value of 2.61. Colour sources: green 20 (eight Forest,
+four Rockfall Vale, four Overgrown Farmland, four Roiling Canopy), white 7 (four Overgrown Farmland, three Plains)
+and red 5 (four Rockfall Vale, one Mountain). Every white and red card asks for a single coloured pip, Wrath of
+the Bloodmane costs `{1}{R}` whenever a legendary creature is out, and the rest of the deck is green or hybrid.
+
+The final list scored 72.3 cohesion and 72.3 synergy, with a three-run simulated win rate of 60.0 percent
+(60, 57, 63), goldfish turn-four consistency 0.629, P(four lands by turn four) 0.621 and an overall score of 90.8.
+
+# Gameplay strategy
+
+## Early and mid game
+
+Turn one is Emergency Phytomedic, which enters prepared and immediately casts a Seed Suture copy: put a +1/+1
+counter on the Phytomedic (two with Yoshimaru, Beloved Companion) and gain 1 life. Turn two is Gallia, the
+Merrymaker for a haste attacker, Vigorbloom Vanguard as a prepared 2/2 that makes the team vigilant, Ajani
+Resolute as the lifegain engine, or Yoshimaru, Scrappy Stray to fight an opposing two-drop.
+
+Mid game is Mabel, Valley Hero plus Yoshimaru, Beloved Companion. Mabel turns every later creature into a counter
+carrier and a counter target; Yoshimaru turns every one-counter event into two. Graft Surgeon enters with a counter
+(itself, two with Yoshimaru) and passes all of its counters to another creature when it dies. Blossom-Blessed Angel
+is the four-mana prepared flying threat: it lands with flying and vigilance, takes Mabel's counter, and its Seed
+Suture copy targets the Angel itself to grow it while the 1 life turns on Ajani, Titanbones and Lyra.
+
+## The combo turn
+
+1. Have Yoshimaru, Beloved Companion on the battlefield with any prepared creature, ideally Vigorbloom Vanguard.
+2. Cast the prepared creature. It enters prepared and Mabel, Valley Hero puts a +1/+1 counter on it for entering
+   (two counters with Yoshimaru).
+3. Cast the free Seed Suture copy at the same creature: one counter becomes two with Yoshimaru, and you gain 1 life.
+4. The 1 life puts a loyalty counter on Ajani Resolute, puts two +1/+1 counters on Titanbones, Towering Heart
+   (three with Yoshimaru) and puts a +1/+1 counter on each Angel you control through Lyra, Archangel of Dawn.
+5. Activate Ajani Resolute at `0` on later turns: another life gain, another loyalty counter, and once it reaches
+   `−4`, a 2/2 Ajani's Pridemate token that grows on every future gain.
+6. Gallia, the Merrymaker gives every creature with a +1/+1 counter haste, and Vigorbloom Vanguard gives them all
+   vigilance, so the team attacks for lethal and still blocks.
+
+## Win condition 2 — lifegain drain and Roiling Canopy
+
+**Ajani Resolute** is the second axis. Its `0: You gain 1 life` costs no loyalty and its own first ability refunds
+the loyalty as a counter, so every turn it both gains life and climbs; at `−4` it adds a 2/2 Cat Soldier token
+named Ajani's Pridemate that gets a +1/+1 counter whenever you gain life, and at `−10` the emblem gives the whole
+team +2/+2. **Titanbones, Towering Heart** turns each single life gain into two +1/+1 counters, and Seed Suture
+copies, Ajani's `0` ability and the Pridemate token keep the trigger coming.
+
+**Roiling Canopy** closes long games: with five other Forests in play, each additional Forest that enters gives a
+creature +3/+3 until end of turn. With eight basic Forests and four Roiling Canopies, the pump turns any unblocked
+attacker into a lethal hit once the land count is high, and the Canopies themselves add the green mana the rest of
+the deck needs.
+
+## Mulligan guide
+
+| Hand | Keep? | Reason |
+|---|---|---|
+| Two lands, Emergency Phytomedic, Vigorbloom Vanguard, Mabel, Valley Hero, Wrath of the Bloodmane | Yes | Turn-one prepared spell, turn-two counter engine and removal |
+| Two lands including Overgrown Farmland, Ajani Resolute, Blossom-Blessed Angel, Graft Surgeon, Yoshimaru, Beloved Companion | Yes | Lifegain engine plus the counter multiplier on curve |
+| Three lands, Gallia, the Merrymaker, Vigorbloom Vanguard, Titanbones, Towering Heart, Lyra, Archangel of Dawn | Yes | Haste start and the life gain payoffs already in hand |
+| One land, no Emergency Phytomedic | No | The deck needs three mana by turn three for Mabel or Angel; a one-land hand cannot cast the two-drops |
+| No creature in the first seven cards | No | Every win condition is a creature trigger and the prepared spells come from creatures |
+| Five lands, one prepared creature, no payoff | No | Twenty-four lands is the count for normal draws, not for a hand that has already drawn five |
+
+## Key interactions and edge cases
+
+- **Prepared is a one-shot here.** Casting the Seed Suture copy unprepares the creature; nothing in the list
+  re-prepares it, so cast the copy the turn the creature lands, before a removal spell strands it.
+- **Yoshimaru adds one counter to each event, not each counter.** Seed Suture becomes two, Titanbones' "put two"
+  becomes three, and counters a creature enters with are increased too (Graft Surgeon enters with two, Guiding
+  Hydra with X+1).
+- **Ajani Resolute enters with two loyalty.** The `0` ability can be activated every turn, gains 1 life and does
+  not remove loyalty; the life gain trigger then puts a loyalty counter on Ajani, so it reaches `−4` in two
+  activations.
+- **Titanbones triggers on each separate life gain.** Seed Suture, Ajani's `0` and an Ajani's Pridemate attack
+  are separate events; each one puts another two counters on Titanbones (three with Yoshimaru).
+- **Ajani's Pridemate token grows from every gain.** The 2/2 token made at `−4` gets a +1/+1 counter whenever you
+  gain life, including the same turn's Seed Suture and Ajani activations.
+- **Mabel, Valley Hero is a three-mana legend.** Its trigger counts itself entering, and the target must be a
+  creature that entered this turn; Mabel can target itself.
+- **Gallia, the Merrymaker only grants haste to creatures with a +1/+1 counter.** A fresh creature without a
+  counter still has summoning sickness; put a counter on it with Gallia's `{1}{R}` ability or Mabel first.
+- **Graft Surgeon passes its counters, then dies.** The transfer is a counter-placement event, so Yoshimaru adds
+  one counter when the counters move to the target creature.
+- **Wrath of the Bloodmane has a discount.** It costs `{1}{R}` while you control a legendary creature; Mabel,
+  Gallia, both Yoshimarus, Titanbones and Lyra all turn the discount on.
+- **Vigorbloom Vanguard's vigilance only applies with a counter.** A creature with no +1/+1 counter does not get
+  vigilance from the Vanguard, which matters when a Wrath of the Bloodmane trade removes a counter.
+- **Roiling Canopy needs six Forests.** The trigger checks that you control at least five other Forests when a
+  Forest enters; only the basic Forests have the Forest type in this list, not the duals or the Canopies.
+- **Seed Suture is green-white hybrid.** Emergency Phytomedic and Vigorbloom Vanguard are hybrid, so either green
+  or white mana casts them and either color pays for the Seed Suture copy.
+
+## Matchups
+
+| Opponent | Plan |
+|---|---|
+| Aggro | Cast Emergency Phytomedic and Vigorbloom Vanguard early, trade with Yoshimaru, Scrappy Stray's fight and Wrath of the Bloodmane, and let Ajani Resolute's `0` plus Titanbones win the life race |
+| Control | Hold Blossom-Blessed Angel until you can cast the Seed Suture copy in the same turn, keep Ajani Resolute ticking at `0` for the `−4` token, and rebuild after a wipe with a fresh prepared creature and Mabel |
+| Midrange | Go over the top with Yoshimaru, Beloved Companion plus Mabel and Gallia: every creature enters with two counters and attacks with haste and vigilance, while Guiding Hydra spreads counters each combat |
+| Combo | Apply pressure from turn one, use Wrath of the Bloodmane on the engine creature, and race with hasted counter creatures before Roiling Canopy is needed |
+
+# Deck list (Arena import)
+
+```text
+Bloomstitch
+Deck
+4 Mabel, Valley Hero
+4 Gallia, the Merrymaker
+4 Yoshimaru, Beloved Companion
+2 Yoshimaru, Scrappy Stray
+4 Vigorbloom Vanguard
+4 Blossom-Blessed Angel
+2 Emergency Phytomedic
+2 Titanbones, Towering Heart
+2 Ajani Resolute
+3 Graft Surgeon
+2 Guiding Hydra
+2 Wrath of the Bloodmane
+1 Lyra, Archangel of Dawn
+4 Rockfall Vale
+4 Overgrown Farmland
+4 Roiling Canopy
+8 Forest
+3 Plains
+1 Mountain
+```

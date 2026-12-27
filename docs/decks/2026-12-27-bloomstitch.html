@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2026-12-27">
+
+<title>Bloomstitch – MTG Decks — Daily Standard Guides</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-a8dd2cfac03084eab458e3b1c626e1f0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">MTG Decks — Daily Standard Guides</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Today</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../archive.html"> 
+<span class="menu-text">Archive</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#at-a-glance" id="toc-at-a-glance" class="nav-link active" data-scroll-target="#at-a-glance">At a glance</a></li>
+  <li><a href="#overview" id="toc-overview" class="nav-link" data-scroll-target="#overview">Overview</a></li>
+  <li><a href="#approach" id="toc-approach" class="nav-link" data-scroll-target="#approach">Approach</a>
+  <ul class="collapse">
+  <li><a href="#game-plan-phases" id="toc-game-plan-phases" class="nav-link" data-scroll-target="#game-plan-phases">Game plan phases</a></li>
+  <li><a href="#card-roles" id="toc-card-roles" class="nav-link" data-scroll-target="#card-roles">Card roles</a></li>
+  <li><a href="#lands-as-engines" id="toc-lands-as-engines" class="nav-link" data-scroll-target="#lands-as-engines">Lands as engines</a></li>
+  <li><a href="#curve-and-mana" id="toc-curve-and-mana" class="nav-link" data-scroll-target="#curve-and-mana">Curve and mana</a></li>
+  </ul></li>
+  <li><a href="#gameplay-strategy" id="toc-gameplay-strategy" class="nav-link" data-scroll-target="#gameplay-strategy">Gameplay strategy</a>
+  <ul class="collapse">
+  <li><a href="#early-and-mid-game" id="toc-early-and-mid-game" class="nav-link" data-scroll-target="#early-and-mid-game">Early and mid game</a></li>
+  <li><a href="#the-combo-turn" id="toc-the-combo-turn" class="nav-link" data-scroll-target="#the-combo-turn">The combo turn</a></li>
+  <li><a href="#win-condition-2-lifegain-drain-and-roiling-canopy" id="toc-win-condition-2-lifegain-drain-and-roiling-canopy" class="nav-link" data-scroll-target="#win-condition-2-lifegain-drain-and-roiling-canopy">Win condition 2 — lifegain drain and Roiling Canopy</a></li>
+  <li><a href="#mulligan-guide" id="toc-mulligan-guide" class="nav-link" data-scroll-target="#mulligan-guide">Mulligan guide</a></li>
+  <li><a href="#key-interactions-and-edge-cases" id="toc-key-interactions-and-edge-cases" class="nav-link" data-scroll-target="#key-interactions-and-edge-cases">Key interactions and edge cases</a></li>
+  <li><a href="#matchups" id="toc-matchups" class="nav-link" data-scroll-target="#matchups">Matchups</a></li>
+  </ul></li>
+  <li><a href="#deck-list-arena-import" id="toc-deck-list-arena-import" class="nav-link" data-scroll-target="#deck-list-arena-import">Deck list (Arena import)</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Bloomstitch</h1>
+<p class="subtitle lead">Naya (green-white-red) prepared Seed Suture loop into +1/+1 counters and Ajani lifegain — Reality Fracture</p>
+  <div class="quarto-categories">
+    <div class="quarto-category">reality-fracture</div>
+    <div class="quarto-category">prepared</div>
+  </div>
+  </div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 27, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="at-a-glance" class="level1">
+<h1>At a glance</h1>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Format</td>
+<td>Standard (Reality Fracture, set code <code>fra</code>)</td>
+</tr>
+<tr class="even">
+<td>Colors</td>
+<td>Green, white, red (Naya)</td>
+</tr>
+<tr class="odd">
+<td>Archetype</td>
+<td>Combo, prepared Seed Suture loop into a +1/+1 counter board and a lifegain planeswalker engine</td>
+</tr>
+<tr class="even">
+<td>Size</td>
+<td>60 cards, 24 lands, 36 spells</td>
+</tr>
+<tr class="odd">
+<td>Primary win</td>
+<td><strong>Yoshimaru, Beloved Companion</strong> turns every counter event into one extra counter while <strong>Mabel, Valley Hero</strong>, <strong>Gallia, the Merrymaker</strong>, <strong>Guiding Hydra</strong> and <strong>Graft Surgeon</strong> spread counters; ten prepared creatures each cast a free <strong>Seed Suture</strong></td>
+</tr>
+<tr class="even">
+<td>Secondary win</td>
+<td><strong>Ajani Resolute</strong> gains a life every turn from its <code>0</code> ability and from every Seed Suture, growing <strong>Titanbones, Towering Heart</strong> and <strong>Lyra, Archangel of Dawn</strong>, and making an Ajani’s Pridemate token at <code>−4</code></td>
+</tr>
+<tr class="odd">
+<td>Land as engine</td>
+<td><strong>Roiling Canopy</strong>: once you control five other Forests, every further Forest that enters pumps a creature +3/+3; the four copies are the win-condition land</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="overview" class="level1">
+<h1>Overview</h1>
+<p>The deck is built on two events that feed each other: <strong>a +1/+1 counter is put somewhere</strong>, and <strong>you gain 1 life</strong>. Ten of the 36 spells are prepared creatures whose back face is Seed Suture (<code>{G/W}</code> sorcery, “Put a +1/+1 counter on target creature. You gain 1 life.”): <strong>Vigorbloom Vanguard</strong> (<code>{1}{G/W}</code> 2/2), <strong>Blossom-Blessed Angel</strong> (<code>{3}{W}</code> 2/4 flying vigilance) and <strong>Emergency Phytomedic</strong> (<code>{G/W}</code> 1/1). Each enters prepared, so each one hands you a free copy of Seed Suture for one target creature.</p>
+<p><strong>Yoshimaru, Beloved Companion</strong> (<code>{2}{W}</code> 2/2 legendary) is the multiplier: if one or more +1/+1 counters would be put on a creature you control, that many plus one are put on it instead. A Seed Suture copy that says one counter delivers two, <strong>Titanbones, Towering Heart</strong>’s “put two” delivers three, and a creature that enters with counters gets the extra one too. <strong>Mabel, Valley Hero</strong> (<code>{1}{R}{W}</code> 1/2) puts a counter on a creature that entered this turn whenever Mabel or another creature enters, <strong>Gallia, the Merrymaker</strong> (<code>{1}{R}</code> 2/1 haste) gives every counter-carrying creature haste and adds another counter for <code>{1}{R}</code>, <strong>Guiding Hydra</strong> (<code>{X}{W}</code> 1/0) spreads a counter across the team at the start of combat, and <strong>Graft Surgeon</strong> (<code>{2}{W}</code> 2/2) passes its counters on when it dies.</p>
+<p>The lifegain half is <strong>Ajani Resolute</strong> (<code>{1}{W}</code>, two loyalty). Its <code>0</code> ability gains 1 life, which puts a loyalty counter back on Ajani, so it climbs to <code>−4</code> and <code>−10</code> while it is doing its normal job; every life gain also puts two +1/+1 counters on <strong>Titanbones</strong> (three with Yoshimaru) and a counter on each Angel you control, which is the four <strong>Blossom-Blessed Angel</strong>s through <strong>Lyra, Archangel of Dawn</strong> (<code>{2}{W}</code> 3/3 flying). <strong>Wrath of the Bloodmane</strong> (<code>{2}{R}</code>, one less with a legendary creature) is the removal, and the deck has legends everywhere.</p>
+<p><strong>Roiling Canopy</strong> is the land that joins the win condition: it enters tapped, adds <code>{G}</code>, and whenever a Forest you control enters while you control at least five other Forests, a creature gets +3/+3 until end of turn. The eight basic Forests and the four copies turn the late game into a pump engine on top of the counters.</p>
+<p>The synergy endpoint scores the Seed Suture cycle at 80.9 affinity between Emergency Phytomedic and Blossom-Blessed Angel, 76.9 between Vigorbloom Vanguard and Blossom-Blessed Angel and 76.7 between Vigorbloom Vanguard and Emergency Phytomedic; the Yoshimaru pair scores 81.0 and Mabel with Yoshimaru, Beloved Companion 71.5.</p>
+<p>Reality Fracture is Standard-legal and Arena-enabled; the import list is playable on Arena now.</p>
+</section>
+<section id="approach" class="level1">
+<h1>Approach</h1>
+<section id="game-plan-phases" class="level2">
+<h2 class="anchored" data-anchor-id="game-plan-phases">Game plan phases</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Phase</th>
+<th>Turns</th>
+<th>What you are doing</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Seed</td>
+<td>1–2</td>
+<td>Emergency Phytomedic on turn one for an immediate free Seed Suture, or Gallia, the Merrymaker and Ajani Resolute; hold Vigorbloom Vanguard and Blossom-Blessed Angel as the prepared pair</td>
+</tr>
+<tr class="even">
+<td>Build</td>
+<td>3–4</td>
+<td>Mabel, Valley Hero, Yoshimaru, Beloved Companion, Graft Surgeon and the first Angel; cast each creature’s Seed Suture copy the turn it lands</td>
+</tr>
+<tr class="odd">
+<td>Compound</td>
+<td>5–6</td>
+<td>Ajani Resolute at <code>0</code> every turn, Titanbones and Lyra turning the life gain into counters, Guiding Hydra spreading counters across the team</td>
+</tr>
+<tr class="even">
+<td>Close</td>
+<td>7+</td>
+<td>Hasted counter creatures with vigilance attack, Wrath of the Bloodmane clears a blocker, Roiling Canopy starts pumping once six Forests are in play</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="card-roles" class="level2">
+<h2 class="anchored" data-anchor-id="card-roles">Card roles</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Role</th>
+<th>Cards</th>
+<th>Count</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Prepared Seed Suture</td>
+<td>Vigorbloom Vanguard, Blossom-Blessed Angel, Emergency Phytomedic</td>
+<td>10</td>
+<td>Each enters prepared and gives one free Seed Suture copy; Vigorbloom Vanguard also grants vigilance to every creature with a +1/+1 counter</td>
+</tr>
+<tr class="even">
+<td>Counter engine</td>
+<td>Mabel, Valley Hero, Gallia, the Merrymaker, Yoshimaru, Beloved Companion, Guiding Hydra, Graft Surgeon</td>
+<td>17</td>
+<td>Mabel and Gallia add counters to creatures that entered this turn, Yoshimaru adds one to every event, the Hydra spreads them, the Surgeon passes them on death</td>
+</tr>
+<tr class="odd">
+<td>Lifegain payoffs</td>
+<td>Ajani Resolute, Titanbones, Towering Heart, Lyra, Archangel of Dawn</td>
+<td>5</td>
+<td>Ajani’s <code>0</code> gains 1 life a turn and replaces the loyalty it spends; Titanbones gets two counters per gain, Lyra one per Angel</td>
+</tr>
+<tr class="even">
+<td>Interaction</td>
+<td>Wrath of the Bloodmane, Yoshimaru, Scrappy Stray</td>
+<td>4</td>
+<td>Four damage for <code>{1}{R}</code> with a legendary creature out, and a fight on a two-mana 1/1</td>
+</tr>
+<tr class="odd">
+<td>Lands as engine</td>
+<td>Roiling Canopy, Rockfall Vale, Overgrown Farmland, basic lands</td>
+<td>24</td>
+<td>Roiling Canopy is the win-condition land; the two duals enter untapped from turn three</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="lands-as-engines" class="level2">
+<h2 class="anchored" data-anchor-id="lands-as-engines">Lands as engines</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Land</th>
+<th>Count</th>
+<th>What it does for the deck</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Roiling Canopy</td>
+<td>4</td>
+<td>Enters tapped, adds <code>{G}</code>, and whenever a Forest you control enters with five other Forests already out, target creature gets +3/+3 until end of turn. The eight basic Forests are the trigger; the Canopies are the payoff land</td>
+</tr>
+<tr class="even">
+<td>Rockfall Vale</td>
+<td>4</td>
+<td>Adds <code>{R}</code> or <code>{G}</code>; enters untapped once you control two or more other lands, which the deck has on turn three</td>
+</tr>
+<tr class="odd">
+<td>Overgrown Farmland</td>
+<td>4</td>
+<td>Adds <code>{G}</code> or <code>{W}</code> on the same untapped-from-turn-three body</td>
+</tr>
+<tr class="even">
+<td>Forest, Plains, Mountain</td>
+<td>12</td>
+<td>Eight Forest are the Roiling Canopy count; three Plains and one Mountain cover the white and red pips</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="curve-and-mana" class="level2">
+<h2 class="anchored" data-anchor-id="curve-and-mana">Curve and mana</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Mana value</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cards</td>
+<td>4</td>
+<td>12</td>
+<td>14</td>
+<td>6</td>
+</tr>
+</tbody>
+</table>
+<p>The deck runs 24 lands and 36 spells with an average mana value of 2.61. Colour sources: green 20 (eight Forest, four Rockfall Vale, four Overgrown Farmland, four Roiling Canopy), white 7 (four Overgrown Farmland, three Plains) and red 5 (four Rockfall Vale, one Mountain). Every white and red card asks for a single coloured pip, Wrath of the Bloodmane costs <code>{1}{R}</code> whenever a legendary creature is out, and the rest of the deck is green or hybrid.</p>
+<p>The final list scored 72.3 cohesion and 72.3 synergy, with a three-run simulated win rate of 60.0 percent (60, 57, 63), goldfish turn-four consistency 0.629, P(four lands by turn four) 0.621 and an overall score of 90.8.</p>
+</section>
+</section>
+<section id="gameplay-strategy" class="level1">
+<h1>Gameplay strategy</h1>
+<section id="early-and-mid-game" class="level2">
+<h2 class="anchored" data-anchor-id="early-and-mid-game">Early and mid game</h2>
+<p>Turn one is Emergency Phytomedic, which enters prepared and immediately casts a Seed Suture copy: put a +1/+1 counter on the Phytomedic (two with Yoshimaru, Beloved Companion) and gain 1 life. Turn two is Gallia, the Merrymaker for a haste attacker, Vigorbloom Vanguard as a prepared 2/2 that makes the team vigilant, Ajani Resolute as the lifegain engine, or Yoshimaru, Scrappy Stray to fight an opposing two-drop.</p>
+<p>Mid game is Mabel, Valley Hero plus Yoshimaru, Beloved Companion. Mabel turns every later creature into a counter carrier and a counter target; Yoshimaru turns every one-counter event into two. Graft Surgeon enters with a counter (itself, two with Yoshimaru) and passes all of its counters to another creature when it dies. Blossom-Blessed Angel is the four-mana prepared flying threat: it lands with flying and vigilance, takes Mabel’s counter, and its Seed Suture copy targets the Angel itself to grow it while the 1 life turns on Ajani, Titanbones and Lyra.</p>
+</section>
+<section id="the-combo-turn" class="level2">
+<h2 class="anchored" data-anchor-id="the-combo-turn">The combo turn</h2>
+<ol type="1">
+<li>Have Yoshimaru, Beloved Companion on the battlefield with any prepared creature, ideally Vigorbloom Vanguard.</li>
+<li>Cast the prepared creature. It enters prepared and Mabel, Valley Hero puts a +1/+1 counter on it for entering (two counters with Yoshimaru).</li>
+<li>Cast the free Seed Suture copy at the same creature: one counter becomes two with Yoshimaru, and you gain 1 life.</li>
+<li>The 1 life puts a loyalty counter on Ajani Resolute, puts two +1/+1 counters on Titanbones, Towering Heart (three with Yoshimaru) and puts a +1/+1 counter on each Angel you control through Lyra, Archangel of Dawn.</li>
+<li>Activate Ajani Resolute at <code>0</code> on later turns: another life gain, another loyalty counter, and once it reaches <code>−4</code>, a 2/2 Ajani’s Pridemate token that grows on every future gain.</li>
+<li>Gallia, the Merrymaker gives every creature with a +1/+1 counter haste, and Vigorbloom Vanguard gives them all vigilance, so the team attacks for lethal and still blocks.</li>
+</ol>
+</section>
+<section id="win-condition-2-lifegain-drain-and-roiling-canopy" class="level2">
+<h2 class="anchored" data-anchor-id="win-condition-2-lifegain-drain-and-roiling-canopy">Win condition 2 — lifegain drain and Roiling Canopy</h2>
+<p><strong>Ajani Resolute</strong> is the second axis. Its <code>0: You gain 1 life</code> costs no loyalty and its own first ability refunds the loyalty as a counter, so every turn it both gains life and climbs; at <code>−4</code> it adds a 2/2 Cat Soldier token named Ajani’s Pridemate that gets a +1/+1 counter whenever you gain life, and at <code>−10</code> the emblem gives the whole team +2/+2. <strong>Titanbones, Towering Heart</strong> turns each single life gain into two +1/+1 counters, and Seed Suture copies, Ajani’s <code>0</code> ability and the Pridemate token keep the trigger coming.</p>
+<p><strong>Roiling Canopy</strong> closes long games: with five other Forests in play, each additional Forest that enters gives a creature +3/+3 until end of turn. With eight basic Forests and four Roiling Canopies, the pump turns any unblocked attacker into a lethal hit once the land count is high, and the Canopies themselves add the green mana the rest of the deck needs.</p>
+</section>
+<section id="mulligan-guide" class="level2">
+<h2 class="anchored" data-anchor-id="mulligan-guide">Mulligan guide</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Hand</th>
+<th>Keep?</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Two lands, Emergency Phytomedic, Vigorbloom Vanguard, Mabel, Valley Hero, Wrath of the Bloodmane</td>
+<td>Yes</td>
+<td>Turn-one prepared spell, turn-two counter engine and removal</td>
+</tr>
+<tr class="even">
+<td>Two lands including Overgrown Farmland, Ajani Resolute, Blossom-Blessed Angel, Graft Surgeon, Yoshimaru, Beloved Companion</td>
+<td>Yes</td>
+<td>Lifegain engine plus the counter multiplier on curve</td>
+</tr>
+<tr class="odd">
+<td>Three lands, Gallia, the Merrymaker, Vigorbloom Vanguard, Titanbones, Towering Heart, Lyra, Archangel of Dawn</td>
+<td>Yes</td>
+<td>Haste start and the life gain payoffs already in hand</td>
+</tr>
+<tr class="even">
+<td>One land, no Emergency Phytomedic</td>
+<td>No</td>
+<td>The deck needs three mana by turn three for Mabel or Angel; a one-land hand cannot cast the two-drops</td>
+</tr>
+<tr class="odd">
+<td>No creature in the first seven cards</td>
+<td>No</td>
+<td>Every win condition is a creature trigger and the prepared spells come from creatures</td>
+</tr>
+<tr class="even">
+<td>Five lands, one prepared creature, no payoff</td>
+<td>No</td>
+<td>Twenty-four lands is the count for normal draws, not for a hand that has already drawn five</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="key-interactions-and-edge-cases" class="level2">
+<h2 class="anchored" data-anchor-id="key-interactions-and-edge-cases">Key interactions and edge cases</h2>
+<ul>
+<li><strong>Prepared is a one-shot here.</strong> Casting the Seed Suture copy unprepares the creature; nothing in the list re-prepares it, so cast the copy the turn the creature lands, before a removal spell strands it.</li>
+<li><strong>Yoshimaru adds one counter to each event, not each counter.</strong> Seed Suture becomes two, Titanbones’ “put two” becomes three, and counters a creature enters with are increased too (Graft Surgeon enters with two, Guiding Hydra with X+1).</li>
+<li><strong>Ajani Resolute enters with two loyalty.</strong> The <code>0</code> ability can be activated every turn, gains 1 life and does not remove loyalty; the life gain trigger then puts a loyalty counter on Ajani, so it reaches <code>−4</code> in two activations.</li>
+<li><strong>Titanbones triggers on each separate life gain.</strong> Seed Suture, Ajani’s <code>0</code> and an Ajani’s Pridemate attack are separate events; each one puts another two counters on Titanbones (three with Yoshimaru).</li>
+<li><strong>Ajani’s Pridemate token grows from every gain.</strong> The 2/2 token made at <code>−4</code> gets a +1/+1 counter whenever you gain life, including the same turn’s Seed Suture and Ajani activations.</li>
+<li><strong>Mabel, Valley Hero is a three-mana legend.</strong> Its trigger counts itself entering, and the target must be a creature that entered this turn; Mabel can target itself.</li>
+<li><strong>Gallia, the Merrymaker only grants haste to creatures with a +1/+1 counter.</strong> A fresh creature without a counter still has summoning sickness; put a counter on it with Gallia’s <code>{1}{R}</code> ability or Mabel first.</li>
+<li><strong>Graft Surgeon passes its counters, then dies.</strong> The transfer is a counter-placement event, so Yoshimaru adds one counter when the counters move to the target creature.</li>
+<li><strong>Wrath of the Bloodmane has a discount.</strong> It costs <code>{1}{R}</code> while you control a legendary creature; Mabel, Gallia, both Yoshimarus, Titanbones and Lyra all turn the discount on.</li>
+<li><strong>Vigorbloom Vanguard’s vigilance only applies with a counter.</strong> A creature with no +1/+1 counter does not get vigilance from the Vanguard, which matters when a Wrath of the Bloodmane trade removes a counter.</li>
+<li><strong>Roiling Canopy needs six Forests.</strong> The trigger checks that you control at least five other Forests when a Forest enters; only the basic Forests have the Forest type in this list, not the duals or the Canopies.</li>
+<li><strong>Seed Suture is green-white hybrid.</strong> Emergency Phytomedic and Vigorbloom Vanguard are hybrid, so either green or white mana casts them and either color pays for the Seed Suture copy.</li>
+</ul>
+</section>
+<section id="matchups" class="level2">
+<h2 class="anchored" data-anchor-id="matchups">Matchups</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Opponent</th>
+<th>Plan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Aggro</td>
+<td>Cast Emergency Phytomedic and Vigorbloom Vanguard early, trade with Yoshimaru, Scrappy Stray’s fight and Wrath of the Bloodmane, and let Ajani Resolute’s <code>0</code> plus Titanbones win the life race</td>
+</tr>
+<tr class="even">
+<td>Control</td>
+<td>Hold Blossom-Blessed Angel until you can cast the Seed Suture copy in the same turn, keep Ajani Resolute ticking at <code>0</code> for the <code>−4</code> token, and rebuild after a wipe with a fresh prepared creature and Mabel</td>
+</tr>
+<tr class="odd">
+<td>Midrange</td>
+<td>Go over the top with Yoshimaru, Beloved Companion plus Mabel and Gallia: every creature enters with two counters and attacks with haste and vigilance, while Guiding Hydra spreads counters each combat</td>
+</tr>
+<tr class="even">
+<td>Combo</td>
+<td>Apply pressure from turn one, use Wrath of the Bloodmane on the engine creature, and race with hasted counter creatures before Roiling Canopy is needed</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="deck-list-arena-import" class="level1">
+<h1>Deck list (Arena import)</h1>
+<pre class="text"><code>Bloomstitch
+Deck
+4 Mabel, Valley Hero
+4 Gallia, the Merrymaker
+4 Yoshimaru, Beloved Companion
+2 Yoshimaru, Scrappy Stray
+4 Vigorbloom Vanguard
+4 Blossom-Blessed Angel
+2 Emergency Phytomedic
+2 Titanbones, Towering Heart
+2 Ajani Resolute
+3 Graft Surgeon
+2 Guiding Hydra
+2 Wrath of the Bloodmane
+1 Lyra, Archangel of Dawn
+4 Rockfall Vale
+4 Overgrown Farmland
+4 Roiling Canopy
+8 Forest
+3 Plains
+1 Mountain</code></pre>
+
+
+</section>
+
+</main> <!-- /main -->
+<script data-goatcounter="https://th3pajay.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>From th3pajay — a new Standard deck guide every morning</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p><a href="https://github.com/th3pajay/mtga-decks">Source on GitHub</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

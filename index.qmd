@@ -5,3 +5,4 @@ title: "Today's Decks"
 Deck guides published **2026-12-27**:
 
 - **[Prospect the Seam](decks/2026-12-27-prospect-the-seam.html)** — Four-color Landfall and Discover combo — every land drop digs, every dig burns  `combo` `landfall` `discover`
+- **[Bloomstitch](decks/2026-12-27-bloomstitch.html)** — Naya (green-white-red) prepared Seed Suture loop into +1/+1 counters and Ajani lifegain — Reality Fracture  `reality-fracture` `prepared`
