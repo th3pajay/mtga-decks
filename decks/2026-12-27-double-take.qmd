@@ -1,0 +1,152 @@
+---
+title: "Double Take"
+subtitle: "Blue-green second-draw tempo, where every extra card builds the board"
+date: "2026-12-27"
+categories: ["combo", "second-draw"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|---|---|
+| Format | Standard |
+| Colors | Blue and green (Simic) |
+| Archetype | Draw-trigger tempo, with a land-based second win |
+| Size | 60 cards, 24 lands |
+| Core engine | `Stock Up` takes two cards in one resolution and `Commune with Nature` finds a creature; every "second card each turn" payoff in the deck turns on the turn either spell finds the second card |
+| Primary win | A board of `Mischievous Mystic` Faeries, `Moon Girl and Devil Dinosaur` as a 6/6 trampler and counter-fed `Otter-Penguin`, `Lakeshore Apothecary`, `Knowledge Seeker` and `Atlantean Cavalry` |
+| Secondary win | `Restless Vinestalk` animates as a 5/5 trampler for {3}{G}{U}, with `Rogue's Passage` making the biggest attacker unblockable |
+| Nonland curve | 4 at one mana, 22 at two, 10 at three (average 2.17) |
+| Rolls | Mechanic: second draw (pair: Stock Up + Commune with Nature); colors rolled: blue and green |
+
+# Overview
+
+Double Take is built on two cards that both look at the top five of the library. `Stock Up` puts two of those cards into your hand, which is the only card-advantage spell in the deck that draws twice in a single resolution. `Commune with Nature` takes the creature out of the top five. Together they do the two jobs a second-draw deck needs: they find a payoff that is not in your hand yet, and they deliver the second card of the turn exactly when the payoffs are already on the battlefield.
+
+The payoff suite is the "second card each turn" family, all blue and green, all cheap:
+
+- `Mischievous Mystic` makes a 1/1 flying Faerie every time you double-draw.
+- `Moon Girl and Devil Dinosaur` becomes a 6/6 trampler for the turn on the same trigger.
+- `Otter-Penguin` grows by +1/+2 and cannot be blocked for the turn.
+- `Lakeshore Apothecary`, `Knowledge Seeker` and `Atlantean Cavalry` put a +1/+1 counter on themselves.
+- `The Astonishing Ant-Man` triggers on any draw, not just the second, so `Stock Up` adds two counters in one go.
+
+`Pond Prophet` is the bridge: a two-mana body that draws a card when it enters, which is often the first card of the turn. A `Stock Up` (two cards) or a cracked Clue token on top of that becomes the second draw for the whole team. `Knowledge Seeker` leaves a Clue token behind when it dies, and that Clue is an artifact, so `Moon Girl and Devil Dinosaur` draws a card the moment the Clue enters. Drawing to crack the Clue then counts as the second draw, so the deck keeps rolling after a removal spell rather than stalling out.
+
+# Approach
+
+## Game plan in three phases
+
+1. **Turns 1 to 3, open the vault.** Land `Commune with Nature` on turn one to find the right two-drop for the matchup. Turn two is where the deck wants to be: `Mischievous Mystic`, `Lakeshore Apothecary`, `Otter-Penguin`, `Knowledge Seeker`, `Pond Prophet` or `The Astonishing Ant-Man`. On turn three, `Stock Up` converts the whole board: it draws two, which is the second card for every payoff already on the battlefield, and it digs for the next threat at the same time.
+2. **Turns 3 to 5, snowball.** `Moon Girl and Devil Dinosaur` costs three and turns into a 6/6 trampler on the next double draw. `Atlantean Cavalry` adds a vigilance body that grows on the same trigger. Every `Mischievous Mystic` keeps making Faeries, so the board gets wider while the individual creatures get bigger.
+3. **Turns 5 and later, cash out.** Attack through the air with Faeries and `Otter-Penguin`, or turn a land sideways: `Restless Vinestalk` is a 5/5 green and blue Plant creature with trample for {3}{G}{U}, and its attack trigger sets another target creature to a 3/3 so the rest of the attack is not blocked by a single blocker. `Rogue's Passage` ({4}, {T}) makes the biggest attacker unblockable.
+
+## Card roles
+
+| Card | Copies | Mana | Role |
+|---|---|---|---|
+| Stock Up | 4 | {2}{U} | Engine — look at the top five, take two: the deck's double draw |
+| Commune with Nature | 4 | {G} | Engine — look at the top five, take the best creature |
+| Mischievous Mystic | 4 | {1}{U} | Payoff — 2/1 flying, makes a 1/1 blue Faerie on each second draw |
+| Lakeshore Apothecary | 4 | {1}{U} | Payoff — 1/2 vigilance, +1/+1 counter on each second draw |
+| Otter-Penguin | 4 | {1}{U} | Payoff — 2/1, gets +1/+2 and cannot be blocked on each second draw |
+| Knowledge Seeker | 4 | {1}{U} | Payoff and glue — 2/1 vigilance, counter on each second draw, leaves a Clue when it dies |
+| Pond Prophet | 3 | {G/U}{G/U} | Enabler — 1/1 that draws a card when it enters |
+| The Astonishing Ant-Man | 3 | {G}{U} | Payoff — 1/1 that takes a +1/+1 counter on every draw; makes Insects from its counters |
+| Moon Girl and Devil Dinosaur | 4 | {1}{G}{U} | Payoff — 2/2 that becomes 6/6 trample on each second draw, and draws when an artifact enters |
+| Atlantean Cavalry | 2 | {2}{U} | Payoff — 3/2 vigilance, counter on each second draw |
+
+## Lands as engines
+
+| Land | Copies | What it does |
+|---|---|---|
+| Restless Vinestalk | 2 | Win condition — enters tapped, taps for {G} or {U}; for {3}{G}{U} becomes a 5/5 green and blue Plant creature with trample, and on attack sets another target creature to 3/3 |
+| Rogue's Passage | 1 | Win condition — taps for {C}; for {4}, {T} the target creature cannot be blocked, which carries a 6/6 `Moon Girl and Devil Dinosaur` or animated Vinestalk through |
+| Kishla Village | 4 | Mana and library control — enters tapped unless you control an Island or a Swamp, taps for {G}, and for {3}{G}, {T} surveils 2 |
+| Willowrush Verge | 4 | Fast blue mana; taps for {U} freely, and for {G} once you control a Forest or an Island |
+| Mistrise Village | 1 | Utility — enters untapped with a Forest or a Mountain in play, taps for {U}, and for {U}, {T} makes the next spell you cast uncounterable |
+
+## Curve and mana
+
+Thirty-six nonland cards: four at one mana, twenty-two at two, ten at three. The average is 2.17, so the deck can play a threat every turn from turn two and still hold land for `Restless Vinestalk`.
+
+- Twenty-four lands: eight `Island`, four `Forest`, four `Willowrush Verge`, four `Kishla Village`, two `Restless Vinestalk`, one `Mistrise Village`, one `Rogue's Passage`.
+- Green sources exist for the four `Commune with Nature` and the `{G}` half of `The Astonishing Ant-Man` and `Moon Girl and Devil Dinosaur`; blue is the dominant color, and `Willowrush Verge` is a turn-one blue source that also taps for green once you control a Forest or an Island.
+- `Kishla Village` is the turn-one green source that is also untapped on the play when you have an Island in hand; `Willowrush Verge` is the turn-one blue source.
+
+# Gameplay strategy
+
+## Early game
+
+Lead with `Commune with Nature` if the hand has no two-drop; otherwise play a two-drop first and keep the Commune for the turn you need a specific payoff (`Mischievous Mystic` against removal-heavy decks, `Knowledge Seeker` when you want the Clue). Do not cast `Stock Up` on turn three if you have a payoff already on the board and no way to use the cards yet; cast it the turn the double draw actually triggers something.
+
+`Pond Prophet` should be played before a draw spell when possible: its enter trigger supplies the first card, so any draw spell after it becomes the second card for the whole team.
+
+## The combo turn
+
+The engine turn is `Stock Up` plus a board of second-draw payoffs. Because `Stock Up` looks at five and takes two, it resolves as a single double draw: `Mischievous Mystic` makes a Faerie, `Moon Girl and Devil Dinosaur` becomes 6/6 trample, `Otter-Penguin` becomes unblockable and grows, `Lakeshore Apothecary`, `Knowledge Seeker` and `Atlantean Cavalry` take counters, and `The Astonishing Ant-Man` takes two counters. One card, every payoff triggers.
+
+Chain the Clues. When `Knowledge Seeker` dies it leaves a Clue token, and the Clue is an artifact, so `Moon Girl and Devil Dinosaur` draws a card as it enters. Sacrificing the Clue for {2} draws a second card, which re-triggers the whole team. A board with Moon Girl and a dead Seeker turns every removal spell into a double draw.
+
+## Win condition 2
+
+`Restless Vinestalk` is the second win, and it is a land: {3}{G}{U} makes it a 5/5 green and blue Plant creature with trample, and when it attacks one other target creature becomes 3/3 until end of turn. Pair it with `Rogue's Passage` and any one attacker cannot be blocked. The Vinestalk also dodges sorcery-speed removal while it is still a land, and it can be animated at the end of an opponent's turn with mana that would otherwise be wasted.
+
+## Mulligan guide
+
+- Keep two or three lands plus at least one of `Stock Up`, `Commune with Nature` and a two-mana payoff.
+- Keep an all-two-drop hand with one `Stock Up`; the deck wins through the double draw, not through individual card quality.
+- One-land hands with `Commune with Nature` are keepable on the play; the Commune finds a land only if it is in the top five, so ship one-landers with no Commune.
+- Mulligan hands with four or more lands and no payoff; twenty-four lands is already the ceiling.
+
+## Key interactions and edge cases
+
+- `Commune with Nature` does not draw. Putting a creature into your hand is not a card draw, so it never triggers any of the second-draw payoffs; cast it to find a payoff, not to turn one on.
+- `Stock Up` puts the other three cards on the bottom in any order. That matters only for future turns: you cannot choose which of the five is drawn this turn, so order the bottom pile for the turn after, not the current one.
+- `Knowledge Seeker` and `Mischievous Mystic` both trigger on the second draw of the turn, once per turn, no matter how many cards you draw after that.
+- `Moon Girl and Devil Dinosaur` triggers on the second draw each turn and on the first artifact you control entering each turn. A Clue from a dead Seeker is an artifact entering, so it draws a card on the same turn the Seeker dies.
+- `The Astonishing Ant-Man` triggers on every draw, so `Stock Up` gives it two counters. Counters can be removed with its second ability to make 1/1 green Insect tokens, which is the deck's answer to a stalled board and to edict effects.
+- `Restless Vinestalk` sets another target creature to 3/3 on attack; aim it at a Faerie token or a creature that is already blocked, not at `Moon Girl and Devil Dinosaur` (6/6 trample) or `Otter-Penguin` (unblockable).
+- `Mistrise Village` makes the next spell you cast this turn uncounterable, which is the deck's protection for a `Stock Up` in a counter war.
+
+## Matchups
+
+- **Jeskai Lessons (removal and Lessons):** the engine beats one-for-one removal because `Stock Up` triggers every payoff at once. Hold `Knowledge Seeker` back until a Clue is worth more than a 2/1, and attack in the air with Faeries rather than trading on the ground.
+- **Selesnya Ouroboroid (creature midrange):** `Otter-Penguin` cannot be blocked on a double draw and `Moon Girl and Devil Dinosaur` out-sizes the ground. Do not attack into blockers before the double draw; the turn you cast `Stock Up` is the turn to attack.
+- **Mono-Green Landfall (ramp and lands):** the fastest matchup for this deck. `Restless Vinestalk` blocks the ground and `Rogue's Passage` ends the game before the landfall engine goes over the top; the simulations score this matchup highest of the four.
+- **4c Control (sweepers and counters):** the deck is a tempo deck here, not a combo deck. `Mistrise Village` protects a key `Stock Up`, and `The Astonishing Ant-Man` makes Insects from its counters so a sweeper does not clear the last threat.
+
+# Iterations
+
+| Round | Change | Result |
+|---|---|---|
+| v1 | First assembled list (59 cards, no interaction, 21 lands): `Stock Up` and `Commune with Nature` plus the second-draw payoffs | sim 29.6, worst 15.5, T4 0.511, P(4 lands) 0.489, synergy 70.1 |
+| v2 | Rebuilt the shell: 24 lands, dropped the counter package, added `Knowledge Seeker`, `Pond Prophet`, `Atlantean Cavalry` and `Otter-Penguin` as bodies that trigger on the double draw | sim 50.8, worst 38.5, T4 0.631, P(4 lands) 0.626, synergy 71.6 |
+| swap search | 30 automated synergy-partner swaps evaluated on cohesion, goldfish T4, land probability and pair assembly | none accepted; final run sim 47.9, worst 35.5, T4 0.639, P(4 lands) 0.627 |
+
+v1 to v2: sim mean 29.6 to 50.8, worst matchup 15.5 to 38.5, goldfish T4 0.511 to 0.631, P(4 lands) 0.489 to 0.626, synergy 70.1 to 71.6.
+
+# Deck list (Arena import)
+
+```text
+Double Take
+Deck
+4 Stock Up
+4 Commune with Nature
+4 Mischievous Mystic
+4 Lakeshore Apothecary
+4 Otter-Penguin
+4 Knowledge Seeker
+3 Pond Prophet
+3 The Astonishing Ant-Man
+4 Moon Girl and Devil Dinosaur
+2 Atlantean Cavalry
+4 Willowrush Verge
+4 Kishla Village
+2 Restless Vinestalk
+1 Mistrise Village
+1 Rogue's Passage
+8 Island
+4 Forest
+```
