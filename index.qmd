@@ -4,4 +4,5 @@ title: "Today's Decks"
 
 Deck guides published **2026-12-28**:
 
+- **[Sanctum Cadence](decks/2026-12-28-sanctum-cadence.html)** — White-black-green empower, where Jace tokens outlive their own loyalty  `reality-fracture` `empower`
 - **[Chiroptomancy](decks/2026-12-28-chiroptomancy.html)** — White-black Bat Cleric lifegain drain (pair: Starscape Cleric + Moonrise Cleric, with the Detective pair Novice Inspector + Wojek Investigator)  `combo` `lifegain`

@@ -1,0 +1,159 @@
+---
+title: "Sanctum Cadence"
+subtitle: "White-black-green empower, where Jace tokens outlive their own loyalty"
+date: "2026-12-28"
+categories: ["reality-fracture", "empower"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|---|---|
+| Format | Standard |
+| Colors | White, black, green (Abzan) |
+| Archetype | Empower midrange, land-assisted second win |
+| Size | 60 cards, 24 lands |
+| Core engine | `Sanctum Lurker` keeps every planeswalker alive at 0 loyalty and gives them "+2: deal 1 damage to each opponent and you gain 1 life"; `Way of the Mentor` turns that life gain into a loyalty counter on each planeswalker, so every drain activation refuels itself |
+| Primary win | A board of loyal Jace tokens and `Ajani Resolute` draining one life per planeswalker per turn through `Sanctum Lurker` |
+| Secondary win | Creature beatdown from `Vraska, the Cutting Glare` (4/4 deathtouch), `Thalia, the Survivor` (3/4 lifelink), `Solarium Sentry` (3/3), `Repurposed Enforcer` (3/2) and `Keeper of the Quiet Hour` (3/2), plus `Ajani's Pridemate` tokens |
+| Land as win | `Dalkovan Encampment` makes two 1/1 red Warriors that enter tapped and attacking for {2}{W}, {T} |
+| Nonland curve | 16 at two mana, 16 at three, 4 at four (average 2.67) |
+| Rolls | Mechanic: empower (pair: Arcane Amphisbaena + Keeper of the Quiet Hour); colors: white, black, green |
+
+# Overview
+
+Empower reads: put N loyalty counters on a Jace planeswalker you control; if you do not control one, first create a blue Jace planeswalker token with "[-1]: Surveil 1" and "[-3]: Draw a card". Every empower card in the deck therefore does the same two things, in order: it builds the Jace, then it charges the Jace.
+
+The engine is the pair of `Sanctum Lurker` and `Way of the Mentor`. Lurker says planeswalkers you control are not put into their owners' graveyards for having 0 loyalty, and that every one of them has "[+2]: This planeswalker deals 1 damage to each opponent and you gain 1 life". Mentor says whenever you gain life, put a loyalty counter on each planeswalker you control. Together, one drain activation gains a life, pays for itself and then some, and drains the opponent without ever spending a card. Once Lurker is on the battlefield a Jace token sits at 0 loyalty and still drains on your next turn, and a Jace at 3 loyalty can spend "-3: Draw a card" without dying.
+
+The support cast is built to feed that loop:
+
+- `Repurposed Enforcer` attacks, then empowers Jace X where X is the number of creatures you control. With three bodies on the board that is three loyalty counters on the same Jace every combat, so the drain count climbs as the board widens.
+- `Ajani Resolute` is a two-mana planeswalker that gains a loyalty counter for free every time you gain life and can pay 0 to gain 1 life. Left alone it grows every turn, and once it reaches four loyalty it cashes in for `Ajani's Pridemate` tokens that grow on every life gain event in the deck.
+- `Arcane Amphisbaena` and `Keeper of the Quiet Hour` both empower Jace 2 when they enter, which is the cheapest way to put a Jace on the battlefield. Both are also real blockers: Amphisbaena has deathtouch and Keeper is a 3/2 for three with no colored mana.
+- `Thalia, the Survivor`, `Solarium Sentry` and the drain activations are all life gain, and every one of them adds loyalty to every planeswalker on the board.
+
+# Approach
+
+## Game plan in three phases
+
+1. **Turns 1 to 3, raise the Jace.** The ideal opening is a two-drop creature and an empower trigger. `Arcane Amphisbaena`, `Solarium Sentry`, `Repurposed Enforcer` and `Keeper of the Quiet Hour` are the turn-two plays; `Way of the Mentor` on turn three puts a 5-loyalty Jace on the board and starts the life-gain trigger. Do not trade creatures for nothing on turn two; the Enforcer wants a wide board on turn three and four.
+2. **Turns 3 to 5, turn on the sanctum.** `Sanctum Lurker` on turn three, then attack. The combat trigger from `Repurposed Enforcer` charges the Jace without spending a card, and every life gain event from `Solarium Sentry`, `Thalia, the Survivor` and later the Lurker drain adds loyalty to each planeswalker. `Ajani Resolute` can be left at 0 until it has four counters, then cashes out into `Ajani's Pridemate` tokens.
+3. **Turn 5 and later, drain and attack.** Each planeswalker you control drains one life per turn through the Lurker ability and pays for it with Mentor counters. Meanwhile `Vraska, the Cutting Glare` and `Thalia, the Survivor` attack on the ground. `Dalkovan Encampment` turns a spare {2}{W} into two extra attackers in the same combat.
+
+## Card roles
+
+| Card | Copies | Mana | Role |
+|---|---|---|---|
+| Arcane Amphisbaena | 4 | {1}{G} | Engine — 1/1 deathtouch, enters and empowers Jace 2 |
+| Keeper of the Quiet Hour | 4 | {3} | Engine and body — 3/2, enters and empowers Jace 2 |
+| Sanctum Lurker | 4 | {2}{B} | Engine — 3/2, empowers Jace 1, keeps planeswalkers alive at 0 loyalty and gives them the +2 drain ability |
+| Way of the Mentor | 4 | {2}{W} | Engine — empowers Jace 5, and every life gain puts a loyalty counter on each planeswalker |
+| Repurposed Enforcer | 4 | {1}{W} | Engine and attacker — 3/2 that empowers Jace for the number of creatures you control whenever it attacks |
+| Ajani Resolute | 4 | {1}{W} | Payoff — two-mana planeswalker, grows on life gain, 0 to gain 1 life, -4 for Ajani's Pridemate tokens |
+| Thalia, the Survivor | 4 | {3}{W} | Attacker and life gain — 3/4 lifelink, opponents pay {1} more for noncreature spells |
+| Vraska, the Cutting Glare | 4 | {B}{B}{G} | Attacker and removal — 4/4 deathtouch; with six or more lands it destroys a permanent on entry |
+| Solarium Sentry | 4 | {G}{W} | Body and life gain — 3/3 that gains 2 life whenever an opponent casts a spell with mana value 2 or less |
+
+## Lands as engines
+
+| Land | Copies | What it does |
+|---|---|---|
+| Dalkovan Encampment | 4 | Win condition — taps for {W}; enters tapped unless you control a Swamp or a Mountain; for {2}{W}, {T} creates two 1/1 red Warrior tokens that enter tapped and attacking, sacrificed at the next end step |
+| Etched Cornfield | 4 | Mana — {G} or {W}; enters tapped unless a player has 13 or less life |
+| Strangled Cemetery | 4 | Mana — {B} or {G}; same untap condition |
+| Neglected Manor | 4 | Mana — {W} or {B}; same untap condition |
+| Lush Portico | 4 | Mana — Forest Plains, so it taps for {G} or {W} and surveils 1 on entry; enters tapped |
+
+## Curve and mana
+
+Thirty-six nonland cards: sixteen at two mana, sixteen at three, four at four. The average cost is 2.67, and the deck wants to spend every turn from turn two on a creature or a planeswalker.
+
+- Twenty-four lands: four `Dalkovan Encampment`, four `Etched Cornfield`, four `Strangled Cemetery`, four `Neglected Manor`, four `Lush Portico`, two `Plains`, one `Swamp`, one `Forest`.
+- White is the main color with eighteen sources; green has thirteen, black has nine. `Vraska, the Cutting Glare` needs two black sources, so do not keep a hand that is counting on Vraska with only `Strangled Cemetery` and `Neglected Manor` as its black lands.
+- The three dual lands in the "13 or less life" cycle enter untapped the turn anyone is at 13 or less life, which is usually the turn the drain loop has already started.
+- `Dalkovan Encampment` needs the single `Swamp` (or no Mountains, since the deck runs none) to enter untapped; otherwise it enters tapped and is still a fine turn-four land drop.
+
+# Gameplay strategy
+
+## Early game
+
+Spend the first two turns on bodies, not on tricks. `Arcane Amphisbaena` and `Solarium Sentry` are the best turn-two plays because both are relevant with or without the engine: one trades up with deathtouch, the other turns cheap opposing spells into life gain, which `Way of the Mentor` and `Ajani Resolute` both convert into loyalty.
+
+`Ajani Resolute` on turn two is correct if the hand has a `Way of the Mentor` or `Sanctum Lurker` coming. Left alone it gains two loyalty per turn (its own trigger plus Mentor once Mentor is out), so it reaches four loyalty for the Pridemate tokens quickly.
+
+## The combo turn
+
+The turn the engine comes online is the turn `Sanctum Lurker` resolves with any planeswalker already on the board.
+
+- Activate the Lurker ability on each planeswalker you control in turn. Each activation deals 1 damage to each opponent and gains 1 life.
+- Each life gain puts a loyalty counter on each planeswalker you control from `Way of the Mentor`, and adds a counter to `Ajani Resolute` from its own ability.
+- The Jace token that started at 0 loyalty survives the activation because of Lurker, and now has counters again.
+- Attack with `Repurposed Enforcer` in the same turn: empower Jace X for the number of creatures you control tops the Jace back up before the next drain step.
+
+With three planeswalkers out, that is three life per turn off the board plus every attack. The loop does not need to be assembled in one turn: Lurker first, then Mentor, then the drain grows each turn.
+
+## Win condition 2
+
+Two other routes close games.
+
+- **Ground damage.** `Vraska, the Cutting Glare` is a 4/4 deathtouch for three; `Thalia, the Survivor` is a 3/4 lifelink that also taxes opposing noncreature spells; `Solarium Sentry`, `Repurposed Enforcer` and `Keeper of the Quiet Hour` are 3/2 and 3/3 bodies at two and three mana. `Ajani's Pridemate` tokens from Ajani Resolute grow on every life gain event, including the Lurker drains.
+- **Land as attacker.** `Dalkovan Encampment` makes two 1/1 red Warriors that enter tapped and attacking for {2}{W}, {T}. Two extra attackers is two extra Enforcer loyalty counters and two more points of damage; the tokens are sacrificed at the next end step, so they are for that attack only.
+
+## Mulligan guide
+
+- Keep two or three lands and at least one three-drop engine piece (`Sanctum Lurker`, `Way of the Mentor`) or a two-drop creature plus an empower spell.
+- Keep hands that contain `Sanctum Lurker` and any planeswalker or empower card; the loop is the deck.
+- Ship hands with four or more lands and no engine; the deck can only use twenty-four lands once.
+- Do not keep a hand that needs `Vraska, the Cutting Glare` on turn three without two black sources.
+
+## Key interactions and edge cases
+
+- `Sanctum Lurker` only stops planeswalkers from being put into the graveyard for having 0 loyalty. They stay on the battlefield at 0 loyalty, cannot pay a minus ability, and can still activate the Lurker's +2 to climb back up.
+- Empower only creates a Jace token if you do not control one; otherwise the counters go on the Jace you already have. Multiple empowers in one turn stack on the same token, which is exactly what the drain loop wants.
+- `Ajani Resolute` is a planeswalker, so it also gets the Lurker +2 ability and Way of the Mentor counters. Its own "whenever you gain life" trigger fires on the Lurker's gain, so each drain activation adds two loyalty to Ajani.
+- `Way of the Mentor`, `Ajani Resolute`, `Thalia, the Survivor` and `Vraska, the Cutting Glare` are legendary. The fourth copy is in the deck for consistency; a second copy in hand waits until the first is answered.
+- `Solarium Sentry` triggers on opponent spells with mana value 2 or less only. That is a life gain trigger for Mentor and Ajani, even if the spell is a removal spell pointed at the Sentry.
+- `Dalkovan Encampment` enters untapped only with a Swamp or Mountain in play; the deck runs one `Swamp` and no Mountains. Its {2}{W} activation can be used at the start of combat to make two attackers, and the Warriors count for `Repurposed Enforcer`'s X.
+- `Vraska, the Cutting Glare` gives the opponent a Treasure when it destroys a permanent. Destroy something that costs more than the Treasure ramps them, and never fire it at a land.
+
+## Matchups
+
+- **Jeskai Lessons:** the removal deck. `Sanctum Lurker` out of a removal spell is the whole game; keep the Lurker for the turn you already have a planeswalker and a Mentor on the board. `Thalia, the Survivor` taxes their noncreature spells, and every lesson they cast after that costs one more.
+- **Selesnya Ouroboroid:** creature midrange. `Vraska, the Cutting Glare` trades with anything and `Arcane Amphisbaena` has deathtouch, so the ground is not lost. Drain over the top; their big bodies do not block a planeswalker ability.
+- **Mono-Green Landfall:** the fastest of the four. Do not attack into their blockers on turn two; get Lurker down, drain, and let `Thalia, the Survivor` and `Solarium Sentry` race with lifelink and two extra life per cheap spell. The simulations score this matchup highest of the four.
+- **4c Control:** sweepers and counters. `Ajani Resolute` survives most creature removal, and every planeswalker is immune to "destroy target creature". Bait the counterspell with `Repurposed Enforcer` before committing `Way of the Mentor`, and keep `Dalkovan Encampment` as a late-game attacker maker.
+
+# Iterations
+
+| Round | Change | Result |
+|---|---|---|
+| v1 | First assembled list: 36 spells (nine four-ofs) on 24 lands, engine `Sanctum Lurker` + `Way of the Mentor` + `Ajani Resolute` | all gates pass: sim 77.6, worst 71.5, T4 0.612, P(4 lands) 0.610, synergy 73.9 |
+| swap search | 30 automated synergy-partner swaps scored on cohesion, goldfish T4, land probability and pair assembly, plus three manual swaps (Vraska to Marwyn, Thalia to Heartstring Puller, Vraska to Gideon the Oathless) | none accepted; manual swaps scored 71.2, 72.8 and 66.5; final run sim 77.9, worst 68.0, T4 0.632, P(4 lands) 0.635 |
+
+v1 to final: sim mean 77.6 to 77.9, worst matchup 71.5 to 68.0, goldfish T4 0.612 to 0.632, P(4 lands) 0.610 to 0.635, synergy 73.9. The v1 list stood as the final list.
+
+# Deck list (Arena import)
+
+```text
+Sanctum Cadence
+Deck
+4 Arcane Amphisbaena
+4 Keeper of the Quiet Hour
+4 Sanctum Lurker
+4 Way of the Mentor
+4 Repurposed Enforcer
+4 Ajani Resolute
+4 Thalia, the Survivor
+4 Vraska, the Cutting Glare
+4 Solarium Sentry
+4 Dalkovan Encampment
+4 Etched Cornfield
+4 Strangled Cemetery
+4 Neglected Manor
+4 Lush Portico
+2 Plains
+1 Swamp
+1 Forest
+```
