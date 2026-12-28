@@ -2,8 +2,6 @@
 title: "Today's Decks"
 ---
 
-Deck guides published **2026-12-27**:
+Deck guides published **2026-12-28**:
 
-- **[Prospect the Seam](decks/2026-12-27-prospect-the-seam.html)** — Four-color Landfall and Discover combo — every land drop digs, every dig burns  `combo` `landfall` `discover`
-- **[Double Take](decks/2026-12-27-double-take.html)** — Blue-green second-draw tempo, where every extra card builds the board  `combo` `second-draw`
-- **[Bloomstitch](decks/2026-12-27-bloomstitch.html)** — Naya (green-white-red) prepared Seed Suture loop into +1/+1 counters and Ajani lifegain — Reality Fracture  `reality-fracture` `prepared`
+- **[Chiroptomancy](decks/2026-12-28-chiroptomancy.html)** — White-black Bat Cleric lifegain drain (pair: Starscape Cleric + Moonrise Cleric, with the Detective pair Novice Inspector + Wojek Investigator)  `combo` `lifegain`

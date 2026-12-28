@@ -1,0 +1,157 @@
+---
+title: "Chiroptomancy"
+subtitle: "White-black Bat Cleric lifegain drain (pair: Starscape Cleric + Moonrise Cleric, with the Detective pair Novice Inspector + Wojek Investigator)"
+date: "2026-12-28"
+categories: ["combo", "lifegain"]
+---
+
+
+# At a glance
+
+| Field | Detail |
+|---|---|
+| Format | Standard |
+| Colors | White, black (two colors, no splash) |
+| Archetype | Combo-aggro: lifegain drain engine with a flying pressure plan |
+| Size | 60 cards, 24 lands, 36 creatures |
+| Primary win | **Starscape Cleric** plus **Marauding Blight-Priest** and **Wispdrinker Vampire** drain the opponent for one life per lifegain event; **Moonrise Cleric** makes a lifegain event every attack, and **Lifecreed Duo** and **Dazzling Angel** make one every time a creature enters |
+| Secondary win | Flying damage: **Moonrise Cleric** (2/3), **Wojek Investigator** (2/4 vigilance), **Wispdrinker Vampire** (2/4), **Dazzling Angel** (2/3), **Lifecreed Duo** (1/2), with **Essence Channeler** growing on every lifegain trigger |
+| Land as engine | **Restless Fortress** attacks as a 1/4 Nightmare and its attack trigger makes the defending player lose 2 and you gain 2, which is a lifegain event for both drain payoffs |
+
+# Overview
+
+The deck is built on one seed pair. **Starscape Cleric** (`{1}{B}`, 2/1 Bat Cleric, flying, can't block) says "whenever you gain life, each opponent loses 1 life". **Moonrise Cleric** (`{1}{W/B}{W/B}`, 2/3 Bat Cleric, flying) says "whenever this creature attacks, you gain 1 life". Together, one attacking Moonrise Cleric turns into one point of drain every combat, and it does so without spending a card or mana.
+
+Everything else is either a second copy of that trigger or a second copy of that payoff:
+
+- Payoff redundancy: **Marauding Blight-Priest** (`{2}{B}`, 3/2) has the same drain trigger as Starscape Cleric. **Wispdrinker Vampire** (`{2}{W}{B}`, 2/4, flying) drains and gains one whenever another creature you control with power 2 or less enters, and every creature in the list has power 2 or less.
+- Trigger redundancy: **Lifecreed Duo** (`{1}{W}`, 1/2 Bat Bird, flying) and **Dazzling Angel** (`{2}{W}`, 2/3, flying) each gain 1 life whenever another creature you control enters. **Restless Fortress** gains 2 life when it attacks. **Moonrise Cleric** gains 1 life when it attacks.
+- Card flow: **Novice Inspector** (`{W}`, 1/2) investigates when it enters, **Wojek Investigator** (`{2}{W}`, 2/4, flying, vigilance) investigates on upkeep. The Clue tokens trade two mana for a card, which keeps the engine fed in the long games.
+
+There is no infinite combo here. The kill is a compounding one-sided drain: every creature that enters is worth about one point of drain (two if a drain payoff is out, three if two are out), every attack with Moonrise Cleric is worth one point, and every attack with Restless Fortress is worth two.
+
+# Approach
+
+## Game plan phases
+
+| Phase | Turns | What the deck does |
+|---|---|---|
+| Setup | 1-2 | Land, **Novice Inspector** to bank a Clue, and a two-drop engine piece: **Starscape Cleric**, **Lifecreed Duo** or **Essence Channeler** |
+| Engine on line | 3-4 | Land **Moonrise Cleric** and **Marauding Blight-Priest** or **Wispdrinker Vampire**. Now every creature entry and every attack is a drain trigger |
+| Pressure | 4-6 | Attack with the flying team, activate **Restless Fortress** when the board is stalled, spend Clues for extra threats, drain out the remaining life |
+
+## Card roles
+
+| Card | Cost | Role |
+|---|---|---|
+| Starscape Cleric | `{1}{B}` | Drain payoff. Offspring `{2}{B}` makes a second 1/1 copy, which doubles every future drain trigger |
+| Moonrise Cleric | `{1}{W/B}{W/B}` | Trigger engine. One lifegain event per attack, every combat |
+| Marauding Blight-Priest | `{2}{B}` | Second drain payoff, 3/2 body |
+| Wispdrinker Vampire | `{2}{W}{B}` | Drain plus lifegain on every small creature entering; late-mana activation `{5}{W}{B}` gives the team deathtouch and lifelink |
+| Lifecreed Duo | `{1}{W}` | Lifegain trigger on every creature entry; flying body |
+| Dazzling Angel | `{2}{W}` | Lifegain trigger on every creature entry; 2/3 flying body |
+| Essence Channeler | `{1}{W}` | Grows with a +1/+1 counter on every lifegain trigger; hands the counters to another creature when it dies |
+| Novice Inspector | `{W}` | One-drop body that triggers the "another creature enters" effects and banks a Clue |
+| Wojek Investigator | `{2}{W}` | Flying pressure that draws cards through Clues when the opponent has more cards in hand |
+
+## Lands as engines
+
+| Land | Role |
+|---|---|
+| Restless Fortress (4) | Win-condition land. `{2}{W}{B}` turns it into a 1/4 Nightmare; its attack trigger makes the defending player lose 2 and you gain 2, which fires Starscape Cleric and Marauding Blight-Priest for 1 each |
+| Godless Shrine (4) | Untapped white or black for 2 life; the life loss also turns on Essence Channeler's flying and vigilance |
+| Concealed Courtyard (4) | Untapped white or black while you control two or fewer other lands, which covers the turns that matter |
+| Bleachbone Verge (2) | Black on turn one, white once a Plains or Swamp is down |
+| Swamp (5), Plains (5) | Basics; white is the heavier color in the costs |
+
+## Curve and mana
+
+| CMC | Count | Cards |
+|---|---|---|
+| 1 | 4 | Novice Inspector |
+| 2 | 12 | Starscape Cleric, Lifecreed Duo, Essence Channeler |
+| 3 | 16 | Moonrise Cleric, Marauding Blight-Priest, Dazzling Angel, Wojek Investigator |
+| 4 | 4 | Wispdrinker Vampire |
+
+Average mana value of the 36 creatures is 2.56. Twenty-four lands support it: goldfish simulation puts the chance of four lands by turn 4 at 0.63, the turn-4 curve consistency at 0.62, and the deck holds a 89.6 average win rate across the four-deck gauntlet (worst matchup 83.5).
+
+# Gameplay strategy
+
+## Early game
+
+Turns 1 to 3 are about landing a drain payoff before the first lifegain event. **Starscape Cleric** on turn 2 is the ideal start; **Essence Channeler** or **Lifecreed Duo** is the backup. **Novice Inspector** on turn 1 is worth it even without a payoff, because its Clue is a card later and its body turns on Wispdrinker Vampire.
+
+Do not trade creatures. The deck loses nothing by chumping with a 1/2 when Starscape Cleric is on the board, because the flying team does the actual damage and the drain does not depend on combat damage.
+
+## Engine turns and the combo turn
+
+The "combo turn" is any turn where two or more lifegain events happen. Sequence a turn like this:
+
+1. Attack with **Moonrise Cleric** (lifegain event one).
+2. Cast a creature, for example **Dazzling Angel** or **Lifecreed Duo**: their own entry is a lifegain event (two), and it also triggers **Lifecreed Duo** or **Dazzling Angel** already on the battlefield (three) and **Wispdrinker Vampire** (drain 1, gain 1, so four).
+3. If a **Starscape Cleric** and a **Marauding Blight-Priest** are both out, each event drains 2 instead of 1.
+
+Offspring is the quiet multiplier. Starscape Cleric with offspring paid is two drain payoffs in one card; with a Blight-Priest alongside, one creature entry drains 3 or 4. Offspring is best paid when the board is stable and the extra 1/1 body will not be blocked anyway (Starscape Cleric cannot block, so it is a pure attacker).
+
+## Win condition two
+
+When the opponent's blockers stop the drain from closing, the deck wins with the air force. **Wojek Investigator** and **Wispdrinker Vampire** are 2/4 fliers, **Moonrise Cleric** and **Dazzling Angel** are 2/3, and **Restless Fortress** is a 1/4 that also drains 2 per attack. Against a stalled board, activate Fortress in the precombat main phase and attack with it and the flying team: the Fortress trigger alone is 2 drain plus 2 life, and any drain payoff on the board adds 1 or 2 more.
+
+## Mulligan guide
+
+- Keep: two or three lands, at least one of them black, plus a two-drop engine piece (**Starscape Cleric**, **Lifecreed Duo**, **Essence Channeler**) and ideally **Moonrise Cleric** or **Marauding Blight-Priest**.
+- Keep on the play: **Novice Inspector** plus any drain payoff and two lands.
+- Mulligan: hands with one land, hands with no payoff and no two-drop, hands where the only action costs four or more.
+- Never mulligan for the seed pair specifically. The engine is eight payoffs and twelve lifegain triggers; any two of them are enough.
+
+## Key interactions and edge cases
+
+- **Wispdrinker Vampire counts every creature that enters**, including the offspring token from Starscape Cleric and the creature made by the opponent's effects that is not yours (it says "another creature you control", so only your own).
+- **Starscape Cleric cannot block.** Do not count it as a blocker; it is a drain engine and an attacker.
+- **Essence Channeler's flying and vigilance need life loss this turn.** The free source is **Godless Shrine** entering untapped for 2 life; otherwise it is a 2/1 ground creature that still grows on every lifegain trigger.
+- **Restless Fortress enters tapped**, and its activation costs `{2}{W}{B}`. It is a distant win condition, not a turn-4 play; do not hold a land drop to activate it.
+- **Clues cost `{2}` to crack.** Crack them on the opponent's end step or when you are flooding; Wojek Investigator makes more of them when the opponent has more cards in hand.
+- **Moonrise Cleric's trigger needs an attack.** Attacking into a bigger blocker is still worth 1 drain per payoff on the board, so attack even when the trade is bad.
+- **Offspring is optional.** Paying `{2}{B}` for a Starscape Cleric copy is only worth it when you already have a lifegain trigger or another payoff; otherwise spend the mana on a creature.
+
+## Matchups
+
+| Opponent | Plan | Gauntlet win rate |
+|---|---|---|
+| Jeskai Lessons | Race with fliers before their Lessons pull ahead; keep Clues to refill after their sweepers | 89.5% |
+| Selesnya Ouroboroid | Go wide with flying drain; their ground board is irrelevant to the drain plan | 83.5% |
+| Mono-Green Landfall | Fastest race in the gauntlet: chump with ground bodies, win with flyers and Restless Fortress | 99.0% |
+| 4c Control | Deploy two threats per turn where possible; Wojek Investigator and Clues beat one-for-one answers | 86.5% |
+
+# Iterations
+
+| Round | Change | Gates | sim mean | T4 | P(4 lands) |
+|---|---|---|---|---|---|
+| v1 | 28-card lifegain core with Essence Channeler x4, Inspiring Overseer x2, Darkstar Augur x2, Case of the Uneaten Feast x4 | 10 of 11, combo_assembly failed (no nonland pair detected) | 72.1 | 0.633 | 0.634 |
+| v2 | -2 Inspiring Overseer, -2 Darkstar Augur, +4 Destroy Evil, +4 Withering Torment | REVERT, legal gate failed (Destroy Evil is not Standard) | 45.9 | 0.642 | 0.645 |
+| v3 | -4 Destroy Evil, -4 Withering Torment, +4 Mortify, +4 Murder | 11 of 11 pass, but eight spell slots cost 23 points of gauntlet win rate | 48.8 | 0.609 | 0.589 |
+| v4 | -4 Mortify, -4 Murder, -4 Case of the Uneaten Feast, +4 Essence Channeler, +4 Novice Inspector, +4 Wojek Investigator | 11 of 11 pass, ACCEPT | 89.6 | 0.618 | 0.628 |
+
+The final list is the v4 list. The automated swap search evaluated 24 further one-for-one swaps against the deterministic features (cohesion, turn-4 consistency, land-drop probability, pair assembly) and found no improving swap, so the list is unchanged.
+
+# Deck list (Arena import)
+
+```
+Chiroptomancy
+Deck
+4 Starscape Cleric
+4 Moonrise Cleric
+4 Marauding Blight-Priest
+4 Wispdrinker Vampire
+4 Lifecreed Duo
+4 Dazzling Angel
+4 Essence Channeler
+4 Novice Inspector
+4 Wojek Investigator
+4 Restless Fortress
+4 Godless Shrine
+4 Concealed Courtyard
+2 Bleachbone Verge
+5 Swamp
+5 Plains
+```
