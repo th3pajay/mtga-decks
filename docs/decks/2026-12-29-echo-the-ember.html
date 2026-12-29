@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2026-12-29">
+
+<title>Echo the Ember – MTG Decks — Daily Standard Guides</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-a8dd2cfac03084eab458e3b1c626e1f0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">MTG Decks — Daily Standard Guides</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Today</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../archive.html"> 
+<span class="menu-text">Archive</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#at-a-glance" id="toc-at-a-glance" class="nav-link active" data-scroll-target="#at-a-glance">At a glance</a></li>
+  <li><a href="#overview" id="toc-overview" class="nav-link" data-scroll-target="#overview">Overview</a></li>
+  <li><a href="#approach" id="toc-approach" class="nav-link" data-scroll-target="#approach">Approach</a>
+  <ul class="collapse">
+  <li><a href="#game-plan-in-three-phases" id="toc-game-plan-in-three-phases" class="nav-link" data-scroll-target="#game-plan-in-three-phases">Game plan in three phases</a></li>
+  <li><a href="#card-roles" id="toc-card-roles" class="nav-link" data-scroll-target="#card-roles">Card roles</a></li>
+  <li><a href="#lands-as-engines" id="toc-lands-as-engines" class="nav-link" data-scroll-target="#lands-as-engines">Lands as engines</a></li>
+  <li><a href="#curve-and-mana" id="toc-curve-and-mana" class="nav-link" data-scroll-target="#curve-and-mana">Curve and mana</a></li>
+  </ul></li>
+  <li><a href="#gameplay-strategy" id="toc-gameplay-strategy" class="nav-link" data-scroll-target="#gameplay-strategy">Gameplay strategy</a>
+  <ul class="collapse">
+  <li><a href="#early-game-turns-13" id="toc-early-game-turns-13" class="nav-link" data-scroll-target="#early-game-turns-13">Early game (turns 1–3)</a></li>
+  <li><a href="#mid-game-and-the-combo-turn" id="toc-mid-game-and-the-combo-turn" class="nav-link" data-scroll-target="#mid-game-and-the-combo-turn">Mid game and the combo turn</a></li>
+  <li><a href="#win-condition-2-the-ox-and-the-beatdown" id="toc-win-condition-2-the-ox-and-the-beatdown" class="nav-link" data-scroll-target="#win-condition-2-the-ox-and-the-beatdown">Win condition 2: the Ox and the beatdown</a></li>
+  <li><a href="#mulligan-guide" id="toc-mulligan-guide" class="nav-link" data-scroll-target="#mulligan-guide">Mulligan guide</a></li>
+  <li><a href="#key-interactions-and-edge-cases" id="toc-key-interactions-and-edge-cases" class="nav-link" data-scroll-target="#key-interactions-and-edge-cases">Key interactions and edge cases</a></li>
+  <li><a href="#matchups" id="toc-matchups" class="nav-link" data-scroll-target="#matchups">Matchups</a></li>
+  </ul></li>
+  <li><a href="#iterations" id="toc-iterations" class="nav-link" data-scroll-target="#iterations">Iterations</a></li>
+  <li><a href="#deck-list-arena-import" id="toc-deck-list-arena-import" class="nav-link" data-scroll-target="#deck-list-arena-import">Deck list (Arena import)</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Echo the Ember</h1>
+<p class="subtitle lead">Boros spell-copy burn — Lightning Strike and Lightning Helix</p>
+  <div class="quarto-categories">
+    <div class="quarto-category">combo</div>
+    <div class="quarto-category">spell-copy</div>
+    <div class="quarto-category">burn</div>
+  </div>
+  </div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 29, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="at-a-glance" class="level1">
+<h1>At a glance</h1>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Format</td>
+<td>Standard</td>
+</tr>
+<tr class="even">
+<td>Colors</td>
+<td>Boros — red / white</td>
+</tr>
+<tr class="odd">
+<td>Archetype</td>
+<td>Low-curve spell burn with a copy engine</td>
+</tr>
+<tr class="even">
+<td>Size</td>
+<td>60 cards, 24 lands</td>
+</tr>
+<tr class="odd">
+<td>Core engine</td>
+<td>Aziza, Mage Tower Captain copying Lightning Strike and Lightning Helix</td>
+</tr>
+<tr class="even">
+<td>Primary win</td>
+<td>Burn: Lightning Strike, Lightning Helix, Shock and Boltwave, doubled by Aziza</td>
+</tr>
+<tr class="odd">
+<td>Secondary win</td>
+<td>Restless Bivouac as an Ox attacker and the creature beatdown plan</td>
+</tr>
+<tr class="even">
+<td>Nonland curve</td>
+<td>8 one-drops, 28 twos</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="overview" class="level1">
+<h1>Overview</h1>
+<p>Echo the Ember is a Boros burn deck built on a two-card core: <code>Lightning Strike</code> and <code>Lightning Helix</code>. Both cost two mana, both deal three damage, and together they are the deck’s damage output and its life buffer — Helix gains three life every time it burns for three. The deck turns that cheap, repeatable damage into an engine with <code>Aziza, Mage Tower Captain</code>.</p>
+<p>Aziza is a 2/2 for {R}{W} that reads: whenever you cast an instant or sorcery spell, you may tap three untapped creatures you control. If you do, copy that spell. Every burn spell in the deck is a legal copy target, so Aziza converts a wide board into double damage: two <code>Boltwave</code> trigger pulls hit for 3 each and the copy hits for 3 again, and a copied <code>Lightning Strike</code> or <code>Lightning Helix</code> is six damage from one card.</p>
+<p>The deck supplies the three bodies Aziza needs for free. <code>Resolute Reinforcements</code> and <code>Invasion Reinforcements</code> are both {1}{W} flash creatures that enter and create a 1/1 token, so each one is two creatures from a single card. <code>Searslicer Goblin</code> makes a 1/1 Goblin at the end of every turn you attacked. That means Aziza plus a single token maker already satisfies the tap cost, and the tapped creatures are 1/1s you were never going to block with anyway.</p>
+<p>The rest of the deck is cheap burn and prowess pressure. <code>Emberheart Challenger</code> is a hasty 2/2 with prowess and valiant, <code>Shock</code> is a one-mana Shock, and <code>Boltwave</code> is a one-mana sorcery that deals 3 damage to each opponent. Nothing in the list costs more than two mana, so the deck empties its hand on curve and wins on the turn it runs out of cards to cast.</p>
+</section>
+<section id="approach" class="level1">
+<h1>Approach</h1>
+<section id="game-plan-in-three-phases" class="level2">
+<h2 class="anchored" data-anchor-id="game-plan-in-three-phases">Game plan in three phases</h2>
+<ol type="1">
+<li><strong>Turns 1–2, deploy and chip.</strong> Cast a one-drop burn spell on turn one, then a creature on turn two. <code>Searslicer Goblin</code> and <code>Emberheart Challenger</code> attack immediately; <code>Resolute Reinforcements</code> and <code>Invasion Reinforcements</code> arrive at instant speed and keep two bodies on the board.</li>
+<li><strong>Turns 3–4, build the copy turn.</strong> Land Aziza and hold the burn. Get to three untapped creatures (Aziza plus any two tokens or creatures) and keep at least one instant or sorcery in hand. Enemy creatures die to Shock, Strike and Helix; the player takes the rest.</li>
+<li><strong>Turn 5 and later, close.</strong> Copy a burn spell with Aziza every combat step, animate <code>Restless Bivouac</code> when the ground is locked, and finish with the last Boltwave or Helix. The deck is happy to attack with everything and burn over the top.</li>
+</ol>
+</section>
+<section id="card-roles" class="level2">
+<h2 class="anchored" data-anchor-id="card-roles">Card roles</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Card</th>
+<th>Copies</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lightning Strike</td>
+<td>4</td>
+<td>Core burn — {1}{R}, 3 damage to any target</td>
+</tr>
+<tr class="even">
+<td>Lightning Helix</td>
+<td>4</td>
+<td>Core burn — {R}{W}, 3 damage and 3 life</td>
+</tr>
+<tr class="odd">
+<td>Aziza, Mage Tower Captain</td>
+<td>4</td>
+<td>Engine — tap three creatures to copy an instant or sorcery</td>
+</tr>
+<tr class="even">
+<td>Shock</td>
+<td>4</td>
+<td>Cheap burn — {R}, 2 damage, fuels the copy turn</td>
+</tr>
+<tr class="odd">
+<td>Boltwave</td>
+<td>4</td>
+<td>Reach — {R} sorcery, 3 damage to each opponent</td>
+</tr>
+<tr class="even">
+<td>Resolute Reinforcements</td>
+<td>4</td>
+<td>Bodies — {1}{W} flash 1/1 plus a 1/1 Soldier token</td>
+</tr>
+<tr class="odd">
+<td>Invasion Reinforcements</td>
+<td>4</td>
+<td>Bodies — {1}{W} flash 1/1 plus a 1/1 Ally token</td>
+</tr>
+<tr class="even">
+<td>Emberheart Challenger</td>
+<td>4</td>
+<td>Pressure — haste 2/2, prowess, valiant card draw</td>
+</tr>
+<tr class="odd">
+<td>Searslicer Goblin</td>
+<td>4</td>
+<td>Bodies — Raid makes a 1/1 Goblin each end step</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="lands-as-engines" class="level2">
+<h2 class="anchored" data-anchor-id="lands-as-engines">Lands as engines</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Land</th>
+<th>What it does for the plan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Restless Bivouac</td>
+<td>Win condition land: <code>{1}{R}{W}</code> turns it into a 2/2 Ox attacker, and its attack trigger puts a +1/+1 counter on a creature — which also fires Emberheart Challenger’s valiant</td>
+</tr>
+<tr class="even">
+<td>Elegant Parlor</td>
+<td>Red or white mana, enters tapped, surveils 1 — digs past a land or a dead burn spell</td>
+</tr>
+<tr class="odd">
+<td>Sacred Foundry</td>
+<td>Red or white with the option to enter untapped for 2 life, which is a real cost only when racing</td>
+</tr>
+<tr class="even">
+<td>Mountain, Plains</td>
+<td>12 basics; red is the primary color (Strike, Shock, Boltwave, Challenger, Goblin and Aziza all need it), white pays for Helix, Aziza and the token makers</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="curve-and-mana" class="level2">
+<h2 class="anchored" data-anchor-id="curve-and-mana">Curve and mana</h2>
+<p>24 lands: 4 <code>Restless Bivouac</code>, 4 <code>Elegant Parlor</code>, 4 <code>Sacred Foundry</code>, 7 <code>Mountain</code>, 5 <code>Plains</code>. Every land in the deck produces red, white, or both; the deck wants red on turn one and white by turn two for <code>Aziza</code> or <code>Lightning Helix</code>. Twelve basics plus eight duals means the fourth land drop arrives on schedule (P(4 lands by turn 4) is 0.64).</p>
+<p>The nonland curve is 8 one-drops and 28 two-drops, average mana value 1.75. There are no three-mana plays, so a hand of four lands is not a liability — the deck uses the extra mana to animate <code>Restless Bivouac</code> and cast two spells a turn.</p>
+</section>
+</section>
+<section id="gameplay-strategy" class="level1">
+<h1>Gameplay strategy</h1>
+<section id="early-game-turns-13" class="level2">
+<h2 class="anchored" data-anchor-id="early-game-turns-13">Early game (turns 1–3)</h2>
+<ul>
+<li>Turn one: <code>Shock</code> their creature, <code>Boltwave</code> if the coast is clear, or hold burn and pass with <code>Resolute Reinforcements</code> in hand (flash means it never sits dead).</li>
+<li>Turn two: one of the seven two-drop bodies. <code>Searslicer Goblin</code> and <code>Emberheart Challenger</code> attack on turn two and again on turn three.</li>
+<li>Turn three: Aziza on a board that has two other creatures, or a second token maker into Aziza on turn four. Do not run out a lone Aziza into open mana if a burn spell and a token are both in hand — the copy turn is the point.</li>
+<li><code>Emberheart Challenger</code> wants to be targeted. Aziza copies do not target your own cards, but <code>Restless Bivouac</code>’s attack trigger does: put the counter on the mouse, trigger valiant, and exile the top card for an extra spell this turn.</li>
+</ul>
+</section>
+<section id="mid-game-and-the-combo-turn" class="level2">
+<h2 class="anchored" data-anchor-id="mid-game-and-the-combo-turn">Mid game and the combo turn</h2>
+<ol type="1">
+<li>Count untapped creatures. Three is the cost: Aziza plus two tokens, or Aziza plus a token maker’s two bodies.</li>
+<li>Cast the biggest burn spell you can afford, then tap three creatures. The copy resolves separately, so a copied <code>Lightning Helix</code> is 6 damage and 6 life; a copied <code>Boltwave</code> is 6 to the face; a copied <code>Lightning Strike</code> is 6 damage, with a second target if you want one.</li>
+<li>Tap the tokens, not Aziza, whenever you have three others — the trigger only cares that three creatures are tapped, and tapped tokens are blockers you never wanted to hold back anyway.</li>
+<li>Repeat every turn. A board of Aziza plus two token makers is a two-charge copy engine; each <code>Shock</code> becomes 4 damage, each <code>Boltwave</code> 6, each <code>Strike</code> or <code>Helix</code> 6.</li>
+<li>Only copy when the damage is lethal or the trade is good, and keep blockers if you need them.</li>
+</ol>
+</section>
+<section id="win-condition-2-the-ox-and-the-beatdown" class="level2">
+<h2 class="anchored" data-anchor-id="win-condition-2-the-ox-and-the-beatdown">Win condition 2: the Ox and the beatdown</h2>
+<p>When the burn runs out or the opponent has stabilized at low life behind blockers, animate <code>Restless Bivouac</code> for {1}{R}{W}. It becomes a 2/2 red and white Ox that is still a land, and every attack puts a +1/+1 counter on a target creature you control — usually Emberheart Challenger, which then grows with prowess and valiant. The Ox also keeps the clock on the board without spending a card. Attack with the tokens, the Challenger and the Ox together; the opponent has to block the tokens or take the counters and the damage.</p>
+</section>
+<section id="mulligan-guide" class="level2">
+<h2 class="anchored" data-anchor-id="mulligan-guide">Mulligan guide</h2>
+<ul>
+<li>Keep two or three lands (at least one red source and one white source), at least one creature that produces two bodies (<code>Resolute Reinforcements</code> or <code>Invasion Reinforcements</code>), and a burn spell.</li>
+<li>Keep hands with <code>Aziza, Mage Tower Captain</code> plus a token maker plus two lands — that is the engine assembled by turn three.</li>
+<li>Ship hands with four or more lands and no creatures, hands with no red source, and hands with only burn and no way to stick three creatures.</li>
+<li>On the draw against fast aggro, keep <code>Shock</code> or <code>Lightning Strike</code> as interaction rather than treating them as face damage.</li>
+</ul>
+</section>
+<section id="key-interactions-and-edge-cases" class="level2">
+<h2 class="anchored" data-anchor-id="key-interactions-and-edge-cases">Key interactions and edge cases</h2>
+<ul>
+<li>Aziza’s copy taps three untapped creatures as a cost. Creatures tapped to attack are not available; attack after you copy, not before.</li>
+<li>The copy is a second spell object on the stack. <code>Boltwave</code> says “each opponent”, so the copy also hits each opponent for 3.</li>
+<li><code>Lightning Helix</code> can gain you out of range in races: 3 damage plus 3 life, 6 plus 6 when copied, is a 12-point swing.</li>
+<li><code>Shock</code>, <code>Strike</code> and <code>Helix</code> can kill creatures, so the deck is never short of interaction; <code>Boltwave</code> cannot target a creature.</li>
+<li><code>Emberheart Challenger</code>’s valiant triggers on the first targeting each turn, and <code>Restless Bivouac</code>’s attack trigger is a target. Attack with the Ox before you need your last spell.</li>
+<li><code>Searslicer Goblin</code>’s Raid trigger checks that you attacked this turn, not that the Goblin attacked; the token arrives at end of turn and is available as an Aziza tap on your next turn.</li>
+<li>Fizzle protection: the copy is created on cast, so if the original spell is countered the copy still resolves.</li>
+<li>Both token makers are flash. Keeping three mana open with <code>Resolute Reinforcements</code> in hand means a surprise third creature for Aziza on the opponent’s end step.</li>
+</ul>
+</section>
+<section id="matchups" class="level2">
+<h2 class="anchored" data-anchor-id="matchups">Matchups</h2>
+<ul>
+<li><strong>Mono-Green Landfall:</strong> the best matchup. They have no interaction for Aziza and cannot block the tokens profitably; burn the face from turn one and copy a Helix or Boltwave for the last six points. Simulation scores 77 to 82 percent.</li>
+<li><strong>Jeskai Lessons:</strong> they have removal and counters. Play around them by keeping the token makers until Aziza has landed, and use Helix and Shock on their creatures only when it buys a full turn. A copied Boltwave does not care about blockers.</li>
+<li><strong>Selesnya Ouroboroid:</strong> creature midrange with bigger bodies. <code>Restless Bivouac</code> and the tokens chump while you burn over the top; save <code>Shock</code> for their mana creatures and do not copy until the damage is lethal or the board is stuck.</li>
+<li><strong>4c Control:</strong> sweepers. Do not overcommit two bodies plus a fourth creature into a board wipe; hold flash token makers for end of turn, and lean on <code>Boltwave</code> and the animated Ox, both of which survive sorcery-speed sweepers.</li>
+</ul>
+</section>
+</section>
+<section id="iterations" class="level1">
+<h1>Iterations</h1>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Round</th>
+<th>Change</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>v1</td>
+<td>38 nonlands on 22 lands: core burn plus <code>Slickshot Show-Off</code>, <code>Thunderdrum Soloist</code>, <code>Emberheart Challenger</code>, both token makers and <code>Searslicer Goblin</code></td>
+<td>fail: T4 0.543, P(4 lands) 0.543, combo assembly 0.00 (no nonland pair detected); sim 59.6, synergy 75.5</td>
+</tr>
+<tr class="even">
+<td>v2</td>
+<td>-4 Slickshot Show-Off, -2 Thunderdrum Soloist, +4 Invasion Reinforcements, +2 Mountain, +1 Plains (a detected token pair and the 24th land)</td>
+<td>all gates pass: sim 63.4, T4 0.623, P(4 lands) 0.615, synergy 77.2, pair Resolute Reinforcements + Invasion Reinforcements 0.307</td>
+</tr>
+<tr class="odd">
+<td>swap search</td>
+<td>30 automated synergy-partner swaps scored on cohesion, goldfish T4, land probability and pair assembly</td>
+<td>none accepted; final run sim 63.9, worst 51.5, T4 0.632, P(4 lands) 0.641</td>
+</tr>
+</tbody>
+</table>
+<p>v1 to final: goldfish T4 0.543 to 0.632, P(4 lands) 0.543 to 0.641, synergy 75.5 to 77.2, gauntlet mean 59.6 to 63.9, worst matchup 51.5.</p>
+</section>
+<section id="deck-list-arena-import" class="level1">
+<h1>Deck list (Arena import)</h1>
+<pre class="text"><code>Echo the Ember
+Deck
+4 Lightning Strike
+4 Lightning Helix
+4 Shock
+4 Boltwave
+4 Aziza, Mage Tower Captain
+4 Emberheart Challenger
+4 Resolute Reinforcements
+4 Invasion Reinforcements
+4 Searslicer Goblin
+4 Elegant Parlor
+4 Restless Bivouac
+4 Sacred Foundry
+7 Mountain
+5 Plains</code></pre>
+
+
+</section>
+
+</main> <!-- /main -->
+<script data-goatcounter="https://th3pajay.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>From th3pajay — a new Standard deck guide every morning</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p><a href="https://github.com/th3pajay/mtga-decks">Source on GitHub</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

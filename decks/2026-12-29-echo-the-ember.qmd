@@ -1,0 +1,144 @@
+---
+title: "Echo the Ember"
+subtitle: "Boros spell-copy burn — Lightning Strike and Lightning Helix"
+date: "2026-12-29"
+categories: ["combo", "spell-copy", "burn"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|---|---|
+| Format | Standard |
+| Colors | Boros — red / white |
+| Archetype | Low-curve spell burn with a copy engine |
+| Size | 60 cards, 24 lands |
+| Core engine | Aziza, Mage Tower Captain copying Lightning Strike and Lightning Helix |
+| Primary win | Burn: Lightning Strike, Lightning Helix, Shock and Boltwave, doubled by Aziza |
+| Secondary win | Restless Bivouac as an Ox attacker and the creature beatdown plan |
+| Nonland curve | 8 one-drops, 28 twos |
+
+# Overview
+
+Echo the Ember is a Boros burn deck built on a two-card core: `Lightning Strike` and `Lightning Helix`. Both cost two mana, both deal three damage, and together they are the deck's damage output and its life buffer — Helix gains three life every time it burns for three. The deck turns that cheap, repeatable damage into an engine with `Aziza, Mage Tower Captain`.
+
+Aziza is a 2/2 for {R}{W} that reads: whenever you cast an instant or sorcery spell, you may tap three untapped creatures you control. If you do, copy that spell. Every burn spell in the deck is a legal copy target, so Aziza converts a wide board into double damage: two `Boltwave` trigger pulls hit for 3 each and the copy hits for 3 again, and a copied `Lightning Strike` or `Lightning Helix` is six damage from one card.
+
+The deck supplies the three bodies Aziza needs for free. `Resolute Reinforcements` and `Invasion Reinforcements` are both {1}{W} flash creatures that enter and create a 1/1 token, so each one is two creatures from a single card. `Searslicer Goblin` makes a 1/1 Goblin at the end of every turn you attacked. That means Aziza plus a single token maker already satisfies the tap cost, and the tapped creatures are 1/1s you were never going to block with anyway.
+
+The rest of the deck is cheap burn and prowess pressure. `Emberheart Challenger` is a hasty 2/2 with prowess and valiant, `Shock` is a one-mana Shock, and `Boltwave` is a one-mana sorcery that deals 3 damage to each opponent. Nothing in the list costs more than two mana, so the deck empties its hand on curve and wins on the turn it runs out of cards to cast.
+
+# Approach
+
+## Game plan in three phases
+
+1. **Turns 1–2, deploy and chip.** Cast a one-drop burn spell on turn one, then a creature on turn two. `Searslicer Goblin` and `Emberheart Challenger` attack immediately; `Resolute Reinforcements` and `Invasion Reinforcements` arrive at instant speed and keep two bodies on the board.
+2. **Turns 3–4, build the copy turn.** Land Aziza and hold the burn. Get to three untapped creatures (Aziza plus any two tokens or creatures) and keep at least one instant or sorcery in hand. Enemy creatures die to Shock, Strike and Helix; the player takes the rest.
+3. **Turn 5 and later, close.** Copy a burn spell with Aziza every combat step, animate `Restless Bivouac` when the ground is locked, and finish with the last Boltwave or Helix. The deck is happy to attack with everything and burn over the top.
+
+## Card roles
+
+| Card | Copies | Role |
+|---|---|---|
+| Lightning Strike | 4 | Core burn — {1}{R}, 3 damage to any target |
+| Lightning Helix | 4 | Core burn — {R}{W}, 3 damage and 3 life |
+| Aziza, Mage Tower Captain | 4 | Engine — tap three creatures to copy an instant or sorcery |
+| Shock | 4 | Cheap burn — {R}, 2 damage, fuels the copy turn |
+| Boltwave | 4 | Reach — {R} sorcery, 3 damage to each opponent |
+| Resolute Reinforcements | 4 | Bodies — {1}{W} flash 1/1 plus a 1/1 Soldier token |
+| Invasion Reinforcements | 4 | Bodies — {1}{W} flash 1/1 plus a 1/1 Ally token |
+| Emberheart Challenger | 4 | Pressure — haste 2/2, prowess, valiant card draw |
+| Searslicer Goblin | 4 | Bodies — Raid makes a 1/1 Goblin each end step |
+
+## Lands as engines
+
+| Land | What it does for the plan |
+|---|---|
+| Restless Bivouac | Win condition land: `{1}{R}{W}` turns it into a 2/2 Ox attacker, and its attack trigger puts a +1/+1 counter on a creature — which also fires Emberheart Challenger's valiant |
+| Elegant Parlor | Red or white mana, enters tapped, surveils 1 — digs past a land or a dead burn spell |
+| Sacred Foundry | Red or white with the option to enter untapped for 2 life, which is a real cost only when racing |
+| Mountain, Plains | 12 basics; red is the primary color (Strike, Shock, Boltwave, Challenger, Goblin and Aziza all need it), white pays for Helix, Aziza and the token makers |
+
+## Curve and mana
+
+24 lands: 4 `Restless Bivouac`, 4 `Elegant Parlor`, 4 `Sacred Foundry`, 7 `Mountain`, 5 `Plains`. Every land in the deck produces red, white, or both; the deck wants red on turn one and white by turn two for `Aziza` or `Lightning Helix`. Twelve basics plus eight duals means the fourth land drop arrives on schedule (P(4 lands by turn 4) is 0.64).
+
+The nonland curve is 8 one-drops and 28 two-drops, average mana value 1.75. There are no three-mana plays, so a hand of four lands is not a liability — the deck uses the extra mana to animate `Restless Bivouac` and cast two spells a turn.
+
+# Gameplay strategy
+
+## Early game (turns 1–3)
+
+- Turn one: `Shock` their creature, `Boltwave` if the coast is clear, or hold burn and pass with `Resolute Reinforcements` in hand (flash means it never sits dead).
+- Turn two: one of the seven two-drop bodies. `Searslicer Goblin` and `Emberheart Challenger` attack on turn two and again on turn three.
+- Turn three: Aziza on a board that has two other creatures, or a second token maker into Aziza on turn four. Do not run out a lone Aziza into open mana if a burn spell and a token are both in hand — the copy turn is the point.
+- `Emberheart Challenger` wants to be targeted. Aziza copies do not target your own cards, but `Restless Bivouac`'s attack trigger does: put the counter on the mouse, trigger valiant, and exile the top card for an extra spell this turn.
+
+## Mid game and the combo turn
+
+1. Count untapped creatures. Three is the cost: Aziza plus two tokens, or Aziza plus a token maker's two bodies.
+2. Cast the biggest burn spell you can afford, then tap three creatures. The copy resolves separately, so a copied `Lightning Helix` is 6 damage and 6 life; a copied `Boltwave` is 6 to the face; a copied `Lightning Strike` is 6 damage, with a second target if you want one.
+3. Tap the tokens, not Aziza, whenever you have three others — the trigger only cares that three creatures are tapped, and tapped tokens are blockers you never wanted to hold back anyway.
+4. Repeat every turn. A board of Aziza plus two token makers is a two-charge copy engine; each `Shock` becomes 4 damage, each `Boltwave` 6, each `Strike` or `Helix` 6.
+5. Only copy when the damage is lethal or the trade is good, and keep blockers if you need them.
+
+## Win condition 2: the Ox and the beatdown
+
+When the burn runs out or the opponent has stabilized at low life behind blockers, animate `Restless Bivouac` for {1}{R}{W}. It becomes a 2/2 red and white Ox that is still a land, and every attack puts a +1/+1 counter on a target creature you control — usually Emberheart Challenger, which then grows with prowess and valiant. The Ox also keeps the clock on the board without spending a card. Attack with the tokens, the Challenger and the Ox together; the opponent has to block the tokens or take the counters and the damage.
+
+## Mulligan guide
+
+- Keep two or three lands (at least one red source and one white source), at least one creature that produces two bodies (`Resolute Reinforcements` or `Invasion Reinforcements`), and a burn spell.
+- Keep hands with `Aziza, Mage Tower Captain` plus a token maker plus two lands — that is the engine assembled by turn three.
+- Ship hands with four or more lands and no creatures, hands with no red source, and hands with only burn and no way to stick three creatures.
+- On the draw against fast aggro, keep `Shock` or `Lightning Strike` as interaction rather than treating them as face damage.
+
+## Key interactions and edge cases
+
+- Aziza's copy taps three untapped creatures as a cost. Creatures tapped to attack are not available; attack after you copy, not before.
+- The copy is a second spell object on the stack. `Boltwave` says "each opponent", so the copy also hits each opponent for 3.
+- `Lightning Helix` can gain you out of range in races: 3 damage plus 3 life, 6 plus 6 when copied, is a 12-point swing.
+- `Shock`, `Strike` and `Helix` can kill creatures, so the deck is never short of interaction; `Boltwave` cannot target a creature.
+- `Emberheart Challenger`'s valiant triggers on the first targeting each turn, and `Restless Bivouac`'s attack trigger is a target. Attack with the Ox before you need your last spell.
+- `Searslicer Goblin`'s Raid trigger checks that you attacked this turn, not that the Goblin attacked; the token arrives at end of turn and is available as an Aziza tap on your next turn.
+- Fizzle protection: the copy is created on cast, so if the original spell is countered the copy still resolves.
+- Both token makers are flash. Keeping three mana open with `Resolute Reinforcements` in hand means a surprise third creature for Aziza on the opponent's end step.
+
+## Matchups
+
+- **Mono-Green Landfall:** the best matchup. They have no interaction for Aziza and cannot block the tokens profitably; burn the face from turn one and copy a Helix or Boltwave for the last six points. Simulation scores 77 to 82 percent.
+- **Jeskai Lessons:** they have removal and counters. Play around them by keeping the token makers until Aziza has landed, and use Helix and Shock on their creatures only when it buys a full turn. A copied Boltwave does not care about blockers.
+- **Selesnya Ouroboroid:** creature midrange with bigger bodies. `Restless Bivouac` and the tokens chump while you burn over the top; save `Shock` for their mana creatures and do not copy until the damage is lethal or the board is stuck.
+- **4c Control:** sweepers. Do not overcommit two bodies plus a fourth creature into a board wipe; hold flash token makers for end of turn, and lean on `Boltwave` and the animated Ox, both of which survive sorcery-speed sweepers.
+
+# Iterations
+
+| Round | Change | Result |
+|---|---|---|
+| v1 | 38 nonlands on 22 lands: core burn plus `Slickshot Show-Off`, `Thunderdrum Soloist`, `Emberheart Challenger`, both token makers and `Searslicer Goblin` | fail: T4 0.543, P(4 lands) 0.543, combo assembly 0.00 (no nonland pair detected); sim 59.6, synergy 75.5 |
+| v2 | -4 Slickshot Show-Off, -2 Thunderdrum Soloist, +4 Invasion Reinforcements, +2 Mountain, +1 Plains (a detected token pair and the 24th land) | all gates pass: sim 63.4, T4 0.623, P(4 lands) 0.615, synergy 77.2, pair Resolute Reinforcements + Invasion Reinforcements 0.307 |
+| swap search | 30 automated synergy-partner swaps scored on cohesion, goldfish T4, land probability and pair assembly | none accepted; final run sim 63.9, worst 51.5, T4 0.632, P(4 lands) 0.641 |
+
+v1 to final: goldfish T4 0.543 to 0.632, P(4 lands) 0.543 to 0.641, synergy 75.5 to 77.2, gauntlet mean 59.6 to 63.9, worst matchup 51.5.
+
+# Deck list (Arena import)
+
+```text
+Echo the Ember
+Deck
+4 Lightning Strike
+4 Lightning Helix
+4 Shock
+4 Boltwave
+4 Aziza, Mage Tower Captain
+4 Emberheart Challenger
+4 Resolute Reinforcements
+4 Invasion Reinforcements
+4 Searslicer Goblin
+4 Elegant Parlor
+4 Restless Bivouac
+4 Sacred Foundry
+7 Mountain
+5 Plains
+```
