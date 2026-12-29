@@ -2,12 +2,13 @@
 title: "Archive"
 ---
 
-**Card pool consumption** — cycle started 2026-12-12 · **461** cards locked · **Reality Fracture 130/285** remaining
+**Card pool consumption** — cycle started 2026-12-12 · **464** cards locked · **Reality Fracture 128/285** remaining
 
-**264 deck guides** — newest first. Every daily deck keeps its own permanent page.
+**265 deck guides** — newest first. Every daily deck keeps its own permanent page.
 
 ## 2026-12-29
 
+- **[Heartwood Sovereign](decks/2026-12-29-heartwood-sovereign.html)** — Red-green-white prepared and Heartwood tokens, where every Soul Tether becomes a Dragon  `reality-fracture` `prepared`
 - **[Echo the Ember](decks/2026-12-29-echo-the-ember.html)** — Boros spell-copy burn — Lightning Strike and Lightning Helix  `combo` `spell-copy` `burn`
 
 ## 2026-12-28

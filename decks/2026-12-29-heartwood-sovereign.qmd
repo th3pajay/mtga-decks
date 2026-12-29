@@ -1,0 +1,179 @@
+---
+title: "Heartwood Sovereign"
+subtitle: "Red-green-white prepared and Heartwood tokens, where every Soul Tether becomes a Dragon"
+date: "2026-12-29"
+categories: ["reality-fracture", "prepared"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|---|---|
+| Format | Standard |
+| Colors | Red, green, white (Naya) |
+| Archetype | Prepared-token midrange, Dragon conversion |
+| Size | 60 cards, 26 lands |
+| Core engine | `Heartwood Crafter`, `Konstrari Improviser` and `Woodwork Prodigy` all carry the same back face, `Soul Tether` (`{2}{R/G}` sorcery: create a Heartwood token). While prepared you may cast a free copy of that spell, and `Woodwork Prodigy` re-prepares every upkeep |
+| Primary win | `Draconic Visitor` replaces every artifact token you would create with that many 5/5 red Dragon creature tokens with flying, so each Soul Tether, each `Aerid Konstrari` trigger and each `Pia, Determined Rebuilder` Thopter arrives as a Dragon |
+| Secondary win | Artifact-count beatdown: `Aerid Konstrari` (`{6}`, +X/+0 where X is your artifact count), `Pia, Determined Rebuilder` (`{5}{R}`, +X/+0 on any creature), and `Puppet Crafting` turning Heartwoods and `Murmuring Volume` into 5/5 Constructs |
+| Land as win | `Hall of Echoes` (`{5}`: this land becomes a copy of target creature you control until end of turn, and the legend rule does not apply to your permanents that turn), with `Hexhaven Dueling Arena` re-preparing attackers |
+| Nonland curve | 4 at one mana, 10 at two, 12 at three, 4 at four, 4 at five (average 2.82) |
+| Rolls | Mechanic: prepared (pair: `Puppet Crafting` + `Murmuring Volume`); colors: red, green, white |
+
+# Overview
+
+Prepared is an ability that lives on one card with two faces. The front face is a creature; while the creature is prepared you may cast a copy of its back-face spell, and doing so unprepares it. All three creatures in this deck share the same back face, `Soul Tether`: `{2}{R/G}`, sorcery, "Create a Heartwood token. (It's a red and green artifact with '{T}: Add {R} or {G}.')"
+
+The three carriers differ only in how they get prepared:
+
+- `Heartwood Crafter` (`{G}`, 1/1) and `Konstrari Improviser` (`{1}{R/G}`, 2/2) both enter prepared. The Crafter also taps for `{C}` on spells not cast from your hand, which is exactly what a copy of its own Soul Tether is.
+- `Woodwork Prodigy` (`{2}{R/G}`, 3/3) becomes prepared at the beginning of your upkeep if it is not prepared, so it refunds a Soul Tether every turn.
+
+A prepared creature that has already fired is not dead weight: `Hexhaven Dueling Arena` pays `{2}, {T}` to re-prepare a creature that attacked this turn, so an attacking 1/1 or 2/2 buys a second Heartwood, or a second Dragon, on the same turn.
+
+The payoff is `Draconic Visitor`: "If one or more artifact tokens would be created under your control, that many 5/5 red Dragon creature tokens with flying are created instead." It is a replacement effect, not a trigger, so nothing needs to resolve or stay alive. With one Visitor on the battlefield:
+
+- `Soul Tether` creates a 5/5 flying Dragon for `{2}{R/G}`.
+- `Aerid Konstrari` creates a 5/5 flying Dragon when it enters and another when it dies.
+- `Pia, Determined Rebuilder` creates a 5/5 flying Dragon on entry instead of a 1/1 Thopter.
+
+Without a Visitor the same cards produce Heartwood mana rocks, which are still artifacts for `Aerid Konstrari` and `Pia`, still cast your spells, and can still be turned into 5/5s by `Puppet Crafting`.
+
+The rest of the deck is a second engine that works with either half:
+
+- `Puppet Crafting` (`{1}{G}` Aura, enchant artifact or non-Aura enchantment) makes the enchanted permanent a Construct creature with base power and toughness 5/5 in addition to its other types. It recurs itself for `{4}{G}`, so it is a repeatable 5/5 machine on a Heartwood token or a `Murmuring Volume`.
+- `Murmuring Volume` (`{3}` artifact) taps for one mana of any color and loots for `{2}, {T}` plus a discarded card. It fixes white for `Gideon's Memorial` and counts as an artifact for both pump abilities.
+- `Gideon's Memorial` (`{1}{W}` legendary artifact) gives creature tokens you control +1/+0 and vigilance, so every Dragon and Thopter is a 6/5 vigilant flyer; it also discards for 4 damage to an attacking or blocking creature.
+
+# Approach
+
+## Game plan in three phases
+
+1. **Turns 1 to 3, bank the token spells.** `Heartwood Crafter` on turn one, its Soul Tether copy on turn two (the Crafter's own `{C}` pays one generic, because a copy is not cast from hand). `Konstrari Improviser`, `Woodwork Prodigy` or `Pia, Determined Rebuilder` continue the chain. Heartwoods are ramp and artifact count first, Dragons second.
+2. **Turns 3 to 5, resolve a converter.** `Draconic Visitor` is the card the deck is built around; `Aerid Konstrari` is the backup, because it makes a Heartwood on entry regardless of the board. Once one is down, every Soul Tether is a 5/5 flying Dragon and the board grows five power a turn without spending a card from hand.
+3. **Turn 5 and later, convert surplus into damage.** `Puppet Crafting` on a Heartwood that is not needed for mana, `Murmuring Volume` to find more action, and the pump abilities: `Pia` at `{5}{R}` gives +X/+0 for the artifact count and `Aerid` at `{6}` gives +X/+0 plus another Heartwood. `Hall of Echoes` ends games from an empty hand: `{5}` makes the land a copy of the largest creature on the board.
+
+## Card roles
+
+| Card | Copies | Mana | Role |
+|---|---|---|---|
+| Heartwood Crafter | 4 | {G} | Engine — 1/1 that enters prepared, casting a copy of Soul Tether for {2}{R/G}; taps for {C} usable only on spells not cast from hand |
+| Konstrari Improviser | 4 | {1}{R/G} | Engine — 2/2 that enters prepared with the same Soul Tether copy |
+| Woodwork Prodigy | 4 | {2}{R/G} | Engine — 3/3 that becomes prepared at each upkeep if it is not, so Soul Tether is available every turn |
+| Aerid Konstrari | 4 | {1}{R}{G}{G} | Payoff — legendary 5/4 flyer; makes a Heartwood on entry and on death; {6} makes a Heartwood and gives +X/+0 for your artifact count |
+| Draconic Visitor | 4 | {3}{R}{R} | Payoff — 5/5 flyer; artifact tokens you would create become that many 5/5 red Dragon creature tokens with flying |
+| Pia, Determined Rebuilder | 4 | {2}{R} | Payoff — legendary 2/2 that makes a 1/1 flying Thopter artifact token; {5}{R} gives a creature +X/+0 for your artifact count |
+| Puppet Crafting | 4 | {1}{G} | Payoff — Aura that makes an artifact a 5/5 Construct, recurs itself for {4}{G} |
+| Murmuring Volume | 4 | {3} | Mana and count — artifact for any color, {2}, {T}, discard a card to draw a card |
+| Gideon's Memorial | 2 | {1}{W} | Anthem and removal — token creatures get +1/+0 and vigilance; discard for 4 damage to an attacking or blocking creature |
+
+## Lands as engines
+
+| Land | Copies | What it does |
+|---|---|---|
+| Hexhaven Dueling Arena | 2 | Engine — {T}: add {C}; {2}, {T}: target creature that attacked this turn becomes prepared (sorcery only); {4}, {T}: target creature becomes prepared |
+| Hall of Echoes | 1 | Win condition — {T}: add {C}; {5}: this land becomes a copy of target creature you control until end of turn, and the legend rule does not apply to your permanents that turn |
+| Rockfall Vale | 4 | Mana — {R} or {G}; enters tapped unless you control two or more other lands |
+| Stomping Ground | 4 | Mana — Mountain Forest, {R} or {G}; pay 2 life or enter tapped |
+| Thornspire Verge | 3 | Mana — {T}: add {R}; {T}: add {G}, only if you control a Mountain or a Forest |
+| Temple Garden | 2 | Mana — Forest Plains, {G} or {W}; pay 2 life or enter tapped |
+| Birnin Zana Plaza | 2 | Mana — {G} or {W}, enters tapped and gains 1 life |
+| Forest, Mountain, Plains | 3, 3, 2 | Basic mana |
+
+## Curve and mana
+
+Thirty-four nonland cards: four at one mana, ten at two, twelve at three, four at four, four at five; average mana value 2.82.
+
+- Twenty-six lands: four `Rockfall Vale`, four `Stomping Ground`, three `Thornspire Verge`, two `Hexhaven Dueling Arena`, two `Temple Garden`, two `Birnin Zana Plaza`, one `Hall of Echoes`, three `Forest`, three `Mountain`, two `Plains`.
+- Red sources: fourteen lands (Rockfall Vale, Stomping Ground, Thornspire Verge, Mountain) plus four `Murmuring Volume`. Green sources: eighteen lands. White sources: six lands (`Temple Garden`, `Birnin Zana Plaza`, `Plains`) plus four `Murmuring Volume`.
+- White is only for two copies of `Gideon's Memorial` at `{1}{W}`; do not keep a hand that is counting on casting it with `Birnin Zana Plaza` as the only white source.
+- `Stomping Ground` and `Temple Garden` enter tapped unless you pay 2 life, `Birnin Zana Plaza` always enters tapped and gains 1 life, and `Rockfall Vale` enters tapped unless you control two or more other lands, so treat it as a turn-three land.
+
+# Gameplay strategy
+
+## Early game
+
+The first two turns are about the Soul Tether loop, not damage. `Heartwood Crafter` and `Konstrari Improviser` are one-shot carriers: once the copy is cast they are bodies and mana, until `Hexhaven Dueling Arena` re-prepares them after an attack. Do not rush `Draconic Visitor` ahead of a Heartwood; a Visitor with no token maker on the board is a vanilla 5/5. A turn-three `Woodwork Prodigy` into a turn-four `Aerid Konstrari` sets up a Dragon every upkeep.
+
+## The combo turn
+
+There is no single card that must resolve; the deck converts on the first turn a converter and a prepared creature are both on the battlefield.
+
+- Start with the upkeep: `Woodwork Prodigy` becomes prepared at the beginning of your upkeep if it is not prepared.
+- Cast the prepared `Soul Tether` copy for `{2}{R/G}`. With `Draconic Visitor` out, that is a 5/5 flying Dragon. `Gideon's Memorial` makes it a 6/5 with vigilance.
+- Attack with any leftover carrier, then `Hexhaven Dueling Arena` for `{2}, {T}` after combat to re-prepare it and cast a second Soul Tether in the same turn.
+- If the board is full of Heartwoods instead of a Visitor, spend `{6}` on `Aerid Konstrari` or `{5}{R}` on `Pia` to turn the artifact count into damage, or cast `Puppet Crafting` on the biggest unneeded Heartwood to make a 5/5 that keeps its mana ability.
+
+With one Visitor and one Woodwork Prodigy, the repeatable rate is one 5/5 flying Dragon every upkeep for three mana.
+
+## Win condition 2
+
+Two more routes close games when the Visitor is answered.
+
+- **Artifact-count damage.** `Aerid Konstrari` at `{6}` creates a Heartwood and then gives +X/+0 where X is the number of artifacts you control; with four Heartwoods, a `Murmuring Volume`, an Aura-made 5/5 and the Sphinx itself that is a lethal alpha strike. `Pia, Determined Rebuilder` at `{5}{R}` does the same on any one creature for the same count. Every Heartwood token and every `Murmuring Volume` is an artifact for both.
+- **Land as attacker.** `Hall of Echoes` for `{5}` becomes a copy of the largest creature you control until end of turn, and the legend rule does not apply to your permanents that turn. Copying a 6/5 Dragon is a second 6/5 flyer; copying `Aerid Konstrari` after a pump activation is a copy of a 5/4 flyer with the pumped power.
+
+## Mulligan guide
+
+- Keep hands with a two-land start and at least one prepared carrier (`Heartwood Crafter`, `Konstrari Improviser`, `Woodwork Prodigy`) plus one way to spend the token: `Draconic Visitor`, `Aerid Konstrari`, `Puppet Crafting` or `Pia, Determined Rebuilder`.
+- Keep hands that already contain `Draconic Visitor` and any Soul Tether carrier; that is the primary win.
+- Ship hands with four or more lands and no Soul Tether carrier. The deck has twenty-six lands and can afford to look for action.
+- Ship hands with no red or green source on the first two turns; `Hexhaven Dueling Arena` and `Hall of Echoes` produce only colorless mana.
+
+## Key interactions and edge cases
+
+- `Draconic Visitor` is a replacement effect: the Dragon is what is created, not a Heartwood that then transforms. Nothing sees an artifact token being created.
+- `Heartwood Crafter`'s `{T}` ability adds `{C}` restricted to spells not cast from your hand. A copy of its prepared spell is not cast from hand, so the mana pays for Soul Tether; it cannot pay for a card in your hand.
+- `Puppet Crafting` on a Heartwood token keeps every ability: the permanent is a 5/5 creature and still taps for `{R}` or `{G}`. It is not a token, so `Gideon's Memorial` does not pump it.
+- `Puppet Crafting` can enchant any artifact or non-Aura enchantment; the deck has no other enchantments, so in practice it always goes on a Heartwood, a `Murmuring Volume` or an artifact creature.
+- `Murmuring Volume` is an artifact but not a creature, so it survives sweepers and keeps counting for `Aerid Konstrari` and `Pia`.
+- `Aerid Konstrari` makes a Heartwood on death as well as on entry, so removal on it leaves you a token that is either a Dragon (with a Visitor) or an artifact up.
+- `Woodwork Prodigy` only prepares if it is not already prepared, and casting the copy unprepares it for the next upkeep.
+- `Hall of Echoes` is a land that becomes a creature copy until end of turn; the legend-rule exemption lasts only for that turn.
+- `Hexhaven Dueling Arena` requires the creature to have attacked this turn for its two-mana ability. `{4}, {T}` prepares any creature you control, which also re-arms a `Heartwood Crafter` that never attacked.
+- `Rockfall Vale` and `Birnin Zana Plaza` enter tapped in a two-land opening; plan turn two around that, and remember the Crafter pays one generic of its own copy.
+
+## Matchups
+
+- **Jeskai Lessons:** removal and card draw. Convert one Soul Tether at a time; a 5/5 Dragon per turn is more threats than spot removal answers. Keep `Draconic Visitor` for a turn when a prepared carrier is already on the board.
+- **Selesnya Ouroboroid:** creature midrange. `Puppet Crafting` upgrades a Heartwood into a 5/5 blocker and `Aerid Konstrari` flies over. Do not attack into a bigger board before the first Dragon arrives.
+- **Mono-Green Landfall:** the fastest of the four, and the best matchup in testing (around 89 percent). Ground creatures do not block flying Dragons, and `Pia` plus `Murmuring Volume` give enough ramp to race.
+- **4c Control:** sweepers and counters. `Murmuring Volume` and `Gideon's Memorial` survive sweepers. Bait the counterspell with a Soul Tether copy before committing a Visitor, and keep `Hall of Echoes` as a finisher.
+
+# Iterations
+
+| Round | Change | Result |
+|---|---|---|
+| v1 | First assembled list: 38 spells and 22 lands, including 2 `Tenured Tethermage`, 2 `Hungering Puppetbeast` and 2 `Blossoming Sands` | two gates fail: goldfish T4 0.526, P(4 lands) 0.531; sim 58.9, worst 44.0, synergy 72.2 |
+| swap search | 30 automated synergy-partner swaps scored on cohesion, goldfish T4, land probability and pair assembly | none accepted: no candidate improved the failing deterministic metrics; returned the v1 list |
+| v2 | minus 2 `Tenured Tethermage`, minus 2 `Blossoming Sands`, plus 2 `Temple Garden`, plus 1 `Forest`, plus 1 `Mountain` (land count 22 to 24) | all gates pass: sim 62.6, worst 51.0, T4 0.627, P(4 lands) 0.647, synergy 72.6, pair assembly 0.307 |
+| v3 | minus 2 `Hungering Puppetbeast`, plus 2 `Hexhaven Dueling Arena` (land count 24 to 26) | all gates pass: sim 61.9, worst 51.5, T4 0.712, P(4 lands) 0.701, synergy 73.9 |
+
+v1 to v3: goldfish T4 0.526 to 0.712, P(4 lands) 0.531 to 0.701, sim mean 58.9 to 61.9, worst matchup 44.0 to 51.5, synergy 72.2 to 73.9. The v3 list is the final list.
+
+# Deck list (Arena import)
+
+```text
+Heartwood Sovereign
+Deck
+4 Heartwood Crafter
+4 Konstrari Improviser
+4 Woodwork Prodigy
+4 Aerid Konstrari
+4 Draconic Visitor
+4 Pia, Determined Rebuilder
+4 Puppet Crafting
+4 Murmuring Volume
+2 Gideon's Memorial
+4 Rockfall Vale
+4 Stomping Ground
+3 Thornspire Verge
+1 Hall of Echoes
+2 Hexhaven Dueling Arena
+2 Temple Garden
+2 Birnin Zana Plaza
+3 Forest
+3 Mountain
+2 Plains
+```
