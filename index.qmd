@@ -2,7 +2,6 @@
 title: "Today's Decks"
 ---
 
-Deck guides published **2026-12-29**:
+Deck guides published **2026-12-30**:
 
-- **[Heartwood Sovereign](decks/2026-12-29-heartwood-sovereign.html)** — Red-green-white prepared and Heartwood tokens, where every Soul Tether becomes a Dragon  `reality-fracture` `prepared`
-- **[Echo the Ember](decks/2026-12-29-echo-the-ember.html)** — Boros spell-copy burn — Lightning Strike and Lightning Helix  `combo` `spell-copy` `burn`
+- **[Twice-Told Wilds](decks/2026-12-30-twice-told-wilds.html)** — Simic harmonize-landfall combo — Winternight Stories and Roamer's Routine  `combo` `harmonize`

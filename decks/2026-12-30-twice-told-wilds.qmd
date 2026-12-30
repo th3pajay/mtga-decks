@@ -1,0 +1,139 @@
+---
+title: "Twice-Told Wilds"
+subtitle: "Simic harmonize-landfall combo — Winternight Stories and Roamer's Routine"
+date: "2026-12-30"
+categories: ["combo", "harmonize"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|---|---|
+| Format | Standard |
+| Colors | Simic — green / blue |
+| Archetype | Midrange combo (graveyard recast plus landfall) |
+| Size | 60 cards, 24 lands |
+| Core engine | Winternight Stories + Roamer's Routine (harmonize) |
+| Primary win | Bonny Pall and Beau: a size-of-your-lands Ox pushed through by Rogue's Passage |
+| Secondary win | Zimone's Primo tokens plus Thranduil's Elf army, with Restless Vinestalk as a land attacker |
+| Nonland curve | 5 twos, 20 threes, 4 fours, 4 fives, 3 sixes |
+
+# Overview
+
+Twice-Told Wilds is a Simic deck that casts its sorceries twice. Every harmonize spell in the list is a cheap, useful sorcery on the front end and a second spell in the graveyard: you may cast it from your graveyard for its harmonize cost, and you may tap a creature you control to reduce that cost by that creature's power. With a 4-power creature on the board, a harmonize cost of `{4}{U}` collapses to `{U}`.
+
+The seed pair does the two jobs a lands deck needs. `Roamer's Routine` (`{2}{G}`) fetches a basic land onto the battlefield tapped; for `{4}{G}` from the graveyard, it does it again. `Winternight Stories` (`{2}{U}`) draws three cards and lets you keep them by discarding a creature card; for `{4}{U}` from the graveyard, it does it again. Cheap landfall triggers and a steady stream of cards are the whole engine, and everything else in the list either makes the discount creature bigger or turns the extra lands into damage.
+
+The card quality is set by the land count, not by mana. `Bonny Pall, Clearcutter` makes Beau, whose power and toughness each equal the number of lands you control, and Bonny's attack trigger draws a card and puts a land from your hand or graveyard onto the battlefield. `Zimone, All-Questioning` pays off a land drop on a turn you end with a *prime* number of lands, making a Primo token with that many +1/+1 counters. `Overlord of the Hauntwoods` enters or attacks into a tapped land token named Everywhere, which is every basic land type — a free landfall trigger each turn, and a 6/5 body later. `Thranduil, Sindarin Liege` makes a 1/1 Elf on every landfall and pumps the other Elves.
+
+The second combo axis is explore. `Sentinel of the Nameless City` and `Waterwind Scout` each make a Map token, and a Map token explores for `{1}` and a tap: reveal the top card, keep it if it is a land, otherwise put a +1/+1 counter on the creature and bin the card. Explore feeds the hand, feeds the graveyard, and grows the creatures that pay harmonize costs.
+
+# Approach
+
+## Game plan in three phases
+
+1. **Set the board and bank the yard (turns 1–4):** land drops, then a Scout, a Sentinel, a Zimone, or a `Roamer's Routine` to climb to four or five lands. `Overlord of the Hauntwoods` can be cast for its impending cost of `{1}{G}{G}`: it enters with four time counters, is not a creature yet, and already makes an Everywhere land token every turn it is on the battlefield.
+2. **Build the tap engine (turns 4–6):** grow a creature past 4 power — Beau, a Primo token, the Overlord, or a creature carrying explore counters. That creature pays the harmonize discounts for the rest of the game: `Roamer's Routine` for `{G}`, `Winternight Stories` for `{U}`, `Ureni's Rebuff` for `{U}`.
+3. **Double up (turns 6+):** Bonny Pall adds Beau, attacks put lands back into play from the graveyard, and landfall restocks the board. Close with an unblockable Beau through Rogue's Passage or with a board of Primo tokens, Elves and a Restless Vinestalk.
+
+## Card roles
+
+| Card | Copies | Role |
+|---|---|---|
+| Winternight Stories | 4 | Engine — draw three, discard a creature card; recast from the yard for `{4}{U}` minus a creature's power |
+| Roamer's Routine | 4 | Engine — basic land tapped; recast from the yard for `{4}{G}` minus a creature's power |
+| Ureni's Rebuff | 4 | Tempo — `{1}{U}` bounce, recastable for `{5}{U}` minus power |
+| Zimone, All-Questioning | 4 | Payoff — Primo token at prime land counts; 1/1 body for `{1}{G}{U}` |
+| Thranduil, Sindarin Liege | 4 | Payoff — Elf token on every landfall, Elves get +1/+1; adventure mills four and returns up to two lands |
+| Sentinel of the Nameless City | 4 | Engine — 3/4 vigilance that makes a Map token on entering and on attacking |
+| Waterwind Scout | 4 | Engine — 2/2 flyer that makes a Map token on entering |
+| Overlord of the Hauntwoods | 4 | Payoff — Everywhere land token on entering and attacking; impending 4 for `{1}{G}{G}` |
+| Bonny Pall, Clearcutter | 3 | Win condition — Beau's power and toughness equal your land count; attack draws and replays a land |
+| Genemorph Imago | 1 | Payoff — landfall makes a creature 3/3, or 6/6 with six or more lands |
+
+## Lands as engines
+
+| Land | What it does for the combo |
+|---|---|
+| Rogue's Passage | `{4}`, `{T}` makes a creature unblockable — the primary win condition's enabler, walks Beau or a Primo token through |
+| Restless Vinestalk | `{3}{G}{U}` turns it into a 5/5 trample land; a land that wins the game on its own and a `{G}`/`{U}` source |
+| Captivating Cave | `{1}`, `{T}` for any color, and `{4}`, `{T}`, sacrifice for two +1/+1 counters on a creature |
+| Island / Forest (10 each) | The manabase: 20 basics plus 2 Vinestalk gives 12 blue and 12 green sources |
+
+## Curve and mana
+
+The nonland curve is 5 two-drops, 20 three-drops, 4 four-drops, 4 five-drops and 3 six-drops, at 3.4 average mana value. Twenty-four lands support the three-drop glut and the `{3}{G}{U}{U}` Bonny Pall; `Roamer's Routine` supplies the extra land that gets the deck to five, and every copy of it is a live draw long after the first is cast. The deck is deliberately light on duals — two `Restless Vinestalk` are the only colored nonbasics — so `Captivating Cave` and the `{1}` Map activations are the color fixers when a hand is skewed.
+
+# Gameplay strategy
+
+## Early and mid game
+
+- Land, then Scout or Sentinel on three. Both make a Map token immediately; cracking a Map for `{1}` and a tap is how you fix a missed land drop or put a counter on the creature that will pay harmonize costs.
+- Do not trade Zimone away for nothing. She is the cheapest way to make a 5/5 or a 7/7, and ending a turn with 5, 7, 11 or 13 lands on a land-drop turn is a real trigger. Primes close to the deck's land counts are 5 and 7; 11 is reachable once `Roamer's Routine` has been recast twice.
+- `Thranduil, Sindarin Liege` can be cast as the adventure `Silvan Rally` first: mill four cards and take up to two lands into hand. That is a land drop for the next turn and Elf tokens every turn after, if you cast the Liege from exile later.
+- Cast the Overlord for its impending cost early — it is not a creature until the last time counter is gone, but its land token trigger works immediately and the token triggers landfall on both sides of your turn.
+
+## The combo turn
+
+The turnaround is tapping a creature for the discount. With a 4-power creature untapped, the sequence is `{U}` to cast `Winternight Stories` from the graveyard, draw three, discard a creature card (which goes back to the yard as a new body), and `{G}` to cast `Roamer's Routine` from the graveyard for another land trigger. That is two spell casts, one card drawn into hand, one creature banked, one extra land, and two landfall triggers for two mana, all without touching the mana base. `Ureni's Rebuff` sits in the same slot at `{5}{U}`: five power taps it down to `{U}` and it clears a blocker for the turn it matters. Harmonize exiles the spell when it resolves, so each copy is good for exactly two casts; count the graveyard before you burn one.
+
+## Win condition two
+
+Beau is the deck's biggest finish, and Beau only needs lands. With Bonny Pall on the board, every attack draws a card and puts a land from your hand *or graveyard* onto the battlefield, so the attack step itself grows Beau by one. `Rogue's Passage` makes Beau unblockable for `{4}`. When Bonny is not available, Zimone's Primo tokens plus Thranduil's Elf army win through combat damage, and `Restless Vinestalk` is a 5/5 trample land token that dodges sorcery-speed removal and never costs a card.
+
+## Mulligan guide
+
+- **Keep:** two or three lands with both colors, plus a two- or three-drop that makes a Map token or a landfall threat. A hand with `Roamer's Routine` and a blue source is fine even with two lands.
+- **Trim:** one-land hands, hands of only five- and six-drops, and hands with `Bonny Pall, Clearcutter` and no blue source — the double blue is the deck's one strict requirement.
+- **Colors:** 10 Island and 10 Forest plus two Vinestalk; keep any hand that has an Island and a green source.
+
+## Key interactions and edge cases
+
+- **Harmonize taps, it does not sacrifice.** The discount creature only has to be untapped and unblocked by summoning sickness rules do not apply to tapping for cost. A creature played this turn can pay for a harmonize spell the same turn.
+- **Harmonize cost includes the tapped creature's power only.** A 6-power Beau pays `{4}{U}` down to `{U}` with two mana to spare; the reduction does not carry between spells.
+- **Zimone counts lands, not land cards you played.** Land tokens from `Overlord of the Hauntwoods` and lands put into play by `Roamer's Routine` or Bonny's attack trigger all count. Check the count at the beginning of your end step — that is when the trigger is checked.
+- **Beau's power is a property, not a counters.** It does not shrink when you sacrifice a land to `Captivating Cave`, but it is not a base power change either, so `Genemorph Imago`'s 3/3 or 6/6 overwrite applies for the turn.
+- **Explore is a land drop and a counter.** With a land on top, a Map token puts it into your hand; otherwise the exploring creature gets a +1/+1 counter and the card can go to the graveyard. A 1/1 Elf that explores a nonland becomes a 2/2, and `Genemorph Imago` can then make it a 3/3 or a 6/6 for the turn.
+- **Impending Overlord is not a creature.** It cannot attack and cannot be tapped for a harmonize discount until its last time counter is removed at your end step; it still makes its land token on entering and attacking once it is a creature.
+- **Maps are artifacts.** They can be sacrificed after the explore, and they die to artifact removal — crack a Map the turn you make it when you can.
+
+## Matchups
+
+- **Aggro:** trade early with `Ureni's Rebuff` and a `Sentinel of the Nameless City` vigilante block, and grow a blocker with explore counters. Beau is a 5/5 or bigger wall by turn six; `Restless Vinestalk` and the Elf tokens buy the turns you need.
+- **Control:** the deck's card advantage is graveyard-based — `Winternight Stories` recast from the yard, `Silvan Rally` milling into lands. Expect sweepers to kill the Elf army, and hold `Bonny Pall, Clearcutter` until you can attack immediately or have a second threat. The Everywhere land tokens and the Overlord's impending body survive sorcery-speed wipes.
+- **Ramp and landfall:** go under it with the Scout and Sentinel bodies, and use `Ureni's Rebuff` on their biggest land payoff before it attacks. Your own `Roamer's Routine` matches their land count while drawing cards.
+- **Mirror:** whoever lands a Bonny Pall first usually wins the ground; the harmonize loop is the tiebreaker, because `Winternight Stories` from the graveyard for `{U}` is the best card in the matchup.
+
+# Iterations
+
+| Round | Change | Metric deltas |
+|-------|--------|---------------|
+| v1 | Initial list: Unending Whisper and Thranduil's Company over the Overlord | sim 34.0%, worst 21.0, synergy 82.0, T4 0.632, P(4 lands) 0.629 — sim gate failed |
+| v1 → v2 | −4 Unending Whisper, −2 Thranduil's Company, +4 Overlord of the Hauntwoods, +1 Bonny Pall, +1 Genemorph Imago, 11/9 to 10/10 basics (real threats over cantrips) | sim 34.0 → 40.8%, worst 21.0 → 29.0, synergy 82.0 → 79.1, T4 0.632 → 0.607 — ACCEPT, all gates pass |
+| v2 → v3 | −1 Genemorph Imago, +1 Bonny Pall (fourth copy) | sim 41.0 → 44.6% inside the noise band — NOISE, reverted |
+| v2 → v4 | −2 Ureni's Rebuff, −1 Genemorph Imago, +3 Oko, the Ringleader | sim 43.6 → 42.1% inside the noise band — NOISE, reverted |
+
+The final list is v2. Its last battery run: sim mean 41.2% (worst matchup 27.5), synergy 79.1, goldfish T4 0.632, P(4 lands by T4) 0.639, combo core 6 nonland cards, combo assembly 0.307. The automated swap search also tried Genemorph Imago for Nature's Rhythm, Unending Whisper and Silvan Reveler — all three read inside the noise band and were restored to the v2 list.
+
+# Deck list (Arena import)
+
+```text
+Twice-Told Wilds
+Deck
+4 Winternight Stories
+4 Roamer's Routine
+4 Ureni's Rebuff
+4 Zimone, All-Questioning
+4 Thranduil, Sindarin Liege
+4 Sentinel of the Nameless City
+4 Waterwind Scout
+4 Overlord of the Hauntwoods
+3 Bonny Pall, Clearcutter
+1 Genemorph Imago
+10 Island
+10 Forest
+2 Restless Vinestalk
+1 Rogue's Passage
+1 Captivating Cave
+```
