@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2026-12-30">
+
+<title>Sanctum Siphon – MTG Decks — Daily Standard Guides</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-a8dd2cfac03084eab458e3b1c626e1f0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">MTG Decks — Daily Standard Guides</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Today</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../archive.html"> 
+<span class="menu-text">Archive</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#at-a-glance" id="toc-at-a-glance" class="nav-link active" data-scroll-target="#at-a-glance">At a glance</a></li>
+  <li><a href="#overview" id="toc-overview" class="nav-link" data-scroll-target="#overview">Overview</a></li>
+  <li><a href="#approach" id="toc-approach" class="nav-link" data-scroll-target="#approach">Approach</a>
+  <ul class="collapse">
+  <li><a href="#game-plan-in-three-phases" id="toc-game-plan-in-three-phases" class="nav-link" data-scroll-target="#game-plan-in-three-phases">Game plan in three phases</a></li>
+  <li><a href="#card-roles" id="toc-card-roles" class="nav-link" data-scroll-target="#card-roles">Card roles</a></li>
+  <li><a href="#lands-as-engines" id="toc-lands-as-engines" class="nav-link" data-scroll-target="#lands-as-engines">Lands as engines</a></li>
+  <li><a href="#curve-and-mana" id="toc-curve-and-mana" class="nav-link" data-scroll-target="#curve-and-mana">Curve and mana</a></li>
+  </ul></li>
+  <li><a href="#gameplay-strategy" id="toc-gameplay-strategy" class="nav-link" data-scroll-target="#gameplay-strategy">Gameplay strategy</a>
+  <ul class="collapse">
+  <li><a href="#early-game" id="toc-early-game" class="nav-link" data-scroll-target="#early-game">Early game</a></li>
+  <li><a href="#the-combo-turn" id="toc-the-combo-turn" class="nav-link" data-scroll-target="#the-combo-turn">The combo turn</a></li>
+  <li><a href="#win-condition-2" id="toc-win-condition-2" class="nav-link" data-scroll-target="#win-condition-2">Win condition 2</a></li>
+  <li><a href="#mulligan-guide" id="toc-mulligan-guide" class="nav-link" data-scroll-target="#mulligan-guide">Mulligan guide</a></li>
+  <li><a href="#key-interactions-and-edge-cases" id="toc-key-interactions-and-edge-cases" class="nav-link" data-scroll-target="#key-interactions-and-edge-cases">Key interactions and edge cases</a></li>
+  <li><a href="#matchups" id="toc-matchups" class="nav-link" data-scroll-target="#matchups">Matchups</a></li>
+  </ul></li>
+  <li><a href="#iterations" id="toc-iterations" class="nav-link" data-scroll-target="#iterations">Iterations</a></li>
+  <li><a href="#deck-list-arena-import" id="toc-deck-list-arena-import" class="nav-link" data-scroll-target="#deck-list-arena-import">Deck list (Arena import)</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Sanctum Siphon</h1>
+<p class="subtitle lead">White-black-green empower and lifelink, where a Jace token never dies and drains the table — Reality Fracture</p>
+  <div class="quarto-categories">
+    <div class="quarto-category">reality-fracture</div>
+    <div class="quarto-category">empower</div>
+  </div>
+  </div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 30, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="at-a-glance" class="level1">
+<h1>At a glance</h1>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Attribute</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Format</td>
+<td>Standard (Reality Fracture, set code <code>fra</code>, plus Standard mana)</td>
+</tr>
+<tr class="even">
+<td>Colors</td>
+<td>White, black, green (Abzan)</td>
+</tr>
+<tr class="odd">
+<td>Archetype</td>
+<td>Empower midrange: cheap creatures bank loyalty on a Jace token, lifelink pays for the planeswalker engine</td>
+</tr>
+<tr class="even">
+<td>Size</td>
+<td>60 cards, 26 lands, 34 spells and creatures</td>
+</tr>
+<tr class="odd">
+<td>Primary win</td>
+<td><code>Sanctum Lurker</code> gives every planeswalker you control <code>[+2]: deal 1 damage to each opponent and you gain 1 life</code> and keeps it on the battlefield at 0 loyalty; <code>Way of the Mentor</code> and <code>Ajani Resolute</code> turn each life-gain event into more loyalty, so every turn drains for each planeswalker while Ajani’s Pridemates grow</td>
+</tr>
+<tr class="even">
+<td>Secondary win</td>
+<td><code>Massacre Girl, Most Wanted</code> plus <code>Ajani Resolute</code> tokens in combat; the <code>-10</code> emblem gives creatures you control <code>+2/+2</code></td>
+</tr>
+<tr class="odd">
+<td>Land as win</td>
+<td><code>Hall of Echoes</code> (<code>{5}</code>: this land becomes a copy of target creature you control until end of turn, and the legend rule does not apply to your permanents that turn)</td>
+</tr>
+<tr class="even">
+<td>Roll</td>
+<td>Mechanic: empower; colors: white, black, green</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="overview" class="level1">
+<h1>Overview</h1>
+<p>Empower puts loyalty counters on a Jace. “Empower Jace N” means: put N loyalty counters on a Jace you control; if you do not control one, first create a blue Jace planeswalker token with <code>[-1]: Surveil 1</code> and <code>[-3]: Draw a card</code>. The token is a real planeswalker that can act every turn.</p>
+<p>This deck banks loyalty with four cheap creatures and one enchantment:</p>
+<ul>
+<li><code>Arcane Amphisbaena</code> (<code>{1}{G}</code>, 1/1 deathtouch) enters and empowers Jace 2.</li>
+<li><code>Keeper of the Quiet Hour</code> (<code>{3}</code>, 3/2 artifact creature) enters and empowers Jace 2.</li>
+<li><code>Repurposed Enforcer</code> (<code>{1}{W}</code>, 3/2) attacks and empowers Jace X, where X is the number of creatures you control. It counts itself, so a solo attack is already X = 1.</li>
+<li><code>Way of the Mentor</code> (<code>{2}{W}</code>, legendary enchantment) enters and empowers Jace 5, then adds a loyalty counter to each planeswalker you control every time you gain life.</li>
+<li><code>Sanctum Lurker</code> (<code>{2}{B}</code>, 3/2) enters and empowers Jace 1, and is the engine card: planeswalkers you control are not put into their owners’ graveyards for having 0 loyalty, and each planeswalker you control gains <code>[+2]: This planeswalker deals 1 damage to each opponent and you gain 1 life</code>.</li>
+</ul>
+<p>The drain loop is the reason the deck exists. With <code>Sanctum Lurker</code> and <code>Way of the Mentor</code> both on the battlefield, activating the Lurker-granted <code>+2</code> on any planeswalker deals 1 damage to each opponent, gains 1 life, adds a loyalty counter to every planeswalker you control from the Mentor, and adds a loyalty counter to <code>Ajani Resolute</code> from its own lifegain trigger. A single activation therefore grows every planeswalker by at least two loyalty while it drains; nothing ever falls off for reaching 0. <code>Ajani Resolute</code> (<code>{1}{W}</code>, 2 loyalty) is the cheap second planeswalker: <code>0: You gain 1 life</code> is another life-gain event for the Mentor, <code>-4</code> creates a 2/2 <code>Ajani's Pridemate</code> token that puts a +1/+1 counter on itself every time you gain life, and <code>-10</code> gives an emblem that grants creatures you control <code>+2/+2</code>.</p>
+<p>Lifelink is the fuel. <code>Blessed Ghoul</code> (<code>{W/B}</code>, 1/1 lifelink, with <code>{2}{W/B}: Return this card from your graveyard to your hand</code>) trades or connects for a life-gain event every turn, and <code>Massacre Girl, Most Wanted</code> (<code>{4}{B}</code>, 4/4) gains 1 life and deals 1 damage to target opponent whenever another creature or planeswalker you control dies; each noncombat damage to an opponent also puts a +1/+1 counter on her, so the Lurker drains grow her.</p>
+<p><code>Teyo, Lightshield Expert</code> (<code>{1}{W}</code>, 1/1 flash) is protection: when it enters, target permanent you control gains hexproof until end of turn, plus a +1/+1 counter if it is a creature or a loyalty counter if it is a planeswalker. Flashing Teyo in protects <code>Ajani Resolute</code> or the Jace token from removal and adds loyalty at instant speed.</p>
+</section>
+<section id="approach" class="level1">
+<h1>Approach</h1>
+<section id="game-plan-in-three-phases" class="level2">
+<h2 class="anchored" data-anchor-id="game-plan-in-three-phases">Game plan in three phases</h2>
+<ol type="1">
+<li><strong>Turns 1 to 3, curve out and bank loyalty.</strong> <code>Blessed Ghoul</code> on turn one, then two-drop bodies (<code>Arcane Amphisbaena</code>, <code>Repurposed Enforcer</code>, <code>Ajani Resolute</code>, <code>Teyo, Lightshield Expert</code>). A turn-three <code>Keeper of the Quiet Hour</code>, <code>Way of the Mentor</code> or <code>Sanctum Lurker</code> keeps the board growing. Every empower trigger creates or tops up the Jace token.</li>
+<li><strong>Turns 3 to 5, assemble the drain engine.</strong> <code>Sanctum Lurker</code> first, then <code>Way of the Mentor</code>. Once both are down, every planeswalker you control can activate for 1 damage to each opponent and 1 life a turn, and every life-gain event adds loyalty to every planeswalker.</li>
+<li><strong>Turn 5 and later, convert loyalty into a kill.</strong> <code>Ajani Resolute</code> at <code>-4</code> makes Pridemate tokens that grow on every drain; <code>Massacre Girl, Most Wanted</code> attacks and pings; <code>Hall of Echoes</code> turns a land into a copy of the largest creature on the board; Ajani’s <code>-10</code> emblem closes with a team pump. Spend Jace loyalty on <code>-3: Draw a card</code> only when the extra cards matter more than another drain.</li>
+</ol>
+</section>
+<section id="card-roles" class="level2">
+<h2 class="anchored" data-anchor-id="card-roles">Card roles</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Card</th>
+<th>Copies</th>
+<th>Mana</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Arcane Amphisbaena</td>
+<td>4</td>
+<td>{1}{G}</td>
+<td>Engine — 1/1 deathtouch that enters and empowers Jace 2</td>
+</tr>
+<tr class="even">
+<td>Repurposed Enforcer</td>
+<td>4</td>
+<td>{1}{W}</td>
+<td>Engine — 3/2 that empowers Jace X on attack, where X is your creature count (it counts itself)</td>
+</tr>
+<tr class="odd">
+<td>Keeper of the Quiet Hour</td>
+<td>4</td>
+<td>{3}</td>
+<td>Engine — 3/2 artifact creature that enters and empowers Jace 2</td>
+</tr>
+<tr class="even">
+<td>Way of the Mentor</td>
+<td>4</td>
+<td>{2}{W}</td>
+<td>Engine — legendary enchantment; enters and empowers Jace 5; whenever you gain life, put a loyalty counter on each planeswalker you control</td>
+</tr>
+<tr class="odd">
+<td>Sanctum Lurker</td>
+<td>4</td>
+<td>{2}{B}</td>
+<td>Engine — 3/2; enters and empowers Jace 1; your planeswalkers stay at 0 loyalty and each gets <code>[+2]: deal 1 damage to each opponent and you gain 1 life</code></td>
+</tr>
+<tr class="even">
+<td>Ajani Resolute</td>
+<td>4</td>
+<td>{1}{W}</td>
+<td>Engine and win — 2-loyalty planeswalker; +1 loyalty on life gain; <code>0</code>: gain 1 life; <code>-4</code>: 2/2 Pridemate token that grows on life gain; <code>-10</code>: team <code>+2/+2</code> emblem</td>
+</tr>
+<tr class="odd">
+<td>Blessed Ghoul</td>
+<td>4</td>
+<td>{W/B}</td>
+<td>Fuel — 1/1 lifelink that buys a life-gain event every turn and can be re-bought from the graveyard for {2}{W/B}</td>
+</tr>
+<tr class="even">
+<td>Teyo, Lightshield Expert</td>
+<td>2</td>
+<td>{1}{W}</td>
+<td>Protection — flash 1/1; enters and gives a permanent hexproof plus a +1/+1 counter or a loyalty counter</td>
+</tr>
+<tr class="odd">
+<td>Massacre Girl, Most Wanted</td>
+<td>4</td>
+<td>{4}{B}</td>
+<td>Win — 4/4; when another creature or planeswalker you control dies, 1 damage to target opponent and gain 1 life; grows on noncombat damage</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="lands-as-engines" class="level2">
+<h2 class="anchored" data-anchor-id="lands-as-engines">Lands as engines</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Land</th>
+<th>Copies</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Hall of Echoes</td>
+<td>2</td>
+<td>Win condition — <code>{T}</code>: add <code>{C}</code>; <code>{5}</code>: this land becomes a copy of target creature you control until end of turn, and the legend rule does not apply to your permanents that turn</td>
+</tr>
+<tr class="even">
+<td>Overgrown Farmland</td>
+<td>4</td>
+<td>Mana — <code>{G}</code> or <code>{W}</code>; enters tapped unless you control two or more other lands</td>
+</tr>
+<tr class="odd">
+<td>Deathcap Glade</td>
+<td>4</td>
+<td>Mana — <code>{B}</code> or <code>{G}</code>; enters tapped unless you control two or more other lands</td>
+</tr>
+<tr class="even">
+<td>Shattered Sanctum</td>
+<td>4</td>
+<td>Mana — <code>{W}</code> or <code>{B}</code>; enters tapped unless you control two or more other lands</td>
+</tr>
+<tr class="odd">
+<td>Concealed Courtyard</td>
+<td>4</td>
+<td>Mana — <code>{W}</code> or <code>{B}</code>; enters tapped unless you control two or fewer other lands</td>
+</tr>
+<tr class="even">
+<td>Forest, Plains, Swamp</td>
+<td>4, 2, 2</td>
+<td>Basic mana</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="curve-and-mana" class="level2">
+<h2 class="anchored" data-anchor-id="curve-and-mana">Curve and mana</h2>
+<p>Thirty-four nonland cards: four at one mana, fourteen at two, twelve at three, four at five; average mana value 2.59.</p>
+<ul>
+<li>Twenty-six lands: four <code>Overgrown Farmland</code>, four <code>Deathcap Glade</code>, four <code>Shattered Sanctum</code>, four <code>Concealed Courtyard</code>, two <code>Hall of Echoes</code>, four <code>Forest</code>, two <code>Plains</code>, two <code>Swamp</code>.</li>
+<li>White sources: fourteen lands (<code>Overgrown Farmland</code>, <code>Shattered Sanctum</code>, <code>Concealed Courtyard</code>, <code>Plains</code>). Black sources: fourteen lands (<code>Deathcap Glade</code>, <code>Shattered Sanctum</code>, <code>Concealed Courtyard</code>, <code>Swamp</code>). Green sources: twelve lands (<code>Overgrown Farmland</code>, <code>Deathcap Glade</code>, <code>Forest</code>).</li>
+<li>No card in the deck needs two mana of the same color. <code>Blessed Ghoul</code> is hybrid <code>{W/B}</code>, so either a white or a black source casts it.</li>
+<li><code>Concealed Courtyard</code> is a fast land for turns one and two; the other three duals are slow lands for turns three and later, so a two-land opening of two slow lands has a tapped turn two. Plan the first two turns around that.</li>
+</ul>
+</section>
+</section>
+<section id="gameplay-strategy" class="level1">
+<h1>Gameplay strategy</h1>
+<section id="early-game" class="level2">
+<h2 class="anchored" data-anchor-id="early-game">Early game</h2>
+<p>Turns one and two are about bodies and the first empower trigger. <code>Blessed Ghoul</code> on turn one is the best opening: it is a lifelink blocker that turns any unblocked attack into a life-gain event, which is a loyalty counter on <code>Ajani Resolute</code> and, once <code>Way of the Mentor</code> is down, on every planeswalker. <code>Arcane Amphisbaena</code> and <code>Repurposed Enforcer</code> are the two-drop engine pieces; <code>Ajani Resolute</code> on turn two is fine when you have a white source and a follow-up creature. Do not attack a 1/1 into a larger blocker unless the life gain matters more than the body.</p>
+</section>
+<section id="the-combo-turn" class="level2">
+<h2 class="anchored" data-anchor-id="the-combo-turn">The combo turn</h2>
+<p>There is no single spell that has to resolve; the deck converts on the first turn <code>Sanctum Lurker</code> and <code>Way of the Mentor</code> are both on the battlefield with a Jace token or <code>Ajani Resolute</code> in play.</p>
+<ul>
+<li>Start with empower triggers. <code>Arcane Amphisbaena</code>, <code>Keeper of the Quiet Hour</code>, <code>Way of the Mentor</code> and <code>Repurposed Enforcer</code> all add loyalty; the first one creates the Jace token.</li>
+<li>Activate the Lurker ability <code>+2</code> on each planeswalker you control, one at a time. Each activation is 1 damage to each opponent and 1 life gained. The life gain triggers <code>Way of the Mentor</code> (a loyalty counter on each planeswalker) and <code>Ajani Resolute</code> (a loyalty counter on Ajani).</li>
+<li>With three planeswalkers the table takes 3 damage a turn while every planeswalker grows; <code>Ajani Resolute</code> reaches <code>-10</code> quickly, and <code>-4</code> keeps adding Pridemate tokens that get a +1/+1 counter from each drain.</li>
+<li>Between drains, <code>Repurposed Enforcer</code> attacks to add loyalty equal to your creature count, so the Jace token refills without spending cards.</li>
+</ul>
+</section>
+<section id="win-condition-2" class="level2">
+<h2 class="anchored" data-anchor-id="win-condition-2">Win condition 2</h2>
+<p>Three routes close games when the drain is answered.</p>
+<ul>
+<li><strong>Pridemates.</strong> <code>Ajani Resolute</code> at <code>-4</code> creates a 2/2 <code>Ajani's Pridemate</code> token with “Whenever you gain life, put a +1/+1 counter on this token.” Every drain, every Ghoul attack and every Massacre Girl trigger grows each Pridemate.</li>
+<li><strong>Massacre Girl.</strong> <code>Massacre Girl, Most Wanted</code> deals 1 damage to target opponent and gains you 1 life whenever another creature or planeswalker you control dies, and puts a +1/+1 counter on herself whenever an opponent is dealt noncombat damage, so the Lurker drains turn her into a large threat that also refuels the Mentor.</li>
+<li><strong>Land as attacker.</strong> <code>Hall of Echoes</code> for <code>{5}</code> becomes a copy of the largest creature you control until end of turn, and the legend rule is waived for your permanents that turn. Copying <code>Massacre Girl, Most Wanted</code> gives you a second 4/4 attacker; the copy uses the printed values, so counters on the original are not copied.</li>
+</ul>
+</section>
+<section id="mulligan-guide" class="level2">
+<h2 class="anchored" data-anchor-id="mulligan-guide">Mulligan guide</h2>
+<ul>
+<li>Keep hands with two or three lands and at least two cheap creatures or engine pieces (<code>Arcane Amphisbaena</code>, <code>Repurposed Enforcer</code>, <code>Ajani Resolute</code>, <code>Keeper of the Quiet Hour</code>).</li>
+<li>Keep hands that contain <code>Sanctum Lurker</code> plus <code>Way of the Mentor</code> and a two-drop.</li>
+<li>Keep a one-land hand only with <code>Blessed Ghoul</code> and two two-drops; ship everything else with fewer than two lands.</li>
+<li>Ship hands with five or more lands and no creature; the deck has twenty-six lands and can afford to look for action.</li>
+<li>Ship hands whose only green source is <code>Hall of Echoes</code>; it produces <code>{C}</code> only.</li>
+</ul>
+</section>
+<section id="key-interactions-and-edge-cases" class="level2">
+<h2 class="anchored" data-anchor-id="key-interactions-and-edge-cases">Key interactions and edge cases</h2>
+<ul>
+<li><code>Sanctum Lurker</code> keeps your planeswalkers on the battlefield at 0 loyalty. They can still be destroyed by damage or by spells that say “destroy target planeswalker”, but they never die for having 0 loyalty, and a later empower can add counters to a 0-loyalty planeswalker to reactivate it.</li>
+<li>Empower only creates the Jace token if you do not control one. Every other empower effect stacks loyalty on the same token, so one token carries the whole engine. If the token is destroyed, the next empower creates a fresh one.</li>
+<li><code>Way of the Mentor</code> triggers once per life-gain event, not once per point of life. Each Lurker <code>+2</code>, each <code>Ajani Resolute</code> <code>0</code>, each lifelink damage and each Massacre Girl trigger is a separate event.</li>
+<li><code>Ajani Resolute</code> also gains loyalty on each of those events, so its loyalty grows even when it is not the planeswalker activating.</li>
+<li><code>Teyo, Lightshield Expert</code> gives hexproof only until end of turn; the counter half of its trigger is permanent. Target your own planeswalker to add loyalty, or a creature for a +1/+1 counter.</li>
+<li><code>Repurposed Enforcer</code> counts your creatures when the attack trigger resolves, including itself and any Pridemate tokens.</li>
+<li><code>Blessed Ghoul</code> returns from the graveyard with an activated ability, not a cast, so it cannot be countered and does not trigger “when you cast” effects. <code>{2}{W/B}</code> pays with either white or black mana.</li>
+<li><code>Massacre Girl, Most Wanted</code> triggers on another creature or planeswalker you control dying, including a Jace token destroyed by an opponent and a Pridemate token that dies in combat.</li>
+<li><code>Hall of Echoes</code> produces colorless mana, so it does not cast any spell in the deck; its <code>{5}</code> ability is the payoff. The legend-rule exemption lasts for the whole turn, so you can copy a legendary creature and attack with both.</li>
+<li>The Jace token’s <code>-1: Surveil 1</code> is a card selection tool on turns when the extra drain does not matter; remember that <code>-1</code> and <code>-3</code> lower its loyalty, while the Lurker ability <code>+2</code> raises it.</li>
+</ul>
+</section>
+<section id="matchups" class="level2">
+<h2 class="anchored" data-anchor-id="matchups">Matchups</h2>
+<ul>
+<li><strong>Jeskai Lessons:</strong> cheap removal and card draw. Curving out with two-drops and protecting <code>Sanctum Lurker</code> with <code>Teyo, Lightshield Expert</code> is the key; the drain engine closes once the Lurker survives a turn. Simulated win rate 65.5 percent.</li>
+<li><strong>Selesnya Ouroboroid:</strong> creature midrange. <code>Arcane Amphisbaena</code> trades up with deathtouch, <code>Ajani Resolute</code> at <code>-4</code> walls the ground and <code>Massacre Girl, Most Wanted</code> trades well. Simulated win rate 60.0 percent.</li>
+<li><strong>Mono-Green Landfall:</strong> the best matchup. The Lurker drain does not need to attack, <code>Blessed Ghoul</code> blocks and gains life on the ground, and <code>Ajani Resolute</code> gains life faster than the ground attack races. Simulated win rate 91.0 percent.</li>
+<li><strong>4c Control:</strong> sweepers and counterspells. Do not overcommit a token army into a sweeper; <code>Way of the Mentor</code> and <code>Sanctum Lurker</code> are enchantment and creature threats that demand separate answers, and <code>Hall of Echoes</code> ends games from nowhere. Simulated win rate 61.5 percent.</li>
+</ul>
+</section>
+</section>
+<section id="iterations" class="level1">
+<h1>Iterations</h1>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Round</th>
+<th>Change</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>v1</td>
+<td>First list: 4 <code>Danitha, Spear of Agony</code>, 2 <code>Danitha, Sword of Hope</code>, 26 lands</td>
+<td>all gates pass: sim 57.0, worst 45.0, goldfish T4 0.707, P(4 lands) 0.702, synergy 74.0</td>
+</tr>
+<tr class="even">
+<td>swap search</td>
+<td>3 rounds of 30 automated synergy-partner swaps; best candidates <code>Ajani, Caller of the Pride</code>, <code>Way of the Necromancer</code>, <code>Ajani's Pridemate</code></td>
+<td>all inside the noise band (sim 57.8 to 56.5, 56.5 to 58.9, 58.9 to 61.4); no swap accepted, v1 kept</td>
+</tr>
+<tr class="odd">
+<td>v2</td>
+<td>minus 4 <code>Danitha, Spear of Agony</code>, minus 2 <code>Danitha, Sword of Hope</code>, plus 4 <code>Blessed Ghoul</code>, plus 2 <code>Teyo, Lightshield Expert</code></td>
+<td>ACCEPT: sim 60.9 to 69.5 (+8.6, band 3.6), worst matchup 47.5 to 60.0, goldfish T4 0.71 to 0.728, P(4 lands) 0.721 to 0.723, synergy 74.0 to 73.5</td>
+</tr>
+</tbody>
+</table>
+<p>The v1 list replaced the Danitha pair with lifelink and protection; <code>Blessed Ghoul</code> supplies the cheap life-gain events the Mentor and Ajani need, and <code>Teyo, Lightshield Expert</code> protects the planeswalkers while adding loyalty. The v2 list is the final list.</p>
+</section>
+<section id="deck-list-arena-import" class="level1">
+<h1>Deck list (Arena import)</h1>
+<pre class="text"><code>Sanctum Siphon
+Deck
+4 Arcane Amphisbaena
+4 Sanctum Lurker
+4 Repurposed Enforcer
+4 Keeper of the Quiet Hour
+4 Ajani Resolute
+4 Way of the Mentor
+4 Blessed Ghoul
+2 Teyo, Lightshield Expert
+4 Massacre Girl, Most Wanted
+4 Overgrown Farmland
+4 Deathcap Glade
+4 Shattered Sanctum
+4 Concealed Courtyard
+4 Forest
+2 Plains
+2 Swamp
+2 Hall of Echoes</code></pre>
+
+
+</section>
+
+</main> <!-- /main -->
+<script data-goatcounter="https://th3pajay.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>From th3pajay — a new Standard deck guide every morning</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p><a href="https://github.com/th3pajay/mtga-decks">Source on GitHub</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

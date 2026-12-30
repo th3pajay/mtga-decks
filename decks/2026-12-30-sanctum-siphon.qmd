@@ -1,0 +1,165 @@
+---
+title: "Sanctum Siphon"
+subtitle: "White-black-green empower and lifelink, where a Jace token never dies and drains the table — Reality Fracture"
+date: "2026-12-30"
+categories: ["reality-fracture", "empower"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|---|---|
+| Format | Standard (Reality Fracture, set code `fra`, plus Standard mana) |
+| Colors | White, black, green (Abzan) |
+| Archetype | Empower midrange: cheap creatures bank loyalty on a Jace token, lifelink pays for the planeswalker engine |
+| Size | 60 cards, 26 lands, 34 spells and creatures |
+| Primary win | `Sanctum Lurker` gives every planeswalker you control `[+2]: deal 1 damage to each opponent and you gain 1 life` and keeps it on the battlefield at 0 loyalty; `Way of the Mentor` and `Ajani Resolute` turn each life-gain event into more loyalty, so every turn drains for each planeswalker while Ajani's Pridemates grow |
+| Secondary win | `Massacre Girl, Most Wanted` plus `Ajani Resolute` tokens in combat; the `-10` emblem gives creatures you control `+2/+2` |
+| Land as win | `Hall of Echoes` (`{5}`: this land becomes a copy of target creature you control until end of turn, and the legend rule does not apply to your permanents that turn) |
+| Roll | Mechanic: empower; colors: white, black, green |
+
+# Overview
+
+Empower puts loyalty counters on a Jace. "Empower Jace N" means: put N loyalty counters on a Jace you control; if you do not control one, first create a blue Jace planeswalker token with `[-1]: Surveil 1` and `[-3]: Draw a card`. The token is a real planeswalker that can act every turn.
+
+This deck banks loyalty with four cheap creatures and one enchantment:
+
+- `Arcane Amphisbaena` (`{1}{G}`, 1/1 deathtouch) enters and empowers Jace 2.
+- `Keeper of the Quiet Hour` (`{3}`, 3/2 artifact creature) enters and empowers Jace 2.
+- `Repurposed Enforcer` (`{1}{W}`, 3/2) attacks and empowers Jace X, where X is the number of creatures you control. It counts itself, so a solo attack is already X = 1.
+- `Way of the Mentor` (`{2}{W}`, legendary enchantment) enters and empowers Jace 5, then adds a loyalty counter to each planeswalker you control every time you gain life.
+- `Sanctum Lurker` (`{2}{B}`, 3/2) enters and empowers Jace 1, and is the engine card: planeswalkers you control are not put into their owners' graveyards for having 0 loyalty, and each planeswalker you control gains `[+2]: This planeswalker deals 1 damage to each opponent and you gain 1 life`.
+
+The drain loop is the reason the deck exists. With `Sanctum Lurker` and `Way of the Mentor` both on the battlefield, activating the Lurker-granted `+2` on any planeswalker deals 1 damage to each opponent, gains 1 life, adds a loyalty counter to every planeswalker you control from the Mentor, and adds a loyalty counter to `Ajani Resolute` from its own lifegain trigger. A single activation therefore grows every planeswalker by at least two loyalty while it drains; nothing ever falls off for reaching 0. `Ajani Resolute` (`{1}{W}`, 2 loyalty) is the cheap second planeswalker: `0: You gain 1 life` is another life-gain event for the Mentor, `-4` creates a 2/2 `Ajani's Pridemate` token that puts a +1/+1 counter on itself every time you gain life, and `-10` gives an emblem that grants creatures you control `+2/+2`.
+
+Lifelink is the fuel. `Blessed Ghoul` (`{W/B}`, 1/1 lifelink, with `{2}{W/B}: Return this card from your graveyard to your hand`) trades or connects for a life-gain event every turn, and `Massacre Girl, Most Wanted` (`{4}{B}`, 4/4) gains 1 life and deals 1 damage to target opponent whenever another creature or planeswalker you control dies; each noncombat damage to an opponent also puts a +1/+1 counter on her, so the Lurker drains grow her.
+
+`Teyo, Lightshield Expert` (`{1}{W}`, 1/1 flash) is protection: when it enters, target permanent you control gains hexproof until end of turn, plus a +1/+1 counter if it is a creature or a loyalty counter if it is a planeswalker. Flashing Teyo in protects `Ajani Resolute` or the Jace token from removal and adds loyalty at instant speed.
+
+# Approach
+
+## Game plan in three phases
+
+1. **Turns 1 to 3, curve out and bank loyalty.** `Blessed Ghoul` on turn one, then two-drop bodies (`Arcane Amphisbaena`, `Repurposed Enforcer`, `Ajani Resolute`, `Teyo, Lightshield Expert`). A turn-three `Keeper of the Quiet Hour`, `Way of the Mentor` or `Sanctum Lurker` keeps the board growing. Every empower trigger creates or tops up the Jace token.
+2. **Turns 3 to 5, assemble the drain engine.** `Sanctum Lurker` first, then `Way of the Mentor`. Once both are down, every planeswalker you control can activate for 1 damage to each opponent and 1 life a turn, and every life-gain event adds loyalty to every planeswalker.
+3. **Turn 5 and later, convert loyalty into a kill.** `Ajani Resolute` at `-4` makes Pridemate tokens that grow on every drain; `Massacre Girl, Most Wanted` attacks and pings; `Hall of Echoes` turns a land into a copy of the largest creature on the board; Ajani's `-10` emblem closes with a team pump. Spend Jace loyalty on `-3: Draw a card` only when the extra cards matter more than another drain.
+
+## Card roles
+
+| Card | Copies | Mana | Role |
+|---|---|---|---|
+| Arcane Amphisbaena | 4 | {1}{G} | Engine — 1/1 deathtouch that enters and empowers Jace 2 |
+| Repurposed Enforcer | 4 | {1}{W} | Engine — 3/2 that empowers Jace X on attack, where X is your creature count (it counts itself) |
+| Keeper of the Quiet Hour | 4 | {3} | Engine — 3/2 artifact creature that enters and empowers Jace 2 |
+| Way of the Mentor | 4 | {2}{W} | Engine — legendary enchantment; enters and empowers Jace 5; whenever you gain life, put a loyalty counter on each planeswalker you control |
+| Sanctum Lurker | 4 | {2}{B} | Engine — 3/2; enters and empowers Jace 1; your planeswalkers stay at 0 loyalty and each gets `[+2]: deal 1 damage to each opponent and you gain 1 life` |
+| Ajani Resolute | 4 | {1}{W} | Engine and win — 2-loyalty planeswalker; +1 loyalty on life gain; `0`: gain 1 life; `-4`: 2/2 Pridemate token that grows on life gain; `-10`: team `+2/+2` emblem |
+| Blessed Ghoul | 4 | {W/B} | Fuel — 1/1 lifelink that buys a life-gain event every turn and can be re-bought from the graveyard for {2}{W/B} |
+| Teyo, Lightshield Expert | 2 | {1}{W} | Protection — flash 1/1; enters and gives a permanent hexproof plus a +1/+1 counter or a loyalty counter |
+| Massacre Girl, Most Wanted | 4 | {4}{B} | Win — 4/4; when another creature or planeswalker you control dies, 1 damage to target opponent and gain 1 life; grows on noncombat damage |
+
+## Lands as engines
+
+| Land | Copies | What it does |
+|---|---|---|
+| Hall of Echoes | 2 | Win condition — `{T}`: add `{C}`; `{5}`: this land becomes a copy of target creature you control until end of turn, and the legend rule does not apply to your permanents that turn |
+| Overgrown Farmland | 4 | Mana — `{G}` or `{W}`; enters tapped unless you control two or more other lands |
+| Deathcap Glade | 4 | Mana — `{B}` or `{G}`; enters tapped unless you control two or more other lands |
+| Shattered Sanctum | 4 | Mana — `{W}` or `{B}`; enters tapped unless you control two or more other lands |
+| Concealed Courtyard | 4 | Mana — `{W}` or `{B}`; enters tapped unless you control two or fewer other lands |
+| Forest, Plains, Swamp | 4, 2, 2 | Basic mana |
+
+## Curve and mana
+
+Thirty-four nonland cards: four at one mana, fourteen at two, twelve at three, four at five; average mana value 2.59.
+
+- Twenty-six lands: four `Overgrown Farmland`, four `Deathcap Glade`, four `Shattered Sanctum`, four `Concealed Courtyard`, two `Hall of Echoes`, four `Forest`, two `Plains`, two `Swamp`.
+- White sources: fourteen lands (`Overgrown Farmland`, `Shattered Sanctum`, `Concealed Courtyard`, `Plains`). Black sources: fourteen lands (`Deathcap Glade`, `Shattered Sanctum`, `Concealed Courtyard`, `Swamp`). Green sources: twelve lands (`Overgrown Farmland`, `Deathcap Glade`, `Forest`).
+- No card in the deck needs two mana of the same color. `Blessed Ghoul` is hybrid `{W/B}`, so either a white or a black source casts it.
+- `Concealed Courtyard` is a fast land for turns one and two; the other three duals are slow lands for turns three and later, so a two-land opening of two slow lands has a tapped turn two. Plan the first two turns around that.
+
+# Gameplay strategy
+
+## Early game
+
+Turns one and two are about bodies and the first empower trigger. `Blessed Ghoul` on turn one is the best opening: it is a lifelink blocker that turns any unblocked attack into a life-gain event, which is a loyalty counter on `Ajani Resolute` and, once `Way of the Mentor` is down, on every planeswalker. `Arcane Amphisbaena` and `Repurposed Enforcer` are the two-drop engine pieces; `Ajani Resolute` on turn two is fine when you have a white source and a follow-up creature. Do not attack a 1/1 into a larger blocker unless the life gain matters more than the body.
+
+## The combo turn
+
+There is no single spell that has to resolve; the deck converts on the first turn `Sanctum Lurker` and `Way of the Mentor` are both on the battlefield with a Jace token or `Ajani Resolute` in play.
+
+- Start with empower triggers. `Arcane Amphisbaena`, `Keeper of the Quiet Hour`, `Way of the Mentor` and `Repurposed Enforcer` all add loyalty; the first one creates the Jace token.
+- Activate the Lurker ability `+2` on each planeswalker you control, one at a time. Each activation is 1 damage to each opponent and 1 life gained. The life gain triggers `Way of the Mentor` (a loyalty counter on each planeswalker) and `Ajani Resolute` (a loyalty counter on Ajani).
+- With three planeswalkers the table takes 3 damage a turn while every planeswalker grows; `Ajani Resolute` reaches `-10` quickly, and `-4` keeps adding Pridemate tokens that get a +1/+1 counter from each drain.
+- Between drains, `Repurposed Enforcer` attacks to add loyalty equal to your creature count, so the Jace token refills without spending cards.
+
+## Win condition 2
+
+Three routes close games when the drain is answered.
+
+- **Pridemates.** `Ajani Resolute` at `-4` creates a 2/2 `Ajani's Pridemate` token with "Whenever you gain life, put a +1/+1 counter on this token." Every drain, every Ghoul attack and every Massacre Girl trigger grows each Pridemate.
+- **Massacre Girl.** `Massacre Girl, Most Wanted` deals 1 damage to target opponent and gains you 1 life whenever another creature or planeswalker you control dies, and puts a +1/+1 counter on herself whenever an opponent is dealt noncombat damage, so the Lurker drains turn her into a large threat that also refuels the Mentor.
+- **Land as attacker.** `Hall of Echoes` for `{5}` becomes a copy of the largest creature you control until end of turn, and the legend rule is waived for your permanents that turn. Copying `Massacre Girl, Most Wanted` gives you a second 4/4 attacker; the copy uses the printed values, so counters on the original are not copied.
+
+## Mulligan guide
+
+- Keep hands with two or three lands and at least two cheap creatures or engine pieces (`Arcane Amphisbaena`, `Repurposed Enforcer`, `Ajani Resolute`, `Keeper of the Quiet Hour`).
+- Keep hands that contain `Sanctum Lurker` plus `Way of the Mentor` and a two-drop.
+- Keep a one-land hand only with `Blessed Ghoul` and two two-drops; ship everything else with fewer than two lands.
+- Ship hands with five or more lands and no creature; the deck has twenty-six lands and can afford to look for action.
+- Ship hands whose only green source is `Hall of Echoes`; it produces `{C}` only.
+
+## Key interactions and edge cases
+
+- `Sanctum Lurker` keeps your planeswalkers on the battlefield at 0 loyalty. They can still be destroyed by damage or by spells that say "destroy target planeswalker", but they never die for having 0 loyalty, and a later empower can add counters to a 0-loyalty planeswalker to reactivate it.
+- Empower only creates the Jace token if you do not control one. Every other empower effect stacks loyalty on the same token, so one token carries the whole engine. If the token is destroyed, the next empower creates a fresh one.
+- `Way of the Mentor` triggers once per life-gain event, not once per point of life. Each Lurker `+2`, each `Ajani Resolute` `0`, each lifelink damage and each Massacre Girl trigger is a separate event.
+- `Ajani Resolute` also gains loyalty on each of those events, so its loyalty grows even when it is not the planeswalker activating.
+- `Teyo, Lightshield Expert` gives hexproof only until end of turn; the counter half of its trigger is permanent. Target your own planeswalker to add loyalty, or a creature for a +1/+1 counter.
+- `Repurposed Enforcer` counts your creatures when the attack trigger resolves, including itself and any Pridemate tokens.
+- `Blessed Ghoul` returns from the graveyard with an activated ability, not a cast, so it cannot be countered and does not trigger "when you cast" effects. `{2}{W/B}` pays with either white or black mana.
+- `Massacre Girl, Most Wanted` triggers on another creature or planeswalker you control dying, including a Jace token destroyed by an opponent and a Pridemate token that dies in combat.
+- `Hall of Echoes` produces colorless mana, so it does not cast any spell in the deck; its `{5}` ability is the payoff. The legend-rule exemption lasts for the whole turn, so you can copy a legendary creature and attack with both.
+- The Jace token's `-1: Surveil 1` is a card selection tool on turns when the extra drain does not matter; remember that `-1` and `-3` lower its loyalty, while the Lurker ability `+2` raises it.
+
+## Matchups
+
+- **Jeskai Lessons:** cheap removal and card draw. Curving out with two-drops and protecting `Sanctum Lurker` with `Teyo, Lightshield Expert` is the key; the drain engine closes once the Lurker survives a turn. Simulated win rate 65.5 percent.
+- **Selesnya Ouroboroid:** creature midrange. `Arcane Amphisbaena` trades up with deathtouch, `Ajani Resolute` at `-4` walls the ground and `Massacre Girl, Most Wanted` trades well. Simulated win rate 60.0 percent.
+- **Mono-Green Landfall:** the best matchup. The Lurker drain does not need to attack, `Blessed Ghoul` blocks and gains life on the ground, and `Ajani Resolute` gains life faster than the ground attack races. Simulated win rate 91.0 percent.
+- **4c Control:** sweepers and counterspells. Do not overcommit a token army into a sweeper; `Way of the Mentor` and `Sanctum Lurker` are enchantment and creature threats that demand separate answers, and `Hall of Echoes` ends games from nowhere. Simulated win rate 61.5 percent.
+
+# Iterations
+
+| Round | Change | Result |
+|---|---|---|
+| v1 | First list: 4 `Danitha, Spear of Agony`, 2 `Danitha, Sword of Hope`, 26 lands | all gates pass: sim 57.0, worst 45.0, goldfish T4 0.707, P(4 lands) 0.702, synergy 74.0 |
+| swap search | 3 rounds of 30 automated synergy-partner swaps; best candidates `Ajani, Caller of the Pride`, `Way of the Necromancer`, `Ajani's Pridemate` | all inside the noise band (sim 57.8 to 56.5, 56.5 to 58.9, 58.9 to 61.4); no swap accepted, v1 kept |
+| v2 | minus 4 `Danitha, Spear of Agony`, minus 2 `Danitha, Sword of Hope`, plus 4 `Blessed Ghoul`, plus 2 `Teyo, Lightshield Expert` | ACCEPT: sim 60.9 to 69.5 (+8.6, band 3.6), worst matchup 47.5 to 60.0, goldfish T4 0.71 to 0.728, P(4 lands) 0.721 to 0.723, synergy 74.0 to 73.5 |
+
+The v1 list replaced the Danitha pair with lifelink and protection; `Blessed Ghoul` supplies the cheap life-gain events the Mentor and Ajani need, and `Teyo, Lightshield Expert` protects the planeswalkers while adding loyalty. The v2 list is the final list.
+
+# Deck list (Arena import)
+
+```text
+Sanctum Siphon
+Deck
+4 Arcane Amphisbaena
+4 Sanctum Lurker
+4 Repurposed Enforcer
+4 Keeper of the Quiet Hour
+4 Ajani Resolute
+4 Way of the Mentor
+4 Blessed Ghoul
+2 Teyo, Lightshield Expert
+4 Massacre Girl, Most Wanted
+4 Overgrown Farmland
+4 Deathcap Glade
+4 Shattered Sanctum
+4 Concealed Courtyard
+4 Forest
+2 Plains
+2 Swamp
+2 Hall of Echoes
+```
