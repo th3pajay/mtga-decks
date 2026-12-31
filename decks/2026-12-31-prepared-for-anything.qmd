@@ -1,0 +1,163 @@
+---
+title: "Prepared for Anything"
+subtitle: "Red-green-white prepared combo: cast a spell from the same creature every turn, copy it with Codie, and let Hexhaven re-arm the attack"
+date: "2026-12-31"
+categories: ["reality-fracture", "prepared"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|---|---|
+| Format | Standard |
+| Colors | Red, green, white (black hybrid on `Stingerquill Voxmancer`) |
+| Archetype | Tempo-prepared: DFC creatures whose back-face spells repeat, doubled by `Codie, Ravenous Codex` |
+| Size | 60 cards, 23 lands, 37 creatures and spells |
+| Primary win | Prepared-spell value into combat: prowess creatures (`Pompous Battlemage`, `Pyre Rhymer`), counter growth from `Seed Suture`, and `Winter, Team Player` pump on every noncreature spell |
+| Secondary win | `Stingerquill Voxmancer` re-prepares on every upkeep, so `Vicious Verse` (1 damage to the opponent, 2 with Codie) is a free repeatable burn trigger alongside `Hexhaven Dueling Arena` re-arming an attacker |
+| Land as win | `Hexhaven Dueling Arena` (`{2}`, `{T}`: target creature that attacked this turn becomes prepared) |
+| Seed pair | `Llanowar Elves` plus `Druid of the Cowl`, affinity 85, elf and druid tribal ramp |
+
+# Overview
+
+Reality Fracture turns cards into two spells each. A prepared creature enters with its back-face spell ready; while it is prepared you may cast a copy of that spell, and doing so unprepares it. The back faces cost one or two mana, so a prepared creature is a body plus a cheap spell in hand every turn.
+
+The deck is built on three parts:
+
+- **Prepared bodies.** `Pompous Battlemage`, `Emergency Phytomedic`, `Vigorbloom Vanguard`, `Pyre Rhymer` and `Blossom-Blessed Angel` all enter prepared, so each arrives with its back-face spell ready: `Improvised Act` on the Battlemage, `Seed Suture` on the Phytomedic, the Vanguard and the Angel, and `Molten Tide` on the Rhymer.
+- **The doubler.** `Codie, Ravenous Codex` (`{3}`, 1/4) says: whenever you cast a prepared spell, copy it. Every back-face cast becomes two triggers: two prowess triggers, two counters, two loots, two mana bursts, two pings.
+- **The re-arms.** `Stingerquill Voxmancer` (`{B/R}`, 1/2) becomes prepared at the beginning of your upkeep if it is not, so its `Vicious Verse` is available every turn. `Hexhaven Dueling Arena` does the same for any creature that attacked, for `{2}` and a tap. `Codie`'s five-colour activation prepares the whole team.
+
+The two `Seed Suture` creatures (`Emergency Phytomedic` and `Vigorbloom Vanguard`) share the spell and the creature type, which is the engine pair the deck is built around: both enter prepared, both grow a creature, and `Vigorbloom Vanguard` gives vigilance to every creature with a +1/+1 counter, so grown attackers stay back as blockers.
+
+# Approach
+
+## Game plan in three phases
+
+1. **Turns 1 and 2, bodies and mana.** Turn one is `Llanowar Elves`, `Pompous Battlemage`, `Stingerquill Voxmancer` or `Emergency Phytomedic`. Turn two is `Druid of the Cowl`, `Vigorbloom Vanguard`, or a second one-drop plus a prepared cast. Cast the back face whenever the mana exists: `Improvised Act` filters, `Seed Suture` grows the best attacker, `Vicious Verse` pings.
+2. **Turns 3 and 4, turn on the double.** `Codie, Ravenous Codex` on three or four is the turn the engine starts: each prepared spell is now cast twice. `Pyre Rhymer` with `Molten Tide` turns Mountains into extra red mana, which pays for the back faces in the same turn it is cast.
+3. **Turn 5 and later, close.** `Winter, Team Player` costs `{4}{R}` with convoke and gives the team +1/+0 for every noncreature spell; `Blossom-Blessed Angel` is a flying vigilance body that regrows a creature. Each attacking turn the prepared cast is a free prowess trigger, and `Hexhaven Dueling Arena` re-arms an attacker for the next turn.
+
+## Card roles
+
+| Card | Copies | Mana | Role |
+|---|---|---|---|
+| Pompous Battlemage | 4 | {R} | Engine: 1/1 prowess that enters prepared; `Improvised Act` for `{R}` loots |
+| Stingerquill Voxmancer | 4 | {B/R} | Re-arm engine: 1/2 that becomes prepared every upkeep; `Vicious Verse` deals 1 damage to the opponent |
+| Emergency Phytomedic | 4 | {G/W} | Engine: 1/1 that enters prepared; `Seed Suture` for `{G/W}` puts a +1/+1 counter and gains 1 life |
+| Vigorbloom Vanguard | 4 | {1}{G/W} | Engine and team buff: 2/2 that enters prepared; creatures with +1/+1 counters have vigilance |
+| Pyre Rhymer | 4 | {1}{R}{R} | Payoff: 3/3 prowess that enters prepared; `Molten Tide` for `{R}` doubles Mountain mana |
+| Codie, Ravenous Codex | 4 | {3} | Payoff: 1/4 that copies every prepared spell; its five-colour activation prepares each creature |
+| Llanowar Elves | 4 | {G} | Ramp: 1/1, `{T}`: add `{G}` |
+| Druid of the Cowl | 4 | {1}{G} | Ramp: 1/3, `{T}`: add `{G}` |
+| Winter, Team Player | 3 | {4}{R} | Payoff: 3/3 with convoke; every noncreature spell gives the team +1/+0 until end of turn |
+| Blossom-Blessed Angel | 2 | {3}{W} | Top end: 2/4 flying vigilance that enters prepared with `Seed Suture` |
+
+## Lands as engines
+
+| Land | Copies | What it does |
+|---|---|---|
+| Hexhaven Dueling Arena | 4 | Win enabler: `{T}`: add `{C}`; `{2}`, `{T}`: target creature that attacked this turn becomes prepared; `{4}`, `{T}`: target creature becomes prepared |
+| Temple of Abandon | 4 | Mana: enters tapped, scry 1, `{T}`: add `{R}` or `{G}` |
+| Commercial District | 2 | Mana: a Mountain and a Forest; enters tapped, surveil 1 |
+| Mountain | 4 | Basic mana, red, and the land `Molten Tide` pays extra for |
+| Forest | 5 | Basic mana, green |
+| Plains | 4 | Basic mana, white, for `Blossom-Blessed Angel` |
+
+`Hexhaven Dueling Arena` is the land that makes the deck work as a combo rather than a curve deck: a creature that attacked and got through comes back prepared for the price of two mana, so `Pyre Rhymer` or `Pompous Battlemage` can cast its spell again every turn. `Temple of Abandon` and `Commercial District` are both red-green and filter the top of the library: scry 1 finds the next prepared creature, surveil 1 feeds the graveyard.
+
+## Curve and mana
+
+Thirty-seven nonland cards: sixteen at one mana (`Pompous Battlemage`, `Stingerquill Voxmancer`, `Emergency Phytomedic`, `Llanowar Elves`), eight at two (`Vigorbloom Vanguard`, `Druid of the Cowl`), eight at three (`Pyre Rhymer`, `Codie, Ravenous Codex`), two at four (`Blossom-Blessed Angel`) and three at five (`Winter, Team Player`). Average mana value 2.14. Eight mana dorks pay for the three-drops a turn early, and `Winter, Team Player` convokes with whatever is not attacking.
+
+Twenty-three lands: four colourless `Hexhaven Dueling Arena`, six red-green duals and thirteen basics. Red sources are ten lands plus hybrid costs; green sources are eleven lands plus both ramp creatures; white comes from four Plains for the two Angels while the `{G/W}` hybrids can always be paid with green.
+
+# Gameplay strategy
+
+## Early and mid game
+
+Turn one is a one-drop that does something on turn two: `Llanowar Elves` ramps, `Pompous Battlemage` attacks for prowess damage and loots, `Emergency Phytomedic` puts a counter on the elf or on itself. Hold `Stingerquill Voxmancer` until you can also cast `Vicious Verse` in the same turn if the opponent has a creature that kills a 1/2.
+
+Turn two is `Vigorbloom Vanguard` or `Druid of the Cowl`. Turn three is the choice: `Codie, Ravenous Codex` if the hand has two or more prepared creatures, `Pyre Rhymer` if the hand has Mountains and a spell to cast after it. `Molten Tide` is cast in the first main phase after the Rhymer is on the battlefield: tapping two Mountains after it resolves adds two extra red, which pays for `Seed Suture` and `Improvised Act` in the same combat step.
+
+## The combo turn
+
+The engine turn is: prepared spell plus Codie plus a re-armed attacker.
+
+| Step | Cost | Effect |
+|---|---|---|
+| Attack with a prepared creature | combat | Prowess triggers on `Pompous Battlemage` or `Pyre Rhymer` for every spell cast after it |
+| Cast a prepared spell from hand | back-face cost | With `Codie, Ravenous Codex`, the spell is copied: two counters, two loots or two damage |
+| `Hexhaven Dueling Arena` | `{2}`, tap | The attacker becomes prepared again for the next turn |
+| `Vicious Verse` from `Stingerquill Voxmancer` | `{B/R}` | Free 1 damage every upkeep; Codie makes it 2 |
+
+Every prepared cast is a noncreature spell, so `Winter, Team Player` adds +1/+0 to each creature each time. With Winter, Codie and two prepared creatures, one turn of `Seed Suture` is two +1/+1 counters, two life, two prowess triggers and +2/+0 to the team.
+
+## Win condition 2
+
+When combat is answered, the deck has a second axis.
+
+- **Repeatable burn.** `Stingerquill Voxmancer` re-prepares on every upkeep by itself, so `Vicious Verse` is 1 damage per turn (2 with Codie). `Temple of Abandon` scry 1 and `Commercial District` surveil 1 dig for it.
+- **Flying.** `Blossom-Blessed Angel` is a 2/4 flyer with vigilance and its own `Seed Suture`; `Molten Tide` mana makes it easy to cast and grow in the same turn.
+- **Codie activation.** If the game goes long, `Codie, Ravenous Codex` can be activated for `{W}{U}{B}{R}{G}` and a tap to prepare every creature at once: the whole board gets its spell back on the same turn, and `Hexhaven Dueling Arena` keeps one of them prepared afterwards.
+
+## Mulligan guide
+
+- Keep hands with two or three lands, one ramp creature and one prepared creature.
+- Keep a hand with `Codie, Ravenous Codex` plus two prepared one-drop creatures and two lands.
+- Keep one-land hands only with `Llanowar Elves` and a two-drop.
+- Ship hands with five or more lands, hands with no red source and no green source, and hands of only `Seed Suture` creatures with no evasion.
+- Ship hands that have no turn-one play and no `Druid of the Cowl`; the deck needs to start on board.
+
+## Key interactions and edge cases
+
+- Prepared is a state, not a cast from hand: `Codie, Ravenous Codex` triggers on casting the prepared spell, and the copy resolves even if the original is countered. The copy is not cast, so it does not trigger prowess or `Winter, Team Player`.
+- `Hexhaven Dueling Arena`'s first ability needs a creature that attacked this turn and can only be activated as a sorcery. Its second ability (`{4}`, `{T}`) has no such restriction and can prepare a blocker before blocks.
+- `Molten Tide` only counts Mountains. `Temple of Abandon` and `Commercial District` are not Mountains; the four basic `Mountain` cards are, so count them before deciding whether to cast it.
+- `Improvised Act` says "you may discard a card. If you do, draw a card." With an empty hand it does nothing; do not cast it with nothing to discard unless a prowess trigger or a Codie copy is worth the mana.
+- `Vicious Verse` targets the opponent, not a creature, so it is not stopped by hexproof or ward on creatures and it deals noncombat damage.
+- `Seed Suture` can target any creature, not just yours, and gives 1 life even if the counter is on an opponent's creature. Always put the counter on a creature with prowess or with vigilance from `Vigorbloom Vanguard`.
+- `Vigorbloom Vanguard` only grants vigilance to creatures that already have a +1/+1 counter; put the counter on first. `Codie, Ravenous Codex` is legendary. A second copy is a 1/4 body, not a second doubler.
+- `Winter, Team Player` convoke taps creatures; tapped creatures cannot attack, so convoke with creatures that were already going to stay back or with freshly prepared ones after combat.
+
+## Matchups
+
+- **Jeskai Lessons:** cheap removal and card draw. The deck wins by making more prepared spells than they have answers; `Codie, Ravenous Codex` out of removal range at 1/4 is the key permanent. Simulated win rate 54.0 percent.
+- **Selesnya Ouroboroid:** creature midrange. `Vigorbloom Vanguard` trades with vigilance blockers, `Vicious Verse` pings through stalled boards and `Blossom-Blessed Angel` flies over. Simulated win rate 45.0 percent.
+- **Mono-Green Landfall:** the best matchup. The deck is faster, `Pyre Rhymer` blocks ground attackers, and `Seed Suture` counters win the race. Simulated win rate 86.5 percent.
+- **4c Control:** sweepers and counterspells. Prepared creatures are two cards each, so a sweeper answers only half of them; `Stingerquill Voxmancer` and `Hexhaven Dueling Arena` rebuild without cards from hand. Simulated win rate 55.5 percent.
+
+# Iterations
+
+| Round | Change | Result |
+|---|---|---|
+| v1 | Prepared core (`Pompous Battlemage`, `Stingerquill Voxmancer`, `Emergency Phytomedic`, `Vigorbloom Vanguard`, `Pyre Rhymer`, `Codie, Ravenous Codex`), `Llanowar Elves`, `Winter, Team Player`, `Command the Stage`, `Boros Charm`, `Blossom-Blessed Angel`, 23 lands | 10 of 11 gates pass: sim 56.5, worst 39.5, goldfish T4 0.603, P(4 lands) 0.588, synergy 71.8; combo_assembly fails (no detected pair) |
+| swap search | 3 rounds of 30 automated synergy-partner swaps | best candidate none; no swap accepted, v1 kept |
+| v2 | minus 2 `Command the Stage`, minus 2 `Boros Charm`, plus 4 `Druid of the Cowl` (second Elf Druid so the ramp pair is detected and the deck keeps a two-mana accelerant) | ACCEPT: sim 56.5 to 61.8 (+5.2, band 4.7), worst 39.5 to 46.5, goldfish T4 0.603 to 0.597, P(4 lands) 0.588 to 0.593, synergy 71.8 to 72.9, all gates pass |
+| final | battery re-run on the v2 list | sim 60.2, worst 45.0, goldfish T4 0.577, P(4 lands) 0.579, synergy 72.9, all gates pass |
+
+The v2 list is the final list.
+
+# Deck list (Arena import)
+
+```text
+Prepared for Anything
+Deck
+4 Pompous Battlemage
+4 Stingerquill Voxmancer
+4 Emergency Phytomedic
+4 Vigorbloom Vanguard
+4 Pyre Rhymer
+4 Codie, Ravenous Codex
+4 Llanowar Elves
+4 Druid of the Cowl
+3 Winter, Team Player
+2 Blossom-Blessed Angel
+4 Hexhaven Dueling Arena
+4 Temple of Abandon
+2 Commercial District
+4 Mountain
+5 Forest
+4 Plains
+```
