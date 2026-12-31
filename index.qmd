@@ -2,7 +2,6 @@
 title: "Today's Decks"
 ---
 
-Deck guides published **2026-12-30**:
+Deck guides published **2026-12-31**:
 
-- **[Twice-Told Wilds](decks/2026-12-30-twice-told-wilds.html)** — Simic harmonize-landfall combo — Winternight Stories and Roamer's Routine  `combo` `harmonize`
-- **[Sanctum Siphon](decks/2026-12-30-sanctum-siphon.html)** — White-black-green empower and lifelink, where a Jace token never dies and drains the table — Reality Fracture  `reality-fracture` `empower`
+- **[Two-Stone Antiphon](decks/2026-12-31-two-stone-antiphon.html)** — White-black Infinity Stones: harness both rocks and drain on every end step and every upkeep  `combo` `harness` `blink`

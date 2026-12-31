@@ -1,0 +1,170 @@
+---
+title: "Two-Stone Antiphon"
+subtitle: "White-black Infinity Stones: harness both rocks and drain on every end step and every upkeep"
+date: "2026-12-31"
+categories: ["combo", "harness", "blink"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|---|---|
+| Format | Standard |
+| Colors | White, black |
+| Archetype | Midrange lifegain combo: two indestructible mana rocks that turn into a blink and reanimation engine |
+| Size | 60 cards, 24 lands, 36 creatures and spells |
+| Primary win | Harnessed `The Mind Stone` blinks a creature every end step, so the enter-the-battlefield drain of `Dream Beavers` and `Vampire Spawn` repeats every turn |
+| Secondary win | Harnessed `The Soul Stone` returns a creature card every upkeep; `Amalia Benavides Aguirre` grows on each life-gain event and `Haliya, Guided by Light` draws on a three-life turn |
+| Land as win | `Restless Fortress` (`{2}{W}{B}`: becomes a 1/4 Nightmare creature; whenever it attacks, defending player loses 2 life and you gain 2 life) |
+| Seed pair | `The Mind Stone` plus `The Soul Stone`, affinity 87, blue-free white-black |
+
+# Overview
+
+Both Infinity Stones are two-mana indestructible artifacts that tap for one coloured mana. Each one also carries a *harness* ability. Paying the harness cost permanently switches on an infinity (`∞`) ability for as long as the artifact stays on the battlefield.
+
+- `The Mind Stone` (`{1}{W}`): `{T}`: add `{W}`. `{5}{W}`, `{T}`: harness it. While harnessed, at the beginning of your end step, exile up to one other target nonland permanent you control, then return that card to the battlefield under its owner's control.
+- `The Soul Stone` (`{1}{B}`): `{T}`: add `{B}`. `{6}{B}`, `{T}`, exile a creature you control: harness it. While harnessed, at the beginning of your upkeep, return target creature card from your graveyard to the battlefield.
+
+The two harnessed abilities answer each other. The Mind Stone flickers a creature at the end of your turn; the Soul Stone brings one back at the start of your next turn. Every re-entry is a fresh enter-the-battlefield trigger, and every one of those triggers is a life-gain event, which is what the rest of the deck is built on.
+
+The blink targets are chosen for their enter triggers:
+
+- `Dream Beavers` (`{B}`, 1/1 flier): when it enters, each opponent loses 1 life and you gain 1 life, then scry 1.
+- `Vampire Spawn` (`{2}{B}`, 2/3): when it enters, each opponent loses 2 life and you gain 2 life.
+- `Haliya, Guided by Light` (`{2}{W}`, 3/3): whenever Haliya or another creature or artifact you control enters, you gain 1 life; at the beginning of your end step, draw a card if you gained 3 or more life this turn.
+- `Amalia Benavides Aguirre` (`{W}{B}`, 2/2, ward 3 life): whenever you gain life, she explores, then destroys all other creatures if her power is exactly 20.
+
+The blink-and-return loop therefore drains, gains life, and grows Amalia on every end step, while Haliya adds a second life-gain trigger for each creature that enters (each stone is an artifact, so it counts too) and converts them into cards at the end step.
+
+The black half of the deck is the graveyard side of the loop. `Ayli, Eternal Pilgrim` (`{W}{B}`, 2/3, deathtouch) and `Bartolomé del Presidio` (`{W}{B}`, 2/1) sacrifice creatures, which both puts a body in the graveyard for the harnessed Soul Stone and, with Ayli, gains life equal to the sacrificed creature's toughness. `Ruthless Lawbringer` (`{1}{W}{B}`, 3/2) turns the same sacrifice into "destroy target nonland permanent" when it enters.
+
+# Approach
+
+## Game plan in three phases
+
+1. **Turns 1 to 3, ramp and drain.** `Dream Beavers` on turn one, then the stones and the two-drop creatures (`Vampire Spawn`, `Amalia Benavides Aguirre`, `Bartolomé del Presidio`, `Ayli, Eternal Pilgrim`). Each two-mana stone fixes a colour and pays for the next turn's play, so the deck reaches five and six mana a turn earlier than its land count suggests.
+2. **Turns 4 to 6, turn the stones on.** Harness the Mind Stone first (`{5}{W}`): it is the cheaper ability and the end-step blink starts working immediately. Harness the Soul Stone next (`{6}{B}` plus exiling a creature). Sacrifice fodder from Ayli, Bartolomé or a dead creature from combat gives the harness its creature and the Soul Stone its first target.
+3. **Turn 6 and later, cash in.** The end-step blink and the upkeep reanimation together produce two enter triggers per turn cycle. `Vampire Spawn` twice a turn is 4 damage and 4 life; `Dream Beavers` twice is 2 damage, 2 life and two scry. Haliya's end-step draw follows every such turn, and Amalia has explored twice, so the board keeps growing while the opponent's life total drops.
+
+## Card roles
+
+| Card | Copies | Mana | Role |
+|---|---|---|---|
+| The Mind Stone | 4 | {1}{W} | Engine: white mana rock; harness for `{5}{W}` gives an end-step blink |
+| The Soul Stone | 4 | {1}{B} | Engine: black mana rock; harness for `{6}{B}` and a creature gives an upkeep reanimation |
+| Dream Beavers | 4 | {B} | Blink target: 1/1 flier that drains 1 and scries 1 on entry |
+| Vampire Spawn | 4 | {2}{B} | Blink and reanimation target: 2/3 that drains 2 on entry |
+| Haliya, Guided by Light | 4 | {2}{W} | Payoff: 3/3 that gains 1 life whenever she or another creature or artifact you control enters, and draws at the end step at 3 or more life gained |
+| Amalia Benavides Aguirre | 4 | {W}{B} | Payoff: 2/2 that explores on every life-gain event, and wipes all other creatures when her power is exactly 20 |
+| Bartolomé del Presidio | 4 | {W}{B} | Fuel: 2/1 that sacrifices another creature or artifact for a +1/+1 counter; feeds the graveyard and the Soul Stone |
+| Ruthless Lawbringer | 4 | {1}{W}{B} | Interaction: 3/2 that may sacrifice another creature on entry to destroy target nonland permanent |
+| Ayli, Eternal Pilgrim | 4 | {W}{B} | Fuel and interaction: 2/3 deathtouch; sacrifices for life gain, and at 30 or more life exiles a nonland permanent |
+
+## Lands as engines
+
+| Land | Copies | What it does |
+|---|---|---|
+| Restless Fortress | 4 | Win condition: enters tapped; `{T}`: add `{W}` or `{B}`; `{2}{W}{B}`: becomes a 1/4 white and black Nightmare creature until end of turn, still a land; whenever it attacks, defending player loses 2 life and you gain 2 life |
+| Shattered Sanctum | 4 | Mana: `{W}` or `{B}`; enters tapped unless you control two or more other lands |
+| Godless Shrine | 4 | Mana: `{W}` or `{B}`, and it is a Plains and a Swamp; pay 2 life or it enters tapped |
+| Concealed Courtyard | 4 | Mana: `{W}` or `{B}`; enters tapped unless you control two or fewer other lands |
+| Swamp | 4 | Basic mana, black |
+| Plains | 4 | Basic mana, white |
+
+The Fortress is the deck's second clock. Its attack trigger is both damage and a life-gain event, so it triggers Amalia and Haliya, and it is the land that keeps working after sweeper effects clear the creatures.
+
+## Curve and mana
+
+Thirty-six nonland cards: four at one mana (`Dream Beavers`), twenty at two mana (`The Mind Stone`, `The Soul Stone`, `Amalia Benavides Aguirre`, `Bartolomé del Presidio`, `Ayli, Eternal Pilgrim`), twelve at three mana (`Vampire Spawn`, `Haliya, Guided by Light`, `Ruthless Lawbringer`). Average mana value 2.22, so the harness costs are paid from stones and lands over the mid game rather than from a fast start.
+
+Twenty-four lands: sixteen dual lands and eight basics. Twenty sources of white mana and twenty sources of black mana; no card in the deck needs two mana of one colour, so one white and one black source casts everything. `Concealed Courtyard` is the fast land for turns one and two, and the other three duals are slow lands, so two slow lands as the opening pair means a tapped turn two.
+
+# Gameplay strategy
+
+## Early and mid game
+
+Turn one is `Dream Beavers` when it is in hand, otherwise hold it for a blink target later. Turns two and three are stones and two-drops. `Amalia Benavides Aguirre` on turn two is the most important early play because every later life-gain event grows her, and `Bartolomé del Presidio` or `Ayli, Eternal Pilgrim` give you a place to put a creature you want in the graveyard. Do not trade a small creature away for nothing; a creature in the graveyard is ammunition the Soul Stone can reuse.
+
+`Haliya, Guided by Light` is fine as a turn-three 3/3 and better with a stone already on the battlefield: every artifact entry, including a stone played that turn, is a life-gain event. If you have three life gains in a turn, Haliya replaces herself at the end step.
+
+## The combo turn
+
+Harness both stones, Mind Stone first.
+
+| Step | Cost | Effect |
+|---|---|---|
+| Harness `The Mind Stone` | `{5}{W}`, tap | End step: exile up to one other target nonland permanent you control, then return it |
+| Harness `The Soul Stone` | `{6}{B}`, tap, exile a creature you control | Upkeep: return target creature card from your graveyard to the battlefield |
+
+Sequence the turn so that the blink target is the creature you want to reuse. Blinking `Vampire Spawn` at the end of your turn is 2 damage and 2 life; blinking `Dream Beavers` is 1 damage, 1 life and a scry; blinking `Haliya, Guided by Light` gains 1 life from her own entry trigger and gives another chance at the end-step draw. The blink returns the creature untapped and without counters, so do not blink a creature you have been growing (Amalia or Bartolomé) unless you want a fresh enter trigger more than the counters.
+
+The harness exile is a real cost. Exile `Dream Beavers` when you have another one in the graveyard or on the battlefield worth returning, or exile a 1/1 that is not part of the engine. The harnessed flag stays on the artifact; only removing the artifact from the battlefield turns it off.
+
+## Win condition 2
+
+Three routes when the blink loop is answered.
+
+- **Reanimation instead of blinking.** With the Soul Stone harnessed, one creature card in the graveyard is a creature every upkeep. `Vampire Spawn` reanimated is 2 damage and 2 life a turn; `Ayli, Eternal Pilgrim` reanimated is a 2/3 deathtouch wall that can sacrifice herself again when you need the graveyard cycle.
+- **Amalia's explore growth.** `Amalia Benavides Aguirre` explores on every life-gain event, so she picks up +1/+1 counters from the end-step blink, the upkeep reanimation, `Restless Fortress` attacks and Haliya triggers. At power exactly 20 her trigger destroys all other creatures, which is a one-sided sweeper for the opponent's side if your board is already small.
+- **Fortress attacks.** `Restless Fortress` animates for `{2}{W}{B}` as a 1/4 with all its land text intact. Each attack is 2 life lost and 2 life gained, which is another Amalia explore and another Haliya life counter.
+
+## Mulligan guide
+
+- Keep hands with two or three lands and at least two of the cheap engine pieces (`The Mind Stone`, `The Soul Stone`, `Dream Beavers`, `Vampire Spawn`, `Amalia Benavides Aguirre`).
+- Keep a hand with a stone plus `Amalia Benavides Aguirre` and `Ayli, Eternal Pilgrim`; that is the graveyard side of the loop already.
+- Keep one-land hands only with `Dream Beavers` and two two-mana plays.
+- Ship hands with five or more lands and no creature, and any hand that has no black source.
+- Ship hands whose only action is `Ruthless Lawbringer` and `Haliya, Guided by Light`; without a creature to sacrifice the Lawbringer is a vanilla 3/2.
+
+## Key interactions and edge cases
+
+- The Mind Stone can target any nonland permanent you control except itself. Blinking an opposing effect is not an option: the ability says "you control". Blinking an artifact is rarely right; blinking a creature is the point.
+- The blink returns the card as a new object, so it loses counters, returns untapped and does not trigger "when this creature dies" effects. `Amalia Benavides Aguirre` and `Bartolomé del Presidio` lose their +1/+1 counters if blinked.
+- `Haliya, Guided by Light` counts artifacts, including both stones, and counts the Stone itself if it enters after Haliya. It does not count the land you played.
+- The Soul Stone can return a legendary creature that is also on the battlefield: the returned copy enters and then the legend rule chooses one of them to keep.
+- `Ayli, Eternal Pilgrim`'s exile ability needs 30 or more life (10 more than the starting 20). The drain loop gets there through `Vampire Spawn` reanimation and Fortress attacks; until then she is a deathtouch blocker and a sacrifice outlet.
+- `Amalia Benavides Aguirre` destroys all other creatures only when her power is *exactly* 20. If she is at 21 she does nothing; do not add another +1/+1 counter in response.
+- `Ruthless Lawbringer`'s trigger says "you may sacrifice another creature. When you do, destroy target nonland permanent." You choose the target after you decide to sacrifice. It can hit enchantments, artifacts and planeswalkers, not lands.
+- `Dream Beavers` scry 1 every entry, and with two entries a turn it filters the deck quickly. Keep lands on top only when the hand already has action.
+- Both stones are legendary. A second copy of the same stone is a colourless, indestructible body for `Bartolomé del Presidio` to sacrifice and a graveyard-free way to fill the board; do not keep two on the battlefield at once.
+- Haliya's warp `{W}` lets her come back from exile later. If she is blinked she does not get a warp trigger.
+
+## Matchups
+
+- **Jeskai Lessons:** cheap removal and cards. The deck wins by getting a stone harnessed through the removal, so protect the stone with `Ruthless Lawbringer` (destroy their threat on entry) and do not spend the sacrifice on a creature you need. Simulated win rate 54.5 percent.
+- **Selesnya Ouroboroid:** creature midrange. `Ayli, Eternal Pilgrim` trades up with deathtouch, `Ruthless Lawbringer` kills the big entry, and `Amalia Benavides Aguirre` grows in every exchange. Simulated win rate 47.5 percent.
+- **Mono-Green Landfall:** the best matchup. Creatures that block and gain life blunt the ground attack, `Amalia Benavides Aguirre` reaches her wipe, and the drain loop does not need to attack. Simulated win rate 87.0 percent.
+- **4c Control:** sweepers and counterspells. Harness is an activated ability and cannot be countered, so a resolved stone is a permanent threat; `Dream Beavers` and `Vampire Spawn` are cheap enough to bait removal, and `Restless Fortress` closes after a sweeper. Simulated win rate 54.0 percent.
+
+# Iterations
+
+| Round | Change | Result |
+|---|---|---|
+| v1 | Nine four-ofs: both stones, `Dream Beavers`, `Vampire Spawn`, `Haliya, Guided by Light`, `Amalia Benavides Aguirre`, `Bartolomé del Presidio`, `Ruthless Lawbringer`, `Syr Vondam, Sunstar Exemplar`; 24 lands | all gates pass: sim 49.8, worst 36.5, goldfish T4 0.633, P(4 lands) 0.632, synergy 71.9 |
+| swap search | 3 rounds of 30 automated synergy-partner swaps; best candidate reported none | no swap accepted, v1 kept |
+| v2 | minus 4 `Syr Vondam, Sunstar Exemplar`, plus 4 `Ayli, Eternal Pilgrim` (deathtouch blocker and sacrifice outlet that puts creatures in the graveyard the Soul Stone reuses) | ACCEPT: sim 49.8 to 60.8 (+11.0, band 5.4), worst 36.5 to 47.5, goldfish T4 0.633 to 0.621, P(4 lands) 0.632 to 0.625, synergy 71.9 to 72.4 |
+
+The v2 list is the final list.
+
+# Deck list (Arena import)
+
+```text
+Two-Stone Antiphon
+Deck
+4 The Mind Stone
+4 The Soul Stone
+4 Dream Beavers
+4 Vampire Spawn
+4 Haliya, Guided by Light
+4 Amalia Benavides Aguirre
+4 Bartolomé del Presidio
+4 Ruthless Lawbringer
+4 Ayli, Eternal Pilgrim
+4 Restless Fortress
+4 Shattered Sanctum
+4 Godless Shrine
+4 Concealed Courtyard
+4 Swamp
+4 Plains
+```
