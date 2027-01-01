@@ -1,0 +1,148 @@
+---
+title: "Refit and Reclaim"
+subtitle: "Izzet artifact-sacrifice ladder — Repurposing Bay and Memorial Vault"
+date: "2027-01-01"
+categories: ["combo", "artifact-sacrifice", "artifact-ladder"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|---|---|
+| Format | Standard (curated pool) |
+| Colors | Izzet — blue / red |
+| Archetype | Artifact combo (sacrifice ladder into token swarm) |
+| Size | 60 cards, 24 lands |
+| Core engine | Repurposing Bay + Memorial Vault |
+| Primary win | Mechan Assembler plus Ultron, Artificial Malevolence — every artifact that lands makes Robots |
+| Secondary win | Gleaming Geardrake and Crime Novelist counters, Slickshot Show-Off, pushed through by Rogue's Passage and Secluded Starforge |
+| Nonland curve | 8 ones, 8 twos, 12 threes, 4 fours, 4 fives (average 2.67) |
+
+# Overview
+
+Refit and Reclaim is an Izzet artifact deck that climbs a fixed mana-value ladder. Two artifacts do the climbing:
+
+- **Repurposing Bay** (`{2}{U}`): `{2}, {T}, Sacrifice another artifact: Search your library for an artifact card with mana value equal to 1 plus the sacrificed artifact's mana value, put that card onto the battlefield, then shuffle. Activate only as a sorcery.`
+- **Memorial Vault** (`{3}{R}`): `{T}, Sacrifice another artifact: Exile the top X cards of your library, where X is one plus the mana value of the sacrificed artifact. You may play those cards this turn.`
+
+The deck's artifact values are stacked on purpose, so every Bay activation has a target: zero (Clue, Map and Robot tokens), one (Expedition Map), two (Gleaming Geardrake), three (Ultron, Artificial Malevolence and a second Repurposing Bay), four (Memorial Vault), five (Mechan Assembler). Each sacrifice also pays off the two blacksmiths of the deck — Gleaming Geardrake takes a +1/+1 counter and Crime Novelist takes a +1/+1 counter and adds `{R}`.
+
+The engine does not win through a single spell. It wins by converting cheap artifact tokens into artifacts that were never cast: Bay drops a five-mana Mechan Assembler off a four-mana Vault, Ultron copies the next nontoken artifact for `{2}`, and every Robot that enters feeds the next Robot. Memorial Vault turns the same sacrifices into cards.
+
+# Approach
+
+## Game plan in three phases
+
+1. **Open the ladder (turns 1–3).** Land a one-drop artifact (Expedition Map, or Spyglass Siren and its Map token). Curve into Gleaming Geardrake, Crime Novelist, Ultron or Repurposing Bay. Every artifact cast is a noncreature spell, so Slickshot Show-Off grows on the spot.
+2. **Climb and grind (turns 3–5).** Activate Bay on a token to put Expedition Map, Geardrake or Ultron onto the battlefield; activate Memorial Vault on a spare artifact for cards. Sacrificing a Vault to Bay brings down Mechan Assembler for free. Ultron copies the fetched piece for `{2}`, and copies of Mechan Assembler each make a 2/2 Robot on the next artifact that enters.
+3. **Close.** Robots plus an evasive counter-carrier (Geardrake or Slickshot Show-Off) attack; Rogue's Passage removes a blocker; Secluded Starforge taps spare artifacts for +X/+0 on the last turn.
+
+## Why these cards
+
+| Card | Copies | Role |
+|---|---|---|
+| Repurposing Bay | 4 | Engine — `{2}, {T}`, sac an artifact: fetch an artifact costing one more and put it onto the battlefield |
+| Memorial Vault | 4 | Engine — `{T}`, sac an artifact: exile the top 1 + that artifact's MV cards and play them this turn |
+| Expedition Map | 4 | Ladder rung 1 — `{2}, {T}`, sac: tutor a land; Bay turns it into Geardrake |
+| Ultron, Artificial Malevolence | 4 | Engine/payoff — 2/4 that copies each nontoken artifact that enters for `{2}`; noncreature copies become 2/2 Robot Villains |
+| Mechan Assembler | 4 | Top rung — 4/4; whenever another artifact enters, make a 2/2 Robot (once each turn) |
+| Slickshot Show-Off | 4 | Clock — 1/2 flying haste; +2/+0 each noncreature spell; Plot `{1}{R}` |
+| Gleaming Geardrake | 4 | Ladder rung 2 — 1/1 flying; ETB investigate; +1/+1 counter for every artifact sacrificed |
+| Crime Novelist | 4 | Mana/payoff — +1/+1 counter and `{R}` every time you sacrifice an artifact |
+| Spyglass Siren | 4 | Turn-one flyer and a Map token (a free zero-value artifact) |
+
+## Lands as engines
+
+| Land | Copies | What it does for the combo |
+|---|---|---|
+| Secluded Starforge | 2 | `{T}`: `{C}`. `{2}, {T}, Tap X untapped artifacts you control: Target creature gets +X/+0 until end of turn` — turns spare Clues, Maps and Robots into lethal damage |
+| Rogue's Passage | 2 | `{T}`: `{C}`. `{4}, {T}: Target creature can't be blocked this turn` — clears the way for the Geardrake, Slickshot or Robot that carries the counters |
+| Island | 9 | Blue source for Bay, Geardrake, Spyglass Siren and Mechan Assembler |
+| Mountain | 11 | Red source for Vault, Slickshot, Crime Novelist and Geardrake |
+
+Secluded Starforge also makes a 2/2 Robot for `{5}, {T}`, a late sink that restarts the ladder.
+
+## Curve and mana
+
+The deck runs 24 lands: 9 Islands and 11 Mountains, plus 4 colorless utility lands. Nothing costs more than five, and nothing outside Mechan Assembler costs four or more. Blue is a light splash (Bay, Geardrake, Siren, Assembler); the red half holds the fuel (Vault, Slickshot, Crime Novelist). Simulation places the deck at 0.63 for P(4 lands by turn 4) and 0.63 for turn-4 goldfish consistency.
+
+# Gameplay strategy
+
+## Early game
+
+Turn one is Spyglass Siren or Expedition Map. Both are zero-value artifacts once they resolve or attack, which is exactly what the ladder eats. Do not trade the Siren in combat if a Map token is still in play — the token is the sacrifice the deck wants, the Siren is a clock.
+
+## Mid game
+
+Sequence Bay after the curve drops. Sacrificing a token to Bay is the cheapest activation on the ladder: a Map or Clue gives an Expedition Map, an Expedition Map gives a Gleaming Geardrake, a Geardrake gives Ultron or a second Bay, a three-drop gives a Memorial Vault, and a four-drop gives a Mechan Assembler. Holding a second artifact in hand matters more than playing it out early: Bay's fetch is the only way this deck cheats on mana.
+
+## The combo turn
+
+The decisive turn usually starts with one artifact on the table and `{2}` or `{4}` open.
+
+1. Activate Repurposing Bay on a three-drop to put Memorial Vault onto the battlefield for free, or on a four-drop to put Mechan Assembler onto the battlefield.
+2. Ultron triggers on the new nontoken artifact: pay `{2}` and copy it. A copied Mechan Assembler is another 4/4 that makes Robots; a copied Vault is a 2/2 Robot Villain that still has the Vault activation.
+3. Each Robot or Map token that enters afterwards is another artifact for the next Assembler trigger, so the board grows without spending cards.
+4. Gleaming Geardrake and Crime Novelist count every one of those sacrifices, including tokens spent on Memorial Vault.
+
+## Win condition 2
+
+The counter route is independent of the Robot swarm. Gleaming Geardrake starts at 1/1 flying and grows by one for every artifact sacrificed; Crime Novelist grows at the same rate and pays `{R}` for each. Slickshot Show-Off gains +2/+0 every time an artifact spell is cast. Secluded Starforge taps the leftover artifacts for +X/+0 in one burst, and Rogue's Passage makes the pumped attacker unblockable. This route needs only a Geardrake and two sacrifice outlets.
+
+## Mulligan guide
+
+- Keep: Spyglass Siren or Expedition Map plus a two-drop (Geardrake, Slickshot), or Bay plus an artifact to feed it.
+- Keep: any hand with Ultron and a cheap artifact — Ultron plus two artifacts is a turn-four Robot engine.
+- Ship: hands with Memorial Vault and nothing to sacrifice. Vault without fodder is a four-mana do-nothing; the first mulligan should buy a turn-one play or a Bay.
+- Ship: hands with Mechan Assembler and no way to reach five mana or cheat it out.
+
+## Key interactions and edge cases
+
+- **Ultron copies only nontoken artifacts.** Clues, Maps and Robots do not trigger it; Bay-fetched artifacts, Geardrakes and Assemblers do.
+- **Ultron is legendary.** Copying Ultron with his own trigger creates a second legendary Ultron: pick a copy of a nonlegendary artifact (Geardrake, Mechan Assembler, a Bay) instead, or accept that the legend rule keeps one.
+- **Bay and Vault read "another artifact".** Neither can sacrifice itself; a board with only Bay cannot activate.
+- **Bay is sorcery-speed; Vault is not.** Vault activations can be done at end of an opponent's turn to keep the exiled cards playable on your own turn.
+- **Mechan Assembler triggers once each turn, but each copy has its own trigger.** Two Assemblers on the battlefield means two Robots for the next artifact.
+- **Memorial Vault exiles and lets you play, not cast.** Artifacts played through Vault are cast as normal, so they trigger Slickshot and Crime Novelist and can be fed back into Bay.
+- **Vault's count depends on the sacrificed artifact's mana value.** Sacrificing a Clue (value 0) sees one card; sacrificing an Ultron (value 3) sees four.
+
+## Matchups
+
+| Opponent | Plan |
+|---|---|
+| Mono-Green Landfall | Favoured. Robots trade with early creatures, Slickshot races from the air, and Secluded Starforge ends the race once blockers are down |
+| Jeskai Lessons | Even. Hold Memorial Vault until removal is spent; Bay putting an Assembler onto the battlefield dodges sorcery-speed answers |
+| 4c Control | Even. Grind with Vault and Ultron copies; do not over-extend into sweepers. Keep one Geardrake or Slickshot in hand for a rebuild turn |
+| Selesnya Ouroboroid | Toughest matchup. The deck has no maindeck removal, so games are won by trading Robots for attackers and pushing the counter route through Rogue's Passage |
+
+# Iterations
+
+The list was tested through the viability battery and a 30-swap synergy search; the search found no improvement and returned the same list. Three manual edit rounds each landed inside the simulation noise band and were reverted.
+
+| Round | Change | Result |
+|---|---|---|
+| v1 | Baseline list built around Ultron + Mechan Assembler with Crime Novelist as the sacrifice payoff | All gates pass: sim 56.9, worst 44.0, T4 0.635, P4 0.653 |
+| v2 | -4 Crime Novelist, +4 Pinnacle Emissary | sim 58.2; NOISE (inside 4.4 band) — reverted |
+| v2 | -2 Expedition Map, -2 Crime Novelist, +4 Pinnacle Emissary | sim 59.2; NOISE — reverted |
+| v2 | -4 Crime Novelist, +4 Krenko, Baron of Tin Street | sim 57.9; NOISE — reverted |
+
+# Deck list (Arena import)
+
+```text
+Refit and Reclaim
+Deck
+4 Repurposing Bay
+4 Memorial Vault
+4 Expedition Map
+4 Ultron, Artificial Malevolence
+4 Mechan Assembler
+4 Slickshot Show-Off
+4 Gleaming Geardrake
+4 Crime Novelist
+4 Spyglass Siren
+9 Island
+11 Mountain
+2 Secluded Starforge
+2 Rogue's Passage
+```

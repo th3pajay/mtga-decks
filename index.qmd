@@ -2,7 +2,6 @@
 title: "Today's Decks"
 ---
 
-Deck guides published **2026-12-31**:
+Deck guides published **2027-01-01**:
 
-- **[Two-Stone Antiphon](decks/2026-12-31-two-stone-antiphon.html)** — White-black Infinity Stones: harness both rocks and drain on every end step and every upkeep  `combo` `harness` `blink`
-- **[Prepared for Anything](decks/2026-12-31-prepared-for-anything.html)** — Red-green-white prepared combo: cast a spell from the same creature every turn, copy it with Codie, and let Hexhaven re-arm the attack  `reality-fracture` `prepared`
+- **[Refit and Reclaim](decks/2027-01-01-refit-and-reclaim.html)** — Izzet artifact-sacrifice ladder — Repurposing Bay and Memorial Vault  `combo` `artifact-sacrifice` `artifact-ladder`
