@@ -2,12 +2,13 @@
 title: "Archive"
 ---
 
-**Card pool consumption** — cycle started 2026-12-12 · **502** cards locked · **Reality Fracture 124/285** remaining
+**Card pool consumption** — cycle started 2026-12-12 · **503** cards locked · **Reality Fracture 123/285** remaining
 
-**270 deck guides** — newest first. Every daily deck keeps its own permanent page.
+**271 deck guides** — newest first. Every daily deck keeps its own permanent page.
 
 ## 2027-01-01
 
+- **[Silt and Sight](decks/2027-01-01-silt-and-sight.html)** — Blue-white-red surveil combo: every scry or surveil trigger grows the whole team, the two Saheelis turn spells into Thopters, and Denzilore Fatehold converts every trigger into +1/+1 counters  `reality-fracture` `surveil`
 - **[Refit and Reclaim](decks/2027-01-01-refit-and-reclaim.html)** — Izzet artifact-sacrifice ladder — Repurposing Bay and Memorial Vault  `combo` `artifact-sacrifice` `artifact-ladder`
 
 ## 2026-12-31

@@ -1,0 +1,172 @@
+---
+title: "Silt and Sight"
+subtitle: "Blue-white-red surveil combo: every scry or surveil trigger grows the whole team, the two Saheelis turn spells into Thopters, and Denzilore Fatehold converts every trigger into +1/+1 counters"
+date: "2027-01-01"
+categories: ["reality-fracture", "surveil"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|---|---|
+| Format | Standard |
+| Colors | White, blue, red |
+| Archetype | Surveil midrange: a trigger engine of scry and surveil payoffs, topped by two Saheeli creatures |
+| Size | 60 cards, 24 lands, 36 nonland cards |
+| Primary win | `Denzilore Fatehold` puts a +1/+1 counter on each creature every time you scry or surveil, while `Proctor of Potential`, the prepared back-face spells and `Chandra, Chill of Compliance` keep the triggers coming |
+| Secondary win | The Saheeli pair: `Saheeli, Jewel of Avishkar` creates a 1/1 flying Thopter on every noncreature spell, and `Saheeli, Consul of Oversight` adds a flying Thopter on the first scry or surveil each turn |
+| Land as win | `Hall of Echoes` (`{5}`: this land becomes a copy of target creature you control until end of turn, and the legend rule does not apply this turn) |
+| Seed pair | `Saheeli, Jewel of Avishkar` plus `Saheeli, Consul of Oversight`, matrix affinity 80.7, both four-ofs |
+
+# Overview
+
+Reality Fracture's surveil cluster reads the top of the library and pays off doing it. The set ships a full scry and surveil layer plus a matching set of "whenever you scry or surveil" payoffs; this list runs both halves at four copies and fields two Saheelis as the token finisher.
+
+Three parts hold it together:
+
+- **The trigger sources.** `Proctor of Potential` surveils 1 whenever it or another creature you control enters. `Chandra, Chill of Compliance` surveils 1 with her first loyalty ability and can filter a noncreature, nonland card straight back into hand. `Diviner of Victory`, `Fatehold Chronologist` and `Prudent Fateseer` enter prepared, so their back-face spells add a surveil: `Unwind History` (bounce plus surveil 1) and `Peer Review` (a 2/2 Cadet plus surveil 1).
+- **The payoffs.** `Denzilore Fatehold` puts a +1/+1 counter on each creature you control on every scry or surveil. `Proft, Consulting Detective` pays `{2}` for a counter and a card. `Prudent Fateseer` gives the team +1/+0 once a turn. `Saheeli, Consul of Oversight` makes a 1/1 flying Thopter once a turn. `Diviner of Victory` pumps itself.
+- **The token layer.** `Saheeli, Jewel of Avishkar` makes a hasty 1/1 flying Thopter whenever you cast a noncreature spell. Every back-face cast, every planeswalker ability that is a spell, and `Chandra, Chill of Compliance`'s emblem all feed it.
+
+The engine is self-refuelling in a way most Standard decks are not: a single surveil 1 can turn on four different payoffs at once, so a two-mana `Proctor of Potential` with `Denzilore Fatehold` on the battlefield is five cards' worth of effect for one trigger.
+
+# Approach
+
+## Game plan in three phases
+
+1. **Turns 1 and 2, set the trigger.** Turn one is `Diviner of Victory`, which already arrives prepared. Turn two is `Proctor of Potential`, `Proft, Consulting Detective` or `Fatehold Chronologist`; cast the back face of the prepared creature when you can (`Unwind History` clears a blocker and surveils 1, `Peer Review` makes a 2/2 and surveils 1).
+2. **Turns 3 and 4, turn on the payoffs.** `Chandra, Chill of Compliance` on three surveils 1 a turn and digs for the top end. `Denzilore Fatehold` and `Saheeli, Jewel of Avishkar` on four are the cards the deck is built to resolve; `Denzilore` has flash and flying, so it can arrive at the end of an opponent's turn and start stacking counters on the next surveil.
+3. **Turn 5 and later, attack with counters and Thopters.** `Saheeli, Consul of Oversight` is a 4/4 flyer that adds another Thopter each turn. `Hall of Echoes` copies the best creature on the board for `{5}` — a second `Denzilore Fatehold` trigger is the usual reason, and the legend rule is waived for the turn.
+
+## Card roles
+
+| Card | Copies | Mana | Role |
+|---|---|---|---|
+| Diviner of Victory | 4 | {U} | Trigger and payoff: 1/1 that enters prepared; +1/+1 for each scry or surveil; `Unwind History` bounces and surveils 1 |
+| Fatehold Chronologist | 4 | {1}{W/U} | Trigger: 1/2 flyer that enters prepared; `Peer Review` makes a 2/2 Cadet and surveils 1 |
+| Proctor of Potential | 4 | {W}{U} | Engine: 3/1 that surveils 1 on every creature that enters; returns from the graveyard for {W}{U} if you scried or surveilled this turn |
+| Proft, Consulting Detective | 4 | {1}{U} | Payoff: 2/2 that pays {2} for a +1/+1 counter and a card on every scry or surveil |
+| Prudent Fateseer | 4 | {1}{W/U}{W/U} | Payoff and trigger: 1/4 that pumps the team +1/+0 once a turn and enters prepared with `Peer Review` |
+| Chandra, Chill of Compliance | 4 | {1}{U}{U} | Trigger: 3-loyalty planeswalker; +1 surveil 1, +1 blue mana for noncreature spells, minus 6 emblem draws on every spell |
+| Denzilore Fatehold | 4 | {1}{W}{U}{U} | Primary payoff: 3/4 flash flyer; +1/+1 counter on each creature on every scry or surveil |
+| Saheeli, Jewel of Avishkar | 4 | {2}{U}{R} | Token engine: 2/4; Thopters have haste; a 1/1 flying Thopter on every noncreature spell |
+| Saheeli, Consul of Oversight | 4 | {3}{W}{W} | Token payoff: 4/4 flyer; a 1/1 flying Thopter on the first scry or surveil each turn |
+
+## Lands as engines
+
+| Land | Copies | What it does |
+|---|---|---|
+| Deserted Beach | 4 | Mana: white or blue; enters tapped unless you control two or more other lands |
+| Fatehold Annex | 4 | Mana: white or blue; enters untapped if you control a planeswalker, and `Chandra, Chill of Compliance` turns it on |
+| Innovative Commons | 4 | Mana: blue or red; enters untapped if you control a planeswalker |
+| Hall of Echoes | 2 | Win enabler: taps for {C}; for {5} becomes a copy of target creature you control until end of turn, with the legend rule waived |
+| Mountain | 4 | Basic mana, red, for `Saheeli, Jewel of Avishkar` |
+| Island | 4 | Basic mana, blue |
+| Plains | 2 | Basic mana, white, for `Saheeli, Consul of Oversight` |
+
+`Hall of Echoes` is the land that turns a board into a kill: copying `Denzilore Fatehold` doubles every subsequent surveil payoff, copying `Saheeli, Consul of Oversight` adds a 4/4 flying body that makes more Thopters, and copying a `Denzilore`-grown creature clears blockers. The four `Innovative Commons` and four `Fatehold Annex` shift from tapped to untapped the moment `Chandra, Chill of Compliance` is on the battlefield, which is why eight of the twenty-four lands are "untapped with a planeswalker" duals.
+
+## Curve and mana
+
+Thirty-six nonland cards: four at one mana (`Diviner of Victory`), twelve at two (`Fatehold Chronologist`, `Proctor of Potential`, `Proft, Consulting Detective`), eight at three (`Prudent Fateseer`, `Chandra, Chill of Compliance`), eight at four (`Denzilore Fatehold`, `Saheeli, Jewel of Avishkar`) and four at five (`Saheeli, Consul of Oversight`). Average mana value 2.89.
+
+Twenty-four lands: four white-blue `Deserted Beach`, four white-blue `Fatehold Annex`, four blue-red `Innovative Commons`, two colourless `Hall of Echoes` and ten basics. Blue is on sixteen lands, white on ten (plus the `{W/U}` hybrid symbols on `Fatehold Chronologist` and `Prudent Fateseer`), red on eight. `{W}{U}` hybrid costs can always be paid with blue, so the red splash only has to serve four `Saheeli, Jewel of Avishkar`.
+
+# Gameplay strategy
+
+## Early and mid game
+
+Turn one is `Diviner of Victory`. It enters prepared, so `Unwind History` is available immediately: bouncing a two- or three-drop and surveilling 1 buys a turn and triggers `Proft, Consulting Detective` and `Saheeli, Consul of Oversight` if they are already out.
+
+Turn two is the choice between a 3/1 (`Proctor of Potential`, which surveils on every later creature) and a 2/2 (`Proft, Consulting Detective`, which pays off triggers). With `Prudent Fateseer` in hand, `Fatehold Chronologist` on two into `Prudent Fateseer` on three gives two prepared bodies and two `Peer Review` casts on the same turn if you have the mana.
+
+Turn three is `Chandra, Chill of Compliance` or a prepared `Prudent Fateseer`. Chandra's +1 surveil 1 also draws you the card when you bin a noncreature, nonland card, so she digs toward `Denzilore Fatehold` and the Saheelis while feeding the counter engine.
+
+Turn four is `Denzilore Fatehold` (flash) or `Saheeli, Jewel of Avishkar`. Denzilore is the better card on a board of three or more creatures; Saheeli is the better card with a hand of back-face spells and planeswalker activations.
+
+## The combo turn
+
+The engine turn is a sequence of triggers in one order: surveil sources first, payoffs after.
+
+| Step | Cost | Effect |
+|---|---|---|
+| Cast a prepared spell (`Peer Review` or `Unwind History`) | back-face cost | 2/2 Cadet or bounce, plus surveil 1 |
+| `Proctor of Potential` trigger on any creature entering | free | surveil 1 |
+| `Chandra, Chill of Compliance` +1 | loyalty | surveil 1, and a noncreature card comes back to hand |
+| `Denzilore Fatehold` | free | +1/+1 counter on each creature on every scry or surveil |
+| `Saheeli, Consul of Oversight` | free | 1/1 flying Thopter, once per turn |
+| `Proft, Consulting Detective` | {2} | +1/+1 counter and a draw, per trigger |
+| `Hall of Echoes` | {5} | copy `Denzilore Fatehold` or the biggest creature, legend rule waived |
+
+Because `Denzilore Fatehold` triggers on every instance rather than once a turn, three triggers in a turn puts three counters on every creature you control: a `Saheeli, Jewel of Avishkar` becomes a 5/7 and the Thopters it made become 3/3s.
+
+## Win condition 2
+
+When the ground stalls, the deck has a flying finish:
+
+- **Thopters.** `Saheeli, Jewel of Avishkar` makes a 1/1 flying Thopter on every noncreature spell, and the prepared back faces are noncreature spells. `Saheeli, Consul of Oversight` adds one per turn on the first scry or surveil. All of them get haste from the Jewel and grow from `Denzilore Fatehold`.
+- **Chandra's emblem.** At minus 6, `Chandra, Chill of Compliance` gives "whenever you cast a spell, draw a card", which turns every back-face cast and every planeswalker into a cantrip.
+- **`Hall of Echoes`.** For `{5}` it copies `Saheeli, Consul of Oversight` (a 4/4 flyer that makes more Thopters) or `Denzilore Fatehold` for a second round of counters.
+
+## Mulligan guide
+
+- Keep hands with two or three lands, one one-drop, and one two-drop.
+- Keep `Proctor of Potential` plus `Denzilore Fatehold` plus a back-face spell; that is the deck at full power.
+- Keep a hand with `Chandra, Chill of Compliance` and two lands, since she fixes the "enters tapped" lands and digs.
+- Ship hands with five or more lands, hands with no blue source, and hands with no turn-one or turn-two play.
+- Ship two-copy `Saheeli, Consul of Oversight` hands with no other action; a five-drop is not a keep on its own.
+
+## Key interactions and edge cases
+
+- Prepared is a state, not a card in hand: `Diviner of Victory`, `Fatehold Chronologist` and `Prudent Fateseer` enter prepared, so the back-face spell is castable as a copy once and the creature stays on the battlefield. Casting the back face unprepares the creature.
+- `Prudent Fateseer`'s pump triggers only once each turn, and it triggers on the first scry or surveil even if the Fateseer itself is the source (its `Peer Review` surveils).
+- `Denzilore Fatehold` has flash: cast it at the end of the opponent's turn so the counter trigger is live on your own maintained triggers. It puts counters on each creature you control, including Thopters and the 2/2 Cadets.
+- `Proctor of Potential` surveils on its own entry as well as on other creatures, so a turn-two Proctor is a trigger before anything else happens. Its graveyard ability needs `{W}{U}` and a scry or surveil this turn; with `Denzilore Fatehold` out, the returned Proctor builds counters instead of dying.
+- `Saheeli, Jewel of Avishkar` triggers on noncreature spells only: the back-face sorceries (`Peer Review`, `Unwind History`) count, as does `Chandra, Chill of Compliance`'s emblem payoff; the planeswalker itself does not.
+- `Chandra, Chill of Compliance`'s +1 surveil 1 returns the card to hand only if it is a noncreature, nonland card. Lands stay in the graveyard, which is fine: nothing else in the list needs card types in the graveyard.
+- `Hall of Echoes` copies until end of turn. Copy `Denzilore Fatehold` only when you have surveil triggers left in the turn; copy `Saheeli, Consul of Oversight` at the start of combat for a 4/4 flying attacker that was not on the board earlier.
+- Two copies of `Denzilore Fatehold` on the battlefield are subject to the legend rule; `Hall of Echoes` waives it only for the turn it is activated.
+- `{W}{U}` hybrid on `Fatehold Chronologist` and `Prudent Fateseer` can be paid with blue: the red splash is only for `Saheeli, Jewel of Avishkar`, so never keep a hand that has red mana and no blue.
+
+## Matchups
+
+- **Jeskai Lessons:** cheap removal and card draw. The deck wins by stacking triggers above the spot-removal count; `Saheeli, Jewel of Avishkar` at 2/4 and `Denzilore Fatehold` at 3/4 dodge the common 1- and 2-damage removal. Simulated win rate 41.5 percent.
+- **Selesnya Ouroboroid:** creature midrange. `Unwind History` bounces the two- and three-drops, `Prudent Fateseer` pumps the team each turn and the Thopters fly over. Simulated win rate 37.5 percent.
+- **Mono-Green Landfall:** the best matchup. The deck is faster, `Diviner of Victory` trades up with a counter from `Denzilore Fatehold`, and the Thopter swarm finishes. Simulated win rate 84.5 percent.
+- **4c Control:** sweepers and counterspells. Prepared creatures and Thopters are separate bodies, so a sweeper leaves half the board; `Chandra, Chill of Compliance` comes down through removal and her emblem draws through the late game. Simulated win rate 41.0 percent.
+
+# Iterations
+
+| Round | Change | Result |
+|---|---|---|
+| v1 | Blue-white-black surveil core (`Diviner of Victory`, `Eye of Jace`, `Fatehold Chronologist`, `Proctor of Potential`, `Proft, Consulting Detective`, `Enlightened Confidant`, `Prudent Fateseer`, `Chandra, Chill of Compliance`, `Denzilore Fatehold`, `Null Summoner`, `Saheeli, Consul of Oversight`, `Recursive Recruitment`, 23 lands) | 62 cards: size60 fails, goldfish T4 0.542, P(4 lands) 0.538, combo_assembly fails (no detected pair), sim 56.4, synergy 70.4 |
+| v2 | Drop the black splash (minus 4 `Enlightened Confidant`, minus 2 `Null Summoner`, minus 1 `Recursive Recruitment`, minus 2 `Eye of Jace`), go white-blue-red with 4 `Chandra, Torch of Defiance`, 24 lands (`Innovative Commons` and `Mountain` in, `Swamp` and `Shipwreck Marsh` out) | 60 cards, all gates pass except combo_assembly; sim 41.5 (REVERT, down from 56.4), worst 29.0, goldfish T4 0.630, P(4 lands) 0.614, synergy 71.6 |
+| v3 | Minus 4 `Chandra, Torch of Defiance`, minus 2 `Eye of Jace`, plus 4 `Saheeli, Jewel of Avishkar`, plus 2 `Saheeli, Consul of Oversight` (the second Saheeli makes a standalone affinity pair with the first at 80.7, both four-ofs) | ACCEPT: sim 41.5 to 48.2 (+6.8, band 3.0), worst 34.5, goldfish T4 0.641, P(4 lands) 0.644, synergy 71.7, all 11 gates pass |
+| swap search | 3 rounds, 30 automated synergy-partner swaps each | 30 candidates evaluated, no improving swap; v3 kept |
+| final | battery re-run on v3 | sim 51.1, worst 37.5, goldfish T4 0.627, P(4 lands) 0.631, synergy 71.7, all 11 gates pass |
+
+The v3 list is the final list.
+
+# Deck list (Arena import)
+
+```text
+Silt and Sight
+Deck
+4 Diviner of Victory
+4 Fatehold Chronologist
+4 Proctor of Potential
+4 Proft, Consulting Detective
+4 Prudent Fateseer
+4 Chandra, Chill of Compliance
+4 Denzilore Fatehold
+4 Saheeli, Jewel of Avishkar
+4 Saheeli, Consul of Oversight
+4 Deserted Beach
+4 Fatehold Annex
+4 Innovative Commons
+4 Mountain
+4 Island
+2 Plains
+2 Hall of Echoes
+```
