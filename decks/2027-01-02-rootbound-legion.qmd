@@ -1,0 +1,165 @@
+---
+title: "Rootbound Legion"
+subtitle: "Green / White — counters and tokens (pair: Ouroboroid and United Front)"
+date: "2027-01-02"
+categories: ["combo", "counters", "tokens"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|---|---|
+| Format | Standard (MTGA) |
+| Colors | Green / White |
+| Archetype | Aggro-combo — token swarm feeding an exponential counters payoff |
+| Size | 60 cards (37 spells, 23 lands, average mana value 2.41 across nonlands) |
+| Core engine | Ouroboroid + United Front |
+| Primary win | Ouroboroid doubles the team every combat: it puts X +1/+1 counters on each creature you control, where X is its own power, so every counter on it compounds |
+| Secondary win | Token swarm from United Front, Pawpatch Recruit and Caretaker's Talent, plus the Leatherhead and Brightglass Gearhulk beaters |
+| Land win condition | Restless Prairie (3/3 attacking land that pumps the rest of the team) and Abandoned Air Temple (counters on each creature you control) |
+| Measured performance | Sim 40.1 mean against the top four metagame decks (worst matchup 29.5), synergy 70.2, turn-4 consistency 0.585, four lands by turn 4 of 0.601 |
+| Overlap | 4 copies of a previously delivered card (Llanowar Elves) out of a budget of 25; every other spell is fresh |
+
+# Overview
+
+Rootbound Legion is built on one multiplication loop. `Ouroboroid` is a 1/3 Plant Wurm for `{2}{G}{G}` that triggers at the beginning of combat on your turn and puts X +1/+1 counters on each creature you control, where X is its own power. It counts the power it has when the trigger resolves, so the first combat turns a team of ones into fours, the second into eights, and the game is over shortly after.
+
+`United Front` is the enabler that makes the first and second combat mathematics work. For `{X}{W}{W}` it creates X 1/1 white Ally tokens and then puts a +1/+1 counter on each creature you control — including Ouroboroid itself. Each copy of United Front therefore raises Ouroboroid's power by one before combat, and every token it makes is a permanent body that Ouroboroid's trigger then pumps too. Two or more tokens plus one counter on the Wurm is the deck's signature turn.
+
+Everything else in the deck either accelerates the engine or turns its output into a second front. `Innkeeper's Talent` adds a counter at the start of combat (level 1) and at level 3 doubles every counter that would be placed on your permanents, which doubles Ouroboroid's trigger as well. `Caretaker's Talent` converts tokens into cards and, at level 2, copies a token; at level 3 your creature tokens get +2/+2. `Pawpatch Recruit` is a one-mana trampler whose offspring mode adds extra bodies and whose second clause punishes opponents for targeting your creatures. `Llanowar Elves` is the deck's only mana acceleration: on turn two it lets you cast Ouroboroid a turn early or a three-drop plus a two-drop.
+
+The top end is three attack-ready beaters. `Brightglass Gearhulk` is a 4/4 first strike trampler that also tutors two cards of mana value 1 or less, which finds Llanowar Elves, Pawpatch Recruit or Innkeeper's Talent at the point of the game where you need the third engine. `Leatherhead, Swamp Stalker` is a 5/4 trampler that enters with a hexproof counter, so it survives targeted removal and can still be picked for Spectacular Tactics or Warg Tactics' counter-plus-hexproof mode. `Spectacular Tactics` and `Warg Tactics` are the two-mana interaction spells that double as +1/+1 counters for the combo turn.
+
+# Approach
+
+## Game plan phases
+
+| Phase | Turns | What the deck is doing |
+|---|---|---|
+| Open | 1 to 2 | Llanowar Elves or Pawpatch Recruit on turn one, then a two-mana piece on turn two: Innkeeper's Talent, United Front for X=1, or Warg Tactics / Spectacular Tactics as a counter with protection |
+| Deploy | 3 to 4 | Ouroboroid arrives on turn three with an Elf or on turn four after a turn-one play. Innkeeper's Talent level 1 makes sure there is already a counter on the board. United Front for X=2 or X=3 builds the token body |
+| Growth | 4 to 6 | First Ouroboroid combat doubles the team. Leatherhead or Brightglass Gearhulk joins as an evasive trampler; Caretaker's Talent turns every token wave into a card |
+| Close | 5 plus | A second Ouroboroid trigger usually makes each creature lethal. Restless Prairie attacks as a 3/3 that pumps all others by +1/+1, and Abandoned Air Temple converts spare white mana into one more +1/+1 counter on every creature |
+
+## Card roles
+
+| Card | Copies | Role |
+|---|---|---|
+| Ouroboroid | 4 | Payoff — at beginning of combat, puts X +1/+1 counters on each creature you control, X = its power |
+| United Front | 4 | Engine — creates X 1/1 white Ally tokens, then puts a +1/+1 counter on each creature you control |
+| Innkeeper's Talent | 4 | Enabler — a +1/+1 counter at combat on level 1, ward {1} on level 2, and counter doubling on level 3 |
+| Caretaker's Talent | 3 | Draw engine — draws when tokens enter, copies a token on level 2, and gives creature tokens +2/+2 on level 3 |
+| Pawpatch Recruit | 4 | Early body — 2/1 trampler, offspring {2} for a token copy, and a +1/+1 counter when an opponent targets your creatures |
+| Llanowar Elves | 4 | Ramp — one-mana acceleration into Ouroboroid or the three-drops |
+| Brightglass Gearhulk | 3 | Beater plus tutor — 4/4 first strike and trample, finds two cards of mana value 1 or less |
+| Leatherhead, Swamp Stalker | 3 | Beater — 5/4 trample that enters with a hexproof counter |
+| Spectacular Tactics | 4 | Interaction — counter plus hexproof, or destroy a creature with power 4 or greater |
+| Warg Tactics | 4 | Interaction — destroy a flying creature, or counter plus trample and hexproof |
+
+## Lands as engines
+
+| Land | Copies | What it does for the combo |
+|---|---|---|
+| Restless Prairie | 2 | A 3/3 green and white Llama for `{2}{G}{W}` that pumps every other creature +1/+1 when it attacks; it is also a creature, so its attack triggers nothing but it receives Ouroboroid's counters |
+| Abandoned Air Temple | 2 | `{3}{W}`, `{T}`: put a +1/+1 counter on each creature you control — a repeatable counter source that is a land, not a spell |
+| Temple Garden | 4 | Green or white, optionally untapped for 2 life |
+| Hushwood Verge | 4 | Green always, white once you control a Forest or Plains; the basic count makes that easy |
+| Overgrown Farmland | 4 | Green or white, untapped once you control two or more other lands |
+| Forest | 5 | Basic green, keeps Hushwood Verge online and enables the turn-one Elf |
+| Plains | 2 | Basic white, turns on Abandoned Air Temple's untapped clause |
+
+## Curve and mana
+
+Twenty-three lands and a low curve: eight one-drops (Llanowar Elves, Pawpatch Recruit), sixteen two-drops (Innkeeper's Talent, United Front, Spectacular Tactics, Warg Tactics), three three-drops (Caretaker's Talent) and ten four-drops (Ouroboroid, Brightglass Gearhulk, Leatherhead, Swamp Stalker). The average nonland mana value is 2.41.
+
+Green sources lead the mana because both the acceleration and the pair's payoff are green; white is needed for United Front's double white, which is why the list runs four Temple Garden, four Hushwood Verge, four Overgrown Farmland and two Plains. Only four lands enter tapped unconditionally (Restless Prairie, plus Abandoned Air Temple when you have no basic), so the deck can curve out with a turn-one Elf and a turn-three Ouroboroid.
+
+# Gameplay strategy
+
+## Early game (turns 1 to 3)
+
+- **Turn 1:** Llanowar Elves is the best play when you hold a four-drop; Pawpatch Recruit is the better body when you do not.
+- **Turn 2:** Innkeeper's Talent is the priority if you have Ouroboroid in hand — the level 1 trigger guarantees a counter on the Wurm the turn it arrives. United Front for X=1 is fine as a two-mana play when you need a body and a counter.
+- Use Spectacular Tactics and Warg Tactics defensively early: the counter-plus-hexproof mode protects a creature while advancing the counter count, and the removal modes answer the fast decks' threats.
+- Do not level the Classes early. Level 2 and level 3 are paid for at sorcery speed and compete with casting creatures, so they wait until Ouroboroid is on the board.
+
+## Mid game (turns 4 to 6)
+
+- Ouroboroid on turn three off an Elf is the dream; on turn four with a two-drop already running, the trigger still makes a team of 3/3s into 5/5s.
+- Each combat, count Ouroboroid's power before triggering: with Innkeeper's Talent at level 1 there is one fresh counter on the Wurm every turn, so it grows by one plus its own power each combat.
+- Caretaker's Talent converts the United Front and Pawpatch Recruit tokens into cards, which finds the next engine piece; level 2 copying a 1/1 Ally token makes a second body at instant value.
+- Use the trample mode of Warg Tactics on the biggest creature when the opponent has chump blockers, and Spectacular Tactics' hexproof mode to save Ouroboroid from targeted removal.
+
+## The combo turn
+
+1. Cast United Front with the largest X the mana allows, ideally after Ouroboroid is already on the battlefield. Each token enters as a 1/1, then United Front puts one +1/+1 counter on each creature you control.
+2. Go to combat. Ouroboroid triggers and puts X +1/+1 counters on each creature you control, where X is its current power. If Innkeeper's Talent is at level 1, its trigger resolves first and grows Ouroboroid by one before the Ouroboroid trigger is counted.
+3. Attack with everything. One Ouroboroid trigger on a board of four creatures is usually eight or more counters spread across the team, and the trample from Leatherhead and Brightglass Gearhulk converts it into damage.
+4. If Innkeeper's Talent reached level 3, every counter placed is doubled — the United Front counter becomes two, the Innkeeper's trigger becomes two, and Ouroboroid's trigger doubles the whole team again.
+5. Warg Tactics' trample mode and Spectacular Tactics' hexproof mode close the last points of damage through a chump block or a removal spell.
+
+## Win condition 2: the token swarm and the beaters
+
+The deck wins without Ouroboroid when the token plan gets there. United Front makes X creatures, Caretaker's Talent draws for each token wave and later gives creature tokens +2/+2, and Pawpatch Recruit's offspring mode adds a token copy of itself. Leatherhead, Swamp Stalker is a 5/4 trample threat that is protected by its hexproof counter, and Brightglass Gearhulk is a 4/4 first strike trampler that also refills the hand with two cheap engine cards. Between the tokens and the two four-drop beaters the deck can attack for eight or more without ever casting the Wurm.
+
+## Mulligan guide
+
+- **Keep:** two or three lands with green and white, a one-drop, and at least one two-mana play. Hands containing Llanowar Elves, Innkeeper's Talent and Ouroboroid are ideal.
+- **Trim:** one-land hands; hands of only four-drops with no acceleration; hands with multiple Spectacular Tactics and Warg Tactics and no creatures to protect.
+- **Tolerance:** the deck's average mana value is 2.41 and it only needs two green sources and one white source by turn four. A two-land hand with a turn-one play is keepable on the draw.
+
+## Key interactions and edge cases
+
+- **Ouroboroid counts its own power when the trigger resolves.** Put counters on Ouroboroid first (Innkeeper's Talent, Spectacular Tactics) before combat, not later.
+- **Innkeeper's Talent level 1 triggers at combat before Ouroboroid's trigger** if both are yours and you order them; either order works but the counter first is larger.
+- **Level 3 of Innkeeper's Talent doubles counters, not tokens.** United Front's token count is unaffected; its counter clause is the part that doubles.
+- **Restless Prairie is a creature when animated**, so it receives Ouroboroid's counters and its own attack trigger pumps the rest of the team.
+- **Abandoned Air Temple enters tapped unless you control a basic land.** With five Forest and two Plains, sequencing a basic first is usually free.
+- **Leatherhead's hexproof counter can be removed** for its own trigger (destroy an artifact or enchantment); only do that when the trade is worth giving up protection.
+- **United Front for X=0** still puts a +1/+1 counter on each creature you control for `{W}{W}` — a two-mana team pump when you are short on mana.
+- **Warg Tactics' second mode grants hexproof** so it cannot be used to trigger Pawpatch Recruit's counter clause on the same creature.
+
+## Matchups
+
+- **Aggro:** Spectacular Tactics kills anything with power 4 or greater, Warg Tactics kills flyers, and Pawpatch Recruit trades with one-drops. The first Ouroboroid combat usually ends the race.
+- **Control:** the plan is to deploy two threats per turn. Caretaker's Talent draws through sweepers, Restless Prairie and Abandoned Air Temple are uncounterable ways to add counters, and Spectacular Tactics and Warg Tactics protect Ouroboroid.
+- **Midrange:** the counters snowball fastest against creature decks; use the hexproof modes to force the Wurm through and keep Leatherhead as the second must-answer threat.
+- **Fliers:** Warg Tactics handles small flyers; the deck's trample damage from Ouroboroid, Leatherhead and Brightglass Gearhulk is the answer to chump blockers.
+
+# Iterations
+
+The list went through four battery runs. Round one was an enchantment-heavy value build with the same seed pair; it lost almost every simulated game. Round two rebuilt the shell on the current Selesnya Ouroboroid metagame list and cleared the simulation gate, but missed synergy, turn-four consistency, land probability and pair assembly. Round three added the interaction pair and the twenty-third land, which fixed those three gates but dropped the simulation score. Round four brought Leatherhead back and removed the last flex slots; every gate passes on that list.
+
+| Round | What changed | Gate results |
+|---|---|---|
+| v1 | Baseline: Ouroboroid, United Front, Good-Fortune Unicorn, Earth King's Lieutenant, Caretaker's Talent, Innkeeper's Talent, Doubling Season, Bristly Bill, Marketback Walker, Spectacular Tactics, Inspiring Call, Honor, twenty-three lands | sim 8.9 (FAIL vs 40), worst 3.0, synergy 69.9, turn-4 0.631, four lands 0.642, no pair, seed not in engine |
+| v2 | -4 Good-Fortune Unicorn, -3 Earth King's Lieutenant, -2 Doubling Season, -3 Bristly Bill, -3 Marketback Walker, -2 Inspiring Call, -2 Honor; +4 Pawpatch Recruit, +4 Llanowar Elves, +3 Brightglass Gearhulk, +3 Leatherhead, +2 Surrak, +2 Get Lost (why: the metagame list is a fast G/W counters shell, and the value enchantments were too slow to survive the gauntlet) | sim 44.8 and worst 32.5 (PASS), synergy 69.5 (FAIL), turn-4 0.528 (FAIL), four lands 0.543 (FAIL), no pair |
+| v3 | -3 Leatherhead, -1 Surrak, -1 Practiced Offense, -2 Get Lost; +2 Spectacular Tactics, +4 Warg Tactics, +1 land (why: the only two cards that form a detected pair outside the engine are Spectacular Tactics and Warg Tactics, and a twenty-third land fixes the four-land probability) | sim 31.8 (FAIL), synergy 70.5, turn-4 0.593, four lands 0.604, pair 0.307 |
+| v4 (final) | -1 Surrak, -2 Practiced Offense; +3 Leatherhead, Swamp Stalker (why: the hexproof trampler is the deck's most efficient source of simulated damage, and the two flex slots were the lowest-impact spells left) | sim 31.8 to 40.1, synergy 70.2, turn-4 0.585, four lands 0.601, worst matchup 29.5 — all gates pass |
+
+The published list is v4: size 60 with no missing cards, Standard legal, zero cards rotating inside 90 days, sim mean 40.1 against the 40 threshold, worst matchup 29.5 against the 20 threshold, synergy 70.2, turn-four consistency 0.585, four-land probability 0.601, a detected pair at joint probability 0.307, and an overlap of 4 copies against a budget of 25.
+
+# Deck list (Arena import)
+
+```text
+Rootbound Legion
+Deck
+4 Ouroboroid
+4 United Front
+4 Innkeeper's Talent
+3 Caretaker's Talent
+4 Pawpatch Recruit
+4 Llanowar Elves
+3 Brightglass Gearhulk
+3 Leatherhead, Swamp Stalker
+4 Spectacular Tactics
+4 Warg Tactics
+2 Restless Prairie
+2 Abandoned Air Temple
+4 Temple Garden
+4 Hushwood Verge
+4 Overgrown Farmland
+5 Forest
+2 Plains
+```

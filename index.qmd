@@ -2,7 +2,6 @@
 title: "Today's Decks"
 ---
 
-Deck guides published **2027-01-01**:
+Deck guides published **2027-01-02**:
 
-- **[Silt and Sight](decks/2027-01-01-silt-and-sight.html)** — Blue-white-red surveil combo: every scry or surveil trigger grows the whole team, the two Saheelis turn spells into Thopters, and Denzilore Fatehold converts every trigger into +1/+1 counters  `reality-fracture` `surveil`
-- **[Refit and Reclaim](decks/2027-01-01-refit-and-reclaim.html)** — Izzet artifact-sacrifice ladder — Repurposing Bay and Memorial Vault  `combo` `artifact-sacrifice` `artifact-ladder`
+- **[Rootbound Legion](decks/2027-01-02-rootbound-legion.html)** — Green / White — counters and tokens (pair: Ouroboroid and United Front)  `combo` `counters` `tokens`
