@@ -5,3 +5,4 @@ title: "Today's Decks"
 Deck guides published **2027-01-02**:
 
 - **[Rootbound Legion](decks/2027-01-02-rootbound-legion.html)** — Green / White — counters and tokens (pair: Ouroboroid and United Front)  `combo` `counters` `tokens`
+- **[Cadet Cavalcade](decks/2027-01-02-cadet-cavalcade.html)** — White-blue-red-black empower tokens: free loyalty abilities on cheap planeswalkers and a Jace token become 2/2 Cadets, Ajani Unrelenting pumps and hastes them, and two first-striking Danithas carry the second route  `reality-fracture` `empower`

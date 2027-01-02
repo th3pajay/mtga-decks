@@ -1,0 +1,176 @@
+---
+title: "Cadet Cavalcade"
+subtitle: "White-blue-red-black empower tokens: free loyalty abilities on cheap planeswalkers and a Jace token become 2/2 Cadets, Ajani Unrelenting pumps and hastes them, and two first-striking Danithas carry the second route"
+date: "2027-01-02"
+categories: ["reality-fracture", "empower"]
+---
+
+
+# At a glance
+
+| Attribute | Value |
+|---|---|
+| Format | Standard (Reality Fracture, set code `fra`, plus Standard mana) |
+| Colors | White, blue, red, black (black is a four-land splash for `Danitha, Spear of Agony`) |
+| Archetype | Empower tokens: free loyalty abilities on two-mana planeswalkers and a Jace token become 2/2 Cadets, backed by first-strike knights and evasion |
+| Size | 60 cards, 24 lands, 36 nonland cards |
+| Primary win | `Ajani Unrelenting` creates a 2/2 Cadet for every loyalty ability you activate; `Ajani Resolute` (`0: You gain 1 life`, free every turn), the Jace token from `Plan for All Outcomes` and `Hexhaven Battalion` supply the activations, and Ajani's `+1` gives the team +1/+0 and haste |
+| Secondary win | First-strike knights and evasion: both Danithas (2/2 first strike each), `Tetsuko Umezawa, Pursuer` (2/4 double strike, prowess), `Shatterwing Pegasus` (2/3 flying), `Heartstring Puller` (3/1 trample plus a Cadet), with `Samut, Hazoret's Champion` giving the team haste |
+| Land as win | `Restless Anchorage` becomes a 2/3 white and blue Bird with flying for `{1}{W}{U}` and creates a Map token whenever it attacks |
+| Seed pair | `Ajani Unrelenting` plus `Ajani Resolute`, matrix affinity 85.7, both inside the planeswalker-token engine |
+| Roll | Mechanic: empower; colors: white, blue, red, black |
+
+# Overview
+
+Empower is Reality Fracture's planeswalker keyword. "Empower Jace N" means: put N loyalty counters on a Jace planeswalker token you control; if you do not control one, first create a blue Jace planeswalker token with 0 loyalty, `[−1]: Surveil 1` and `[−3]: Draw a card`, then put the counters on it. A Jace token created that way is a real planeswalker, so every ability you activate on it is a loyalty ability.
+
+This deck attacks that rule from the cheap end. `Ajani Resolute` costs two mana and its `0` ability is free, so it is a loyalty activation every turn that costs nothing. `Ajani Unrelenting` reads "whenever you activate a loyalty ability, create a 2/2 colorless Wizard Soldier creature token named Cadet", so each of those free activations is a 2/2.
+
+Three parts hold the list together:
+
+- **The activation sources.** `Ajani Resolute` (4 copies, two mana, 2 starting loyalty): `0: You gain 1 life` is free and repeatable, and the life gain also triggers its own "whenever you gain life, put a loyalty counter on Ajani", so it grows while it fires. `Plan for All Outcomes` (2): enters, puts an opponent's nonland permanent on top or bottom of their library, and empowers Jace 1 on your first noncreature spell each turn. `Hexhaven Battalion` (2): three Cadets plus empower Jace 2. The Jace token's `[−1]: Surveil 1` is another loyalty ability, and at three or more loyalty it can also use `[−3]: Draw a card`.
+- **The payoff.** `Ajani Unrelenting` (2, five starting loyalty) turns every activation into a Cadet. `+1` gives creatures you control +1/+0 and haste until end of turn, and the Cadet arrives before the ability resolves, so it gets the bonus and attacks. `−3` deals 4 damage to each creature except tokens you control, a one-sided sweeper over a Cadet board. `−2` discards your hand and draws a card for each creature you control. `Ajani Resolute`'s `−4` makes a 2/2 Ajani's Pridemate token that puts a +1/+1 counter on itself whenever you gain life, and `−10` is an emblem giving creatures you control +2/+2.
+- **The body count.** Only ten slots are planeswalkers, enchantment or sorcery; the other 26 nonland cards are creatures, because the deck wins by attacking. Both Danithas at three mana (2/2 first strike each), `Samut, Hazoret's Champion` (2/2, creatures you control have haste), `Eardrum Rattler` (2/2, `{1}`, `{T}` makes another creature with power 2 or less unblockable), `Tetsuko Umezawa, Pursuer` (2/4 double strike, prowess), `Shatterwing Pegasus` (2/3 flying) and `Heartstring Puller` (3/1 trample plus a Cadet).
+
+# Approach
+
+## Game plan in three phases
+
+1. **Turns 1 and 2, open with bodies.** There are no one-drops. Turn two is `Ajani Resolute`, `Samut, Hazoret's Champion` or `Eardrum Rattler`; `Ajani Resolute` first is preferred, because its zero ability starts making Cadets the moment `Ajani Unrelenting` lands.
+2. **Turns 3 and 4, stack first strikers and the enchantment.** `Danitha, Spear of Agony` or `Danitha, Sword of Hope` at three — first strike means they trade up against anything smaller. `Plan for All Outcomes` at four bounces a blocker or a planeswalker and starts a Jace token; `Tetsuko Umezawa, Pursuer` is the other four-drop and a double-striking clock with prowess.
+3. **Turn 5 and later, turn activations into an army.** `Ajani Unrelenting` at six is the top of the curve. From then on every `Ajani Resolute` zero, every Jace activation and every Hexhaven empower is a 2/2. `Hexhaven Battalion` adds three Cadets and two loyalty on Jace in one card, and Ajani's `+1` sends the whole board with haste.
+
+## Card roles
+
+| Card | Copies | Mana | Role |
+|---|---|---|---|
+| Ajani Resolute | 4 | {1}{W} | Engine: 2 starting loyalty; `0: You gain 1 life` is a free activation every turn and its life-gain trigger grows it; `−4` makes a growing 2/2 Pridemate token; `−10` emblem gives your creatures +2/+2 |
+| Ajani Unrelenting | 2 | {4}{R}{R} | Payoff: 5 starting loyalty; a 2/2 Cadet for every loyalty ability you activate; `+1` team +1/+0 and haste; `−3` deals 4 damage to each creature except tokens you control; `−2` discards your hand and draws per creature |
+| Plan for All Outcomes | 2 | {3}{U} | Engine: enters and puts an opponent's nonland permanent on top or bottom of their library; first noncreature spell each turn empowers Jace 1 |
+| Hexhaven Battalion | 2 | {4}{W}{W} | Engine burst: three 2/2 Cadets plus empower Jace 2; basic landcycling `{2}` finds a land when you need the sixth mana |
+| Heartstring Puller | 3 | {3}{R} | Engine body: 3/1 trample that arrives with a 2/2 Cadet, so one card is two attackers |
+| Danitha, Spear of Agony | 4 | {2}{B} | Second win: 2/2 first strike for three; puts a +1/+1 counter on herself whenever you cast a spell that targets an opponent or a creature an opponent controls |
+| Danitha, Sword of Hope | 4 | {2}{W} | Second win: 2/2 first strike for three; draws a card on an Equipment spell or a spell that targets a creature you control, once each turn |
+| Samut, Hazoret's Champion | 4 | {1}{R} | Aggro: 2/2 that gives every creature you control haste |
+| Eardrum Rattler | 4 | {1}{R} | Aggro: 2/2 that for `{1}` and a tap makes another creature with power 2 or less unblockable |
+| Tetsuko Umezawa, Pursuer | 4 | {3}{R} | Second win: 2/4 double strike with prowess, so every noncreature spell is worth two damage a swing |
+| Shatterwing Pegasus | 3 | {2}{W} | Evasion: 2/3 flying; `{4}{W}` gives creatures you control +1/+1 |
+
+## Lands as engines
+
+| Land | Copies | What it does |
+|---|---|---|
+| Inspiring Vantage | 4 | White or red; enters tapped unless you control two or fewer other lands |
+| Spirebluff Canal | 4 | Blue or red; enters tapped unless you control two or fewer other lands |
+| Hallowed Fountain | 4 | White or blue; pay 2 life or enter tapped |
+| Shipwreck Marsh | 4 | Blue or black; enters tapped unless you control two or more other lands; the deck's only black source |
+| Sacred Foundry | 2 | White or red; pay 2 life or enter tapped |
+| Steam Vents | 2 | Blue or red; pay 2 life or enter tapped |
+| Dedicated Commons | 2 | White or red; enters untapped if you control a planeswalker, which `Ajani Resolute` or the Jace token turns on |
+| Restless Anchorage | 2 | Win enabler: white or blue, enters tapped; for `{1}{W}{U}` becomes a 2/3 white and blue Bird with flying, and makes a Map token whenever it attacks |
+
+`Restless Anchorage` is the land that closes games. Two mana of activation turns it into a 2/3 flyer that was not on the board at the start of the turn, and every attack makes a Map token — a colorless artifact with "`{1}`, `{T}`, Sacrifice this artifact: target creature you control explores", which is a land or a +1/+1 counter every turn. With `Ajani Unrelenting`'s `+1` the land attacks for 3 to 5 in the air, and the Cadet it pumps goes with it. `Dedicated Commons` is the support land: it stops entering tapped once `Ajani Resolute` or a Jace token is out, which is usually by turn three.
+
+## Curve and mana
+
+Thirty-six nonland cards: twelve at two mana (`Ajani Resolute`, `Samut, Hazoret's Champion`, `Eardrum Rattler`), eleven at three (`Danitha, Spear of Agony`, `Danitha, Sword of Hope`, `Shatterwing Pegasus`), nine at four (`Plan for All Outcomes`, `Tetsuko Umezawa, Pursuer`, `Heartstring Puller`) and four at six (`Ajani Unrelenting`, `Hexhaven Battalion`). Nothing at one or five; average mana value 3.25. `Hexhaven Battalion` cycles for a basic land for `{2}` when you are stuck on the sixth mana.
+
+Twenty-four lands. Blue is on sixteen (4 `Spirebluff Canal`, 4 `Hallowed Fountain`, 4 `Shipwreck Marsh`, 2 `Steam Vents`, 2 `Restless Anchorage`), white on fourteen, red on fourteen, black on four (`Shipwreck Marsh`). The black splash exists only for four `Danitha, Spear of Agony`; the deck never needs black before turn three, and `Hexhaven Battalion`'s basic landcycling can fix a missing colour. Blue is the lightest requirement in practice (two `Plan for All Outcomes`), so a white-red opener with no blue is fine.
+
+# Gameplay strategy
+
+## Early and mid game
+
+Turn two is `Ajani Resolute` whenever possible: its `0: You gain 1 life` costs nothing, adds a loyalty counter to itself, and starts a Cadet once `Ajani Unrelenting` is out. `Samut, Hazoret's Champion` makes every Cadet and knight able to attack on arrival, which turns `Hexhaven Battalion` into nine hasty damage.
+
+Turn three is a Danitha, or `Eardrum Rattler` holding up `{1}` to push a Cadet through. `Plan for All Outcomes` on four takes a blocker or a planeswalker off the board (its owner chooses top or bottom of their library) and leaves a Jace token behind.
+
+Turn five and six are where the deck stops trading. `Ajani Unrelenting` lands, and every loyalty activation on the board becomes a 2/2. Use `−3` when the opponent has two or more non-token creatures the Cadets cannot attack through; the Cadets survive because they are tokens.
+
+## The combo turn
+
+The kill turn is the same shape every time: cheap activations first, Ajani's pump last.
+
+| Step | Cost | Effect |
+|---|---|---|
+| `Ajani Resolute` `0: You gain 1 life` | free | 1 life, a loyalty counter on Ajani Resolute, and a 2/2 Cadet from `Ajani Unrelenting` |
+| Jace token `[−1]: Surveil 1` | 1 loyalty | surveil 1, and another 2/2 Cadet |
+| Jace token `[−3]: Draw a card` | 3 loyalty | draw a card, and another 2/2 Cadet |
+| Cast `Hexhaven Battalion` | {4}{W}{W} | three 2/2 Cadets and empower Jace 2 |
+| `Plan for All Outcomes` trigger on your first noncreature spell | free | empower Jace 1: a new Jace token, or one more loyalty on the existing one |
+| `Ajani Unrelenting` `+1` | 1 loyalty | creatures you control get +1/+0 and gain haste; the Cadet it makes arrives first and receives both |
+| `Ajani Unrelenting` `−3` | 3 loyalty | 4 damage to each creature except tokens you control |
+| `Restless Anchorage` | {1}{W}{U} | a 2/3 flying land attacker, plus a Map token when it attacks |
+
+With both Ajanis out, a turn makes a free Cadet, one per Jace activation, and +1/+0 with haste: ten or more power off two planeswalkers is normal.
+
+## Win condition 2
+
+When the ground stalls, or before `Ajani Unrelenting` arrives, the deck still has a curve of attackers:
+
+- **First strike.** Both Danithas are 2/2 first strike for three mana, so they trade up and survive to attack again.
+- **Double strike.** `Tetsuko Umezawa, Pursuer` is a 2/4 double striker with prowess: one noncreature spell makes it a 3/5, and `Ajani Unrelenting`'s `+1` on top is 8 damage.
+- **Evasion.** `Shatterwing Pegasus` flies; `Eardrum Rattler` makes a Cadet or a Danitha unblockable for `{1}` and a tap; `Restless Anchorage` is a third flyer on a land.
+- **Pridemates and the emblem.** `Ajani Resolute`'s `−4` makes a 2/2 Ajani's Pridemate token that grows on every life gain; its `−10` emblem gives your creatures +2/+2.
+
+## Mulligan guide
+
+- Keep two or three lands with white and red, plus a two-drop.
+- Keep any hand containing `Ajani Resolute`; its zero ability is free and it is the deck's cheapest loyalty activation.
+- Keep `Ajani Resolute` plus `Danitha, Spear of Agony` plus a `Shipwreck Marsh`; the black source is the one mana you must plan for.
+- Ship hands with no red source and no `Ajani Resolute`; ship hands with no white source; ship one-land hands without a two-drop.
+- Ship two copies of `Ajani Unrelenting` and nothing below four mana: the deck cannot get to six mana with an empty board.
+
+## Key interactions and edge cases
+
+- Empower creates the Jace token at 0 loyalty and then adds the counters. A single empower 1 leaves it at 1 loyalty: it can activate `[−1]` once, surveil 1, and is then put into its owner's graveyard for having 0 loyalty. Empower 2 from `Hexhaven Battalion` puts it at 2; a third counter — from `Plan for All Outcomes` — is what unlocks `[−3]: Draw a card`.
+- `Ajani Unrelenting` triggers on any loyalty ability, not just its own: `Ajani Resolute`'s `0`, the Jace token's `[−1]` and `[−3]` all make Cadets. The Cadet is created before the ability that caused the trigger resolves, so `Ajani Unrelenting`'s `+1` pumps the Cadet it just made and gives it haste.
+- `Ajani Resolute`'s `0: You gain 1 life` triggers its own "whenever you gain life, put a loyalty counter on Ajani". It grows out of reach of 1-damage removal while it makes a Cadet every turn.
+- `Plan for All Outcomes` does not trigger the turn you cast it, its trigger resolves before the spell that caused it, and the bounce is optional with its owner choosing top or bottom: a tempo play, not removal.
+- Neither Danitha's triggered ability has a target in this 60 — no spell in the list targets a creature — so the two knights are fielded as 2/2 first strikers for three. `Blazing Crescendo` or `Charge the Sanctum` would switch the Sword's draw on, and a spell that targets an opponent's creature would switch the Spear's counters on.
+- `Samut, Hazoret's Champion` gives haste, so a Cadet made before combat swings the turn it arrives; a Cadet made after combat cannot attack until the next turn. `Tetsuko Umezawa, Pursuer` has prowess, so cast `Plan for All Outcomes` or `Hexhaven Battalion` before combat, not after.
+
+## Matchups
+
+- **Jeskai Lessons:** cheap removal splits across knights and Cadets; `−3` clears their blockers while sparing your tokens. 54.0 percent.
+- **Selesnya Ouroboroid:** the tightest race; `+1` and `−3` are the turning point. 44.0 percent.
+- **Mono-Green Landfall:** the best matchup; `−3` takes their board and keeps your Cadets. 83.5 percent.
+- **4c Control:** two- and four-mana plays slip under counter mana; `−3` plus `Hexhaven Battalion` rebuilds after a sweeper. 49.5 percent.
+
+# Iterations
+
+| Round | Change | Result |
+|---|---|---|
+| v1 | 60 cards: `Ajani Resolute` 4, `Ajani Unrelenting` 3, `Plan for All Outcomes` 3, `Hexhaven Battalion` 3, `Danitha, Spear of Agony` 4, `Danitha, Sword of Hope` 4, `Samut, Hazoret's Champion` 4, `Eardrum Rattler` 4, `Tetsuko Umezawa, Pursuer` 4, `Shatterwing Pegasus` 3, 24 lands | First battery run: sim 53.9 (worst 44.0), goldfish T4 0.632, P(4 lands) 0.648, synergy 74.3, all 15 gates pass, VERDICT FIRST |
+| swap search | `deck_search.py`, 3 rounds, 30 synergy-partner swaps per round | 30 candidates evaluated, no improving swap; v1 kept |
+| v2 | −1 `Ajani Unrelenting`, −1 `Plan for All Outcomes`, −1 `Hexhaven Battalion`, +3 `Heartstring Puller` (creature density, and Puller becomes a fifth card in the engine at affinity 85.7) | ACCEPT: sim +4.8 above the noise band (battery line 47.6 → 52.4, band 4.0); T4 0.632 → 0.611, P(4 lands) 0.648 → 0.606, synergy 74.3 → 74.1, all 15 gates pass |
+| v3 | −1 `Shatterwing Pegasus`, +1 `Heartstring Puller` | NOISE: sim 52.4 → 53.0 (+0.6 inside band 4.5); reverted to v2 |
+| final | battery re-run on the accepted v2 list | sim 57.8 (worst 44.0), goldfish T4 0.633, P(4 lands) 0.651, synergy 74.1, combo core 5 nonland cards at affinity 85.7, pair assembly 0.307, all 15 gates pass |
+
+The v2 list is the final list.
+
+# Deck list (Arena import)
+
+```text
+Cadet Cavalcade
+Deck
+4 Ajani Resolute
+2 Ajani Unrelenting
+2 Plan for All Outcomes
+2 Hexhaven Battalion
+4 Danitha, Spear of Agony
+4 Danitha, Sword of Hope
+4 Samut, Hazoret's Champion
+4 Eardrum Rattler
+4 Tetsuko Umezawa, Pursuer
+3 Shatterwing Pegasus
+3 Heartstring Puller
+4 Inspiring Vantage
+4 Spirebluff Canal
+4 Hallowed Fountain
+4 Shipwreck Marsh
+2 Sacred Foundry
+2 Steam Vents
+2 Restless Anchorage
+2 Dedicated Commons
+```
